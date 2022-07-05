@@ -293,6 +293,7 @@ def configure_simulated_Tor_network # rubocop:disable Naming/MethodName
     f.grep(/^(Alternate)?(Dir|Bridge)Authority\s/)
   end
   client_torrc_lines.concat(dir_auth_lines)
+  $vm.execute_successfully('cp /etc/tor/torrc /etc/tor/torrc.bak')
   $vm.file_append('/etc/tor/torrc', client_torrc_lines)
 
   $vm.execute_successfully('systemctl restart tor@default.service')

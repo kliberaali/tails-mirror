@@ -1017,7 +1017,33 @@ def bridges_to_ipport(file_content)
     .flatten
 end
 
-Then /^all Internet traffic has only flowed through (Tor|the \w+ bridges)( or (?:fake )?connectivity check service|)$/ do |flow_target, connectivity_check|
+def allowed_hosts_snowflake
+  ices = $vm.execute_successfully('echo ${SNOWFLAKE_ICE}',
+                                  libs: 'tor').stdout.split(',').map do |ice|
+    ice.strip.delete_prefix('stun:')
+  end
+
+  ices.flat_map do |n|
+    hostport = n.split(':')
+    port = if hostport.size > 1
+             hostport[1].to_i
+           else
+             443
+           end
+    host = hostport.first
+    Resolv.getaddresses(host).filter_map do |ip|
+      next unless IPAddr.new(ip).ipv4?
+
+      { address: ip, port: }
+    end
+  end
+end
+
+def whois_orgname(ipaddr)
+  `whois #{ipaddr} | grep --perl-regexp --only-matching '^OrgName:\\s*\\K.*$'`.strip
+end
+
+Then /^all Internet traffic has only flowed through (Tor|the \w+ bridges|snowflake)( or (?:fake )?connectivity check service|)$/ do |flow_target, connectivity_check|
   case flow_target
   when 'Tor'
     allowed_hosts = allowed_hosts_under_tor_enforcement
@@ -1036,6 +1062,8 @@ Then /^all Internet traffic has only flowed through (Tor|the \w+ bridges)( or (?
                                   "'I configure some ... bridges in the " \
                                   "Tor Connection Assistant' step")
     allowed_hosts = @bridge_hosts
+  when 'snowflake'
+    allowed_hosts = allowed_hosts_snowflake
   else
     raise "Unsupported flow target '#{flow_target}'"
   end
@@ -1068,13 +1096,31 @@ Then /^all Internet traffic has only flowed through (Tor|the \w+ bridges)( or (?
                     .join(', ')
   debug_log("These hosts (#{flow_target_s}) are allowed: #{allowed_hosts_s}")
   assert_all_connections(@sniffer.pcap_file) do |c|
-    allowed_hosts.include?({ address: c.daddr, port: c.dport })
+    next true if allowed_hosts.include?({ address: c.daddr, port: c.dport })
+
+    if flow_target == 'snowflake'
+      # this rule is really permissive; it would be better if we could check that it's
+      # only connecting to specific snowflake hosts.
+      # however, this only applies to the "snowflake" test, which reduces the scope of
+      # the problem
+      next true if c.protocol == 'udp'
+
+      if c.protocol == 'tcp' && c.dport == 443 &&
+         whois_orgname(c.daddr) == 'Fastly, Inc.'
+        next true
+      end
+    end
+
+    false
   end
 
   debug_log("Allowed hosts: #{allowed_hosts}")
   debug_log("Allowed DNS queries: #{allowed_dns_queries}")
 
-  assert_no_leaks(@sniffer.pcap_file, allowed_hosts, allowed_dns_queries)
+  unless flow_target == 'snowflake'
+    assert_no_leaks(@sniffer.pcap_file, allowed_hosts,
+                    allowed_dns_queries)
+  end
   debug_useless_dns_exceptions(@sniffer.pcap_file, allowed_dns_queries)
 end
 
@@ -1163,7 +1209,7 @@ Then /^tca.conf includes the configured bridges$/ do
     @bridge_hosts,
     tca_conf['tor']['bridges'].map do |bridge|
       bridge_parts = bridge.split
-      bridge_info = if bridge_parts[0] == 'obfs4'
+      bridge_info = if ['obfs4', 'snowflake'].include?(bridge_parts[0])
                       bridge_parts[1]
                     else
                       bridge_parts[0]
@@ -1266,4 +1312,39 @@ Then /^some real world bridges are eventually configured in torrc$/ do
              'real world bridges do not have private IP addresses')
     end
   end
+end
+
+def tor_circuits_via_onioncircuits
+  step 'I start "Onion Circuits" via GNOME Activities Overview'
+  oc = Dogtail::Application.new('onioncircuits', translation_domain: 'tails')
+  circuit_header = oc.child('Circuit', roleName: 'table column header')
+  container = circuit_header.parent
+
+  circuits = container.children(roleName: 'table cell').map do |n|
+    n.text.split(',').map(&:strip)
+  end
+
+  circuits.filter do |c|
+    c.size > 1
+  end
+end
+
+Then /^OnionCircuits only show snowflake bridges$/ do
+  circuits = tor_circuits_via_onioncircuits
+  debug_log("Active circuits: #{circuits}")
+  assert_not_empty(circuits)
+
+  assert(circuits.all? do |c|
+    /^flakey\d+$/.match?(c.first)
+  end)
+end
+
+Given /^Snowflake is the only default bridge$/ do
+  default_bridges_path = '/usr/share/tails/tca/default_bridges.txt'
+  $vm.file_overwrite(
+    default_bridges_path,
+    $vm.file_content(default_bridges_path).lines.select do |line|
+      line.start_with?('snowflake ')
+    end
+  )
 end

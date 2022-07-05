@@ -1,7 +1,7 @@
 @product
-Feature: Using WebTunnel Tor bridges
+Feature: Using Pluggable Transports to connect to Tor (real Tor testing)
   As a Tails user
-  I want to circumvent censorship of Tor by using WebTunnel bridges
+  I want to circumvent censorship of Tor by using Pluggable Transports
   And avoid connecting directly to the Tor Network
 
   Background:
@@ -29,3 +29,17 @@ Feature: Using WebTunnel Tor bridges
     #  - "Configuring WebTunnel with QR code" is already testing webtunnel bridges
     # So let's not
     Then I can click the "Connect to Tor" button
+
+  @supports_real_tor
+  Scenario: Snowflake
+    # TODO: Once we can actually choose to use Snowflake in the UI,
+    # replace the first 2 non-comment lines of this scenario with:
+    #
+    # When I choose to use Snowflake in the Tor Connection Assistant in easy mode
+    Given Snowflake is the only default bridge
+    When I configure the default bridges in the Tor Connection Assistant
+    Then I wait until Tor is ready
+    And tca.conf includes the configured bridges
+    And available upgrades have been checked
+    And OnionCircuits only show snowflake bridges
+    And all Internet traffic has only flowed through snowflake or connectivity check service
