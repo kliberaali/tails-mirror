@@ -159,6 +159,7 @@ metadata-cleaner
 nautilus
 network-manager
 nm-connection-editor
+wireguard-tools
 ntfs-3g
 onionshare
 libreoffice-calc
