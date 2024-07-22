@@ -1,0 +1,56 @@
+#!/usr/bin/python3
+
+import argparse
+import logging
+import socket
+import sys
+
+
+def recvall(sock, n):
+    # Helper function to recv n bytes or return None if EOF is hit
+    data = bytearray()
+    while len(data) < n:
+        packet = sock.recv(n - len(data))
+        if not packet:
+            break
+        data.extend(packet)
+    return data
+
+def get_parser():
+    p = argparse.ArgumentParser()
+    p.add_argument('--log-level', choices=['DEBUG', 'INFO', 'WARNING', 'ERROR'], default='INFO')
+    p.add_argument('--cid', type=int, default=3)
+    p.add_argument('--port', type=int, default=80)
+    return p
+
+def main():
+    args = get_parser().parse_args()
+    logging.basicConfig(level=args.log_level)
+
+    request: bytes = sys.stdin.buffer.read()
+    if not request.endswith(b"\n"):
+        request += b"\n"
+
+    s = socket.socket(socket.AF_VSOCK, socket.SOCK_STREAM)
+    logging.debug("Connecting... (will send '%s')", request)
+    s.connect((args.cid, args.port))
+    logging.debug("Connected!")
+    s.sendall(request)
+    logging.debug("Request sent")
+    length_s = recvall(s, 10)
+    if not length_s:
+        logging.error("Got no data from the server!")
+        sys.exit(1)
+    length = int(length_s.strip())
+    logging.debug("Request will be %d bytes", length)
+    data = recvall(s, length)
+    if data is None:
+        logging.error("EOF found at %d", len(data))
+        sys.exit(1)
+    s.close()
+    logging.debug("Received %s", bytes(data))
+    sys.stdout.buffer.write(data)
+
+
+if __name__ == "__main__":
+    main()

@@ -7,12 +7,6 @@ module RemoteShell
   class ServerFailure < StandardError
   end
 
-  # This exception is *only* supposed to be use internally in
-  # communicate() -- in particular it must not be raised by a
-  # Timeout.timeout() wrapping around communicate() or any use of it.
-  class SocketReadTimeout < RuntimeError
-  end
-
   # Used to differentiate vs Timeout::Error, which is thrown by
   # try_for() (by default) and often wraps around remote shell usage
   # -- in that case we don't want to catch that "outer" exception in
@@ -26,63 +20,38 @@ module RemoteShell
   # Counter providing unique id:s for each communicate() call.
   @@request_id ||= 0
 
-  def communicate(vm, *args, **opts)
+  def communicate(_vm, *args, **opts)
     opts[:timeout] ||= DEFAULT_TIMEOUT
-    socket = UNIXSocket.new(vm.virtio_channel_socket_path(VIRTIO_REMOTE_SHELL))
     id = (@@request_id += 1)
-    # Since we already have defined our own Timeout in the current
-    # scope, we have to be more careful when referring to the Timeout
-    # class from the 'timeout' module. However, note that we want it
-    # to throw our own Timeout exception.
-    Object::Timeout.timeout(opts[:timeout], Timeout) do
-      socket.puts(JSON.dump([id] + args))
-      socket.flush
-      return if opts[:spawn]
-
-      loop do
-        # Calling socket.readline() and then just wait for the data to
-        # arrive is prone to stalling for some reason. A timed read()
-        # works much better.
-        #
-        # But timeouts introduce races: imagine if we time out after
-        # reading the data from the socket, but before returning and
-        # exiting the block; then the SocketReadTimeout is thrown and
-        # we lose that data! However, if we limit the timed read to
-        # only the first byte, which we always know what it's supposed
-        # to be, then we can easily detect and correct this race.
-        line_init = nil
-        begin
-          Object::Timeout.timeout(1, SocketReadTimeout) do
-            line_init = socket.read(1)
-          end
-        rescue SocketReadTimeout
-          next
-        end
-        if line_init != '['
-          line_init = "[#{line_init}"
-        end
-        line = line_init + socket.readline("\n").chomp("\n")
-        response_id, status, *rest = JSON.parse(line)
-        if response_id == id
-          if status != 'success'
-            # rubocop:disable Style/GuardClause
-            if (status == 'error') && rest.instance_of?(Array) && (rest.size == 1)
-              msg = rest.first
-              raise ServerFailure, msg.to_s
-            else
-              raise ServerFailure, "Uncaught exception: #{status}: #{rest}"
-            end
-            # rubocop:enable Style/GuardClause
-          end
-          return rest
-        else
-          debug_log('Dropped out-of-order remote shell response: ' \
-                    "got id #{response_id} but expected id #{id}")
-        end
-      end
+    line = IO.popen(
+      ['timeout', '--kill-after=1', opts[:timeout].to_s,
+       './features/support/helpers/vsock',],
+      'r+'
+    ) do |process|
+      process.write(JSON.dump([id] + args))
+      process.close_write
+      process.read
     end
-  ensure
-    socket.close if defined?(socket) && socket
+
+    return if opts[:spawn]
+
+    response_id, status, *rest = JSON.parse(line)
+    if response_id == id
+      if status != 'success'
+        # rubocop:disable Style/GuardClause
+        if (status == 'error') && rest.instance_of?(Array) && (rest.size == 1)
+          msg = rest.first
+          raise ServerFailure, msg.to_s
+        else
+          raise ServerFailure, "Uncaught exception: #{status}: #{rest}"
+        end
+        # rubocop:enable Style/GuardClause
+      end
+      rest
+    else
+      raise ServerFailure, 'Dropped out-of-order remote shell response: ' \
+        "got id #{response_id} but expected id #{id}"
+    end
   end
 
   module_function :communicate
