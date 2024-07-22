@@ -21,6 +21,9 @@
     <controller type='usb' index='0' model='qemu-xhci'/>
     <controller type='sata' index='0'/>
     <controller type='virtio-serial' index='0'/>
+    <vsock model='virtio'>
+        <cid auto='no' address='3'/>
+    </vsock>
     <interface type='network'>
       <alias name='net0'/>
       <mac address='52:54:00:ac:dd:ee'/>

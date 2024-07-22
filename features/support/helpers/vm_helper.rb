@@ -514,6 +514,13 @@ class VM
     raise "There is no #{channel} virtio channel"
   end
 
+  def vsock_local_cid_address
+    REXML::Document.new(@domain.xml_desc)
+                   .elements['domain/devices/vsock/cid/@address']
+                   .value
+                   .to_i
+  end
+
   def add_virtio_channel(channel)
     if running?
       raise 'Virtio channels can only be added to inactive vms'

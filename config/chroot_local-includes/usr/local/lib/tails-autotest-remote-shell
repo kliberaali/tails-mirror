@@ -38,6 +38,8 @@ import os
 import pwd
 import pathlib
 import signal
+import socket
+import struct
 import subprocess
 import sys
 import systemd.daemon
@@ -48,7 +50,9 @@ import logging
 
 from tailslib.userenv import read_user_env
 
-REMOTE_SHELL_DEV = "/dev/virtio-ports/org.tails.remote_shell.0"
+VSOCK_PORT = 80
+# See VSOCK_DEFAULT_BUFFER_SIZE from linux.git/net/vmw_vsock/af_vsock.c
+VSOCK_BUFFER_SIZE = 256*1024
 
 
 def mk_switch_user_fn(user):
@@ -209,45 +213,42 @@ def execute_cmd_as_user(cmd, env: dict, user, **kwargs):
     )
 
 
+class VSock:
+    def __init__(self, port):
+        self.port = port
+        self.socket = socket.socket(socket.AF_VSOCK, socket.SOCK_STREAM)
+        self.cid = self.get_local_vsock_cid()
+        self.socket.bind((self.cid, self.port))
+        self.socket.listen()
+
+    def get_local_vsock_cid(self):
+        with open("/dev/vsock", "rb") as f:
+            r = fcntl.ioctl(f, socket.IOCTL_VM_SOCKETS_GET_LOCAL_CID, "    ")
+            return struct.unpack("I", r)[0]
+
+    def readline(self) -> str:
+        self.conn, _ = self.socket.accept()
+        ret = ""
+        while not ret.endswith("\n"):
+            buf = self.conn.recv(VSOCK_BUFFER_SIZE).decode("utf-8")
+            if not buf:
+                return None
+            ret += buf
+        return ret
+
+    def send(self, message):
+        self.conn.sendall(message.encode("utf-8"))
+
+
 def main():
     logging.basicConfig(level=logging.DEBUG)
     python_sessions = dict()
-    fd = os.open(REMOTE_SHELL_DEV, os.O_RDWR)
-    port = open(fd, "wb+", buffering=0)
-    # In order to avoid busy-waiting when polling the above character
-    # device for new data sent from clients, we borrow the approach used
-    # by python-negotiator (https://github.com/xolox/python-negotiator):
-    # We add O_ASYNC so a SIGIO signal is sent to us whenever data is
-    # ready to be read from the device.
-    # But first we must override the signal handler for SIGIO to do
-    # nothing (below we'll wait for it with signal.sigtimedwait())
-    # since the default behavior is to terminate the process.
-    signal.signal(signal.SIGIO, lambda *args: None)
-    flags = fcntl.fcntl(fd, fcntl.F_GETFL)
-    fcntl.fcntl(fd, fcntl.F_SETFL, flags | os.O_ASYNC)
-    fcntl.fcntl(fd, fcntl.F_SETOWN, os.getpid())
+    socket = VSock(VSOCK_PORT)
 
     systemd.daemon.notify('STATUS=Wait for "signal ready" from remote shell...\n')
 
     while True:
-        # We can avoid an unnecessary delay of up to one second during the
-        # first iteration of this loop; if a client sends a request
-        # before we run SETOWN above, the expected signal never
-        # reaches us, and we enter the loop and pass through the
-        # conditional doomed to a full second of mournful waiting
-        # for this lost signal. :_( By trying to read before we do a
-        # timed wait for the signal, this delay is avoided.
-        line = port.readline().decode("utf-8")
-        if line == "":
-            # In case the SIGIO gets lost for whatever reason
-            # (e.g. the one mentioned above), let's always poll at
-            # least once every second.
-            try:
-                signal.sigtimedwait([signal.SIGIO], 1)
-            except InterruptedError:
-                # Thrown if any other signal is received.
-                pass
-            continue
+        line = socket.readline()
         try:
             tx_id, cmd_type, *rest = json.loads(line)
             ret = ""
@@ -303,17 +304,13 @@ def main():
                 ret = json.dumps([tx_id, "success"])
             else:
                 raise ValueError("unknown command type")
-            response = (ret + "\n").encode("utf-8")
-            # We can only write 2**15 bytes at a time to the virtio channel
-            # (seems to only affect the guest -> host direction).
-            chunk_size = 2**15
+            response = ret + "\n"
             chunks = (
-                response[0 + i : chunk_size + i]
-                for i in range(0, len(response), chunk_size)
+                response[0 + i : VSOCK_BUFFER_SIZE + i]
+                for i in range(0, len(response), VSOCK_BUFFER_SIZE)
             )
             for chunk in chunks:
-                port.write(chunk)
-            port.flush()
+                socket.send(chunk)
         except Exception as e:
             logging.info("Error caught while processing line:")
             logging.info("    " + line)
@@ -322,8 +319,7 @@ def main():
             logging.info("-----")
             sys.stderr.flush()
             exc_str = f"{type(e).__name__}: {e!s}"
-            port.write(json.dumps([tx_id, "error", exc_str]).encode("utf-8") + b"\n")
-            port.flush()
+            socket.send(json.dumps([tx_id, "error", exc_str]) + "\n")
             continue
 
 

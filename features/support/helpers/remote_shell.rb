@@ -28,7 +28,17 @@ module RemoteShell
 
   def communicate(vm, *args, **opts)
     opts[:timeout] ||= DEFAULT_TIMEOUT
-    socket = UNIXSocket.new(vm.virtio_channel_socket_path(VIRTIO_REMOTE_SHELL))
+    socket = Socket.new(Socket::AF_VSOCK, Socket::SOCK_STREAM)
+    # Ruby's Socket#connect lacks support for VSock, so we have to
+    # pack the binary address ourselves. See how the struct is defined
+    # in linux.git/include/uapi/linux/vm_sockets.h
+    family   = Socket::AF_VSOCK            # unsigned 16-bit int (S)
+    reserved = 0                           # unsigned 16-bit int (S)
+    port     = 80                          # unsigned 32-bit int (L)
+    cid      = vm.vsock_local_cid_address  # unsigned 32-bit int (L)
+    flags    = 0                           # unsigned 32-bit int (L)
+    address = [family, reserved, port, cid, flags].pack('SSLLL')
+    socket.connect(address)
     id = (@@request_id += 1)
     # Since we already have defined our own Timeout in the current
     # scope, we have to be more careful when referring to the Timeout
