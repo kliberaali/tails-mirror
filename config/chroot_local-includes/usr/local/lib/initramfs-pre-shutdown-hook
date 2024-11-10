@@ -29,20 +29,20 @@ sync
 # Move /oldroot/* mountpoints out of the way
 mkdir -p /mnt/live/squashfs
 /bin/mount --move \
-      /oldroot/lib/live/mount/rootfs/filesystem.squashfs \
-      /mnt/live/squashfs
+    /oldroot/lib/live/mount/rootfs/filesystem.squashfs \
+    /mnt/live/squashfs
 mkdir -p /mnt/live/medium
 /bin/mount --move \
-      /oldroot/usr/lib/live/mount/medium \
-      /mnt/live/medium
+    /oldroot/usr/lib/live/mount/medium \
+    /mnt/live/medium
 mkdir -p /mnt/live/dev
 /bin/mount --move \
-      /oldroot/dev \
-      /mnt/live/dev
+    /oldroot/dev \
+    /mnt/live/dev
 mkdir -p /mnt/live/run
 /bin/mount --move \
-      /oldroot/run \
-      /mnt/live/run
+    /oldroot/run \
+    /mnt/live/run
 
 # Finally, really unmount relevant filesystems
 /bin/umount --recursive /oldroot
@@ -54,10 +54,10 @@ mkdir -p /mnt/live/run
 /bin/mount
 
 ### Ensure any remaining disk cache is erased by Linux' memory poisoning
-echo 3 > /proc/sys/vm/drop_caches
+echo 3 >/proc/sys/vm/drop_caches
 
 ### Pause if the test suite wants us to
-if [ -e /tails_shutdown_debugging ] ; then
+if [ -e /tails_shutdown_debugging ]; then
     echo "Going to sleep 2 minutes. Happy dumping!"
     # Those extra "echo" avoid that the text is on the bottom, which can be easier for the test suite to
     # recognize
