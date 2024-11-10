@@ -8,8 +8,8 @@
 
 set -x
 
-### Store random seed in LBA 34
-dd bs=512 seek=34 count=1 oflag=direct if=/dev/urandom of=/dev/bilibop
+### Update the random seed stored in LBA 34 of the boot device
+/usr/local/lib/update-random-seed-sector
 
 ### Unmount relevant filesystems
 

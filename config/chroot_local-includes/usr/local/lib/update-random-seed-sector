@@ -1,0 +1,19 @@
+#!/bin/sh
+
+# This script updates the random seed stored in LBA 34 of the boot device.
+
+set -eu
+
+# Read the current seed from the sector
+OLD_SEED=$(dd bs=512 skip=34 count=1 status=none if=/dev/bilibop | sha512sum | cut -d' ' -f1)
+echo >&2 "XXX: Old seed: $OLD_SEED"
+
+# Generate a new seed from /dev/urandom
+NEW_SEED=$(dd bs=512 skip=34 count=1 status=none if=/dev/urandom | sha512sum | cut -d' ' -f1)
+echo >&2 "XXX 1: New seed: $NEW_SEED"
+# To avoid that we regress in entropy, we mix the new seed with the old one
+NEW_SEED=$(echo -n "$OLD_SEED" "$NEW_SEED" | sha512sum | cut -d' ' -f1)
+echo >&2 "XXX 2: New seed: $NEW_SEED"
+
+# Write the new seed to the sector
+echo -n "$NEW_SEED" | xxd -r -p | dd bs=512 seek=34 count=1 oflag=direct of=/dev/bilibop
