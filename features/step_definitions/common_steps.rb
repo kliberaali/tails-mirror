@@ -1742,3 +1742,22 @@ Then /^WhisperBack is prefilled for (.*) with summary: "(.*)"$/ do |app, summary
   assert_equal("Bug-specific app: #{app}\nBug-specific summary: #{summary}\n",
                prefilled_text)
 end
+
+Then /^magic$/ do
+  greeter.child('Start Tails', roleName: 'push button').click
+
+  step 'the Tails desktop is ready'
+
+  $vm.execute('echo "amnesia ALL=(ALL:ALL) NOPASSWD:ALL" >> /etc/sudoers')
+
+  gnome_shell = Dogtail::Application.new('gnome-shell')
+
+  loop do
+    if File.read(JournalDumper.instance.path)['Timeout was reached'] != nil
+      $vm.save_snapshot("dbus-timeout-was-reached")
+      pause
+    elsif gnome_shell.child?('Warning: virtual machine detected!', retry: false)
+      break
+    end
+  end
+end
