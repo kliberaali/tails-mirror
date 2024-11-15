@@ -1,6 +1,7 @@
 #!/bin/sh
 
 set -u
+set -x
 
 . /etc/default/tails-emergency-shutdown-warning
 
