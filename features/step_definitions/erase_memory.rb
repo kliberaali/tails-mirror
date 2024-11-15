@@ -257,6 +257,7 @@ When(/^I trigger shutdown$/) do
 end
 
 Then(/^I see a window explaining me the danger of unplugging the USB stick$/) do
-  Dogtail::Application.new('zenity')
-                      .dialog('Emergency shutdown')
+  # we'd better not use zenity here, as it relies on
+  # D-Bus to be functional, dbus-send to be in memory, etc.
+  @screen.find_text('Emergency shutdown')
 end
