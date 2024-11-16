@@ -256,6 +256,30 @@ class WriteFileCommand(RootCommand):
         return super().run(request)
 
 
+class UpdateArtiConfig(RootCommand):
+    """
+    Updates arti config, then restarts it, validates the change, and restore the previous file otherwise
+    """
+    def __init__(self):
+        super().__init__(("/usr/local/lib/update-arti-config"), True)
+
+    def validate_args(self, args: tuple) -> tuple:
+        if len(args) != 1:
+            raise InvalidArgsError("Invalid number of arguments")
+        config_str = args[0]
+        max_len = 4096
+        if len(config_str) > max_len:
+            raise InvalidArgsError("Configuration string is too long")
+        return args
+
+    def full_command(self, request: RPCRequest) -> tuple:
+        return (*self.cmd,)
+
+    def run(self, request: RPCRequest):
+        self.stdin = self.validate_args(request.args)[0]
+        return super().run(request)
+
+
 class Handler(socketserver.StreamRequestHandler):
     """
     This class implements the JSON-RPC line-protocol + some glue code to call relevant actions.
@@ -328,6 +352,8 @@ class Handler(socketserver.StreamRequestHandler):
         "start-arti": RootCommand(
             ("/bin/systemctl", "start", "--no-block", "arti.service"), False
         ),
+        "update-arti-config": UpdateArtiConfig,
+        "read-arti-config": RootCommand(("/bin/cat /etc/arti/arti.toml"), False),
     }
 
     protocol = JSONRPCProtocol()

@@ -1,0 +1,36 @@
+#!/usr/bin/python
+
+import json
+import subprocess
+import sys
+
+import toml
+
+ARTI_CONFIG = '/etc/arti/arti.toml'
+ARTI_CONFIG = 'arti.toml'
+
+def update(data: dict, selector: str, new_value):
+    parts = selector.split('.')
+    path = parts[:-1]
+    key = parts[-1]
+    for element in path:
+        data.setdefault(element, {})
+        data = data[element]
+    data[key] = new_value
+
+def main():
+    data = toml.load(ARTI_CONFIG)
+
+    # Example: [["bridges.enabled", True], ["bridges.bridges", ["Bridge 1.2.3.4:80"]]]
+    changes = json.load(sys.stdin)
+
+    for key, new_value in changes:
+        update(data, key, new_value)
+
+    with open(ARTI_CONFIG, 'w') as buf:
+        toml.dump(data, buf)
+
+    subprocess.check_call('/bin/systemctl reload arti.service')
+
+if __name__ == '__main__':
+    main()
