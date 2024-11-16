@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2018-09-18 06:11+0200\n"
-"PO-Revision-Date: 2023-11-28 14:42+0000\n"
+"PO-Revision-Date: 2024-10-21 08:09+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -67,13 +67,16 @@ msgstr ""
 
 #. type: Bullet: '* '
 msgid "the SMTP relay's administrators;"
-msgstr ""
+msgstr "die Administratoren des SMTP-Relais;"
 
 #. type: Bullet: '* '
 msgid ""
 "anyone who is able to read such a sent email, including: anyone the email is "
 "sent to, various network and email servers administrators."
 msgstr ""
+"jeder, der eine solche gesendete E-Mail lesen kann, einschließlich: jeder, "
+"an den die E-Mail gesendet wird, sowie verschiedene Netzwerk- und E-Mail-"
+"Server-Administratoren."
 
 #. type: Plain text
 msgid ""
@@ -83,11 +86,16 @@ msgid ""
 "DSL modem and no router, the disclosed IP truly reveals the location of the "
 "amnesia user."
 msgstr ""
+"Bei der Verwendung einer NAT-ed Internetverbindung ist die offengelegte IP "
+"eine lokale Netzwerk-IP (z. B. 192.168.1.42), die in der Regel nicht zu viel "
+"verrät. Wenn man hingegen direkt mit dem Internet verbunden ist, z. B. über "
+"ein PPP- oder DSL-Modem ohne Router, zeigt die offengelegte IP tatsächlich "
+"den Standort des Amnesie-Nutzers an."
 
 #. type: Title #
 #, no-wrap
 msgid "Solution"
-msgstr ""
+msgstr "Lösung"
 
 #. type: Plain text
 msgid ""
@@ -95,6 +103,9 @@ msgid ""
 "instead of Icedove, **and** set the following preferences in `~/.claws-mail/"
 "accountrc` for every account:"
 msgstr ""
+"Upgrade auf [[amnesia 0.4.1|news/version_0.4.1]], das Claws Mail anstelle "
+"von Icedove enthält, **und** setzen Sie die folgenden Einstellungen in "
+"`~/.claws-mail/accountrc` für jedes Konto:"
 
 #. type: Plain text
 #, no-wrap
@@ -102,21 +113,25 @@ msgid ""
 "        set_domain=1\n"
 "        domain=localhost\n"
 msgstr ""
+"        set_domain=1\n"
+"        domain=localhost\n"
 
 #. type: Plain text
 msgid "See [[!tails_ticket 6119]] for details."
-msgstr ""
+msgstr "Siehe [[!tails_ticket 6119]] für Details."
 
 #. type: Title #
 #, no-wrap
 msgid "Mitigation"
-msgstr ""
+msgstr "Milderung"
 
 #. type: Plain text
 msgid ""
 "Best is to avoid using Icedove (Thunderbird) in amnesia until fixed images "
 "are released. If not possible:"
 msgstr ""
+"Am besten ist es, Icedove (Thunderbird) im Amnesiemodus zu vermeiden, bis "
+"die fehlerfreien Images veröffentlicht werden. Wenn dies nicht möglich ist:"
 
 #. type: Bullet: '* '
 msgid ""
@@ -142,9 +157,10 @@ msgstr ""
 #. type: Title #
 #, no-wrap
 msgid "Affected versions"
-msgstr ""
+msgstr "Betroffene Versionen"
 
 #. type: Plain text
 msgid ""
 "Any amnesia release until, and including, 0.3.  amnesia 0.4 is not affected."
 msgstr ""
+"Jede Amnesia-Version bis einschließlich 0.3. Amnesia 0.4 ist nicht betroffen."

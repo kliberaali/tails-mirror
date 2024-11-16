@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2023-08-24 19:56+0000\n"
-"PO-Revision-Date: 2023-11-24 10:42+0000\n"
+"PO-Revision-Date: 2024-11-13 13:35+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -63,6 +63,9 @@ msgid ""
 "identified some areas that could benefit the most from new dedicated "
 "contributors."
 msgstr ""
+"Unter den Aufgaben, die wir in den nächsten Jahren erledigen sollten, haben "
+"wir einige Bereiche identifiziert, die am meisten von neuen engagierten "
+"Mitwirkenden profitieren könnten."
 
 #. type: Plain text
 msgid ""
@@ -70,11 +73,14 @@ msgid ""
 "if you are a system administrator, a software developer, or anything in "
 "between, we need you! Please read on."
 msgstr ""
+"Heute sprechen wir über **die Verbesserung der Infrastruktur hinter Tails**. "
+"Wenn Sie also Systemadministrator, Softwareentwickler oder etwas dazwischen "
+"sind, brauchen wir Sie! Bitte lesen Sie weiter."
 
 #. type: Title =
 #, no-wrap
 msgid "What is the mission?"
-msgstr ""
+msgstr "Was ist die Mission?"
 
 #. type: Plain text
 msgid ""
@@ -83,14 +89,21 @@ msgid ""
 "development and operations of Tails. We aim at making the life of Tails "
 "contributors easier, and to improve the quality of our releases."
 msgstr ""
+"Die Tails [[Systemadministratoren|contribute/working_together/roles/"
+"sysadmins]] richten die Infrastruktur ein und warten sie, die die "
+"Entwicklung und den Betrieb von Tails unterstützt. Wir haben das Ziel, das "
+"Leben der Tails-Mitwirkenden zu erleichtern und die Qualität unserer "
+"Versionen zu verbessern."
 
 #. type: Plain text
 msgid "Our main tools are: Debian, Puppet, Git and Jenkins."
-msgstr ""
+msgstr "Unsere Hauptwerkzeuge sind: Debian, Puppet, Git und Jenkins."
 
 #. type: Plain text
 msgid "The most important, and larger pieces on our roadmap currently are:"
 msgstr ""
+"Die wichtigsten und umfangreichsten Punkte auf unserem aktuellen Fahrplan "
+"sind:"
 
 #. type: Bullet: '* '
 msgid ""
@@ -99,6 +112,11 @@ msgid ""
 "soon as possible. Everything we merge should go through an automated test "
 "suite, and our Debian packages should be automatically built from Git tags."
 msgstr ""
+"Kontinuierliche Integration: Wir möchten die Menge an Arbeit, die für die "
+"Vorbereitung einer Tails-Version erforderlich ist, drastisch reduzieren; "
+"außerdem wollen wir Rückschritte so früh wie möglich erkennen. Alles, was "
+"wir zusammenführen, sollte durch eine automatisierte Testsuite gehen, und "
+"unsere Debian-Pakete sollten automatisch aus Git-Tags erstellt werden."
 
 #. type: Bullet: '* '
 msgid ""
@@ -106,17 +124,22 @@ msgid ""
 "freeze our release branch; this is also a first and important milestone on "
 "our way towards reproducible builds."
 msgstr ""
+"Frierbare APT-Repository: Wir müssen unser APT-Repository einfrieren, wenn "
+"wir unseren Release-Zweig einfrieren; dies ist auch ein erster und wichtiger "
+"Meilenstein auf unserem Weg zu reproduzierbaren Builds."
 
 #. type: Plain text
 msgid ""
 "Exciting, uh? Needless to say, we also have plenty of smaller tasks on our "
 "plate :)"
 msgstr ""
+"Spannend, oder? Es versteht sich von selbst, dass wir auch viele kleinere "
+"Aufgaben auf unserem Teller haben :)"
 
 #. type: Title =
 #, no-wrap
 msgid "How can I help?"
-msgstr ""
+msgstr "Wie kann ich helfen?"
 
 #. type: Plain text
 msgid ""

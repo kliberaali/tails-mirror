@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-02-08 03:39+0000\n"
-"PO-Revision-Date: 2024-02-13 09:36+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"PO-Revision-Date: 2024-11-13 13:36+0000\n"
+"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -113,12 +113,6 @@ msgstr ""
 "ein Drittel unseres Budgets für 2017 abgedeckt."
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "Our yearly expenses equal 230.000 € on average since 2015 - which is a "
-#| "very small budget compared to the multi billionaire companies and "
-#| "agencies running the surveillance business. Many of us still do a lot of "
-#| "work during their free time."
 msgid ""
 "Our yearly expenses equal 230.000 € on average since 2015 - which is a very "
 "small budget compared to the multi billionaire companies and agencies "
@@ -131,15 +125,6 @@ msgstr ""
 "hingegen investieren immer noch viel ihrer Freizeit in die Arbeit."
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "While last year's fundraising success was amazing, 2018 will arrive fast "
-#| "and our user base is continuously growing. During 2017 we counted 22.061 "
-#| "boots per day on average. ([[How do we know this?|support/"
-#| "faq#boot_statistics]]) **Many hands make Tails: If each of our users gave "
-#| "$15, our budget for the whole year would be raised within one day.** If "
-#| "we could fund Tails entirely through donations by our users, this would "
-#| "make us independent from government grants."
 msgid ""
 "While last year's fundraising success was amazing, 2018 will arrive fast and "
 "our user base is continuously growing. During 2017 we counted 22.061 boots "
@@ -151,8 +136,8 @@ msgid ""
 msgstr ""
 "Obwohl der Erfolg unserer letztjährigen Spendenaktion erstaunlich war, kommt "
 "bald 2018 und unsere Benutzendenzahlen steigen kontinuierlich. Im Laufe des "
-"Jahres 2017 haben wir im Schnitt 22.061 Startvorgänge pro Tag gezählt. "
-"([[Wie können wir das wissen?|support/faq#boot_statistics]]) **Viele Hände "
+"Jahres 2017 haben wir im Schnitt 22.061 Startvorgänge pro Tag gezählt. ([["
+"Wie können wir das wissen?|support/faq#boot-statistics]]) **Viele Hände "
 "machen Tails: wenn jeder einzelne bzw. jede einzelne unserer Benutzenden uns "
 "15$ spenden würde, wäre unser Budget für das ganze Jahr innerhalb eines "
 "Tages gedeckt.**  Wenn wir Tails vollständig durch Spenden unserer "
@@ -160,19 +145,16 @@ msgstr ""
 "unabhängig machen."
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "This image shows the evolution of Tails boots per day since 2013:\n"
-#| "[[!img boots_per_day.png link=\"no\" class=\"top-margin center\" alt=\"Tails\n"
-#| "boots per day 2013-2017\"]]\n"
+#, no-wrap
 msgid ""
 "This image shows the evolution of Tails boots per day since 2013:\n"
 "[[!img boots_per_day.png link=\"no\" class=\"top-margin center\" alt=\"Tails boots per\n"
 "day increasing steadily from 7000 in December 2013 to 22000 in October 2017\"]]\n"
 msgstr ""
-"Dieses Bild veranschaulicht die Entwicklung der Starts von Tails pro Tag seit 2013:\n"
-"[[!img boots_per_day.png link=\"no\" class=\"top-margin center\" alt=\"Tails-Starts\n"
-"pro Tag, 2013-2017\"]]\n"
+"Dieses Bild zeigt die Entwicklung der Tails-Starts pro Tag seit 2013:  \n"
+"[[!img boots_per_day.png link=\"no\" class=\"top-margin center\" alt=\"Tails-"
+"Starts pro Tag, die von 7000 im Dezember 2013 auf 22000 im Oktober 2017 "
+"stetig ansteigen\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -204,7 +186,7 @@ msgstr ""
 
 #. type: Plain text
 msgid "[[Donate]]"
-msgstr ""
+msgstr "[[Spenden|donate]]"
 
 #, fuzzy, no-wrap
 #~| msgid "<div class=\"donate-button\"><a href=\"https://tails.net/donate/?r=giveahand\">Donate</a></div>\n"

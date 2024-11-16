@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2023-06-13 14:17+0200\n"
-"PO-Revision-Date: 2023-12-05 10:43+0000\n"
+"PO-Revision-Date: 2024-11-02 20:10+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -60,6 +60,10 @@ msgid ""
 "weak against a state-sponsored attacker with physical access to your\n"
 "device.</p>\n"
 msgstr ""
+"<p>Die kryptografischen Parameter von LUKS aus Tails 5.12 oder früher sind \n"
+"gegenüber einem staatlich unterstützten Angreifer mit physischem Zugriff auf "
+"\n"
+"Ihr Gerät schwach.</p>\n"
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -72,6 +76,9 @@ msgid ""
 "To use stronger encryption parameters, Tails 5.14 automatically converts "
 "your Persistent Storage to use LUKS2 encryption with Argon2id."
 msgstr ""
+"Um stärkere Verschlüsselungsparameter zu verwenden, konvertiert Tails 5.14 "
+"Ihren persistenten Speicher automatisch auf LUKS2-Verschlüsselung mit "
+"Argon2id."
 
 #. type: Plain text
 #, markdown-text
@@ -80,16 +87,21 @@ msgid ""
 "other LUKS encrypted volumes unless you use a long passphrase of 5 random "
 "words or more."
 msgstr ""
+"Dennoch empfehlen wir Ihnen, die Passphrase Ihres Beständigen Datenspeichers "
+"und anderer LUKS-verschlüsselter Volumes zu ändern, es sei denn, Sie "
+"verwenden eine lange Passphrase von 5 zufälligen Wörtern oder mehr."
 
 #. type: Plain text
 #, markdown-text
 msgid "[[Read our security advisory and upgrade guide.|security/argon2id]]"
 msgstr ""
+"[[Lesen Sie unser Sicherheitsberatung und Upgrade-Leitfaden.|security/"
+"argon2id]]"
 
 #. type: Title ##
 #, markdown-text, no-wrap
 msgid "Full backups from Tails Installer"
-msgstr ""
+msgstr "Vollständige Backups vom Tails-Installer"
 
 #. type: Plain text
 #, markdown-text
@@ -97,6 +109,9 @@ msgid ""
 "You can now do a backup of your Persistent Storage from *Tails Installer* by "
 "cloning your Persistent Storage to your backup Tails entirely."
 msgstr ""
+"Sie können jetzt ein Backup Ihres beständigen Datenspeichers vom *Tails "
+"Installer* aus erstellen, indem Sie Ihren beständigen Datenspeicher "
+"vollständig auf Ihr Backup-Tails klonen."
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -109,6 +124,9 @@ msgid ""
 "You can still use the backup utility to go faster while [[updating your "
 "backup|doc/persistent_storage/backup#updating]]."
 msgstr ""
+"Sie können weiterhin das Backup-Dienstprogramm verwenden, um schneller zu "
+"sein, während Sie [[Ihr Backup aktualisieren|doc/persistent_storage/"
+"backup#updating]]."
 
 #. type: Title ##
 #, markdown-text, no-wrap
@@ -121,6 +139,8 @@ msgid ""
 "Tails now detects if you have to sign in to the network using a captive "
 "portal if you choose to connect to Tor automatically."
 msgstr ""
+"Tails erkennt jetzt, ob Sie sich über ein Captive Portal ins Netzwerk "
+"einloggen müssen, wenn Sie sich automatisch mit Tor verbinden."
 
 #. type: Plain text
 #, markdown-text
@@ -132,7 +152,7 @@ msgstr ""
 #. type: Title ##
 #, markdown-text, no-wrap
 msgid "Incentive to donate from *Electrum*"
-msgstr ""
+msgstr "Anreiz zur Spende von *Electrum*"
 
 #. type: Plain text
 #, markdown-text
@@ -141,6 +161,10 @@ msgid ""
 "Bitcoin are key to the survival of our project, so we integrated a way to "
 "donate from *Electrum* in Tails."
 msgstr ""
+"Viele Menschen verwenden Tails, um ihre Bitcoin-Brieftasche zu sichern, und "
+"Spenden in Bitcoin sind entscheidend für das Überleben unseres Projekts. "
+"Daher haben wir eine Möglichkeit integriert, um aus *Electrum* in Tails zu "
+"spenden."
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -148,16 +172,18 @@ msgid ""
 "[[!img electrum.png link=\"no\" alt=\"Popup when starting Electrum with\n"
 "button to donate\"]]\n"
 msgstr ""
+"[[!img electrum.png link=\"no\" alt=\"Popup beim Starten von Electrum mit\n"
+"Schaltfläche zum Spenden\"]]\n"
 
 #. type: Plain text
 #, markdown-text, no-wrap
 msgid "<h1 id=\"changes\">Changes and updates</h1>\n"
-msgstr "<h1 id=\"changes\">Änderungen und Aktualisierungen</h1>\n"
+msgstr "<h1 id=\"changes\">Änderungen und Updates</h1>\n"
 
 #. type: Title ##
 #, markdown-text, no-wrap
 msgid "Included software"
-msgstr "Enthaltene Software"
+msgstr "Inklusive Software"
 
 #. type: Plain text
 #, markdown-text
@@ -214,8 +240,8 @@ msgid ""
 "For more details, read our [[!tails_gitweb debian/changelog "
 "desc=\"changelog\"]]."
 msgstr ""
-"Für weitere Details lesen Sie bitte unser [[!tails_gitweb debian/changelog "
-"desc=\"changelog\"]]."
+"Für weitere Details lesen Sie unser [[!tails_gitweb debian/changelog desc="
+"\"Änderungsprotokoll\"]]."
 
 #. type: Bullet: '- '
 #, markdown-text
@@ -242,19 +268,20 @@ msgstr "Siehe die Liste der [[Altlasten|support/known_issues]]."
 #. type: Plain text
 #, markdown-text, no-wrap
 msgid "<h1 id=\"get\">Get Tails 5.14</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"get\">Tails 5.14 herunterladen</h1>\n"
 
 #. type: Title ##
 #, markdown-text, no-wrap
 msgid "To upgrade your Tails USB stick and keep your Persistent Storage"
 msgstr ""
-"So aktualisieren Sie Ihren Tails USB-Stick und behalten Ihren dauerhaften "
-"Speicher"
+"Um Ihren Tails-USB-Stick zu aktualisieren und Ihren beständigen "
+"Datenspeicher beizubehalten"
 
 #. type: Plain text
 #, markdown-text
 msgid "- Automatic upgrades are available from Tails 5.0 or later to 5.14."
 msgstr ""
+"- Automatische Upgrades sind von Tails 5.0 oder später auf 5.14 verfügbar."
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -273,19 +300,19 @@ msgid ""
 "automatic upgrade, please try to do a [[manual "
 "upgrade|doc/upgrade/#manual]]."
 msgstr ""
-"Wenn Sie kein automatisches Upgrade durchführen können oder wenn Tails nach "
+"Wenn Sie ein automatisches Upgrade nicht durchführen können oder Tails nach "
 "einem automatischen Upgrade nicht startet, versuchen Sie bitte ein [["
 "manuelles Upgrade|doc/upgrade/#manual]]."
 
 #. type: Title ##
 #, markdown-text, no-wrap
 msgid "To install Tails on a new USB stick"
-msgstr "So installieren Sie Tails auf einem neuen USB-Stick"
+msgstr "Um Tails auf einem neuen USB-Stick zu installieren"
 
 #. type: Plain text
 #, markdown-text
 msgid "Follow our installation instructions:"
-msgstr "Folgen Sie unserer Installationsanleitung:"
+msgstr "Befolgen Sie unsere Installationsanweisungen:"
 
 #. type: Bullet: '  - '
 #, markdown-text
@@ -318,14 +345,14 @@ msgid ""
 "lost if\n"
 "you install instead of upgrading.</p></div>\n"
 msgstr ""
-"<div class=\"caution\"><p>Der persistente Speicher auf dem USB-Stick geht "
-"verloren, \n"
-"wenn Sie die Installation statt des Upgrades durchführen.</p></div>\n"
+"<div class=\"caution\"><p>Der beständige Datenspeicher auf dem USB-Stick "
+"geht verloren,\n"
+"wenn Sie installieren anstatt zu aktualisieren.</p></div>\n"
 
 #. type: Title ##
 #, markdown-text, no-wrap
 msgid "To download only"
-msgstr "Nur zum Herunterladen"
+msgstr "Nur herunterladen"
 
 #. type: Plain text
 #, markdown-text
@@ -333,6 +360,8 @@ msgid ""
 "If you don't need installation or upgrade instructions, you can download "
 "Tails 5.14 directly:"
 msgstr ""
+"Wenn Sie keine Installations- oder Upgrade-Anleitungen benötigen, können Sie "
+"Tails 5.14 direkt herunterladen:"
 
 #. type: Bullet: '  - '
 #, markdown-text

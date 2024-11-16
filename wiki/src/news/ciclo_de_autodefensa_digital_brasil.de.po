@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2024-04-05 17:54+0000\n"
-"PO-Revision-Date: 2023-11-28 14:43+0000\n"
+"PO-Revision-Date: 2024-11-13 13:36+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -63,33 +63,40 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "**Inscreva-se até 28 de fevereiro!**\n"
-msgstr ""
+msgstr "**Inscreva-se até 28 de fevereiro!**\n"
 
 #. type: Plain text
 msgid ""
 "Por favor, compartilhe esse chamado com todas as pessoas que possam se "
 "interessar :)"
 msgstr ""
+"Por favor, compartilhe esse chamado com todas as pessoas que possam se "
+"interessar :)"
 
 #. type: Plain text
 #, no-wrap
 msgid "<img src=\"https://gitlab.torproject.org/tpo/ux/research/uploads/1c51538dfe0a1fa4961e7db129525358/cfp-training.jpg\" style=\"margin: 50px 10%; max-width: 600px; width: 80%;\"/>\n"
 msgstr ""
+"<img src=\"https://gitlab.torproject.org/tpo/ux/research/uploads/"
+"1c51538dfe0a1fa4961e7db129525358/cfp-training.jpg\" style=\"margin: 50px 10%;"
+" max-width: 600px; width: 80%;\"/>\n"
 
 #. type: Title =
 #, no-wrap
 msgid "Se quiser aprender mais sobre autodefesa digital"
-msgstr ""
+msgstr "Se quiser aprender mais sobre autodefesa digital"
 
 #. type: Plain text
 msgid "Estamos organizando algumas oficinas online em março e em abril:"
-msgstr ""
+msgstr "Estamos organizando algumas oficinas online em março e em abril:"
 
 #. type: Bullet: '- '
 msgid ""
 "**[Tor Browser](https://torproject.org/)**: Como navegar na Internet de "
 "maneira anônima e sem censura (para computadores)."
 msgstr ""
+"**[Tor Browser](https://torproject.org/)**: Wie man anonym und zensurfrei im "
+"Internet surft (für Computer)."
 
 #. type: Bullet: '- '
 msgid ""
@@ -97,12 +104,17 @@ msgid ""
 "(https://onionbrowser.com/)**: Como navegar na Internet de maneira anônima e "
 "sem censura (para celulares)."
 msgstr ""
+"**[Tor Browser Android](https://torproject.org/)** e **[Onion "
+"Browser](https://onionbrowser.com/)**: Como navegar na Internet de maneira "
+"anônima e sem censura (para celulares)."
 
 #. type: Bullet: '- '
 msgid ""
 "**[Orbot](https://guardianproject.info/apps/org.torproject.android/)**: "
 "Aumente a sua privacidade quando usa as aplicações do seu celular."
 msgstr ""
+"**[Orbot](https://guardianproject.info/apps/org.torproject.android/)**: "
+"Aumente a sua privacidade quando usa as aplicações do seu celular."
 
 #. type: Bullet: '- '
 msgid ""
@@ -124,6 +136,10 @@ msgid ""
 "Se quiser compartilhar a sua experiência conosco para melhorar as nossas ferramentas\n"
 "====================================================================================\n"
 msgstr ""
+"Se quiser compartilhar a sua experiência conosco para melhorar as nossas "
+"ferramentas\n"
+"============================================================================="
+"=======\n"
 
 #. type: Plain text
 msgid ""

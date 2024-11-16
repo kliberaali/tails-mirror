@@ -56,7 +56,7 @@ These two issues were very upsetting for the users, although had easy workaround
 Infrastructure
 ==============
 
-- Put our [translation platform](https://translate.tails.boum.org/).
+- Put our [translation platform](https://translate.tails.net/).
   back in sync' with Git
 - Updated our Jenkins and its plugins ([[!tails_gitlab tails/sysadmin/-/issues/16955]])
 - Improved our monitoring of download mirrors
@@ -80,8 +80,7 @@ Funding
 - We coded some A/B testing to measure the impact of a design change on our
   one-time and monthly donations buttons. ([[!tails_gitweb_commit 52a2d90a42]])
 
-- We made plans to [[!tails_blueprint desc="improve our donation
-  process" donation_process]].
+- We made plans to improve our donation process.
 
 - We published our income statement for
   2019.

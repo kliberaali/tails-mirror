@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2024-02-26 12:27+0100\n"
-"PO-Revision-Date: 2024-05-08 19:57+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"PO-Revision-Date: 2024-10-21 10:09+0000\n"
+"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -29,13 +29,6 @@ msgstr ""
 "startet."
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "You can use the Boot Loader to modify the *boot options*. Boot options "
-#| "are special parameters used to troubleshoot or work around hardware "
-#| "support problems.  For example, our [[list of known issues with graphics "
-#| "cards|support/known_issues/graphics]] document boot options for different "
-#| "graphics cards."
 msgid ""
 "You can use the Boot Loader to modify the *boot options*. Boot options are "
 "special parameters used to troubleshoot or work around hardware support "
@@ -63,7 +56,7 @@ msgstr "<p>Es ist derzeit nicht möglich, die Bootoptionen dauerhaft zu ändern.
 #. type: Plain text
 #, no-wrap
 msgid "<p>See [[!tails_ticket 18268]] for workarounds.</p>\n"
-msgstr ""
+msgstr "<p>Siehe [[!tails_ticket 18268]] für mögliche Lösungen.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -75,6 +68,7 @@ msgid ""
 "Depending on the computer, the Boot Loader might be either *GRUB* or "
 "*SYSLINUX*."
 msgstr ""
+"Je nach Computer kann der Bootloader entweder *GRUB* oder *SYSLINUX* sein."
 
 #. type: Plain text
 #, no-wrap
@@ -89,11 +83,11 @@ msgstr "<a id=\"syslinux\"></a>\n"
 #. type: Title =
 #, no-wrap
 msgid "Using *SYSLINUX*"
-msgstr ""
+msgstr "Verwendung von *SYSLINUX*"
 
 #. type: Plain text
 msgid "This is what *SYSLINUX* looks like:"
-msgstr ""
+msgstr "So sieht *SYSLINUX* aus:"
 
 #. type: Plain text
 #, no-wrap
@@ -101,6 +95,9 @@ msgid ""
 "[[!img install/inc/screenshots/syslinux.png link=\"no\" class=\"screenshot\" alt=\"Black screen ('SYSLINUX') with Tails\n"
 "logo and 2 options: 'Tails' and 'Tails (Troubleshooting Mode)'.\"]]\n"
 msgstr ""
+"[[!img install/inc/screenshots/syslinux.png link=“no” class=“screenshot” "
+"alt=“Schwarzer Bildschirm (‘SYSLINUX’) mit Tails-Logo und 2 Optionen: ‘Tails’"
+" und ‘Tails (Fehlerbehebungsmodus)’.”]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -113,10 +110,14 @@ msgid ""
 "<p>If your Boot Loader looks different, refer to our instructions below on\n"
 "modifying the boot options [[using GRUB|boot_options#grub]].</p>\n"
 msgstr ""
+"<p>Wenn Ihr Bootloader anders aussieht, beziehen Sie sich auf unsere "
+"Anweisungen\n"
+"unten zum Ändern der Boot-Optionen [[unter Verwendung von "
+"GRUB|boot_options#grub]].</p>\n"
 
 #. type: Plain text
 msgid "To modify the boot options in *SYSLINUX*:"
-msgstr ""
+msgstr "Um die Boot-Optionen in *SYSLINUX* zu ändern:"
 
 #. type: Plain text
 #, no-wrap
@@ -142,10 +143,13 @@ msgid ""
 "   [[!img syslinux-with-options.png link=\"no\" class=\"screenshot\" alt=\"SYSLINUX with\n"
 "   a list of options starting with '/live/vmlinuz' at the bottom\"]]\n"
 msgstr ""
+"   [[!img syslinux-with-options.png link=\"no\" class=\"screenshot\" alt="
+"\"SYSLINUX mit\n"
+"   einer Liste von Optionen, die mit '/live/vmlinuz' am Ende beginnt\"]]\n"
 
 #. type: Bullet: '1. '
 msgid "Modify the boot options as needed."
-msgstr ""
+msgstr "Ändern Sie die Boot-Optionen nach Bedarf."
 
 #. type: Plain text
 #, no-wrap
@@ -153,6 +157,9 @@ msgid ""
 "   To add a boot option, press <span class=\"keycap\">Space</span> and type the boot option that you\n"
 "   want to add.\n"
 msgstr ""
+"   Um eine Boot-Option hinzuzufügen, drücken Sie <span class=\"keycap\""
+">Space</span> und geben Sie die Boot-Option ein,\n"
+"   die Sie hinzufügen möchten.\n"
 
 #. type: Plain text
 #, no-wrap
@@ -160,10 +167,13 @@ msgid ""
 "   If you want to add more than one boot option, type them one after the\n"
 "   other and separate them with a <span class=\"keycap\">Space</span>.\n"
 msgstr ""
+"   Wenn Sie mehr als eine Boot-Option hinzufügen möchten,\n"
+"   geben Sie sie nacheinander ein und trennen Sie sie mit einem <span class="
+"\"keycap\">Space</span>.\n"
 
 #. type: Bullet: '1. '
 msgid "Press <span class=\"keycap\">Enter</span> to start Tails."
-msgstr ""
+msgstr "Drücken Sie <span class=\"keycap\">Enter</span>, um Tails zu starten."
 
 #. type: Plain text
 #, no-wrap
@@ -185,6 +195,10 @@ msgid ""
 "[[!img install/inc/screenshots/grub.png class=\"screenshot\" alt=\"Black screen ('GNU GRUB') with Tails\n"
 "logo and 3 options: 'Tails' and 'Tails (Troubleshooting Mode)' and 'Tails (External Hard Disk)'.\"]]\n"
 msgstr ""
+"[[!img install/inc/screenshots/grub.png class=\"screenshot\" alt=\"Schwarzer "
+"Bildschirm ('GNU GRUB') mit Tails-Logo \n"
+"und 3 Optionen: 'Tails', 'Tails (Fehlermodus)' und 'Tails (Externe "
+"Festplatte)'.\"]]\n"
 
 #. type: Plain text
 #, no-wrap

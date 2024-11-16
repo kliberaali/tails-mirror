@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2023-09-04 09:56+0200\n"
-"PO-Revision-Date: 2023-12-05 10:43+0000\n"
+"PO-Revision-Date: 2024-11-02 20:10+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -55,6 +55,9 @@ msgid ""
 "After you turn off a feature of the Persistent Storage, you can now click "
 "the **Delete Data** button to delete the data stored for this feature."
 msgstr ""
+"Nachdem Sie eine Funktion des persistenten Speichers deaktiviert haben, "
+"können Sie jetzt auf die Schaltfläche **Daten löschen** klicken, um die für "
+"diese Funktion gespeicherten Daten zu löschen."
 
 #. type: Plain text
 #, no-wrap
@@ -62,34 +65,50 @@ msgid ""
 "[[!img delete-data.png link=\"no\" alt=\"Persistent Storage settings with message:\n"
 "Persistent Folder. The data of this feature is still saved. Delete Data?\"]]\n"
 msgstr ""
+"[[!img delete-data.png link=“no” alt=“Einstellungen des beständigen "
+"Datenspeichers mit der Nachricht: \n"
+"Beständiger Ordner. Die Daten dieser Funktion sind weiterhin gespeichert. "
+"Daten löschen?”]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h2>Passphrase suggestion when creating the Persistent Storage</h2>\n"
 msgstr ""
+"<h2>Passphrase-Empfehlung beim Erstellen des beständigen Datenspeichers</h2>"
+"\n"
 
 #. type: Plain text
 msgid ""
 "When creating the Persistent Storage, a random and very secure passphrase is "
 "now displayed as a suggestion:"
 msgstr ""
+"Beim Erstellen des persistenten Speichers wird jetzt ein zufälliges und sehr "
+"sicheres Passwort als Vorschlag angezeigt:"
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!img diceware.png link=\"no\" alt=\"We recommend a long passphrase of 5 to 7 random words. For example: Ella Grim Inca Brief Facts Panda\"]]\n"
 msgstr ""
+"[[!img diceware.png link=\"no\" alt=\"Wir empfehlen eine lange Passphrase "
+"aus 5 bis 7 zufälligen Wörtern. Zum Beispiel: Ella Grim Inca Brief Facts "
+"Panda\"]]\n"
 
 #. type: Plain text
 msgid ""
 "This passphrase uses the diceware method to give very strong security "
 "guarantees while being possible to memorize."
 msgstr ""
+"Diese Passphrase verwendet die Diceware-Methode, um sehr starke "
+"Sicherheitsgarantien zu bieten und dennoch einprägsam zu sein."
 
 #. type: Plain text
 msgid ""
 "For example, a six-word passphrase like we suggest would take 3&#8239;505 "
 "years to crack at a trillion guesses a second."
 msgstr ""
+"Ein Beispiel: Eine Passphrase mit sechs Wörtern, wie wir sie empfehlen, "
+"würde 3 505 Jahre benötigen, um bei einer Billion Versuchen pro Sekunde "
+"geknackt zu werden."
 
 #. type: Plain text
 msgid ""
@@ -97,17 +116,23 @@ msgid ""
 "Memorize — But That Even the NSA Can’t Guess](https://theintercept."
 "com/2015/03/26/passphrases-can-memorize-attackers-cant-guess/)."
 msgstr ""
+"Erfahren Sie mehr über die Mathematik in [The Intercept: Passwörter, die Sie "
+"sich merken können – aber die selbst die NSA nicht erraten "
+"kann](https://theintercept.com/2015/03/26/"
+"passphrases-can-memorize-attackers-cant-guess/)."
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"changes\">Changes and updates</h1>\n"
-msgstr "<h1 id=\"changes\">Änderungen und Aktualisierungen</h1>\n"
+msgstr "<h1 id=\"changes\">Änderungen und Updates</h1>\n"
 
 #. type: Plain text
 msgid ""
 "- Update *Tor Browser* to [12.0.5](https://blog.torproject.org/new-release-"
 "tor-browser-1205/)."
 msgstr ""
+"- Aktualisiert den *Tor Browser* auf [12.0.5](https://blog.torproject.org/"
+"new-release-tor-browser-1205/)."
 
 #. type: Bullet: '- '
 msgid ""
@@ -120,6 +145,8 @@ msgstr ""
 #. type: Plain text
 msgid "- Use a new icon for the backup utility for the Persistent Storage."
 msgstr ""
+"- Verwendet ein neues Symbol für das Backup-Tool des beständigen "
+"Datenspeichers."
 
 #. type: Plain text
 #, no-wrap
@@ -134,12 +161,17 @@ msgstr "<h1 id=\"fixes\">Behobene Probleme</h1>\n"
 #. type: Plain text
 msgid "We fixed several reliability issues with the Persistent Storage:"
 msgstr ""
+"Wir haben mehrere Zuverlässigkeitsprobleme mit dem persistenten Speicher "
+"behoben:"
 
 #. type: Bullet: '- '
 msgid ""
 "We improved the error message when a feature of the Persistent Storage fails "
 "to activate from the Welcome Screen to clarify which feature is affected."
 msgstr ""
+"Wir haben die Fehlermeldung verbessert, wenn eine Funktion des beständigen "
+"Datenspeichers vom Begrüßungsbildschirm aus nicht aktiviert werden kann, um "
+"klarzustellen, welche Funktion betroffen ist."
 
 #. type: Plain text
 #, no-wrap
@@ -148,6 +180,11 @@ msgid ""
 "  message: Failed to activate some features of the Persistent Storage:\n"
 "  Persistent Folder.\"]]\n"
 msgstr ""
+"  [[!img failure-to-activate.png link=\"no\" alt=\"Begrüßungsbildschirm mit "
+"Fehlermeldung:\n"
+"  Aktivierung einiger Funktionen des beständigen Datenspeichers "
+"fehlgeschlagen:\n"
+"  Beständiger Ordner.\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -156,6 +193,11 @@ msgid ""
 "  in the Persistent Storage settings. You can try turning the feature off and\n"
 "  on again or deleting its data to reset it entirely.\n"
 msgstr ""
+"  Nach dem Start von Tails wird die Funktion, die nicht aktiviert werden "
+"konnte,\n"
+"  in den Einstellungen des beständigen Datenspeichers als solche markiert.\n"
+"  Sie können versuchen, die Funktion aus- und wieder einzuschalten\n"
+"  oder ihre Daten zu löschen, um sie vollständig zurückzusetzen.\n"
 
 #. type: Plain text
 #, no-wrap
@@ -187,8 +229,8 @@ msgid ""
 "For more details, read our [[!tails_gitweb debian/changelog "
 "desc=\"changelog\"]]."
 msgstr ""
-"Für weitere Details lesen Sie bitte unser [[!tails_gitweb debian/changelog "
-"desc=\"changelog\"]]."
+"Für weitere Details lesen Sie unser [[!tails_gitweb debian/changelog desc="
+"\"Änderungsprotokoll\"]]."
 
 #. type: Plain text
 #, no-wrap
@@ -225,18 +267,19 @@ msgstr "Siehe die Liste der [[Altlasten|support/known_issues]]."
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"get\">Get Tails 5.12</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"get\">Tails 5.12 herunterladen</h1>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To upgrade your Tails USB stick and keep your Persistent Storage"
 msgstr ""
-"So aktualisieren Sie Ihren Tails USB-Stick und behalten Ihren dauerhaften "
-"Speicher"
+"Um Ihren Tails-USB-Stick zu aktualisieren und Ihren beständigen "
+"Datenspeicher beizubehalten"
 
 #. type: Plain text
 msgid "- Automatic upgrades are available from Tails 5.0 or later to 5.12."
 msgstr ""
+"- Automatische Upgrades sind von Tails 5.0 oder höher auf 5.12 verfügbar."
 
 #. type: Plain text
 #, no-wrap
@@ -253,18 +296,18 @@ msgid ""
 "If you cannot do an automatic upgrade or if Tails fails to start after an "
 "automatic upgrade, please try to do a [[manual upgrade|doc/upgrade/#manual]]."
 msgstr ""
-"Wenn Sie kein automatisches Upgrade durchführen können oder wenn Tails nach "
+"Wenn Sie ein automatisches Upgrade nicht durchführen können oder Tails nach "
 "einem automatischen Upgrade nicht startet, versuchen Sie bitte ein [["
 "manuelles Upgrade|doc/upgrade/#manual]]."
 
 #. type: Title ##
 #, no-wrap
 msgid "To install Tails on a new USB stick"
-msgstr "So installieren Sie Tails auf einem neuen USB-Stick"
+msgstr "Um Tails auf einem neuen USB-Stick zu installieren"
 
 #. type: Plain text
 msgid "Follow our installation instructions:"
-msgstr "Folgen Sie unserer Installationsanleitung:"
+msgstr "Befolgen Sie unsere Installationsanweisungen:"
 
 #. type: Bullet: '  - '
 msgid "[[Install from Windows|install/windows]]"
@@ -292,14 +335,14 @@ msgid ""
 "<div class=\"caution\"><p>The Persistent Storage on the USB stick will be lost if\n"
 "you install instead of upgrading.</p></div>\n"
 msgstr ""
-"<div class=\"caution\"><p>Der persistente Speicher auf dem USB-Stick geht "
-"verloren, \n"
-"wenn Sie die Installation statt des Upgrades durchführen.</p></div>\n"
+"<div class=\"caution\"><p>Der beständige Datenspeicher auf dem USB-Stick "
+"geht verloren,\n"
+"wenn Sie installieren anstatt zu aktualisieren.</p></div>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To download only"
-msgstr "Nur zum Herunterladen"
+msgstr "Nur herunterladen"
 
 #. type: Plain text
 msgid ""

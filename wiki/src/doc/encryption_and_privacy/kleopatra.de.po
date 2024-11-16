@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-05-16 21:16+0000\n"
-"PO-Revision-Date: 2024-05-02 08:51+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"PO-Revision-Date: 2024-11-13 13:37+0000\n"
+"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -65,6 +65,8 @@ msgid ""
 "<p><i>Kleopatra</i> provides equivalent features in a single tool and is more\n"
 "actively developed.</p>\n"
 msgstr ""
+"<p><i>Kleopatra</i> bietet gleichwertige Funktionen in einem einzigen Tool "
+"und wird aktiver weiterentwickelt.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -73,27 +75,30 @@ msgstr "</div>\n"
 
 #. type: Plain text
 msgid "With *Kleopatra* you can:"
-msgstr ""
+msgstr "Mit *Kleopatra* können Sie:"
 
 #. type: Plain text
 msgid "- Create new OpenPGP keys for yourself"
-msgstr ""
+msgstr "- Erstellen Sie neue OpenPGP-Schlüssel für sich selbst"
 
 #. type: Plain text
 msgid "- Manage your OpenPGP private keys and the public keys of others"
 msgstr ""
+"- Verwalten Sie Ihre OpenPGP-Privatschlüssel und die öffentlichen Schlüssel "
+"anderer"
 
 #. type: Plain text
 msgid "- Encrypt text with a public key or a passphrase"
 msgstr ""
+"- Text mit einem öffentlichen Schlüssel oder einem Passwort verschlüsseln"
 
 #. type: Plain text
 msgid "- Sign text with a private key"
-msgstr ""
+msgstr "- Text mit einem privaten Schlüssel signieren"
 
 #. type: Plain text
 msgid "- Decrypt and verify text"
-msgstr ""
+msgstr "- Text entschlüsseln und verifizieren"
 
 #. type: Plain text
 #, no-wrap
@@ -107,6 +112,11 @@ msgid ""
 "allows you to work with OpenPGP encrypted emails. Consider using\n"
 "<i>Thunderbird</i> instead of <i>Kleopatra</i> if you want to exchange encrypted emails.</p>\n"
 msgstr ""
+"<p>Der [[<i>Thunderbird</i>|anonymous_internet/thunderbird]]-E-Mail-Client\n"
+"ermöglicht es Ihnen, mit OpenPGP-verschlüsselten E-Mails zu arbeiten. Ziehen "
+"Sie\n"
+"in Betracht, <i>Thunderbird</i> anstelle von <i>Kleopatra</i> zu verwenden, "
+"wenn Sie verschlüsselte E-Mails austauschen möchten.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -114,6 +124,10 @@ msgid ""
 "<p>The OpenPGP keys stored in <i>Thunderbird</i> are separate from the keys\n"
 "stored in <i>GnuPG</i> and visible in <i>Kleopatra</i>.</p>\n"
 msgstr ""
+"<p>Die in <i>Thunderbird</i> gespeicherten OpenPGP-Schlüssel sind getrennt "
+"von den\n"
+"Schlüsseln, die in <i>GnuPG</i> gespeichert und in <i>Kleopatra</i> "
+"angezeigt werden.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -127,33 +141,37 @@ msgid ""
 "you can turn on the [[GnuPG|persistent_storage/configure#gnupg]]\n"
 "feature of the Persistent Storage.</p>\n"
 msgstr ""
+"<p>Um Ihre GnuPG-Schlüssel und -Konfiguration über verschiedene "
+"Arbeitssitzungen hinweg zu speichern,\n"
+"können Sie die [[GnuPG|persistent_storage/configure#gnupg]]-Funktion des "
+"beständigen Datenspeichers aktivieren.</p>\n"
 
 #. type: Title #
 #, no-wrap
 msgid "Working with encrypted files"
-msgstr ""
+msgstr "Arbeiten mit verschlüsselten Dateien"
 
 #. type: Plain text
 msgid "To encrypt a file:"
-msgstr ""
+msgstr "Um eine Datei zu verschlüsseln:"
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid "Choose **Sign/Encrypt&hellip;** from the main window."
 msgid "Choose **Sign/Encrypt** from the main window."
-msgstr "Wählen Sie **Signieren/Verschlüsseln&hellip;** im Hauptfenster."
+msgstr "Wählen Sie **Signieren/Verschlüsseln** im Hauptfenster."
 
 #. type: Bullet: '1. '
 msgid "Select the file that you want to encrypt."
-msgstr ""
+msgstr "Wählen Sie die Datei aus, die Sie verschlüsseln möchten."
 
 #. type: Bullet: '1. '
 msgid "In the **Sign/Encrypt Files** dialog, either:"
-msgstr ""
+msgstr "Im Dialogfeld **Dateien signieren/verschlüsseln** entweder:"
 
 #. type: Bullet: '   - '
 msgid "Specify which OpenPGP keys you want to encrypt the file to."
 msgstr ""
+"Geben Sie an, welche OpenPGP-Schlüssel Sie verwenden möchten, um die Datei "
+"zu verschlüsseln."
 
 #. type: Bullet: '   - '
 msgid "Choose **Encrypt with password**."
@@ -164,10 +182,8 @@ msgid "To decrypt a file:"
 msgstr ""
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid "Choose **Sign/Encrypt&hellip;** from the main window."
 msgid "Choose **Decrypt/Verify** from the main window."
-msgstr "Wählen Sie **Signieren/Verschlüsseln&hellip;** im Hauptfenster."
+msgstr "Wählen Sie **Entschlüsseln/Überprüfen** aus dem Hauptfenster."
 
 #. type: Bullet: '1. '
 msgid "Select the file that you want to decrypt."
@@ -214,7 +230,7 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid "Click the **Encrypt Notepad** button."
-msgstr ""
+msgstr "Klicken Sie auf die Schaltfläche **Notizblock verschlüsseln**."
 
 #. type: Plain text
 #, no-wrap
@@ -222,10 +238,13 @@ msgid ""
 "   This button is labeled **Sign / Encrypt Notepad** if the **Sign as** option\n"
 "   is selected in the **Recipient** tab.\n"
 msgstr ""
+"   Diese Schaltfläche ist mit **Notizblock signieren / verschlüsseln** "
+"beschriftet, wenn \n"
+"   die Option **Als signieren** im Tab **Empfänger** ausgewählt ist.\n"
 
 #. type: Plain text
 msgid "To decrypt text:"
-msgstr ""
+msgstr "Um Text zu entschlüsseln:"
 
 #. type: Bullet: '1. '
 msgid "Paste the encrypted text in the **Notepad** tab in the bottom pane."
@@ -233,7 +252,7 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid "Choose **Decrypt/Verify Notepad**."
-msgstr ""
+msgstr "Wählen Sie **Entschlüsseln/Überprüfen Notizblock**."
 
 #. type: Plain text
 #, no-wrap
@@ -247,6 +266,10 @@ msgid ""
 "example non-Latin characters or characters with accents) might not display\n"
 "correctly to the recipients of the email.</p>\n"
 msgstr ""
+"<p>Bei der Verwendung von <i>Kleopatra</i> zum Verschlüsseln von E-Mails "
+"werden nicht-ASCII-Zeichen (zum Beispiel nicht-lateinische Zeichen oder "
+"Zeichen mit Akzenten) möglicherweise nicht korrekt bei den Empfängern der E-"
+"Mail angezeigt.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -254,3 +277,5 @@ msgid ""
 "<p>If you often encrypt emails, we recommend you set up OpenPGP in\n"
 "[[<i>Thunderbird</i>|doc/anonymous_internet/thunderbird]] instead.</p>\n"
 msgstr ""
+"<p>Wenn Sie häufig E-Mails verschlüsseln, empfehlen wir Ihnen, OpenPGP in "
+"[[<i>Thunderbird</i>|doc/anonymous_internet/thunderbird]] einzurichten.</p>\n"

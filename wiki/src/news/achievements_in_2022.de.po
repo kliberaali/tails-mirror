@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-02-08 01:30+0000\n"
-"PO-Revision-Date: 2023-11-28 14:43+0000\n"
+"PO-Revision-Date: 2024-11-13 13:37+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -49,6 +49,9 @@ msgid ""
 "that compromise their security or simply give up and fall back on more "
 "dangerous practices."
 msgstr ""
+"Wenn digitale Sicherheitstools zu kompliziert zu bedienen sind, machen "
+"Menschen Fehler, die ihre Sicherheit gefährden, oder sie geben einfach auf "
+"und greifen auf riskantere Praktiken zurück."
 
 #. type: Plain text
 msgid ""
@@ -56,12 +59,19 @@ msgid ""
 "and activists use Tails to defend human rights and our planet, the more "
 "people use Tails, the better we are all protected."
 msgstr ""
+"Da Journalist:innen und Whistleblower Tails nutzen, um Machtmissbrauch "
+"aufzudecken, und Aktivist:innen Tails verwenden, um Menschenrechte und "
+"unseren Planeten zu verteidigen, gilt: Je mehr Menschen Tails verwenden, "
+"desto besser sind wir alle geschützt."
 
 #. type: Plain text
 msgid ""
 "In 2022, we focused on making it easier to install Tails and improving many "
 "existing features, instead of adding new features. Here are some highlights."
 msgstr ""
+"Im Jahr 2022 konzentrierten wir uns darauf, die Installation von Tails zu "
+"erleichtern und viele bestehende Funktionen zu verbessern, anstatt neue "
+"Funktionen hinzuzufügen. Hier sind einige Höhepunkte."
 
 #. type: Plain text
 msgid ""
@@ -70,10 +80,14 @@ msgid ""
 "represented 76% of our income. This is the best proof of the value of our "
 "work and our biggest motivation."
 msgstr ""
+"Unsere Arbeit ist nur dank der Spenden unserer vielen Unterstützer möglich. "
+"In den Jahren 2020&ndash;2022 machten [[Spenden von leidenschaftlichen "
+"Menschen wie Ihnen|donate]] 76 % unseres Einkommens aus. Dies ist der beste "
+"Beweis für den Wert unserer Arbeit und unsere größte Motivation."
 
 #. type: Plain text
 msgid "Thanks!"
-msgstr ""
+msgstr "Danke!"
 
 #. type: Plain text
 #, no-wrap
@@ -83,12 +97,12 @@ msgstr "[[!toc levels=2]]\n"
 #. type: Title #
 #, no-wrap
 msgid "Better tools"
-msgstr ""
+msgstr "Bessere Werkzeuge"
 
 #. type: Title ##
 #, no-wrap
 msgid "*Persistent Storage*"
-msgstr ""
+msgstr "*Beständiger Datenspeicher*"
 
 #. type: Plain text
 msgid ""
@@ -96,6 +110,10 @@ msgid ""
 "of the Persistent Storage in Tails 5.8 (December 20). You can already test "
 "the new Persistent Storage in [[Tails 5.8~beta1|test_5.8-beta1]]."
 msgstr ""
+"Die größte Veränderung steht noch bevor, da wir am 20. Dezember Tails 5.8 "
+"mit einem kompletten Redesign des beständigen Datenspeichers veröffentlichen "
+"werden. Sie können den neuen beständigen Datenspeicher bereits in [[Tails 5."
+"8~beta1|test_5.8-beta1]] testen."
 
 #. type: Plain text
 msgid ""
@@ -104,12 +122,20 @@ msgid ""
 "that the Persistent Storage could do a lot more for you if it had more "
 "features and was easier to use."
 msgstr ""
+"Der beständige Datenspeicher hatte sich seit seiner ersten Veröffentlichung "
+"im Jahr 2012 nicht viel verändert, da der Code schwer zu modifizieren und zu "
+"verbessern war. Doch wir haben von den Benutzern gelernt, dass der "
+"beständige Datenspeicher viel mehr für Sie tun könnte, wenn er mehr "
+"Funktionen hätte und benutzerfreundlicher wäre."
 
 #. type: Plain text
 msgid ""
 "The new Persistent Storage won't require restarting after creating it or "
 "each time you activate a new feature."
 msgstr ""
+"Der neue beständige Datenspeicher erfordert keinen Neustart mehr, nachdem "
+"Sie ihn erstellt haben oder jedes Mal, wenn Sie eine neue Funktion "
+"aktivieren."
 
 #. type: Plain text
 msgid ""
@@ -120,38 +146,43 @@ msgstr ""
 
 #. type: Plain text
 msgid "And finally, it looks so much better!"
-msgstr ""
+msgstr "Und schließlich sieht es so viel besser aus!"
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!img test_5.8-beta1/create.png link=\"no\" alt=\"\"]]\n"
-msgstr ""
+msgstr "[[!img test_5.8-beta1/create.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!img test_5.8-beta1/features.png link=\"no\" alt=\"\"]]\n"
-msgstr ""
+msgstr "[[!img test_5.8-beta1/features.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "PGP tools"
-msgstr ""
+msgstr "PGP-Tools"
 
 #. type: Plain text
 msgid ""
 "We know that lots of our users depend on PGP tools to protect their "
 "communications. But, we also know that PGP tools are notoriously hard to use."
 msgstr ""
+"Wir wissen, dass viele unserer Benutzer auf PGP-Tools angewiesen sind, um "
+"ihre Kommunikation zu schützen. Aber wir wissen auch, dass PGP-Tools "
+"bekanntermaßen schwer zu bedienen sind."
 
 #. type: Plain text
 msgid "We made 2 big changes to PGP tools in Tails:"
-msgstr ""
+msgstr "Wir haben 2 große Änderungen an den PGP-Tools in Tails vorgenommen:"
 
 #. type: Bullet: '- '
 msgid ""
 "We added [[*Kleopatra*|doc/encryption_and_privacy/kleopatra]], a swiss army "
 "knife for all things PGP."
 msgstr ""
+"Wir haben [[*Kleopatra*|doc/encryption_and_privacy/kleopatra]] hinzugefügt, "
+"ein Schweizer Taschenmesser für alles rund um PGP."
 
 #. type: Plain text
 #, no-wrap
@@ -235,25 +266,33 @@ msgstr ""
 #. type: Title ##
 #, no-wrap
 msgid "*Unsafe Browser* and Wayland"
-msgstr ""
+msgstr "*Unsicherer Browser* und Wayland"
 
 #. type: Plain text
 msgid ""
 "Tails 5.8 will also make the *Unsafe Browser* both safer and easier to use "
 "by migrating it to the Wayland display technology."
 msgstr ""
+"Tails 5.8 wird den *Unsicheren Browser* auch sicherer und "
+"benutzerfreundlicher machen, indem er auf die Wayland-Anzeigetechnologie "
+"migriert wird."
 
 #. type: Plain text
 msgid ""
 "Wayland brings more security in-depth to Tails by making it harder for a "
 "compromised application in Tails to compromise or misuse another application."
 msgstr ""
+"Wayland bietet Tails eine tiefere Sicherheit, indem es es einer "
+"kompromittierten Anwendung in Tails erschwert, eine andere Anwendung zu "
+"kompromittieren oder zu missbrauchen."
 
 #. type: Plain text
 msgid ""
 "Wayland also fixes other features that were not working yet in the *Unsafe "
 "Browser*:"
 msgstr ""
+"Wayland behebt auch andere Funktionen, die im *Unsicheren Browser* noch "
+"nicht funktionierten:"
 
 #. type: Plain text
 msgid ""
@@ -261,21 +300,26 @@ msgid ""
 "other non-Latin languages - Accessibility features like the screen reader "
 "and virtual keyboard"
 msgstr ""
+"- Sound - Uploads und Downloads - Alternative Eingabemethoden für Chinesisch "
+"und andere nicht-lateinische Sprachen - Barrierefreiheitsfunktionen wie der "
+"Bildschirmleser und die virtuelle Tastatur"
 
 #. type: Title ##
 #, no-wrap
 msgid "Metadata cleaning"
-msgstr ""
+msgstr "Metadatenreinigung"
 
 #. type: Plain text
 msgid ""
 "We added *Metadata Cleaner*, a new tool to clean metadata from your files."
 msgstr ""
+"Wir haben *Metadata Cleaner* hinzugefügt, ein neues Werkzeug, um Metadaten "
+"aus Ihren Dateien zu entfernen."
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!img version_5.7/metadata_cleaner.png link=\"no\" alt=\"\"]]\n"
-msgstr ""
+msgstr "[[!img version_5.7/metadata_cleaner.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 msgid ""
@@ -285,6 +329,12 @@ msgid ""
 "files. *Metadata Cleaner* fixes this by providing a simple and easily "
 "discoverable graphic interface to remove metadata."
 msgstr ""
+"Als wir in Tails 4.0 auf *MAT* 0.8.0 umschalteten, verlor *MAT* seine "
+"grafische Benutzeroberfläche und war nur noch über das Kontextmenü des "
+"*Dateien*-Browsers zugänglich. Es wurde besonders schwierig für neue Nutzer, "
+"zu lernen, wie sie ihre Dateien bereinigen können. *Metadata Cleaner* behebt "
+"dies, indem es eine einfache und leicht auffindbare grafische Oberfläche zum "
+"Entfernen von Metadaten bereitstellt."
 
 #. type: Plain text
 #, no-wrap
@@ -293,6 +343,10 @@ msgid ""
 "because *Metadata Cleaner* also uses *MAT* in the background to do the actual\n"
 "cleaning.\n"
 msgstr ""
+"*Metadata Cleaner* funktioniert mit denselben Dateiformaten und ist ebenso "
+"sicher wie *MAT*, \n"
+"da *Metadata Cleaner* ebenfalls *MAT* im Hintergrund verwendet, um die "
+"tatsächliche Bereinigung durchzuführen.\n"
 
 #. type: Title ##
 #, no-wrap
@@ -321,12 +375,12 @@ msgstr ""
 #. type: Title #
 #, no-wrap
 msgid "Easier installation"
-msgstr ""
+msgstr "Einfachere Installation"
 
 #. type: Title ##
 #, no-wrap
 msgid "Installation instructions"
-msgstr ""
+msgstr "Installationsanweisungen"
 
 #. type: Plain text
 msgid ""
@@ -334,12 +388,18 @@ msgid ""
 "installation process was already pretty easy to follow, but that some people "
 "were getting lost while navigating between the different pages."
 msgstr ""
+"Während der Usability-Tests in Mexiko und Brasilien stellten wir fest, dass "
+"unser Installationsprozess bereits recht einfach zu befolgen war, aber "
+"einige Personen beim Navigieren zwischen den verschiedenen Seiten verloren "
+"gingen."
 
 #. type: Plain text
 msgid ""
 "We simplified our instructions by making them into a [[single page|install/"
 "windows]]."
 msgstr ""
+"Wir haben unsere Anweisungen vereinfacht, indem wir sie auf eine [[einzige "
+"Seite|install/windows]] zusammengefasst haben."
 
 #. type: Plain text
 msgid "We added animations and more exciting visuals."
@@ -363,11 +423,15 @@ msgid ""
 "sort=closed_desc&state=closed&label_name%5B%5D=C%3AInstallation&first_page_size=20) "
 "in the instructions!"
 msgstr ""
+"Schließlich haben wir nicht weniger als [30 weitere kleinere "
+"Benutzerfreundlichkeitsprobleme](https://gitlab.tails.boum.org/tails/tails/-/"
+"issues/?sort=closed_desc&state=closed&label_name%5B%5D=C%3AInstallation&first"
+"_page_size=20) in den Anweisungen behoben!"
 
 #. type: Title ##
 #, no-wrap
 msgid "Tails.net and more reliable downloads"
-msgstr ""
+msgstr "Tails.net und zuverlässigere Downloads"
 
 #. type: Plain text
 msgid ""
@@ -375,14 +439,20 @@ msgid ""
 "provider, *boum.org*, we finally acquired a simple, beautiful, and "
 "trustworthy domain name of our own:"
 msgstr ""
+"Nach 13 Jahren, in denen wir uns auf den Domainnamen unseres historischen "
+"Hosting-Anbieters *boum.org* verlassen haben, haben wir endlich einen "
+"einfachen, schönen und vertrauenswürdigen Domainnamen für uns selbst "
+"erworben:"
 
 #. type: Plain text
 msgid "🎉 ✨ ***tails.net*** ✨ 🎉"
-msgstr ""
+msgstr "🎉 ✨ ***tails.net*** ✨ 🎉"
 
 #. type: Plain text
 msgid "It will take us some time to migrate all our services to this new name."
 msgstr ""
+"Es wird einige Zeit in Anspruch nehmen, all unsere Dienste auf diesen neuen "
+"Namen umzustellen."
 
 #. type: Plain text
 msgid ""
@@ -391,6 +461,11 @@ msgid ""
 "redirecting downloads to one of our mirrors. It prevents many broken "
 "downloads and automates some tedious work."
 msgstr ""
+"Zu Beginn haben wir <https://download.tails.net/> bereitgestellt. Dieser "
+"neue Dienst verwendet [Mirrorbits](https://github.com/etix/mirrorbits), eine "
+"zuverlässigere Methode, um Downloads an einen unserer Spiegelserver "
+"weiterzuleiten. Dadurch werden viele fehlerhafte Downloads verhindert und "
+"einige mühsame Aufgaben automatisiert."
 
 #. type: Title #
 #, no-wrap
@@ -400,17 +475,21 @@ msgstr ""
 #. type: Title ##
 #, no-wrap
 msgid "New team members"
-msgstr ""
+msgstr "Neue Teammitglieder"
 
 #. type: Plain text
 msgid "Our team grew and welcomed 2 new full-time workers:"
 msgstr ""
+"Unser Team ist gewachsen und hat 2 neue Vollzeitmitarbeiter willkommen "
+"geheißen:"
 
 #. type: Bullet: '- '
 msgid ""
 "[@disoj](https://gitlab.tails.boum.org/disoj) joined us as our Project "
 "Manager in April."
 msgstr ""
+"[@disoj](https://gitlab.tails.boum.org/disoj) trat im April als unser "
+"Projektmanager zu uns."
 
 #. type: Plain text
 #, no-wrap
@@ -419,12 +498,18 @@ msgid ""
 "  It's the first time that we hired for a managerial position, so it's a very\n"
 "  big and positive change.\n"
 msgstr ""
+"  Sie wird unserem Team helfen, zu wachsen, sich weiterzuentwickeln und "
+"letztendlich unseren Nutzern besser zu dienen.  \n"
+"  Es ist das erste Mal, dass wir eine Führungsposition besetzen, daher ist "
+"es eine sehr große und positive Veränderung.\n"
 
 #. type: Bullet: '- '
 msgid ""
 "[@groente](https://gitlab.tails.boum.org/groente), a long-term Sysadmin "
 "consultant, joined us full-time in July."
 msgstr ""
+"[@groente](https://gitlab.tails.boum.org/groente), ein langfristiger "
+"Sysadmin-Berater, trat im Juli in Vollzeit zu uns."
 
 #. type: Plain text
 #, no-wrap
@@ -432,11 +517,14 @@ msgid ""
 "  He will help us deploy better infrastructure to make our work more efficient\n"
 "  while keeping all our machines (and thus your Tails) secure.\n"
 msgstr ""
+"  Er wird uns helfen, eine bessere Infrastruktur bereitzustellen, um unsere "
+"Arbeit effizienter zu gestalten und gleichzeitig alle unsere Maschinen (und "
+"damit Ihr Tails) sicher zu halten.\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "Organizational redesign"
-msgstr ""
+msgstr "Organisatorische Umgestaltung"
 
 #. type: Plain text
 msgid ""
@@ -444,10 +532,14 @@ msgid ""
 "transparency, autonomy, and horizontal decision-making. We have always "
 "worked fully remotely and now have team members in 10 different countries."
 msgstr ""
+"Hinter den Kulissen arbeitet Tails als kleines Team, das Transparenz, "
+"Autonomie und horizontale Entscheidungsfindung schätzt. Wir haben immer "
+"vollständig remote gearbeitet und haben jetzt Teammitglieder in 10 "
+"verschiedenen Ländern."
 
 #. type: Plain text
 msgid "All this can be challenging sometimes :)"
-msgstr ""
+msgstr "Das kann manchmal herausfordernd sein :)"
 
 #. type: Plain text
 msgid ""
@@ -456,6 +548,11 @@ msgid ""
 "to make which decisions. This will make Tails a more pleasant and efficient "
 "working place, so we can focus more of our energy on improving our tools."
 msgstr ""
+"In diesem Jahr haben wir unsere interne Organisation umfassend überarbeitet, "
+"klargestellt und dokumentiert. Insbesondere ist jetzt deutlicher, wer für "
+"welche Entscheidungen verantwortlich und legitim ist. Dies wird Tails zu "
+"einem angenehmere und effizienteren Arbeitsplatz machen, sodass wir mehr "
+"Energie darauf verwenden können, unsere Werkzeuge zu verbessern."
 
 #. type: Title #
 #, no-wrap
@@ -496,7 +593,7 @@ msgstr ""
 
 #. type: Plain text
 msgid "[[Donate]]"
-msgstr ""
+msgstr "[[Spenden|donate]]"
 
 #, no-wrap
 #~ msgid "</div>\n"

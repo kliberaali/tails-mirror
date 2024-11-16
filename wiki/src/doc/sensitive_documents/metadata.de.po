@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-01-31 15:45+0100\n"
-"PO-Revision-Date: 2023-11-28 14:42+0000\n"
+"POT-Creation-Date: 2024-09-23 12:55+0000\n"
+"PO-Revision-Date: 2024-10-21 10:09+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -57,42 +57,117 @@ msgid "Examples of metadata include:"
 msgstr "Beispiele für Metadaten sind:"
 
 #. type: Plain text
-#, fuzzy
-#| msgid "In image files:"
-msgid "- In image files:"
-msgstr "In Bilddateien:"
+msgid "- In images:"
+msgstr "- In Bildern:"
 
 #. type: Bullet: '  * '
 msgid "The location where a photo was taken"
-msgstr ""
+msgstr "Der Ort, an dem ein Foto aufgenommen wurde"
 
 #. type: Bullet: '  * '
 msgid "The date and time a photo was taken"
-msgstr ""
+msgstr "Das Datum und die Uhrzeit, zu denen ein Foto aufgenommen wurde"
 
 #. type: Bullet: '  * '
 msgid "The model and serial number of the camera used to take a photo"
 msgstr ""
+"Das Modell und die Seriennummer der Kamera, die zum Aufnehmen eines Fotos "
+"verwendet wurde"
 
 #. type: Plain text
-#, fuzzy
-#| msgid "In image files:"
-msgid "- In text document files:"
-msgstr "In Bilddateien:"
+msgid "- In other documents:"
+msgstr "- In anderen Dokumenten:"
 
 #. type: Bullet: '  * '
 msgid "The author of the document"
-msgstr ""
+msgstr "Der Verfasser des Dokuments"
 
 #. type: Bullet: '  * '
 msgid "Changes to the document"
-msgstr ""
+msgstr "Änderungen am Dokument"
 
 #. type: Plain text
 msgid ""
 "To learn more about how metadata can be used to identify and reveal personal "
 "information, see [Behind the Data: Investigating metadata](https://"
 "exposingtheinvisible.org/en/guides/behind-the-data-metadata-investigations/)."
+msgstr ""
+"Um mehr darüber zu erfahren, wie Metadaten verwendet werden können, um "
+"persönliche Informationen zu identifizieren und offenzulegen, siehe [Hinter "
+"den Daten: Untersuchung von Metadaten](https://exposingtheinvisible.org/en/"
+"guides/behind-the-data-metadata-investigations/)."
+
+#. type: Title =
+#, no-wrap
+msgid "Removing metadata using *Metadata Cleaner*"
+msgstr "Metadaten mit *Metadata Cleaner* entfernen"
+
+#. type: Plain text
+msgid ""
+"Tails includes [*Metadata Cleaner*](https://metadatacleaner.romainvigier."
+"fr/)  so you can remove metadata from files before you publish or share them."
+msgstr ""
+"Tails enthält [*Metadata Cleaner*](https://metadatacleaner.romainvigier.fr/)"
+", damit Sie Metadaten aus Dateien entfernen können, bevor Sie diese "
+"veröffentlichen oder teilen."
+
+#. type: Plain text
+#, no-wrap
+msgid "<div class=\"tip\">\n"
+msgstr "<div class=\"tip\">\n"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"<p>If, instead of cleaning your own files, you want to sanitize untrusted\n"
+"documents shared with you by others, you can install\n"
+"[[<i>Dangerzone</i>|persistent_storage/additional_software/dangerzone]] as\n"
+"additional software.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "</div>\n"
+msgstr "</div>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "*Metadata Cleaner* works on many file formats, including:\n"
+msgstr ""
+"*Metadata Cleaner* funktioniert mit vielen Dateiformaten, einschließlich:\n"
+
+#. type: Plain text
+msgid "- Images, such as .jpg, .gif, .svg, .tiff, and .png"
+msgstr "- Bilder wie .jpg, .gif, .svg, .tiff und .png"
+
+#. type: Plain text
+msgid "- *Microsoft Office* documents, such as .docx, .xlsx, and .pptx"
+msgstr "- *Microsoft Office*-Dokumente, wie .docx, .xlsx und .pptx"
+
+#. type: Plain text
+msgid "- *LibreOffice* documents, such as .odt and .ods"
+msgstr "- *LibreOffice*-Dokumente, wie z. B. .odt und .ods"
+
+#. type: Plain text
+msgid "- Audio files, such as .mp3, .flac, and .ogg"
+msgstr "- Audiodateien, wie .mp3, .flac und .ogg"
+
+#. type: Plain text
+msgid "- Video files, such as .mp4 and .avi"
+msgstr ""
+
+#. type: Plain text
+msgid "- Archive files, such as .zip and .tar"
+msgstr ""
+
+#. type: Plain text
+msgid "- PDFs"
+msgstr "- PDFs"
+
+#. type: Plain text
+msgid ""
+"To open *Metadata Cleaner* choose **Applications**&nbsp;▸ **Accessories** "
+"&nbsp;▸ **Metadata Cleaner**."
 msgstr ""
 
 #. type: Plain text
@@ -126,57 +201,6 @@ msgid ""
 "you can save the document as a plain .txt file.</p>\n"
 msgstr ""
 
-#. type: Plain text
-#, no-wrap
-msgid "</div>\n"
-msgstr "</div>\n"
-
-#. type: Title =
-#, no-wrap
-msgid "Removing metadata using *Metadata Cleaner*"
-msgstr ""
-
-#. type: Plain text
-msgid ""
-"Tails includes [*Metadata Cleaner*](https://metadatacleaner.romainvigier."
-"fr/)  so you can remove metadata from files before you publish or share them."
-msgstr ""
-
-#. type: Plain text
-#, no-wrap
-msgid "*Metadata Cleaner* works on many file formats, including:\n"
-msgstr ""
-
-#. type: Plain text
-msgid "- Image files, such as .jpeg, .png, and .gif"
-msgstr ""
-
-#. type: Plain text
-msgid "- *LibreOffice* files, such as .odt and .ods"
-msgstr ""
-
-#. type: Plain text
-msgid "- *Microsoft Office* documents, such as .docx, .xlsx, and .pptx"
-msgstr ""
-
-#. type: Plain text
-msgid "- Audio files, such as .mp3, .flac, and .ogg"
-msgstr ""
-
-#. type: Plain text
-msgid "- Video files, such as .mp4 and .avi"
-msgstr ""
-
-#. type: Plain text
-msgid "- Archive files, such as .zip and .tar"
-msgstr ""
-
-#. type: Plain text
-msgid ""
-"To open *Metadata Cleaner* choose **Applications**&nbsp;▸ **Accessories** "
-"&nbsp;▸ **Metadata Cleaner**."
-msgstr ""
-
 #. type: Title =
 #, no-wrap
 msgid "Removing metadata from the command line"
@@ -195,11 +219,11 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid "Open a *Terminal*."
-msgstr ""
+msgstr "Öffnen Sie ein *Terminal*-Fenster."
 
 #. type: Bullet: '1. '
 msgid "Execute the following command."
-msgstr ""
+msgstr "Führen Sie den folgenden Befehl aus."
 
 #. type: Plain text
 #, no-wrap
@@ -207,18 +231,21 @@ msgid ""
 "   Replace <span class=\"command-placeholder\">file.ext</span> with a path to the\n"
 "   file that you want to clean.\n"
 msgstr ""
+"   Ersetzen Sie <span class=\"command-placeholder\">file.ext</span> durch "
+"den Pfad zu der Datei, \n"
+" die Sie bereinigen möchten.\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "   <p class=\"command-template\">mat2 <span class=\"command-placeholder\">file.ext</span></p>\n"
 msgstr ""
+"   <p class=\"command-template\">mat2 <span class=\"command-placeholder\""
+">file.ext</span></p>\n"
 
 #. type: Bullet: '1. '
 msgid ""
 "After *mat2* finishes, a copy of your file without metadata is available as "
 "<span class=\"command-placeholder\">file.cleaned.ext</span>."
 msgstr ""
-
-#, no-wrap
-#~ msgid "<div class=\"note\">\n"
-#~ msgstr "<div class=\"note\">\n"
+"Nachdem *mat2* fertig ist, ist eine Kopie Ihrer Datei ohne Metadaten als "
+"<span class=\"command-placeholder\">file.cleaned.ext</span> verfügbar."

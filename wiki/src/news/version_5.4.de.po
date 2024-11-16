@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2023-08-24 19:56+0000\n"
-"PO-Revision-Date: 2023-12-05 10:42+0000\n"
+"PO-Revision-Date: 2024-11-02 20:10+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -41,29 +41,35 @@ msgstr "[[!tag announce]]\n"
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"changes\">Changes and updates</h1>\n"
-msgstr "<h1 id=\"changes\">Änderungen und Aktualisierungen</h1>\n"
+msgstr "<h1 id=\"changes\">Änderungen und Updates</h1>\n"
 
 #. type: Bullet: '- '
 msgid ""
 "Harden several aspects of our *Linux* kernel. ([[!tails_ticket 18302]], [[!"
 "tails_ticket 18858]], and [[!tails_ticket 18886]])"
 msgstr ""
+"Mehrere Aspekte unseres *Linux*-Kernels absichern. ([[!tails_ticket 18302]], "
+"[[!tails_ticket 18858]] und [[!tails_ticket 18886]])"
 
 #. type: Bullet: '- '
 msgid ""
 "Disable HTTPS-only mode in the *Unsafe Browser* to make it easier to sign in "
 "to Wi-Fi networks."
 msgstr ""
+"Deaktivieren Sie den HTTPS-Only-Modus im *Unsicheren Browser*, um das "
+"Anmelden bei WLAN-Netzwerken zu erleichtern."
 
 #. type: Plain text
 msgid ""
 "- Update *Tor Browser* to [11.5.2](https://blog.torproject.org/new-release-"
 "tor-browser-1152)."
 msgstr ""
+"- Update *Tor Browser* auf [11.5.2](https://blog.torproject.org/new-release-"
+"tor-browser-1152)."
 
 #. type: Plain text
 msgid "- Update *tor* to 0.4.7.10."
-msgstr ""
+msgstr "- Update *tor* auf 0.4.7.10."
 
 #. type: Bullet: '- '
 msgid ""
@@ -71,14 +77,17 @@ msgid ""
 "newer hardware: graphics, Wi-Fi, and so on. It will also fix an important "
 "vulnerability ([[!tails_gitweb 19081]])"
 msgstr ""
+"Aktualisiert den *Linux*-Kernel auf 5.10.136. Dies sollte die Unterstützung "
+"für neuere Hardware verbessern: Grafiken, WLAN und so weiter. Es wird auch "
+"eine wichtige Sicherheitsanfälligkeit beheben ([[!tails_gitweb 19081]])"
 
 #. type: Plain text
 msgid ""
 "For more details, read our [[!tails_gitweb debian/changelog desc=\"changelog"
 "\"]]."
 msgstr ""
-"Für weitere Details lesen Sie bitte unser [[!tails_gitweb debian/changelog "
-"desc=\"changelog\"]]."
+"Für weitere Details lesen Sie unser [[!tails_gitweb debian/changelog desc="
+"\"Änderungsprotokoll\"]]."
 
 #. type: Plain text
 #, no-wrap
@@ -96,14 +105,14 @@ msgstr "Siehe die Liste der [[Altlasten|support/known_issues]]."
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"get\">Get Tails 5.4</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"get\">Tails 5.4 herunterladen</h1>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To upgrade your Tails USB stick and keep your Persistent Storage"
 msgstr ""
-"So aktualisieren Sie Ihren Tails USB-Stick und behalten Ihren dauerhaften "
-"Speicher"
+"Um Ihren Tails-USB-Stick zu aktualisieren und Ihren beständigen "
+"Datenspeicher beizubehalten"
 
 #. type: Plain text
 msgid "- Automatic upgrades are available from Tails 5.0 or later to 5.4."
@@ -125,18 +134,18 @@ msgid ""
 "If you cannot do an automatic upgrade or if Tails fails to start after an "
 "automatic upgrade, please try to do a [[manual upgrade|doc/upgrade/#manual]]."
 msgstr ""
-"Wenn Sie kein automatisches Upgrade durchführen können oder wenn Tails nach "
+"Wenn Sie ein automatisches Upgrade nicht durchführen können oder Tails nach "
 "einem automatischen Upgrade nicht startet, versuchen Sie bitte ein [["
 "manuelles Upgrade|doc/upgrade/#manual]]."
 
 #. type: Title ##
 #, no-wrap
 msgid "To install Tails on a new USB stick"
-msgstr "So installieren Sie Tails auf einem neuen USB-Stick"
+msgstr "Um Tails auf einem neuen USB-Stick zu installieren"
 
 #. type: Plain text
 msgid "Follow our installation instructions:"
-msgstr "Folgen Sie unserer Installationsanleitung:"
+msgstr "Befolgen Sie unsere Installationsanweisungen:"
 
 #. type: Bullet: '  - '
 msgid "[[Install from Windows|install/windows]]"
@@ -164,14 +173,14 @@ msgid ""
 "<div class=\"caution\"><p>The Persistent Storage on the USB stick will be lost if\n"
 "you install instead of upgrading.</p></div>\n"
 msgstr ""
-"<div class=\"caution\"><p>Der persistente Speicher auf dem USB-Stick geht "
-"verloren, \n"
-"wenn Sie die Installation statt des Upgrades durchführen.</p></div>\n"
+"<div class=\"caution\"><p>Der beständige Datenspeicher auf dem USB-Stick "
+"geht verloren,\n"
+"wenn Sie installieren anstatt zu aktualisieren.</p></div>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To download only"
-msgstr "Nur zum Herunterladen"
+msgstr "Nur herunterladen"
 
 #. type: Plain text
 msgid ""
@@ -190,7 +199,7 @@ msgstr "[[Für DVDs und virtuelle Maschinen (ISO-Image)|install/download-iso]]"
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"next\">What's coming up?</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"next\">Was kommt als Nächstes?</h1>\n"
 
 #. type: Plain text
 msgid "Tails 5.5 is [[scheduled|contribute/calendar]] for September 20."

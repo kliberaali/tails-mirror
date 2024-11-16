@@ -1,8 +1,931 @@
-tails (6.6) UNRELEASED; urgency=medium
+tails (6.10) UNRELEASED; urgency=medium
 
   * Dummy entry for next release.
 
- -- anonym <anonym@riseup.net>  Tue, 16 Jul 2024 15:40:01 +0200
+ -- intrigeri <intrigeri@debian.org>  Thu, 31 Oct 2024 08:55:01 +0000
+
+tails (6.9) unstable; urgency=medium
+
+  * Upgrade Thunderbird to 115.16.0esr
+
+  * Upgrade Tor Browser to 14.0.1 (tails/tails!1778)
+
+    Closes issues:
+      - Upgrade Tor Browser for Tails 6.9 (tails/tails#20590)
+
+    Commits:
+      - Upgrade Tor Browser to 14.0.1-build1 (refs: tails#20590)
+
+  * Upgrade tor to 0.4.8.13 (tails/tails!1781)
+
+    Closes issues:
+      - Upgrade tor to 0.4.8.13 (tails/tails#20638)
+
+    Commits:
+      - Upgrade tor to 0.4.8.13
+      - Fix formatting
+
+  * Tor blog posts: bring back download links (tails/tails!1753)
+
+    Commits:
+      - shfmt
+      - Tor blog posts: bring back download links
+
+  * Update the few packages that we install from Debian sid (tails/tails!1750)
+
+    Closes issues:
+      - Catch up with needed-package-updates backlog, 6.9 edition (tails/tails#20599)
+
+    Commits:
+      - Allow our current gdisk backport
+      - Sort
+      - Bump APT snapshot of the 'debian' archive to 2024101502
+      - Install intel-microcode from stable, not from sid
+
+  * Upgrader: try to fix upgrade aborting after successful download
+    (tails/tails!1777)
+
+    Commits:
+      - Upgrader: don't auto-close the zenity dialog when 100% has been reached
+      - Upgrader: send more output to the Journal to debug #20593
+      - Fix grammar
+      - Fix formatting
+
+  * Don't localize the output of commands run by tails-debugging-info
+    (tails/tails!1771)
+
+    Commits:
+      - Commands in tails-debugging-info are not localized anymore
+
+  * Switch to support@tails.net for non-Whisperback emails (tails/tails!1770)
+
+    Closes issues:
+      - Switch to support@tails.net for non-Whisperback emails (tails/tails#20562)
+
+    Commits:
+      - change old news to avoid errors in the future
+      - expand addresses to resolve ambiguity
+      - change email address one more time
+      - openpgp key has new uid: support@tails.net
+      - tails-support-private@boum.org → support@tails.net
+
+  * initramfs boot scripts: add missing support for the prereqs argument
+    (tails/tails!1763)
+
+    Closes issues:
+      - Custom initramfs libraries & scripts meant for runtime are executed while
+        building the initrd (tails/tails#20623)
+
+    Commits:
+      - shfmt
+      - initramfs boot scripts: add missing support for the prereqs argument
+
+  * generate-changelog: print an informative error message if the relevant
+    milestone does not exist (tails/tails!1755)
+
+    Closes issues:
+      - update-changelog doesn't work for emergency release without GitLab milestone
+        (tails/tails#19882)
+
+    Commits:
+      - Update silencing comment
+      - Ruff format
+      - Fix Ruff PLW2901
+      - Ignore a couple of Ruff B019
+      - Fix Ruff PLW1508
+      - Fix Ruff UP004
+      - Fix Ruff UP017
+      - Fix Ruff UP033
+      - Ruff format
+      - Be more explicit
+      - generate-changelog: print an informative error message if the relevant
+        milestone does not exist
+
+  * Re-enable i18nspector unknown-message-flag check (tails/tails!1754)
+
+    Closes issues:
+      - Re-enable i18nspector unknown-message-flag check (tails/tails#18988)
+
+    Commits:
+      - Re-enable i18nspector unknown-message-flag check
+
+  * Ship the latest Linux kernel from Debian stable-* (tails/tails!1751)
+
+    Closes issues:
+      - Automatically upgrade the Linux kernel from Debian stable security
+        (tails/tails#20595)
+
+    Commits:
+      - Bring back support for KERNEL_VERSION
+      - Reformat modified files with shfmt
+      - Ship the latest Linux kernel from Debian stable-*
+
+  * needed-package-updates: cope with packages not in Debian (tails/tails!1746)
+
+    Closes issues:
+      - needed-package-updates bails on packages not in the Debian archive
+        (tails/tails#20612)
+
+    Commits:
+      - needed-package-updates: cope with packages not in Debian
+
+  * Build system: bump RAM when more than 12 CPUs are used (refs: tails#20588)
+    (tails/tails!1740)
+
+    Closes issues:
+      - Building in RAM FTBFS due to oom with many CPUs, take 2 (tails/tails#20588)
+
+    Commits:
+      - Build system: bump RAM when more than 12 CPUs are used (refs: tails#20588)
+
+  * WhisperBack use support@tails.net as the destination address (tails/tails!1729)
+
+    Closes issues:
+      - Have WhisperBack use support@tails.net as the destination address
+        (tails/tails#20577)
+
+    Commits:
+      - Add support@tails.net UID to tails-bugs.key
+      - Send emails to support@tails.net
+
+  * Update Tor Browser to 14.0 based on Firefox 128 (tails/tails!1645)
+
+    Closes issues:
+      - Upgrade to Tor Browser 14.0 final based on Firefox 128 (tails/tails#20533)
+      - Integrate Tor Browser 14.0 alpha based on Firefox 128 (tails/tails#20448)
+
+    Commits:
+      - Test suite: bump images for Tor Browser 14.0 final (refs: tails#20448)
+      - Upgrade Tor Browser to 14.0-build1 (refs: tails#20448)
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.0a9 (refs: tails#20448)
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.0a7 (refs: tails#20448)
+      - shfmt reformat 10-tbb
+      - Upgrade Tor Browser to 14.0a6 (refs: tails#20448)
+      - bump images
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.0a5 (refs: tails#20448)
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.0a4 (refs: tails#20448)
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.0a3 (refs: tails#20448)
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.0a2 (refs: tails#20448)
+      - Test suite: convert test to Dogtail to avoid having to update the image for Tor
+        Browser 14
+      - Test suite: adjust to Tor Browser 14
+      - Test suite: make sure we search within the tab we mean to
+      - Refresh patch
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.0a1
+
+  * Add additional early_patch functionality (tails/tails!1450)
+
+    Closes issues:
+      - Incorporate vm-scripts.git goodies into the early_patch machinery
+        (tails/tails#20268)
+
+    Commits:
+      - early_patch: fix kernel cmdline regex
+      - Clarify how to install packages
+      - early_patch: document ownership for files bind mounted into /home/amnesia
+      - Fix grammar
+      - early_patch: document special treatment of .in files
+      - early_patch: add code comments documenting functions useful in custom hooks
+      - early_patch: update contributor docs (refs: tails#20268)
+      - early_patch: rw-includes requires dropping <readonly/> for tails.git the
+        filesystem share
+      - early_patch: make rw-includes work for /home/amnesia
+      - early_patch: make rw-includes writable by libvirt-qemu using ACLs
+      - early_patch: map the correct group with bindfs
+      - early_patch: use uid/gid since the live user/group isn't created at initramfs
+        time
+      - early_patch: make subshells inherit `set -e` in bash scripts
+      - Test suite: explain --early-patch option better
+      - Rename functions for improved clarity
+      - early_patch: drop code that will never be relevant
+      - Pipe directly instead of using a variable and bash "here string"
+      - early_patch: move {bind,copy}_file() to lib.sh
+      - early_patch: make {bind,copy}_file() arguments a bit more convenient
+      - early_patch: make bind_file() run bindfs (at most once)
+      - early_patch: Support using virtiofs instead of 9p
+      - early_patch: Support custom hook directories beside "default" and "umount"
+      - early_patch: Ensure that full boot.log is written
+      - Install bindfs
+      - early_patch: Remove basename from xtrace output
+      - early_patch: Enable xtrace output with timestamps and basename
+      - early_patch: Support "patch" as an alias on kernel command-line
+      - early_patch: Print helpful error message when filesystem share doesn't exist
+      - early_patch: Move mountpoint to /mnt/tails.git and use tails.git as 9p source
+      - early_patch: Print the end of the boot.log
+      - early_patch: Ignore hooks ending in ".local"
+      - Add additional early_patch functionality
+      - Rename 52-update-rc.d -> 52-update-systemd-units
+
+ -- Tails developers <tails@boum.org>  Wed, 30 Oct 2024 10:50:44 +0000
+
+tails (6.8.1) unstable; urgency=medium
+
+  * Upgrade to Tor Browser 13.5.7 (tails/tails!1738)
+
+    Closes issues:
+      - Upgrade to Tor Browser 13.5.7 (tails/tails#20596)
+
+    Commits:
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 13.5.7-build3 (refs: tails#20596)
+
+  * Test suite: add missing @doc tags (tails/tails!1736)
+
+    Commits:
+      - Test suite: add missing @doc tags
+
+  * needed-package-updates: don't skip tons of relevant packages (tails/tails!1733)
+
+    Commits:
+      - needed-package-updates: prevent future issues with Version comparisons
+      - Use named logging string parameters when there's 3+ of them
+      - Ruff format
+      - Fix Ruff E741
+      - Fix Ruff PLW0120
+      - Silence a Ruff false positive
+      - Fix Ruff S113
+      - Lint
+      - Ignore onionshare 2.6.2-4
+      - needed-package-updates: improve debug logging
+      - needed-package-updates: don't skip tons of relevant packages
+
+  * test-utils/shfmt improvements (tails/tails!1724)
+
+    Commits:
+      - test-utils/shfmt reports offending files
+      - test-utils/shfmt can autofix
+
+ -- Tails developers <tails@boum.org>  Thu, 10 Oct 2024 09:57:33 +0000
+
+tails (6.8) unstable; urgency=medium
+
+  * Upgrade to Linux 6.1.112-1 (tails/tails!1730)
+
+    Closes issues:
+      - Upgrade to Linux 6.1.112-1 (DSA 5782-1) (tails/tails#20589)
+
+    Commits:
+      - Upgrade kernel to 6.1.112-1 (refs: tails/tails#20589)
+
+  * Support repairing Persistent Storage filesystem (tails/tails!1586)
+
+    Closes issues:
+      - Provide fsck from Welcome Screen when the file system of the Persistent Storage is corrupted (tails/tails#15451)
+      - Hide shown password while unlocking Persistent Storage (tails/tails#20498)
+
+  * Upgrade Tor Browser to 13.5.6-build1 (tails/tails!1723)
+
+    Closes issues:
+      - Upgrade to Tor Browser 13.5.6 based on Firefox 115.16.0esr (tails/tails#20579)
+
+    Commits:
+      - Upgrade Tor Browser to 13.5.6-build1 (refs: tails#20579)
+
+  * hopefully faster builds on master (tails/tails!1717)
+
+    Closes issues:
+      - Reduce time to deploy website (tails/tails#20567)
+
+    Commits:
+      - build-website is slow, so let's start it first
+      - hopefully faster builds on master
+
+  * Test suite: avoid GNOME notification race condition (refs: tails#20286)
+    (tails/tails!1710)
+
+    Closes issues:
+      - Step "I can open the Additional Software configuration window from the
+        notification" is fragile (tails/tails#20286)
+
+    Commits:
+      - Test suite: avoid GNOME notification race condition (refs: tails#20286)
+
+  * Test suite: fix fragile GNOME bookmark selection in save dialog
+    (tails/tails!1709)
+
+    Closes issues:
+      - Step "I can save the current page as ..." is fragile (tails/tails#20356)
+
+    Commits:
+      - Test suite: be more explicit about how long we're waiting between iterations
+      - Test suite: also wait for shell prompt when retrying
+      - Test suite: bring back waiting for shell prompt
+      - Test suite: don't click button while it is insensitive
+      - Test suite: add comment
+      - Test suite: refactor
+      - Test suite: fix fragile GNOME bookmark selection in save dialog (refs:
+        tails#20356)
+      - Revert "Test suite: Add debug output for #20356"
+      - Test suite: clean up a bunch of .grabFocus + .focused?
+      - Test suite: rubify Dogtail boolean method names
+
+  * Build system: fix FTBFS on jenkins due to Git safe.directory violation (refs
+    tails#20560) (tails/tails!1706)
+
+    Commits:
+      - Appease shfmt
+      - Build system: fix FTBFS on jenkins due to Git safe.directory violation (refs
+        tails#20560)
+
+  * Show MAC spoofing panic notification after logging in too (tails/tails!1698)
+
+    Closes issues:
+      - MAC spoofing panic notifications not shown for hotplugged devices after logging
+        in (tails/tails#20555)
+
+    Commits:
+      - Appease shfmt
+      - Show MAC spoofing panic notification after logging in too (refs: tails#20555)
+
+  * WhisperBack: better handle failures in sending messages (tails/tails!1693)
+
+    Closes issues:
+      - WhisperBack is fragile when user is not connected to Tor (tails/tails#19731)
+      - WhisperBack text input fields are not read by Orca (tails/tails#19903)
+
+    Commits:
+      - fix message: we're not offering to save anymore
+      - Whisperback: Link labels and entries
+      - ruff format
+      - appease ruff
+      - ruff: actually import _
+      - appease ruff
+      - ruff --fix
+      - ruff reformat
+      - remove dead code
+      - TCA use the same variable as Whisperback
+      - blue button for send
+      - don't even try when tor is not ready
+      - no difference based on send_attempts
+      - make code easier to follow
+
+  * Test suite: configure UEFI boot using the "automatic" method (refs:
+    tails#20549) (tails/tails!1692)
+
+    Closes issues:
+      - Test suite: fix UEFI boot on recent Debian Sid with AppArmor enabled
+        (tails/tails#20549)
+
+    Commits:
+      - Test suite: configure UEFI boot using the "automatic" method (refs:
+        tails#20549)
+
+  * Increase timeout for unlock & fsck of the Persistent Storage, again
+    (tails/tails!1689)
+
+    Commits:
+      - Increase timeout for unlock & fsck of the Persistent Storage, again
+
+  * Explicitly enable ip6-privacy (tails/tails!1678)
+
+    Closes issues:
+      - Ensure we don't leak the physical MAC address of the NIC via IPv6
+        (tails/tails#20478)
+
+    Commits:
+      - Test suite: explicitly return nil when no address is found
+      - Test suite: fix typo
+      - Test suite: only import our PacketFu ICMPv6 copy if necessary
+      - Test suite: promote usage of IPAddr since it is better for comparisons
+      - Test suite: only consider SLAAC not a leak, not all of ICMPv6
+      - Test suite: add VM getters for IPv{4,6} addresses
+      - Test suite: mac → mac_address for readability and consistency
+      - Test suite: explicitly set VMNet bridge's MAC address
+      - Test suite: addr → address in method names for readability and consistency
+      - Test suite: expose the VMNet bridge's IPv6 address
+      - Remove unnecessary punctuation
+      - RuboCop: don't look at lib/ruby/vendor
+      - Design: document IPv6 configuration (refs: tails#20478)
+      - NetworkManager: enable ip6-privacy for all connections (refs: tails#20478)
+      - Test suite: make PacketFu ICMPv6 copy work in our environment, and import it
+      - Test suite: import fixes for our copy of PacketFu's ICMPv6 module
+      - Test suite: copy in ICMPv6 support for PacketFu
+      - Test suite: do not consider ICMPv6 packets as leaks (refs: tails#20478)
+      - Test suite: refactor and simplify
+      - Test suite: use modern Ruby keyword arguments
+
+  * Test suite: configure arti to use chutney (tails/tails!1653)
+
+    Commits:
+      - Test suite: allow the live user to access tor's 19050 SocksPort
+      - Chutney: improve handling leftover tor processes from previous runs
+      - Test suite: adapt parsing from torrc to arti.toml
+      - Test suite: Arti is allowed full access to the network
+      - Arti: don't listen on IPv6 DNS
+      - fixup! Test suite: don't repeat scenario name and exception with --interactive-
+        debugging
+      - Test suite: expect arti to listen on 10.200.1.1:9050
+      - Test suite: support IPv6 listening services
+      - Chutney: Stop checking descriptor status when waiting for bootstrap
+      - Revert "fixup! Update chutney to get better support for arti"
+      - Revert "Test suite: configure the Chutney client node to launch after the Tor
+        network is bootstrapped"
+      - Test suite: configure the Chutney client node to launch after the Tor network
+        is bootstrapped
+      - fixup! Update chutney to get better support for arti
+      - Test suite: don't repeat scenario name and exception with --interactive-
+        debugging
+      - Test suite: don't log full exception during snapshot generation
+      - Test suite: make the output on Chutney bootstrap failure more manageble
+      - Test suite: also save the Chutney data directory as artifact on Chutney
+        bootstrap failure
+      - Test suite: add option to make cmd_helper() less verbose on error
+      - Test suite: raise new CommandFailed exception on cmd_helper() failure
+      - Test suite: make wait_until_tor_is_working also wait for arti
+      - Test suite: also restart arti when restoring from a snapshot
+      - Test suite: configure arti to use chutney (refs: tails#20504)
+      - Update chutney to get better support for arti
+
+  * Update error message in tails-spoof-mac (tails/tails!1643)
+
+    Closes issues:
+      - Implement new MAC spoofing failure notification design (tails/tails#20489)
+
+    Commits:
+      - Apply 1 suggestion(s) to 1 file(s)
+      - appease shfmt
+      - tails-spoof-mac: fully silence ethtool/iw when used in conditionals
+      - Only look at real ethernet NICs when considering MAC spoofing panic
+        notification message
+      - Fix command to extract network interface names
+      - Different error messages in "All Network Disabled" case
+      - Fix detection of other wifi interfaces
+      - Include NIC name in some cases in the error message in tails-spoof-mac
+      - Update error message in tails-spoof-mac
+
+ -- Tails developers <tails@boum.org>  Mon, 07 Oct 2024 15:23:57 +0200
+
+tails (6.7) unstable; urgency=medium
+
+  * Upgrade Thunderbird to 115.15
+
+  * Upgrade to Bookworm 12.7 (tails/tails!1676)
+
+    Closes issues:
+      - Upgrade to Bookworm 12.7 (tails/tails#20468)
+
+    Commits:
+      - Document SBAT level 5
+      - Upgrade to Bookworm 12.7
+
+  * Don't drop firewall rules when stopping the ferm service (tails/tails!1687)
+
+    Closes issues:
+      - The firewall rules are dropped while Tails is shutting down (tails/tails#20536)
+
+    Commits:
+      - Don't drop firewall rules when stopping Ferm (refs: tails#20536)
+
+  * Upgrade Tor Browser to 13.5.3 (tails/tails!1681)
+
+    Closes issues:
+      - Upgrade Tor Browser to 13.5.3 (tails/tails#20520)
+
+    Commits:
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 13.5.3-build1 (refs: tails#20520)
+
+  * Don't treat a 2500 MiB system partitions as problematic (tails/tails!1667)
+
+    Closes issues:
+      - Spurious error message on Tails sticks installed a long time ago
+        (tails/tails#20519)
+
+    Commits:
+      - Don't treat 2500 MiB system partitions as problematic
+
+  * Test suite: use same DNS server as the VM under testing when resolving
+    connectivity check hosts (tails/tails!1679)
+
+    Closes issues:
+      - Test suite: false positive leaks detected from tails-get-network-time
+        (tails/tails#20515)
+
+    Commits:
+      - Test suite: improve comment
+      - rubocop --fix
+      - Test suite: use proper URL
+      - Test suite: use same DNS server as the VM under testing when resolving
+        connectivity check hosts
+      - Test suite: resolve DNS closer to when it is needed
+
+  * Make developers responsible for QA during the release process
+    (tails/tails!1677)
+
+    Closes issues:
+      - Reconsider who does the QA during the release process (tails/tails#19018)
+
+    Commits:
+      - Encode requirements and responsibilities wrt. bare metal QA
+      - Remove duplicate
+      - Make non-RM'ing developers responsible for QA during the release process
+      - Update example
+      - Remove obsolete data point
+      - Clarify
+      - Fix typo
+
+  * Adjust needed-package-updates configuration for Bookworm (tails/tails!1661)
+
+    Commits:
+      - Adjust needed-package-updates configuration for Bookworm
+
+  * Remove confusing leftovers of ttdnsd (tails/tails!1658)
+
+    Closes issues:
+      - Remove confusing leftovers of ttdnsd (tails/tails#20513)
+
+    Commits:
+      - Remove confusing leftovers of ttdnsd
+
+  * Test suite: replace OpenDNS with Quad9 as a test recursive nameserver
+    (tails/tails!1657)
+
+    Closes issues:
+      - Some automated tests fail when run in France (tails/tails#20512)
+
+    Commits:
+      - Test suite: replace OpenDNS with Quad9 as a test recursive nameserver
+
+  * run shfmt for changed shell files (tails/tails!1649)
+
+    Closes issues:
+      - Establish a coding standards baseline for our Shell code base
+        (tails/tails#20496)
+
+    Commits:
+      - fix CI dependency
+      - Simplify check
+      - CI runs shfmt for changed files
+      - shfmt wrapper
+      - editorconfig to clarify indentation
+
+  * Upgrade to OnionShare 2.6 (tails/tails!1602)
+
+    Closes issues:
+      - Upgrade to OnionShare 2.6+, take 2 (tails/tails#20198)
+      - OnionShare has no app icon (tails/tails#20216)
+
+    Commits:
+      - Adjust needed-package-updates configuration for Bookworm
+      - Check for leftover PySide usage in OnionShare
+      - Revert "Do everything needed to install OnionShare 2.2 forward-ported from
+        bullseye (refs: tails/tails#20135)"
+      - Remove obsolete workaround
+      - Remove obsolete patch
+      - Start adjusting APT pinning for backported onionshare
+      - Also apply pinning to new onionshare-cli binary package
+      - Update explanation
+      - Enable the 20198-onionshare-2.6 APT overlay (refs: #20198).
+
+ -- Tails developers <tails@boum.org>  Mon, 09 Sep 2024 12:27:28 +0200
+
+tails (6.6) unstable; urgency=medium
+
+  * Upgrade Thunderbird to1:115.14.0-1~deb12u1
+
+  * Upgrade Tor Browser to 13.5.2 (tails/tails!1651)
+
+    Closes issues:
+      - Upgrade to Tor Browser based on Firefox ESR 115.14 (tails/tails#20446)
+
+    Commits:
+      - Upgrade Tor Browser to 13.5.2 (refs: tails#20446)
+
+  * Fix connecting with default Tor bridges (tails/tails!1614)
+
+    Closes issues:
+      - Cannot connect using default bridges in 6.5 (tails/tails#20467)
+
+    Commits:
+      - Adjust extraction of default bridges to Tor Browser 13.5
+
+  * Test suite: write Chutney's default bridges after Chutney is fully working
+    (tails/tails!1646)
+
+    Closes issues:
+      - Test suite tries to retrieve info about PTs before they are registered (on some
+        computers) (tails/tails#20493)
+
+    Commits:
+      - Appease rubocop
+      - Test suite: 'the network is plugged' step requires the remote shell to be up
+      - Appease rubocop
+      - Test suite: write Chutney's default bridges after Chutney is fully working
+        (refs: tails#20493)
+      - Test suite: get the Chutney default bridge port from torrc instead of
+        notice.log
+      - Test suite: also wait for bridges to be ready before considering Chutney to be
+        started
+
+  * Upgrade kernel to 6.1.99-1 (tails/tails!1636)
+
+    Closes issues:
+      - Upgrade to Linux 6.1.99-1 (DSA 5731-1) (tails/tails#20464)
+
+    Commits:
+      - Upgrade kernel to 6.1.99-1
+
+  * asp: Fix Tor Browser not opened when "Documentation" button is clicked
+    (tails/tails!1654)
+
+    Closes issues:
+      - Post-6.5 regression: tails-documentation fails when run from tails-additional-
+        software-notify (tails/tails#20500)
+
+    Commits:
+      - asp: Fix Tor Browser not opened when "Documentation" button is clicked
+
+  * Test suite: wait a bit longer for PersistentStorageNotUnlocked.png
+    (tails/tails!1652)
+
+    Closes issues:
+      - Test suite: does not wait long enough for PersistentStorageNotUnlocked.png
+        (tails/tails#20501)
+
+    Commits:
+      - Test suite: wait a bit longer for PersistentStorageNotUnlocked.png
+
+  * Make first-boot partitioning more robust: write the random seed only up to 500
+    times (tails/tails!1648)
+
+    Commits:
+      - Fix typo
+      - Make first-boot partitioning more robust: write the random seed only up to 500
+        times
+
+  * Lint some TorConnection code (tails/tails!1644)
+
+    Commits:
+      - fix UP007
+      - ruff reformat
+      - ruff --fix tca-portal
+      - ruff: tca/ui/
+      - ruff: fix files to be changed in !1632
+      - make class attribute immutable
+
+  * Update Chutney to a version that works with Python 3.12 (tails/tails!1641)
+
+    Closes issues:
+      - Test suite: Chutney is broken on Python 3.12 (tails/tails#20444)
+
+    Commits:
+      - Test suite: remove obsolete comment
+      - Update Chutney to a version that works with Python 3.12
+
+  * Remove unused import (tails/chutney!3)
+
+    Commits:
+      - Remove unused import
+
+  * Test suite: allow the pattern to cover a bit less of the write cache
+    (tails/tails!1640)
+
+    Commits:
+      - Test suite: allow the pattern to cover less of the write cache
+
+  * Fix GNOME Shell segfault due to setenv after starting threads
+    (tails/tails!1635)
+
+    Closes issues:
+      - gnome-shell crashes due to segmentation fault due to setenv after starting
+        threads (tails/tails#20333)
+
+    Commits:
+      - Enable the 20333-fix-gnome-shell-segfault APT overlay (refs: #20333).
+
+  * Build system: don't OOM during mksquashfs on systems with many CPUs
+    (tails/tails!1634)
+
+    Closes issues:
+      - Building in RAM FTBFS due to oom (tails/tails#20459)
+
+    Commits:
+      - Update the memory options section in the build instructions (refs: tails#20459)
+      - Build system: consolidate memory sanity checks into a task that vm:up depends
+        on
+      - Build system: unconditionally default to in-RAM building
+      - Revert "Update the Vagrant basebox for any change under vagrant/."
+      - Drop useless code for not being able to determine the number of CPUs
+      - Build system: bump RAM based on number of CPUs to avoid OOM during mksquashfs
+
+  * Resolve "Experimental arti support in Tor Connection" (tails/tails!1632)
+
+    Commits:
+      - fixup! Arti: start via NetworkManager hook instead of during boot
+      - Revert "Ferm: drop access to onion-grater from veth-tbb"
+      - Don't start arti automatically, only through TCA
+      - Trace the arti hook for debugging purposes
+      - Verify that we get an ELF executable when downloading arti
+      - Use curl's --fail-with-body when fetching arti
+      - ruff format new code
+      - Adjust to new typing
+      - Add missing argument
+      - start arti when connecting in easy mode
+      - remove useless code
+      - arti can be started through tca-portal
+
+  * Test suite: Bump the time we wait before checking memory poisoning
+    (tails/tails!1630)
+
+    Closes issues:
+      - Scenario "Erasure of memory freed by killed userspace processes" is fragile
+        (tails/tails#20354)
+
+    Commits:
+      - Test suite: be explicit about why we wait and when
+      - Test suite: Bump the time we wait before checking memory poisoning
+
+  * Additional Software config: don't break when virtual packages are listed in
+    live-additional-software.conf (tails/tails!1626)
+
+    Closes issues:
+      - Additional Software config app fails when virtual packages are listed in live-
+        additional-software.conf (tails/tails#20477)
+
+    Commits:
+      - ruff format
+      - Additional Software config: handle the case when a package is available with no
+        candidate
+
+  * Increase timeout for unlock & fsck of the Persistent Storage (tails/tails!1625)
+
+    Closes issues:
+      - e2fsck takes more than 2 minutes ⇒ time out ⇒ breaks activation
+        (tails/tails#20475)
+
+    Commits:
+      - ruff format
+      - Increase timeout for unlock & fsck of the Persistent Storage
+
+  * Upgrade firmware-nonfree to 20240709-1 (tails/tails!1624)
+
+    Closes issues:
+      - Upgrade firmware-nonfree to  20240709-1 (tails/tails#20462)
+
+    Commits:
+      - Upgrade firmware-nonfree to 20240709-1
+      - Fix package name
+      - Don't install syslinux-efi anymore
+      - Drop obsolete comment
+      - Give up on maintaining list of callers
+      - Install new firmware packages
+      - Stop deleting files that are not installed anymore
+      - Bump APT snapshot of the 'debian' archive to 2024072302
+
+  * Fix devel branch FTBFS with firmware-nonfree 20240610-1 (tails/tails!1623)
+
+    Commits:
+      - Stop deleting files that are not installed anymore
+
+  * Fix overly slow build of Vagrant basebox (tails/tails!1622)
+
+    Closes issues:
+      - Building Vagrant baseboxes is extremely slow (tails/tails#20458)
+
+    Commits:
+      - Vagrant basebox build: mount the usual Linux virtual filesystems in the chroot
+
+  * Document tooling for evaluating vulnerabilities (tails/tails!1617)
+
+    Closes issues:
+      - Document tooling for evaluating vulnerabilities (tails/tails#20469)
+
+    Commits:
+      - ruff format
+      - Update doc to match current script location, fix grammar
+      - code lint
+      - Explain useful tooling for CVEs
+      - emergency release process: more sub-headings
+      - change storage directory
+      - add more filtering options
+      - add nvd-info.py: crawls and search in NVD
+
+  * Report broken GPT errors (tails/tails!1611)
+
+    Closes issues:
+      - First boot partitioning sometimes yields broken backup GPT, non-resized
+        filesystem, and tpsd fails to create Persistent Storage (tails/tails#20163)
+
+    Commits:
+      - apply shfmt to .../init-premount/partitioning
+      - fix test suite string
+      - add new test about partitioning errors
+      - Message is not displayed: adapt test
+      - partitioning-corruption not reported to the user
+      - partitioning-corruption deprioritized
+      - fix typo in file name
+      - fix instances of #20401 again
+      - fix typo
+      - Fix Ruff CI
+      - Fix scenario description; move it to better place
+      - correct error description
+      - move verify_partition_table out of first_boot_repartition
+      - more readable
+      - remove dead code
+      - safe navigation: thread could be nil
+      - Test error when GPT backup header is corrupt
+      - Report details about reason
+      - make comment more specific
+      - Fix issue with partition table verification
+      - Report any error during first boot repartitioning
+      - Mention that corrupt GPT can also break fatresize
+      - tps: Log which device we try to create the partition on
+      - Verify GPT after first boot repartitioning
+
+  * Fix Unsafe Browser not starting when early_patch is used (tails/tails!1610)
+
+    Closes issues:
+      - Unsafe Browser doesn't start when early_patch is used (tails/tails#20395)
+
+    Commits:
+      - Fix typo in comment
+      - Document limitation of early_patch vs. Unsafe Browser
+      - Revert "early_patch: Support making local changes available in Unsafe Browser
+        chroot"
+
+  * tps-frontend: Fix opening documentation causing window to freeze
+    (tails/tails!1596)
+
+    Closes issues:
+      - tps-frontend: Opening documentation causes tps-frontend to hang
+        (tails/tails#20438)
+
+    Commits:
+      - Add comment
+      - Ruff format
+      - tps-frontend: Re-use open_documentation code
+      - tps-frontend: Fix opening documentation causing window to freeze
+
+  * Delete obsolete default wired Network Manager system connection
+    (tails/tails!1593)
+
+    Commits:
+      - Revert "Set required permissions for NM system connections."
+      - Delete obsolete default wired Network Manager system connection
+
+  * Fix Unsafe Browser starting if chroot setup fails (tails/tails!1590)
+
+    Closes issues:
+      - Unsafe Browser continues starting if chroot setup fails (tails/tails#20431)
+
+    Commits:
+      - try_cleanup_browser_chroot: clean up other mountpoints even if we can't unmount
+        1 of them
+      - Don't try to localize strings in non-existent files
+      - Simplify
+      - Fix Unsafe Browser starting if chroot setup fails
+      - Remove user ID from stackoverflow URL
+
+  * Tails Cloner: Avoid 30 second sleep (tails/tails!1589)
+
+    Commits:
+      - Cloner: Avoid 30 second sleep
+
+  * Test suite: Also stream boot log over the virtio channel (tails/tails!1558)
+
+    Commits:
+      - Test suite: Also stream boot log over the virtio channel
+
+  * Add timestamps to xtrace output in initramfs scripts (tails/tails!1545)
+
+    Commits:
+      - Add timestamps to log messages in initramfs scripts
+      - Add timestamps to xtrace output in initramfs scripts
+      - read-and-update-random-seed-sector: Fix restoration of debug output
+
+  * Install systemd-oomd and configure it to be less aggressive than the default
+    (tails/tails!1518)
+
+    Closes issues:
+      - Consider using systemd-oomd (tails/tails#19454)
+      - Warn the user when available RAM / memory is low (tails/tails#7782)
+      - Reconsider error-prone use of tuples vs. lists in tca-portal
+        (tails/tails#19317)
+
+    Commits:
+      - ruff: target Bookworm's Python
+      - Remove config for black
+      - Add minimal configuration to enable "mypy ." to check our source tree
+      - Don't import unused stuff
+      - Apply linting suggested by ruff
+      - ruff format
+      - Apply linting suggested by ruff
+      - run-with-env: don't import unused variable
+      - tca-portal: don't assign to method
+      - tca-portal: finish the move to tuples
+      - tca-portal: start user-facing apps as transient systemd user scopes
+      - Tell systemd-oomd to avoid killing gnome-shell
+      - Bump memory pressure limit for user@1000.service
+      - Reapply "Install systemd-oomd"
+
+ -- Tails developers <tails@boum.org>  Mon, 12 Aug 2024 09:06:12 +0000
 
 tails (6.5) unstable; urgency=medium
 
@@ -6649,7 +7572,7 @@ tails (5.8) unstable; urgency=medium
   * Fix FTBFS: refresh patch (tails/tails!965)
 
     Closes #19297
-  
+
     Commits:
       - Fix FTBFS: refresh patch
 

@@ -33,9 +33,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tor Project\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-07-15 09:56+0200\n"
-"PO-Revision-Date: 2024-07-14 10:54+0000\n"
-"Last-Translator: Himmel <anonymous.colt330@aleeas.com>\n"
+"POT-Creation-Date: 2024-10-07 09:59+0200\n"
+"PO-Revision-Date: 2024-10-27 13:00+0000\n"
+"Last-Translator: Himmel <Himmel@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Japanese <https://hosted.weblate.org/projects/tor/tails-gui/"
 "ja/>\n"
 "Language: ja\n"
@@ -43,9 +43,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 5.7-dev\n"
+"X-Generator: Weblate 5.8.2-dev\n"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:205
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:209
 #, python-brace-format
 msgid ""
 "{details} Please check your list of additional software or read the system "
@@ -54,7 +54,7 @@ msgstr ""
 "{details} 問題を理解するには、追加ソフトウェアのリストを確認するか、システム"
 "ログを参照してください。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:212
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:216
 msgid ""
 "Please check your list of additional software or read the system log to "
 "understand the problem."
@@ -62,11 +62,11 @@ msgstr ""
 "問題を理解するには、追加ソフトウェアのリストを確認するか、システムログを参照"
 "してください。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:218
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:222
 msgid "Show Log"
 msgstr "ログの表示"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:218
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:222
 msgid "Configure"
 msgstr "設定"
 
@@ -81,7 +81,7 @@ msgstr "追加ソフトウェアに {packages} を加えますか？"
 #: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:47
 msgid ""
 "To install it automatically from your persistent storage when starting Tails."
-msgstr "Tailsの起動時に、永続ストレージから自動的にインストールする。"
+msgstr "Tails の起動時に、永続ストレージから自動的にインストールします。"
 
 #: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:49
 msgid "Install Every Time"
@@ -107,8 +107,8 @@ msgstr ""
 "ソフトウェア</b>機能を有効にします。"
 
 #: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:81
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:323
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:342
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:270
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:289
 msgid "Create Persistent Storage"
 msgstr "永続ストレージの作成"
 
@@ -125,7 +125,7 @@ msgstr "Tailsの起動時に {packages} を自動的にインストールでき�
 
 #: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:102
 msgid "To do so, you need to run Tails from a USB stick."
-msgstr "そのためには、USBメモリからTailsを起動する必要があります。"
+msgstr "そのためには、USBメモリから Tails を起動する必要があります。"
 
 #. Translators: Don't translate {packages}, it's a placeholder and will be
 #. replaced.
@@ -142,15 +142,17 @@ msgid "This will stop installing {packages} automatically."
 msgstr "これは {packages} の自動インストールを停止します。"
 
 #: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:165
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:166
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:177
 msgid "Remove"
 msgstr "削除"
 
 #: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:166
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/add_settings_dialog.py:40
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:171
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:178
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:456
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:807
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:728
-#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:28
+#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:38
 #: config/chroot_local-includes/usr/local/bin/tails-screen-locker:119
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:376
 msgid "Cancel"
@@ -218,11 +220,11 @@ msgid ""
 "The following software is installed automatically from your persistent "
 "storage when starting Tails."
 msgstr ""
-"Tailsの起動時に、以下のソフトウェアが自動的に永続ストレージからインストールさ"
-"れます。"
+"Tails の起動時に、以下のソフトウェアが自動的に永続ストレージからインストール"
+"されます。"
 
 #: config/chroot_local-includes/usr/share/tails/additional-software/configuration-window.ui:135
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:183
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:194
 msgid ""
 "To add more, install some software using <a href=\"synaptic."
 "desktop\">Synaptic Package Manager</a> or <a href=\"org.gnome.Terminal."
@@ -262,7 +264,7 @@ msgid ""
 "<a href=\"file:///usr/share/doc/tails/website/donate.en.html#expenses\">How "
 "we spend our money.</a>"
 msgstr ""
-"Tailsはあなたのウォレットを守ります。\n"
+"Tails はあなたのウォレットを守ります。\n"
 "\n"
 "あなたのビットコインの安全確保にご協力ください！\n"
 "\n"
@@ -296,9 +298,9 @@ msgid ""
 "It is strongly recommended to only run Electrum when its persistence feature "
 "is activated."
 msgstr ""
-"Tailsを再起動すると、すべてのビットコインウォレットを含むElectrumのデータが失"
-"われます。\n"
-"永続化の機能がオンになっている場合にのみ、Electrumを実行することを強くお勧め"
+"Tails を再起動すると、すべてのビットコインウォレットを含む Electrum のデータ"
+"が失われます。\n"
+"永続化の機能がオンになっている場合にのみ、Electrum を実行することを強くお勧め"
 "します。"
 
 #: config/chroot_local-includes/usr/local/bin/electrum:169
@@ -434,10 +436,10 @@ msgid ""
 "If the problem persists, go to file:///usr/share/doc/tails/website/doc/"
 "upgrade/error/check.en.html"
 msgstr ""
-"<b>アップグレードがTorのウェブサイトから可能か判断できませんでした。</b>\n"
+"<b>アップグレードが Tor のウェブサイトから可能か判断できませんでした。</b>\n"
 "\n"
-"ネットワーク接続を確認してからTailsを再起動して、もう一度アップグレードを試し"
-"てください。\n"
+"ネットワーク接続を確認してから Tails を再起動して、もう一度アップグレードを試"
+"してください。\n"
 "\n"
 "問題が解決しない場合は、 file:///usr/share/doc/tails/website/doc/upgrade/"
 "error/check.en.html をご覧ください"
@@ -577,7 +579,7 @@ msgstr ""
 "この新しいバージョンへのTailsの自動アップグレードを行うことはできません："
 "{explanation}。\n"
 "\n"
-"手動アップグレードの方法については、{manual_upgrade_url}を閲覧してください.。"
+"手動アップグレードの方法については、{manual_upgrade_url}をご覧ください。"
 
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:533
 msgid "New version available"
@@ -620,11 +622,11 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:742
 msgid "Error while creating temporary downloading directory"
-msgstr "一時的なダウンロード用ディレクトリの作成中にエラーが発生しました"
+msgstr "一時的なダウンロード用ディレクトリーの作成中にエラーが発生しました"
 
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:745
 msgid "Failed to create temporary download directory"
-msgstr "一時的なダウンロード用ディレクトリの作成に失敗しました"
+msgstr "一時的なダウンロード用ディレクトリーの作成に失敗しました"
 
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:757
 msgid ""
@@ -666,7 +668,7 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:775
 msgid "Restart Tails"
-msgstr "Tailsを再起動"
+msgstr "Tails を再起動"
 
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:776
 msgid "Restart now"
@@ -800,76 +802,172 @@ msgstr "オフ"
 msgid "Off (default)"
 msgstr "オフ (既定)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:167
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:174
 msgid "Persistent Storage Still Locked"
 msgstr "永続ストレージはまだロックされています"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:169
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:176
 msgid ""
 "Do you really want to start Tails without unlocking your Persistent Storage?"
 msgstr "永続ストレージのロックを解除せずに Tails を開始してもよろしいですか？"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:172
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:179
 msgid "Start Without Persistent Storage"
 msgstr "永続ストレージなしで開始"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/settings/persistence.py:119
-msgid "Error unlocking Persistent Storage: {}"
-msgstr "暗号化された永続ストレージ: {}"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/settings/persistence.py:144
-msgid "Error upgrading Persistent Storage: {}"
-msgstr "永続ストレージのアップグレードエラー： {}"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/settings/persistence.py:170
-#, python-brace-format
-msgid "Failed to activate some features of the Persistent Storage: {features}."
-msgstr "永続ストレージの一部の機能のアクティベートに失敗しました: {features}"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/settings/persistence.py:175
-msgid "Error activating Persistent Storage: {}"
-msgstr "永続ストレージのアクティベートエラー：{}"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/persistent_storage.py:89
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:245
 msgid ""
 "Impossible to unlock the Persistent Storage because the USB stick is read-"
 "only."
 msgstr ""
-"永続ストレージが読み取り専用になっているため、解除することができませんでし"
-"た。"
+"USBスティックが読み取り専用であるため、永続ストレージのロックを解除できませ"
+"ん。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/persistent_storage.py:104
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:383
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:414
 msgid "Unlocking…"
 msgstr "ロック解除しています…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/persistent_storage.py:142
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/persistent_storage.py:176
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:517
-msgid "Unlock Encryption"
-msgstr "暗号化を解除する"
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:421
+msgid "Checking the file system…"
+msgstr "ファイルシステムをチェックしています…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/persistent_storage.py:147
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:41
-msgid "Cannot unlock encrypted storage with this passphrase."
-msgstr "このパスフレーズでは暗号化されたストレージをロック解除できません。"
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:454
+msgid "Repairing the File System"
+msgstr "ファイルシステムの修復中"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/persistent_storage.py:158
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:455
+msgid "This might take a long time..."
+msgstr "これには時間がかかるかもしれません..."
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:473
+msgid "Failed to repair the file system of your Persistent Storage."
+msgstr "永続ストレージのファイルシステムの修復に失敗しました。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:475
+msgid "Start Tails to send an error report and learn how to recover your data."
+msgstr ""
+"Tails を起動して、エラーレポートを送信しデータを復元する方法を確認します。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:489
+msgid "File System Repaired Successfully"
+msgstr "ファイルシステムが正常に修復されました"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:491
+msgid ""
+"It's possible that some data was lost during the repair. Please check the "
+"contents of your Persistent Storage and restore any lost data from a backup."
+msgstr ""
+"修復中に一部のデータが失われた可能性があります。永続ストレージの内容を確認"
+"し、失われたデータをバックアップから復元してください。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:495
+msgid "Close"
+msgstr "閉じる"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:510
+msgid ""
+"You aborted the repair of the file system. You can either start Tails "
+"without Persistent Storage or restart the computer to try repairing the file "
+"system again."
+msgstr ""
+"ファイルシステムの修復を中止しました。永続ストレージなしで Tails を起動する"
+"か、コンピューターを再起動してファイルシステムの修復をやり直してください。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:729
+msgid "Start Tails and open the Persistent Storage settings to find out more."
+msgstr "Tails を起動し、永続ストレージの設定を開いて詳細を確認します。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:758
+msgid ""
+"Your Persistent Storage is unlocked. Its content will be available until you "
+"shut down Tails."
+msgstr ""
+"永続ストレージのロックが解除されました。Tails をシャットダウンするまで、その"
+"コンテンツを利用できます。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:773
+msgid "Incorrect passphrase. Please try again."
+msgstr "パスフレーズが正しくありません。もう一度お試しください。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:784
+msgid ""
+"Error reading data from your Persistent Storage. The hardware of your USB "
+"stick is probably failing."
+msgstr ""
+"永続ストレージからのデータの読み取り中にエラーが発生しました。USBメモリのハー"
+"ドウェアが故障している可能性があります。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:786
+msgid "Start Tails to learn how to recover your data."
+msgstr "Tails を起動して、データの復元方法を確認します。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:797
+msgid "File System Errors"
+msgstr "ファイルシステムエラー"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:799
+msgid ""
+"Errors were detected in the file system of your Persistent Storage.\n"
+"                \n"
+"Tails can try to fix these errors, but this might erase some of your data "
+"and take a long time.\n"
+"\n"
+"If you already have an up-to-date backup of your Persistent Storage, we "
+"recommend that you try to repair.\n"
+"                \n"
+"If you don't have a backup, we recommend that you create a partition image "
+"of your Persistent Storage first."
+msgstr ""
+"永続ストレージのファイルシステムでエラーが検出されました。\n"
+"                \n"
+"Tails はこれらのエラーの修復を試みますが、データの一部が消去され、時間がかか"
+"る可能性があります。\n"
+"\n"
+"永続ストレージの最新のバックアップがある場合は、修復を試みることをお勧めしま"
+"す。\n"
+"                \n"
+"バックアップがない場合は、まず永続ストレージのバックアップパーティションイ"
+"メージを作成することをお勧めします。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:808
+msgid "Repair File System"
+msgstr "ファイルシステムの修復"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:809
+msgid "Create Partition Image"
+msgstr "パーティションイメージの作成"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:820
+msgid ""
+"Start Tails to learn how to create a partition image of your Persistent "
+"Storage."
+msgstr ""
+"Tails を起動して、永続ストレージのパーティションイメージを作成する方法を確認"
+"します。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:829
+msgid "Failed to unlock the Persistent Storage due to file system errors."
+msgstr ""
+"ファイルシステムのエラーのため、永続ストレージのロック解除に失敗しました。"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:838
 msgid ""
 "Failed to upgrade the Persistent Storage. Please start Tails and send an "
 "error report."
 msgstr ""
-"永続ストレージのアップグレードに失敗しました。Tailsを起動してエラーレポートを"
-"送信してください。"
+"永続ストレージのアップグレードに失敗しました。Tails を起動してエラーレポート"
+"を送信してください。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/persistent_storage.py:165
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:845
 msgid ""
 "Failed to unlock the Persistent Storage. Please start Tails and send an "
 "error report."
 msgstr ""
-"永続ストレージのロックを解除できませんでした。 Tailsを起動してエラーレポート"
+"永続ストレージのロックを解除できませんでした。 Tails を起動してエラーレポート"
 "を送信してください。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/persistent_storage.py:173
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:853
 msgid ""
 "Failed to activate the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -877,13 +975,31 @@ msgstr ""
 "永続ストレージのアクティベートに失敗しました。 Tailsを起動してエラーレポート"
 "を送信してください。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/persistent_storage.py:184
-msgid "Upgrading the Persistent Storage. This may take a while…"
-msgstr "永続ストレージのアップグレード中。しばらく時間がかかります…"
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:864
+msgid "Upgrading the Persistent Storage. This might take a while…"
+msgstr ""
+"永続ストレージのアップグレード中です。これには時間がかかるかもしれません…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/persistent_storage.py:199
-msgid "Start Tails and open the Persistent Storage settings to find out more."
-msgstr "Tailsを起動し、永続ストレージの設定を開いて詳細を確認する。"
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/settings/persistence.py:125
+msgid "Error unlocking Persistent Storage: {}"
+msgstr "暗号化された永続ストレージ: {}"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/settings/persistence.py:150
+msgid "Error upgrading Persistent Storage: {}"
+msgstr "永続ストレージのアップグレードエラー: {}"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/settings/persistence.py:176
+#, python-brace-format
+msgid "Failed to activate some features of the Persistent Storage: {features}."
+msgstr "永続ストレージの一部の機能のアクティベートに失敗しました: {features}"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/settings/persistence.py:181
+msgid "Error activating Persistent Storage: {}"
+msgstr "永続ストレージのアクティベートエラー: {}"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/settings/persistence.py:202
+msgid "Failed to abort when repairing Persistent Storage filesystem: {}"
+msgstr "永続ストレージファイルシステムの修復を中止できませんでした: {}"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/region_settings.py:191
 msgid "_Language"
@@ -942,12 +1058,12 @@ msgstr "%(outfile)sを%(infile)sにコピーできません: %(message)s"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:588
 msgid "Removing existing Tails system"
-msgstr "既存のTailsシステムを削除中"
+msgstr "既存の Tails システムを削除中"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:599
 #, python-format
 msgid "Unable to remove file from previous Tails system: %(message)s"
-msgstr "既存のTailsシステムのファイルを削除できません: %(message)s"
+msgstr "既存の Tails システムのファイルを削除できません: %(message)s"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:609
 #, python-format
@@ -957,7 +1073,7 @@ msgstr "%(file)sをchmodできません: %(message)s"
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:617
 #, python-format
 msgid "Unable to remove directory from previous Tails system: %(message)s"
-msgstr "既存のTailsシステムのディレクトリを削除できません: %(message)s"
+msgstr "既存の Tails システムのディレクトリーを削除できません: %(message)s"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:668
 #, python-format
@@ -1319,7 +1435,7 @@ msgstr "「%s」は存在しません"
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/source.py:72
 #, python-format
 msgid "\"%s\" is not a directory"
-msgstr "「%s」はディレクトリではありません"
+msgstr "「%s」はディレクトリーではありません"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/source.py:84
 #, python-format
@@ -1394,29 +1510,32 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-ioerrors:10
 msgid "Dismiss"
-msgstr "却下"
+msgstr "無視"
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-ioerrors:11
 #: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:40
 msgid "Learn More"
 msgstr "詳細情報"
 
-#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:13
-msgid "Resizing System Partition Failed"
-msgstr "システムパーティションのサイズ変更に失敗しました"
+#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:16
+msgid "Disk partitioning errors"
+msgstr "ディスクパーティションエラー"
 
-#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:15
+#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:22
 msgid ""
-"Something went wrong when starting your Tails USB stick for the first time."
-msgstr "TailsのUSBメモリを初めて起動したとき、何か問題が発生しました。"
+"Something went wrong when starting your Tails USB stick for the first time: "
+"resizing the system partition failed"
+msgstr ""
+"Tails のUSBメモリを初めて起動したとき、何か問題が発生しました: システムパー"
+"ティションのサイズ変更に失敗しました"
 
-#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:17
+#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:27
 msgid ""
 "It will be impossible to create a Persistent Storage or apply automatic "
 "upgrades."
 msgstr "永続ストレージの作成や自動アップグレードができなくなります。"
 
-#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:19
+#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:29
 msgid ""
 "Try to follow our instructions on <a href=\"%INSTALLPAGE%\">installing Tails "
 "on a USB stick</a> again or use a different USB stick."
@@ -1424,20 +1543,20 @@ msgstr ""
 "<a href=\"%INSTALLPAGE%\">USBメモリにTailsをインストールする</a>の方法をもう"
 "一度試すか、別のUSBメモリを使用してみてください。"
 
-#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:21
+#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:31
 msgid ""
 "If you have already tried this, please send us an error report to help us "
 "solve this issue."
 msgstr "すでにこの方法を試された方は、エラーレポートをお送りください。"
 
-#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:29
+#: config/chroot_local-includes/usr/local/lib/tails-report-disk-resize-errors:39
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:74
 msgid "Send Error Report"
 msgstr "エラーレポートを送信"
 
 #: config/chroot_local-includes/usr/src/perl5lib/lib/Tails/RunningSystem.pm:221
 #: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:77
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:97
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:79
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:38
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:314
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:460
@@ -1491,19 +1610,18 @@ msgstr "Tailsについて"
 
 #: config/chroot_local-includes/usr/local/bin/tails-about:40
 msgid "UNRELEASED"
-msgstr "未開放"
+msgstr "未公開"
 
 #: config/chroot_local-includes/usr/local/bin/tails-about:47
 #, python-format
 msgid "Built from %s"
-msgstr "%s から建てられました"
+msgstr "%s から構築されました"
 
 #: config/chroot_local-includes/usr/local/lib/tails-additional-software-notify:36
 msgid "Documentation"
 msgstr "ドキュメント"
 
-#. Translators: Don't translate {package}, it's a placeholder and will be replaced.
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:101
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:106
 #, python-brace-format
 msgid ""
 "Remove {package} from your additional software? This will stop installing "
@@ -1513,22 +1631,22 @@ msgstr ""
 "ンストールを停止します。"
 
 #. Translators: Don't translate {pkg}, it's a placeholder and will be replaced.
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:112
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:119
 #, python-brace-format
 msgid "Failed to remove {pkg}"
 msgstr "{pkg} の削除に失敗しました"
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:134
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:144
 msgid "Failed to read additional software configuration"
 msgstr "追加ソフトウェア設定の読み込みに失敗しました"
 
 #. Translators: Don't translate {package}, it's a placeholder and will be replaced.
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:164
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:173
 #, python-brace-format
 msgid "Stop installing {package} automatically"
 msgstr "{package} の自動インストールを停止する"
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:190
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:204
 msgid ""
 "To do so, install some software using <a href=\"synaptic.desktop\">Synaptic "
 "Package Manager</a> or <a href=\"org.gnome.Terminal.desktop\">APT on the "
@@ -1538,7 +1656,7 @@ msgstr ""
 "ジマネージャー</a>または<a href=\"org.gnome.Terminal.desktop\">APTでコマンド"
 "ラインから</a>インストールしてください。"
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:199
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:216
 msgid ""
 "To do so, unlock your Persistent Storage when starting Tails and install "
 "some software using <a href=\"synaptic.desktop\">Synaptic Package Manager</"
@@ -1549,7 +1667,7 @@ msgstr ""
 "href=\"org.gnome.Terminal.desktop\">APT でコマンドラインから</a>ソフトウェア"
 "をインストールしてください。"
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:209
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:229
 msgid ""
 "To do so, create a Persistent Storage and install some software using <a "
 "href=\"synaptic.desktop\">Synaptic Package Manager</a> or <a href=\"org."
@@ -1560,15 +1678,19 @@ msgstr ""
 "href=\"org.gnome.Terminal.desktop\">APT でコマンドラインから</a>ソフトウェア"
 "をインストールしてください。"
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:223
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:247
 msgid "To do so, install Tails on a USB stick and create a Persistent Storage."
 msgstr ""
 "これにはTailsをUSBメモリにインストールし、永続ストレージを作成する必要があり"
 "ます。"
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:267
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:293
 msgid "[package not available]"
 msgstr "[パッケージが利用できません]"
+
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:300
+msgid "[description not available]"
+msgstr "[説明がありません]"
 
 #: config/chroot_local-includes/usr/local/lib/tails-htp-notify-user:68
 msgid "Failed to synchronize the clock!"
@@ -1600,89 +1722,97 @@ msgstr "このバージョンのTailsには、既知のセキュリティ問題�
 msgid "Known security issues"
 msgstr "既知のセキュリティ問題"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:76
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:60
 #, sh-format
 msgid "Wi-Fi Interface Disabled"
-msgstr ""
+msgstr "Wi-Fi インターフェイスが無効です"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:77
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:61
 #, sh-format
 msgid ""
 "MAC address anonymization failed for one of your Wi-Fi interfaces, so it is "
 "temporarily disabled."
 msgstr ""
+"Wi-Fi インターフェイスの1つでMACアドレスの匿名化に失敗したため、一時的に無効"
+"になっています。"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:79
-#, fuzzy, sh-format
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:64
+#, sh-format
 msgid "Wi-Fi Disabled"
-msgstr "無効"
+msgstr "Wi-Fi が使用不可です"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:80
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:65
 #, sh-format
 msgid ""
 "MAC address anonymization failed for your Wi-Fi interface, so it is "
 "temporarily disabled."
 msgstr ""
+"Wi-Fi インターフェイスのMACアドレスの匿名化に失敗したため、一時的に無効になっ"
+"ています。"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:82
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:67
 #, sh-format
 msgid "Wired Interface Disabled"
-msgstr ""
+msgstr "有線インターフェースが無効です"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:83
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:68
 #, sh-format
 msgid ""
 "MAC address anonymization failed for one of your wired interfaces, so it is "
 "temporarily disabled."
 msgstr ""
+"有線インターフェイスの1つでMACアドレスの匿名化に失敗したため、一時的に無効に"
+"なっています。"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:85
-#, fuzzy, sh-format
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:71
+#, sh-format
 msgid "Wired Network Disabled"
-msgstr "すべてネットワーク機能が無効"
+msgstr "有線ネットワークが使用不可です"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:86
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:72
 #, sh-format
 msgid ""
 "MAC address anonymization failed for your wired interface, so it is "
 "temporarily disabled."
 msgstr ""
+"有線インターフェイスのMACアドレスの匿名化に失敗したため、一時的に無効になって"
+"います。"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:88
-#, fuzzy, sh-format
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:74
+#, sh-format
 msgid "Network Interface Disabled"
-msgstr "ネットワークカード ${nic} が無効になりました"
+msgstr "ネットワークインターフェイスが無効です"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:89
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:75
 #, sh-format
 msgid ""
 "MAC address anonymization failed for one of your network interfaces, so it "
 "is temporarily disabled."
 msgstr ""
+"ネットワークインターフェイスの1つでMACアドレスの匿名化に失敗したため、一時的"
+"に無効になっています。"
 
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:91
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:87
+msgid "All Networking Disabled"
+msgstr "すべてのネットワークが使用不可です"
+
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:89
 #, sh-format
 msgid ""
-"You might prefer to restart Tails and disable MAC address anonymization."
-msgstr ""
-
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:98
-#, fuzzy
-msgid "All Networking Disabled"
-msgstr "すべてネットワーク機能が無効"
-
-#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:99
-#, fuzzy, sh-format
-msgid ""
 "MAC address anonymization failed for one of your network interfaces. The "
-"error recovery also failed, so all networking is disabled.\n"
-"\n"
-"You might prefer to restart Tails and disable MAC address anonymization."
+"error recovery also failed, so all networking is disabled."
 msgstr ""
-"ネットワークカード ${nic_name} (${nic}) のMACアドレスの匿名化に失敗しました。"
-"エラー回復にも失敗したため、すべてのネットワークが無効化されています。\n"
-"\n"
-"Tailsを再起動し、MACアドレスの匿名化を無効にすることを推奨します。"
+"ネットワークインターフェイスの1つでMACアドレスの匿名化に失敗しました。エラー"
+"の回復にも失敗したため、すべてのネットワークが無効になっています。"
+
+#: config/chroot_local-includes/usr/local/lib/tails-spoof-mac:92
+#, sh-format
+msgid ""
+"MAC address anonymization failed for your network interface. The error "
+"recovery also failed, so all networking is disabled."
+msgstr ""
+"ネットワークインターフェイスでMACアドレスの匿名化に失敗しました。エラーの回復"
+"にも失敗したため、すべてのネットワークが無効になっています。"
 
 #: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:36
 #, python-brace-format
@@ -1741,7 +1871,7 @@ msgstr "今後表示しない"
 #: config/chroot_local-includes/usr/local/bin/tca:10
 #: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:1
 msgid "Tor Connection"
-msgstr "Tor Connection"
+msgstr "Tor 接続"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:200
 msgid "_Use a bridge that you already know"
@@ -1772,7 +1902,8 @@ msgstr "無効: {exception}"
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:281
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:803
 msgid "You need to configure an obfs4 bridge to hide that you are using Tor"
-msgstr "Torを使用していることを隠すには、obfs4ブリッジを構成する必要があります"
+msgstr ""
+"Tor を使用していることを隠すには、obfs4 ブリッジを構成する必要があります"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:336
 msgid "Failed to configure your Persistent Storage"
@@ -1796,29 +1927,29 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:462
 msgid "Synchronizing the system's clock…"
-msgstr "システム時計を同期しています…"
+msgstr "システムの時刻を同期しています…"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:512
 msgid "Connecting to Tor without bridges…"
-msgstr "ブリッジなしでTorに接続しています…"
+msgstr "ブリッジなしで Tor に接続しています…"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:519
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:543
 msgid "Connecting to Tor with default bridges…"
-msgstr "デフォルトのブリッジを使ってTorに接続しています…"
+msgstr "デフォルトのブリッジを使って Tor に接続しています…"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:526
 msgid "Connecting to Tor with a custom bridge…"
-msgstr "カスタムブリッジを使ってTorに接続しています…"
+msgstr "カスタムブリッジを使って Tor に接続しています…"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:634
 msgid "Connected to Tor successfully with bridges"
-msgstr "ブリッジ経由で正常にTorに接続されました"
+msgstr "ブリッジ経由で正常に Tor に接続されました"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:636
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1960
 msgid "Connected to Tor successfully"
-msgstr "Torに正常に接続されました"
+msgstr "Tor に正常に接続されました"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:640
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1985
@@ -1828,7 +1959,7 @@ msgstr "匿名かつ検閲されずにインターネットを閲覧すること
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:718
 msgid "This local network seems to be blocking access to Tor."
 msgstr ""
-"あなたのローカルネットワークはTorに接続することをブロックしているようです。"
+"あなたのローカルネットワークは Tor への接続をブロックしているようです。"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:793
 msgid "Bridge address malformed"
@@ -1836,7 +1967,7 @@ msgstr "ブリッジのアドレスが不正です"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:811
 msgid "Setting a bridge is needed if you want to hide that you are using Tor"
-msgstr "Torを使用していることを隠したい場合はブリッジを設定する必要があります"
+msgstr "Tor を使用していることを隠したい場合はブリッジを設定する必要があります"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1026
 #, python-brace-format
@@ -1848,7 +1979,6 @@ msgid "Are you sure you want to lose progress?"
 msgstr "進捗を破棄してよろしいですか？"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1119
-#, fuzzy
 msgid ""
 "Tails will continue connecting to Tor after you close the Tor Connection "
 "assistant.\n"
@@ -1859,7 +1989,7 @@ msgstr ""
 "Tails は Tor 接続アシスタントを閉じても Tor に接続し続けます。\n"
 "\n"
 "Tor の接続に失敗した場合は、接続に関するトラブルシューティングを行うために、"
-"進行バーが100%になるまで待つ必要があります。"
+"進行バーが終了するまで待つ必要があります。"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1125
 msgid "Close and Lose Progress"
@@ -1893,7 +2023,7 @@ msgstr "後で退避 (_M)"
 
 #: config/chroot_local-includes/usr/bin/tor-browser:49
 msgid "Tor is not ready"
-msgstr "Torは準備できていません"
+msgstr "Tor は準備できていません"
 
 #: config/chroot_local-includes/usr/bin/tor-browser:50
 msgid "Tor is not ready. Start Tor Browser anyway?"
@@ -1901,21 +2031,21 @@ msgstr "Tor は準備できていません。このまま Tor Browser を起動�
 
 #: config/chroot_local-includes/usr/bin/tor-browser:51
 msgid "Start Tor Browser Offline"
-msgstr "Tor Browserをオフラインで開始"
+msgstr "Tor Browser をオフラインで開始"
 
 #: config/chroot_local-includes/usr/bin/tor-browser:52
 msgid "Open Tor Connection"
-msgstr "Tor Connectionを開く"
+msgstr "Tor 接続を開く"
 
 #: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:37
 msgid "Tor Status"
-msgstr "Torの状態"
+msgstr "Tor の状態"
 
 #: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:46
 msgid "Open Onion Circuits"
 msgstr "Onion Circuitsを開きます"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:343
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:348
 #, python-brace-format
 msgid ""
 "Only {available_memory} KiB of memory is available, need at least "
@@ -1928,34 +2058,34 @@ msgstr ""
 "\n"
 "いくつかのアプリケーションを終了するか、再起動してから再度試行してください。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:357
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:362
 msgid "Creating a partition for the Persistent Storage..."
 msgstr "永続ストレージ用パーティションの作成中..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:379
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:384
 msgid ""
 "Initializing the LUKS encryption... The computer might stop responding for a "
 "few seconds."
 msgstr ""
-"LUKS暗号化の初期化中... コンピュータが数秒間応答しなくなる場合があります。"
+"LUKS暗号化の初期化中... コンピューターが数秒間応答しなくなる場合があります。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:408
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:413
 msgid "Unlocking the encryption..."
 msgstr "暗号化の解除中..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:416
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:421
 msgid "Formatting the file system..."
 msgstr "ファイルシステムのフォーマット中..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:434
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:439
 msgid "Activating the Persistent Storage..."
 msgstr "永続ストレージを有効にしています..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:439
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:444
 msgid "Finishing setting up the Persistent Storage..."
 msgstr "永続ストレージのセットアップを終了中..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:694
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:699
 msgid ""
 "Can't unmount Persistent Storage, some process is still using it. Please "
 "close all applications that could be accessing it and try again. If that "
@@ -1967,7 +2097,7 @@ msgstr ""
 "合は、Tailsを再起動し、ロックを解除せずに永続ストレージを削除してみてくださ"
 "い。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:727
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:732
 msgid ""
 "Not enough memory to change the passphrase of the Persistent Storage. Try "
 "again after closing some applications or rebooting."
@@ -1984,20 +2114,18 @@ msgstr ""
 "ターゲット{target}をアンマウントできません。ターゲットにアクセスしている可能"
 "性のあるアプリケーションをすべて終了してから、もう一度実行してください。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:31
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:30
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:48
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:1
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:280
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:390
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:25
 msgid "Persistent Storage"
 msgstr "永続ストレージ"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:57
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:56
 msgid "Failed to start the Persistent Storage service"
 msgstr "永続ストレージサービスの起動に失敗しました"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:98
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:80
 msgid "Could not find the WhisperBack application"
 msgstr "WhisperBackアプリケーションが見つかりません"
 
@@ -2139,11 +2267,11 @@ msgstr "標準"
 msgid "Strong"
 msgstr "強力"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/error_dialog.py:53
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/error_dialog.py:54
 msgid "You can send an error report to help solve the issue."
 msgstr "問題を解決するために、エラーレポートを送信することができます。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/error_dialog.py:60
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/error_dialog.py:61
 msgid "_Send Error Report"
 msgstr "_エラーレポートを送信する"
 
@@ -2168,7 +2296,8 @@ msgid ""
 "USB stick, restart Tails without unlocking the Persistent Storage and open "
 "the Persistent Storage settings again."
 msgstr ""
-"永続ストレージが読み取り専用になっているため、削除できませんでした。\n"
+"USBメモリが読み取り専用になっているため、永続ストレージを削除できませんでし"
+"た。\n"
 "\n"
 "永続ストレージを削除するには、USBスティックの読み取り専用ロックを解除して、永"
 "続ストレージをアンロックせずに永続ストレージの設定を開く必要があります。"
@@ -2241,9 +2370,13 @@ msgstr "永続ストレージの削除エラー"
 msgid "An error occurred while deleting the Persistent Storage."
 msgstr "永続ストレージを削除する際にエラーが発生しました。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:315
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:325
 msgid "Details (command output)"
 msgstr "詳細情報（コマンド出力）"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:340
+msgid "Failed to open the documentation"
+msgstr "ドキュメントを開くのに失敗しました"
 
 #. Translators: Don't translate {volume_label} or {volume_size},
 #. they are placeholders and will be replaced. They need
@@ -2482,15 +2615,7 @@ msgstr ""
 "別の安全でないブラウザーが起動中か、クリーンアップされています。少ししてから"
 "もう一度お試しください。"
 
-#: config/chroot_local-includes/usr/local/sbin/unsafe-browser:117
-msgid "Failed to setup chroot."
-msgstr "chroot のセットアップに失敗しました。"
-
-#: config/chroot_local-includes/usr/local/sbin/unsafe-browser:123
-msgid "Failed to configure browser."
-msgstr "ブラウザーの設定に失敗しました。"
-
-#: config/chroot_local-includes/usr/local/sbin/unsafe-browser:125
+#: config/chroot_local-includes/usr/local/sbin/unsafe-browser:128
 msgid ""
 "You are not connected to a local network yet.\\n\\nTo be able to start the "
 "Unsafe Browser, you first need to connect to a Wi-Fi, wired, or mobile "
@@ -2500,7 +2625,7 @@ msgstr ""
 "するには、Wi-Fi、有線接続、もしくはモバイルネットワークに接続する必要がありま"
 "す。"
 
-#: config/chroot_local-includes/usr/local/sbin/unsafe-browser:155
+#: config/chroot_local-includes/usr/local/sbin/unsafe-browser:158
 msgid "Failed to run browser."
 msgstr "ブラウザーを起動できませんでした。"
 
@@ -2516,103 +2641,73 @@ msgstr ""
 msgid "Unable to load a valid configuration."
 msgstr "有効な設定を読み込めません。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:160
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:162
 msgid "Sending mail..."
 msgstr "メールを送信中..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:161
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:163
 msgid "Sending mail"
 msgstr "メール送信"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:163
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:165
 msgid "This could take a while..."
 msgstr "これには時間がかかります..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:195
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:197
 msgid "The contact email address doesn't seem valid."
 msgstr "連絡先のメールアドレスが有効ではありません。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:215
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:218
 msgid "Unable to send the mail: SMTP error."
 msgstr "メールを送信出来ません: SMTPエラー。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:217
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:220
 msgid "Unable to connect to the server."
 msgstr "サーバーに接続できません。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:219
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:222
+msgid "Tor is not ready yet"
+msgstr "Tor はまだ準備できていません"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:224
 msgid "Unable to create or to send the mail."
 msgstr "メールの作成、または送信ができません。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:225
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:229
 msgid ""
 "\n"
 "\n"
-"The bug report could not be sent, likely due to network problems. Please try "
-"to reconnect to the network and click send again.\n"
-"\n"
-"If it does not work, you will be offered to save the bug report."
+"Make sure that you are connected to Tor and click send again."
 msgstr ""
 "\n"
 "\n"
-"ネットワークの問題で、バグレポートを送信できませんでした。ネットワークに再接"
-"続して、もう一度送信をクリックしてみてください。\n"
-"\n"
-"うまくいかない場合は、バグレポートを保存してください。"
+"Tor に接続していることを確認し、もう一度送信をクリックしてください。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:240
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:239
 msgid "Your message has been sent."
 msgstr "メッセージを送信しました。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:246
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:248
 msgid "An error occured during encryption."
 msgstr "暗号化中にエラーが発生しました。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:268
-#, python-format
-msgid "Unable to save %s."
-msgstr "%s を保存できません。"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:298
-#, python-format
-msgid ""
-"The bug report could not be sent, likely due to network problems.\n"
-"\n"
-"As a work-around you can save the bug report as a file on a USB drive and "
-"try to send it to us at %s from your email account using another system. "
-"Note that your bug report will not be anonymous when doing so unless you "
-"take further steps yourself (e.g. using Tor with a throw-away email "
-"account).\n"
-"\n"
-"Do you want to save the bug report to a file?"
-msgstr ""
-"ネットワークの問題でバグレポートを送信できませんでした。\n"
-"\n"
-"回避策として、バグレポートをUSBドライブにファイルとして保存し、他のシステムを"
-"使ってあなたのメールアカウントから%sで私たちに送信してみることができます。た"
-"だしこの場合、あなたが自身でさらなる対策を講じない限り、あなたのバグレポート"
-"は匿名化されません（例えば、使い捨てのメールアカウントでTorを使用するな"
-"ど）。\n"
-"\n"
-"バグレポートをファイルに保存しますか？"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:383
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:317
 msgid "This doesn't seem to be a valid URL or OpenPGP key."
-msgstr "これは有効なURLまたは OpenPGP鍵ではないようです。"
+msgstr "これは有効なURLまたは OpenPGP 鍵ではないようです。"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/whisperback.py:59
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/whisperback.py:57
 #, python-format
 msgid "Invalid contact email: %s"
 msgstr "無効な問い合わせメール: %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/whisperback.py:78
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/whisperback.py:76
 #, python-format
 msgid "Invalid contact OpenPGP key: %s"
-msgstr "無効な問い合わせOpenPGP鍵: %s"
+msgstr "無効な問い合わせ OpenPGP 鍵: %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/whisperback.py:80
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/whisperback.py:78
 msgid "Invalid contact OpenPGP public key block"
-msgstr "無効な問い合わせOpenPGP公開鍵ブロック"
+msgstr "無効な問い合わせ OpenPGP 公開鍵ブロック"
 
 #: config/chroot_local-includes/usr/local/bin/tca:11
 msgid ""
@@ -2621,8 +2716,8 @@ msgid ""
 "To connect to Tor and the Internet, restart Tails without Offline Mode."
 msgstr ""
 "ウェルカム画面でオフラインモードをオンにしました。\n"
-"オフラインモードではTorに接続できません。\n"
-"Torとインターネットに接続するには、オフラインモードなしでTailsを再起動しま"
+"オフラインモードでは Tor に接続できません。\n"
+"Tor とインターネットに接続するには、オフラインモードなしで Tails を再起動しま"
 "す。"
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:2
@@ -2641,15 +2736,15 @@ msgstr "root ユーザーとして端末を開き、gksu を使用してパス�
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-documentation.desktop.in.h:1
 msgid "Tails Documentation"
-msgstr "Tailsについて"
+msgstr "Tails ドキュメント"
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-documentation.desktop.in.h:2
 msgid "Learn how to use Tails"
-msgstr "Tailsの使い方を知る"
+msgstr "Tails の使い方を知る"
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-about.desktop.in.h:2
 msgid "Learn more about Tails"
-msgstr "Tailsについて詳しく知る"
+msgstr "Tails について詳しく知る"
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-backup.desktop.in.h:1
 msgid "Back Up Persistent Storage"
@@ -2658,15 +2753,15 @@ msgstr "永続ストレージをバックアップ"
 #: ../config/chroot_local-includes/usr/share/applications/tails-backup.desktop.in.h:2
 msgid ""
 "Make a backup of the Tails Persistent Storage to another Tails USB stick"
-msgstr "Tailsの永続ストレージのバックアップを別のTails USBメモリに作成する"
+msgstr "Tails の永続ストレージのバックアップを別の Tails USB メモリに作成する"
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-installer.desktop.in.h:2
 msgid "Install, clone, upgrade Tails"
-msgstr "Tailsをインストール、複製、アップグレード"
+msgstr "Tails をインストール、複製、アップグレード"
 
 #: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:2
 msgid "Connect Tails to the Tor network"
-msgstr "TailsからTorネットワークに接続"
+msgstr "Tails から Tor ネットワークに接続"
 
 #: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:1
 msgid "Tor Browser"
@@ -2686,18 +2781,18 @@ msgstr "安全でないウェブブラウザー"
 
 #: ../config/chroot_local-includes/usr/share/applications/unlock-veracrypt-volumes.desktop.in.h:2
 msgid "Mount VeraCrypt encrypted file containers and devices"
-msgstr "VeraCryptで暗号化されたファイルコンテナとデバイスをマウントする"
+msgstr "VeraCrypt で暗号化されたファイルコンテナとデバイスをマウントする"
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.AdditionalSoftware.desktop.in.h:2
 msgid ""
 "Configure the additional software installed from your Persistent Storage "
 "when starting Tails"
 msgstr ""
-"Tails起動時に永続ストレージからインストールされた追加ソフトウェアを構成する"
+"Tails 起動時に永続ストレージからインストールされた追加ソフトウェアを構成する"
 
 #: ../config/chroot_local-includes/usr/share/applications/whisperback.desktop.in.h:1
 msgid "WhisperBack Error Reporting"
-msgstr "WhisperBackエラー報告"
+msgstr "WhisperBack エラー報告"
 
 #: ../config/chroot_local-includes/usr/share/applications/whisperback.desktop.in.h:2
 msgid "Send feedback via encrypted e-mail"
@@ -2709,7 +2804,7 @@ msgstr "フィードバック;バグ;報告;tails;エラー;"
 
 #: ../config/chroot_local-includes/usr/share/desktop-directories/Tails.directory.in.h:2
 msgid "Tails specific tools"
-msgstr "Tails専用ツール"
+msgstr "Tails 専用ツール"
 
 #: ../config/chroot_local-includes/usr/share/polkit-1/actions/org.boum.tails.root-terminal.policy.in.h:1
 msgid "To start a Root Terminal, you need to authenticate."
@@ -2728,7 +2823,7 @@ msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:18
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:56
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:836
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:758
 msgid "Administration Password"
 msgstr "管理者パスワード"
 
@@ -2754,7 +2849,7 @@ msgid "Disable"
 msgstr "無効化"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:186
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:840
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:762
 msgid "MAC Address Anonymization"
 msgstr "MACアドレスの匿名化"
 
@@ -2766,9 +2861,9 @@ msgid ""
 "might also create connectivity problems or look suspicious."
 msgstr ""
 "MACアドレスの匿名化は、ローカルネットワークからネットワークインターフェース "
-"(Wi-Fi または有線) のシリアル番号を隠します。MAC アドレスの匿名化は、地理的な"
-"場所を隠すのに役立つため、通常は安全になります。しかし、接続に問題が発生した"
-"場合など、不審に見える可能性もあります。"
+"(Wi-Fi または有線) のシリアル番号を隠します。MACアドレスの匿名化は、地理的な"
+"位置を隠すことができるため、通常は安全です。しかし、接続性に問題が生じたり、"
+"不審に思われたりする可能性もあります。"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:244
 msgid "Anonymize all MAC addresses (default)"
@@ -2779,7 +2874,7 @@ msgid "Don't anonymize MAC addresses"
 msgstr "MACアドレスを匿名化しない"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:343
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:844
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:766
 msgid "Network Configuration"
 msgstr "ネットワーク設定"
 
@@ -2853,23 +2948,28 @@ msgstr "安全でないブラウザーを有効にする（既定）"
 msgid "Disable the Unsafe Browser"
 msgstr "安全でないブラウザーを無効化する"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:101
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:46
 msgid "Settings were loaded from the Persistent Storage."
 msgstr "永続ストレージから設定が読み込まれました。"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:153
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:98
 msgid "Welcome to Tails!"
 msgstr "Tails へようこそ！"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:186
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:131
 msgid "Language and Formats"
 msgstr "言語と書式"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:222
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:167
 msgid "Default Settings"
 msgstr "デフォルト設定"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:298
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:225
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:337
+msgid "_Persistent Storage"
+msgstr "_永続ストレージ"
+
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:245
 msgid ""
 "You can save some of your files and configuration in an encrypted Persistent "
 "Storage on your Tails USB stick: your documents, browser bookmarks, Wi-Fi "
@@ -2879,47 +2979,43 @@ msgstr ""
 "ます。例えばドキュメント、ブラウザーのブックマーク、Wi-Fiパスワードなどを永続"
 "的に保存できます。"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:325
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:272
 msgid "Create and configure a Persistent Storage after starting Tails"
 msgstr "Tails起動後の永続ストレージの作成と設定"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:429
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:364
 msgid "Show Passphrase"
 msgstr "パスフレーズを表示"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:481
-msgid "_Passphrase"
-msgstr "_パスフレーズ"
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:421
+msgid "Enter your passphrase"
+msgstr "パスフレーズを入力してください"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:558
-msgid ""
-"Your Persistent Storage is unlocked. Its content will be available until you "
-"shut down Tails."
-msgstr ""
-"永続ストレージのロックが解除されました。Tailsをシャットダウンするまで、そのコ"
-"ンテンツを利用できます。"
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:436
+msgid "Unlock Encryption"
+msgstr "暗号化を解除する"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:581
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:503
 msgid "Impossible to unlock the Persistent Storage."
-msgstr "永続ストレージのアンロックに失敗しました"
+msgstr "永続ストレージのロック解除に失敗しました。"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:640
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:562
 msgid "_Additional Settings"
 msgstr "追加設定 (_A)"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:723
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:645
 msgid "Add an additional setting"
 msgstr "追加設定を追加"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:770
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:692
 msgid "Shutdown"
 msgstr "シャットダウン"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:779
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:701
 msgid "_Start Tails"
 msgstr "Tailsを起動 (_S)"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:808
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:730
 msgid ""
 "The default settings are safe in most situations. To add a custom setting, "
 "press the \"+\" button below."
@@ -3057,11 +3153,11 @@ msgstr "ネットワーク接続を有効化"
 
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:358
 msgid "Tor Bridge"
-msgstr "Torブリッジ"
+msgstr "Tor ブリッジ"
 
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:374
 msgid "Activate Tor Bridge"
-msgstr "Torブリッジを有効化"
+msgstr "Tor ブリッジを有効化"
 
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:401
 msgid "Applications"
@@ -3069,11 +3165,11 @@ msgstr "アプリケーション"
 
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:429
 msgid "Tor Browser Bookmarks"
-msgstr "Tor Browserのブックマーク"
+msgstr "Tor Browser のブックマーク"
 
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:445
 msgid "Activate Tor Browser Bookmarks"
-msgstr "Tor Browserのブックマークを有効化"
+msgstr "Tor Browser のブックマークを有効化"
 
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:458
 msgid "Electrum Bitcoin Wallet"
@@ -3262,8 +3358,8 @@ msgid ""
 msgstr ""
 "このデバイスに永続ストレージを作成することはできません。\n"
 "\n"
-"永続ストレージをTailsで使用できるようにするには、<a href=\"install\">Tailsを"
-"USBメモリにインストールする</a> を参照してください。"
+"永続ストレージを Tails で使用できるようにするには、<a href=\"install\">Tails "
+"をUSBメモリにインストールする</a> をご覧ください。"
 
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:137
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:232
@@ -3336,7 +3432,7 @@ msgstr "ターゲットUSBメモリ:"
 
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:357
 msgid "Reinstall (delete all data)"
-msgstr "再インストール（全てのデータを消去）"
+msgstr "再インストール（すべてのデータを消去）"
 
 #: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:68
 msgid ""
@@ -3354,11 +3450,11 @@ msgstr "WhisperBack"
 msgid "Summary"
 msgstr "概要"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:288
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:294
 msgid "What were you trying to achieve?"
 msgstr "何を成し遂げようとしていたのか？"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:328
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:340
 msgid ""
 "<b>What happened instead?</b>\n"
 "Describe the error with as many details as possible."
@@ -3366,7 +3462,7 @@ msgstr ""
 "<b>代わりに何が起こりましたか？</b>\n"
 "エラーをできるだけ詳しくご説明ください。"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:367
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:385
 msgid ""
 "<b>What did you do that triggered this error?</b>\n"
 "Describe the exact steps that caused the error, so we can try to make it "
@@ -3377,11 +3473,11 @@ msgstr ""
 "エラーの原因となった正確な手順をご記載ください。\n"
 "分からないと、トラブルシューティングや解決が困難です。"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:403
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:427
 msgid "Error reporting guidelines"
 msgstr "エラー報告に関するガイドライン"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:421
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:445
 msgid ""
 "<b>Email address</b>\n"
 "So we can answer you or ask for more details."
@@ -3389,11 +3485,11 @@ msgstr ""
 "<b>メールアドレス</b>\n"
 "ご回答または詳細をお伺いいたします。"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:453
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:480
 msgid "Optional PGP Key…"
 msgstr "オプションのPGPキー…"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:478
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:505
 msgid ""
 "Even if we are not able to reply to every report, we analyze all reports to "
 "improve Tails."
@@ -3401,31 +3497,31 @@ msgstr ""
 "たとえすべてのレポートに返信できなくても、Tailsを改善するためにすべてのレポー"
 "トを分析しています。"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:493
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:520
 msgid "Description"
 msgstr "説明"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:510
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:537
 msgid "Technical Details"
 msgstr "技術的な詳細"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:549
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:576
 msgid "Headers"
 msgstr "ヘッダー"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:594
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:621
 msgid "information about the error being reported"
 msgstr "報告されたエラーに関する情報"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:642
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:669
 msgid "Debugging Information"
 msgstr "デバッグ情報"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:667
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:694
 msgid "Technical details to include"
 msgstr "技術的な詳細を含める"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:703
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:730
 msgid "_Send"
 msgstr "_送信"
 
@@ -3435,19 +3531,19 @@ msgstr "TrueCrypt/VeraCryptコンテナ"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:82
 msgid "Configure a Tor bridge"
-msgstr "Torブリッジを構成"
+msgstr "Tor ブリッジを構成"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:106
 msgid ""
 "Bridges are secret Tor relays. Use a bridge as your first Tor relay if "
 "accessing Tor is blocked from where you are."
 msgstr ""
-"ブリッジは秘密のTorリレーです。あなたがいる場所でTorのアクセスがブロックされ"
-"ている場合、最初のTorリレーとしてブリッジを使用します。"
+"ブリッジは秘密の Tor リレーです。あなたがいる場所で Tor のアクセスがブロック"
+"されている場合、最初の Tor リレーとしてブリッジを使用します。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:122
 msgid "<a href=\"doc/anonymous_internet/tor\">Learn more about Tor bridges</a>"
-msgstr "<a href=\"doc/anonymous_internet/tor\">Torブリッジについて学ぶ</a>"
+msgstr "<a href=\"doc/anonymous_internet/tor\">Tor ブリッジについて学ぶ</a>"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:157
 msgid "Use a _default bridge"
@@ -3468,7 +3564,7 @@ msgstr "なし"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:240
 msgid "_Ask for a Tor bridge by email"
-msgstr "_Torブリッジをメールで依頼する"
+msgstr "_Tor ブリッジをメールで依頼する"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:259
 msgid ""
@@ -3509,23 +3605,23 @@ msgstr "永続ストレージにブリッジを保存"
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1158
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1556
 msgid "_Connect to Tor"
-msgstr "Torに接続 (_C)"
+msgstr "Tor に接続 (_C)"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:692
 msgid "Error connecting to Tor"
-msgstr "Torの接続エラー"
+msgstr "Tor の接続エラー"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:736
 msgid "• Wrong clock"
-msgstr "• 時間が不正確です"
+msgstr "• 時刻が不正確です"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:756
 msgid "Your clock and time zone need to be correct to connect to Tor."
-msgstr "Torに接続するには、時計とタイムゾーンが正しい必要があります。"
+msgstr "Tor に接続するには、時刻とタイムゾーンが正しい必要があります。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:769
 msgid "Fix _Clock"
-msgstr "時計を修正 (_C)"
+msgstr "時刻を修正 (_C)"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:807
 msgid "• Public network"
@@ -3561,7 +3657,7 @@ msgstr "ローカルプロキシを構成 (_P)"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:951
 msgid "• Tor bridge by email"
-msgstr "• メールからのTorブリッジ"
+msgstr "• メールからの Tor ブリッジ"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:971
 msgid ""
@@ -3569,9 +3665,9 @@ msgid ""
 "connections to Tor are blocked, for example in some countries, by some "
 "public networks, or by some parental controls."
 msgstr ""
-"Torブリッジは秘密のTorリレーです。国や公共ネットワーク、ペアレンタルコント"
-"ロールなどでTorへの接続がブロックされている場合、最初のTorリレーとしてブリッ"
-"ジを使用します。"
+"Tor ブリッジは秘密の Tor リレーです。国や公共ネットワーク、ペアレンタルコント"
+"ロールなどで Tor への接続がブロックされている場合、最初の Tor リレーとしてブ"
+"リッジを使用します。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:991
 msgid ""
@@ -3592,16 +3688,16 @@ msgid ""
 "<a href=\"doc/anonymous_internet/tor/troubleshoot\">Troubleshooting "
 "connecting to Tor</a>"
 msgstr ""
-"<a href=\"doc/anonymous_internet/tor/troubleshoot\">Torの接続に関するトラブル"
-"シューティング</a>"
+"<a href=\"doc/anonymous_internet/tor/troubleshoot\">Tor の接続に関するトラブ"
+"ルシューティング</a>"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1191
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1599
 msgid ""
 "Everything you do on the Internet from Tails goes through the Tor network."
 msgstr ""
-"Tailsから行うインターネット上の行動はすべてTorネットワークを経由して行われま"
-"す。"
+"Tails から行うインターネット上の行動はすべて Tor ネットワークを経由して行われ"
+"ます。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1205
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1614
@@ -3610,20 +3706,20 @@ msgid ""
 "Tor relays are servers operated by different organizations and volunteers "
 "around the world."
 msgstr ""
-"Torは3つのリレーを経由して暗号化と匿名化をおこないます。\n"
-"Torリレーは世界中の様々な組織やボランティアによって運営されています。"
+"Tor は3つのリレーを経由して暗号化と匿名化をおこないます。\n"
+"Tor リレーは世界中の様々な組織やボランティアによって運用されています。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1241
 msgid "<b>Connect to Tor _automatically</b>"
-msgstr "<b>Torに_自動的に接続する</b>"
+msgstr "<b>Tor に_自動的に接続する</b>"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1291
 msgid ""
 "We recommend connecting to Tor automatically if you are on a public Wi-Fi "
 "network or if many people in your country use Tor to circumvent censorship."
 msgstr ""
-"公共のWi-Fiを使用する場合や、多くの人が検閲を回避するためにTorを使用している"
-"場合は、自動的にTorに接続することをお勧めします。"
+"公共のWi-Fiを使用する場合や、多くの人が検閲を回避するために Tor を使用してい"
+"る場合は、自動的に Tor に接続することをお勧めします。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1309
 msgid ""
@@ -3632,10 +3728,10 @@ msgid ""
 "Someone monitoring your Internet connection could identify these attempts as "
 "coming from a Tails user."
 msgstr ""
-"TailsはTorへ接続が成功するまで、様々な手段を試みます。\n"
+"Tails は Tor へ接続が成功するまで、様々な手段を試みます。\n"
 "\n"
-"インターネット接続を監視している人からは、これらの行為がTailsユーザーからのも"
-"のであると特定することができます。"
+"インターネット接続を監視している人からは、これらの行為が Tails ユーザーからの"
+"ものであると特定することができます。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1343
 msgid "Configure a Tor _bridge"
@@ -3651,25 +3747,25 @@ msgid ""
 "Tails will autodetect whether you need a bridge to connect to Tor from your "
 "local network."
 msgstr ""
-"Torブリッジは秘密のTorリレーです。Torが国、公共のネットワーク、ペアレンタルコ"
-"ントロールなどでブロックされている場合、ブリッジを使用して最初のTorリレーとし"
-"て利用することができます。\n"
+"Tor ブリッジは秘密の Tor リレーです。Tor が国家、公共のネットワーク、ペアレン"
+"タルコントロールなどでブロックされている場合、ブリッジを使用して最初の Tor リ"
+"レーとして利用することができます。\n"
 "\n"
 "すでにブリッジを知っている場合は、このオプションを選択してください。それ以外"
-"の場合は、TailsがローカルネットワークからTorに接続するときにブリッジが必要か"
-"自動的に検出します。"
+"の場合は、Tails がローカルネットワークから Tor に接続するときにブリッジが必要"
+"か自動的に検出します。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1431
 msgid "<b>_Hide to my local network that I'm connecting to Tor</b>"
-msgstr "<b>_Torに接続していることを自分のローカルネットワークから隠す</b>"
+msgstr "<b>_Tor に接続していることを自分のローカルネットワークから隠す</b>"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1481
 msgid ""
 "You might need to go unnoticed if using Tor could look suspicious to someone "
 "who monitors your Internet connection."
 msgstr ""
-"インターネット接続を監視している人に、Torを使用していることが不審に思われる可"
-"能性がある場合は、気づかれないように隠す必要性があるかもしれません。"
+"インターネット接続を監視している人に、Tor を使用していることが不審に思われる"
+"可能性がある場合は、気づかれないように隠す必要性があるかもしれません。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1499
 msgid ""
@@ -3683,22 +3779,21 @@ msgid ""
 "yet, if you connect from a public Wi-Fi network, or if you are in the "
 "Eastern Hemisphere."
 msgstr ""
-"TailsはTorブリッジを設定した後でないとTorに接続しません。ブリッジはあなたが"
-"Torに接続していることを隠す秘密のTorリレーです。\n"
+"Tails は Tor ブリッジを設定した後でないと Tor に接続しません。ブリッジはあな"
+"たが Tor に接続していることを隠す秘密の Tor リレーです。\n"
 "\n"
-"私たちのチームは、あなたが最も目立たないようにTorブリッジを使用してTorに接続"
-"できるよう最善を尽くしています。\n"
+"私たちのチームは、あなたが最も目立たないように Tor ブリッジを使用して Tor に"
+"接続できるよう最善を尽くしています。\n"
 "\n"
-"Torブリッジをまだ知らない場合や、公共のWi-Fiから接続する場合、東半球(特に中"
-"国) にいる場合は、追加設定が必要です。"
+"Tor ブリッジをまだ知らない場合や、公共のWi-Fiから接続する場合、東半球 (特に中"
+"国) にお住まいの場合は、追加設定が必要です。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1544
 msgid ""
 "<a href=\"doc/anonymous_internet/tor\">Learn more about how Tails connects "
 "to Tor</a>"
 msgstr ""
-"<a href=\"doc/anonymous_internet/tor\">Tails がどのようにTorに接続するか学ぶ"
-"</a>"
+"<a href=\"doc/anonymous_internet/tor\">Tails が Tor に接続する方法の詳細</a>"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1629
 msgid "Connect to a local network"
@@ -3709,8 +3804,8 @@ msgid ""
 "You are not connected to a local network yet. To be able to connect to the "
 "Tor network, you first need to connect to a Wi-Fi, wire, or mobile network."
 msgstr ""
-"ローカルネットワークに接続していません。Torネットワークに接続するには、最初に"
-"Wi-Fiや有線LAN、モバイルネットワークに接続する必要があります。"
+"ローカルネットワークに接続していません。Tor ネットワークに接続するには、最初"
+"に Wi-Fi や有線 LAN、モバイルネットワークに接続する必要があります。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1658
 msgid "Open Wi-Fi settings"
@@ -3726,31 +3821,31 @@ msgstr "インターネットにアクセスできます"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1781
 msgid "Testing access to Tor…"
-msgstr "Torへの接続を確認中…"
+msgstr "Tor への接続を確認中…"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1824
 msgid "You can connect to Tor"
-msgstr "Torにアクセスすることができます"
+msgstr "Tor にアクセスすることができます"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1854
 msgid "Failed to connect to Tor without bridges."
-msgstr "ブリッジなしでTorに接続できませんでした。"
+msgstr "ブリッジなしで Tor に接続できませんでした。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1870
 msgid "This local network is blocking access to Tor."
-msgstr "このローカルネットワークはTorへのアクセスをブロックしています。"
+msgstr "このローカルネットワークは Tor へのアクセスをブロックしています。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1902
 msgid "Connecting to Tor…"
-msgstr "Torに接続中…"
+msgstr "Tor に接続中…"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2007
 msgid "Start Tor Browser"
-msgstr "Tor Browserを起動"
+msgstr "Tor Browser を起動"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2026
 msgid "Open Network Monitor"
-msgstr "ネットワークモニタを開く"
+msgstr "ネットワークモニターを開く"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2039
 msgid "View Tor Circuits"
@@ -3758,7 +3853,7 @@ msgstr "Tor 回線を見る"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2053
 msgid "Reset Tor Connection"
-msgstr "Tor Connectionをリセット"
+msgstr "Tor 接続をリセット"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2093
 msgid "Configure a Local Proxy"
@@ -3806,7 +3901,7 @@ msgstr "プロキシ設定を保存 (_S)"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/time-dialog.ui.in:7
 msgid "Tor Connection - Fix Clock"
-msgstr "Tor Connection - 時計を修正"
+msgstr "Tor 接続 - 時刻の修正"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/time-dialog.ui.in:76
 msgid ""
@@ -3815,12 +3910,12 @@ msgid ""
 "connect to Tor."
 msgstr ""
 "あなたのタイムゾーンは識別や追跡に利用されることはありません。タイムゾーンは"
-"ネットワーク上に送信されることはなく、時計を修正してTorに接続するために使用さ"
-"れます。"
+"ネットワーク経由で送信されることはなく、時刻を修正して Tor に接続するためにの"
+"み使用されます。"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/time-dialog.ui.in:142
 msgid "Time zone"
-msgstr "タイムゾーン"
+msgstr "時間帯"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/time-dialog.ui.in:186
 msgid "Time"
@@ -3828,7 +3923,7 @@ msgstr "時間"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/time-dialog.ui.in:223
 msgid ":"
-msgstr ":"
+msgstr "："
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/time-dialog.ui.in:277
 msgid "Date"
@@ -3884,7 +3979,73 @@ msgstr "12月"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/time-dialog.ui.in:368
 msgid "Clock"
-msgstr "時間"
+msgstr "時刻"
+
+#~ msgid "Create Backup"
+#~ msgstr "バックアップを作成"
+
+#, sh-format
+#~ msgid ""
+#~ "You might prefer to restart Tails and disable MAC address anonymization."
+#~ msgstr ""
+#~ "Tails を再起動し、MACアドレスの匿名化を無効にする必要があるかもしれませ"
+#~ "ん。"
+
+#~ msgid ""
+#~ "\n"
+#~ "\n"
+#~ "The bug report could not be sent, likely due to network problems. Please "
+#~ "try to reconnect to the network and click send again.\n"
+#~ "\n"
+#~ "If it does not work, you will be offered to save the bug report."
+#~ msgstr ""
+#~ "\n"
+#~ "\n"
+#~ "ネットワークの問題で、バグレポートを送信できませんでした。ネットワークに再"
+#~ "接続して、もう一度送信をクリックしてみてください。\n"
+#~ "\n"
+#~ "うまくいかない場合は、バグレポートを保存してください。"
+
+#, python-format
+#~ msgid "Unable to save %s."
+#~ msgstr "%s を保存できません。"
+
+#, python-format
+#~ msgid ""
+#~ "The bug report could not be sent, likely due to network problems.\n"
+#~ "\n"
+#~ "As a work-around you can save the bug report as a file on a USB drive and "
+#~ "try to send it to us at %s from your email account using another system. "
+#~ "Note that your bug report will not be anonymous when doing so unless you "
+#~ "take further steps yourself (e.g. using Tor with a throw-away email "
+#~ "account).\n"
+#~ "\n"
+#~ "Do you want to save the bug report to a file?"
+#~ msgstr ""
+#~ "ネットワークの問題でバグレポートを送信できませんでした。\n"
+#~ "\n"
+#~ "回避策として、バグレポートをUSBドライブにファイルとして保存し、他のシステ"
+#~ "ムを使ってあなたのメールアカウントから%sで私たちに送信してみることができま"
+#~ "す。ただしこの場合、あなたが自身でさらなる対策を講じない限り、あなたのバグ"
+#~ "レポートは匿名化されません（例えば、使い捨てのメールアカウントで Tor を使"
+#~ "用するなど）。\n"
+#~ "\n"
+#~ "バグレポートをファイルに保存しますか？"
+
+#~ msgid "Cannot unlock encrypted storage with this passphrase."
+#~ msgstr "このパスフレーズでは暗号化されたストレージをロック解除できません。"
+
+#~ msgid "_Passphrase"
+#~ msgstr "_パスフレーズ"
+
+#~ msgid "Resizing System Partition Failed"
+#~ msgstr "システムパーティションのサイズ変更に失敗しました"
+
+#~ msgid "Failed to setup chroot."
+#~ msgstr "chroot のセットアップに失敗しました。"
+
+#~ msgid "Failed to configure browser."
+#~ msgstr "ブラウザーの設定に失敗しました。"
 
 #, sh-format
 #~ msgid ""
@@ -4050,9 +4211,6 @@ msgstr "時間"
 #~ msgid "Unlock"
 #~ msgstr "ロック解除"
 
-#~ msgid "_Persistent Storage"
-#~ msgstr "_永続ストレージ"
-
 #~ msgid "Encrypted _Persistent Storage"
 #~ msgstr "暗号化された永続的ストレージ (_P)"
 
@@ -4169,9 +4327,6 @@ msgstr "時間"
 #~ "す。このボリューム上のデータはパスフレーズによって保護された、暗号化された"
 #~ "領域に保存されます。"
 
-#~ msgid "Create"
-#~ msgstr "作成"
-
 #~ msgid ""
 #~ "<b>Beware!</b> Using persistence has consequences that must be well "
 #~ "understood. Tails can't help you if you use it wrong! See the "
@@ -4181,9 +4336,6 @@ msgstr "時間"
 #~ "<b>注意!</b> 永続の使用はよく理解して置かなければならない重大性がありま"
 #~ "す。Tails はあなたが間違って使用していても助けることができません! 詳細につ"
 #~ "いては Tails ドキュメントの<i>暗号化された永続</i>ページをご覧ください。"
-
-#~ msgid "Verify Passphrase:"
-#~ msgstr "パスフレーズ確認:"
 
 #~ msgid "Passphrase can't be empty"
 #~ msgstr "パスフレーズは空に出来ません"

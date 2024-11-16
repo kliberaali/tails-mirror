@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2023-10-31 09:58+0100\n"
-"PO-Revision-Date: 2023-12-05 10:43+0000\n"
+"PO-Revision-Date: 2024-11-13 13:37+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -55,21 +55,24 @@ msgid ""
 "interface. This can help replace a particularly slow Tor circuit or "
 "troubleshoot issues on the Tor network."
 msgstr ""
+"Sie können jetzt einen bestimmten Tor-Circuit über die *Onion Circuits*-"
+"Oberfläche schließen. Dies kann dabei helfen, einen besonders langsamen Tor-"
+"Circuit zu ersetzen oder Probleme im Tor-Netzwerk zu beheben."
 
 #. type: Plain text
 #, markdown-text, no-wrap
 msgid "[[!img close_circuit.png link=\"no\" alt=\"\"]]\n"
-msgstr ""
+msgstr "[[!img close_circuit.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, markdown-text
 msgid "To close a Tor circuit:"
-msgstr ""
+msgstr "Um einen Tor-Circuit zu schließen:"
 
 #. type: Bullet: '1. '
 #, markdown-text
 msgid "[[Connect to the Tor network.|doc/anonymous_internet/tor]]"
-msgstr ""
+msgstr "[[Mit dem Tor-Netzwerk verbinden.|doc/anonymous_internet/tor]]"
 
 #. type: Bullet: '1. '
 #, markdown-text
@@ -78,6 +81,9 @@ msgid ""
 "link=\"no\" class=\"symbolic\"]]&nbsp;▸ **Open Onion Circuits** in the top "
 "navigation bar."
 msgstr ""
+"Wählen Sie [[!img lib/symbolic/tor-connected.png alt=\"Tor-Statusmenü\" link="
+"\"no\" class=\"symbolic\"]]&nbsp;▸ **Onion-Circuits öffnen** in der oberen "
+"Navigationsleiste."
 
 #. type: Bullet: '1. '
 #, markdown-text
@@ -85,11 +91,13 @@ msgid ""
 "Right-click (on Mac, click with two fingers) on the circuit that you want to "
 "close."
 msgstr ""
+"Klicken Sie mit der rechten Maustaste (bei Mac mit zwei Fingern klicken) auf "
+"den Schaltkreis, den Sie schließen möchten."
 
 #. type: Bullet: '1. '
 #, markdown-text
 msgid "Choose **Close this circuit** in the shortcut menu."
-msgstr ""
+msgstr "Wählen Sie **Diesen Kanal schließen** im Kontextmenü aus."
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -97,6 +105,9 @@ msgid ""
 "   When you close a circuit that is being used by an application, your\n"
 "   application gets disconnected from this destination service.\n"
 msgstr ""
+"   Wenn Sie einen Circuit schließen, der von einer Anwendung verwendet wird,"
+"\n"
+"   wird Ihre Anwendung von diesem Ziel-Dienst getrennt.\n"
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -104,6 +115,8 @@ msgid ""
 "   For example, when you close a circuit while <i>Tor Browser</i> is\n"
 "   downloading a file, the download fails.\n"
 msgstr ""
+"   Zum Beispiel schlägt der Download fehl, wenn Sie einen Zirkel schließen,\n"
+"   während der <i>Tor Browser</i> eine Datei herunterlädt.\n"
 
 #. type: Bullet: '1. '
 #, markdown-text
@@ -111,6 +124,8 @@ msgid ""
 "If you connect to the same destination server again, Tor uses a different "
 "circuit to replace the circuit that you closed."
 msgstr ""
+"Wenn Sie sich erneut mit demselben Zielserver verbinden, verwendet Tor einen "
+"anderen Circuit, um den Circuit zu ersetzen, den Sie geschlossen haben."
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -125,6 +140,7 @@ msgstr ""
 #, markdown-text, no-wrap
 msgid "<h2>Addition of <span class=\"code\">sq-keyring-linter</span></h2>\n"
 msgstr ""
+"<h2>Hinzugefügt von <span class=\"code\">sq-keyring-linter</span></h2>\n"
 
 #. type: Plain text
 #, markdown-text
@@ -139,7 +155,7 @@ msgstr ""
 #. type: Plain text
 #, markdown-text, no-wrap
 msgid "<h1 id=\"changes\">Changes and updates</h1>\n"
-msgstr "<h1 id=\"changes\">Änderungen und Aktualisierungen</h1>\n"
+msgstr "<h1 id=\"changes\">Änderungen und Updates</h1>\n"
 
 #. type: Plain text
 #, markdown-text
@@ -147,11 +163,13 @@ msgid ""
 "- Update *Tor Browser* to "
 "[13.0.1](https://blog.torproject.org/new-release-tor-browser-1301)."
 msgstr ""
+"- Update *Tor Browser* auf [13.0.1](https://blog.torproject.org/new-release-"
+"tor-browser-1301)."
 
 #. type: Plain text
 #, markdown-text
 msgid "- Update the *Tor* client to 0.4.8.7."
-msgstr ""
+msgstr "- Aktualisiert den *Tor*-Client auf 0.4.8.7."
 
 #. type: Plain text
 #, markdown-text
@@ -159,11 +177,13 @@ msgid ""
 "- Update *Thunderbird* to "
 "[115.4.1](https://www.thunderbird.net/en-US/thunderbird/115.4.1/releasenotes/)."
 msgstr ""
+"- Aktualisiert *Thunderbird* auf [115.4.1](https://www.thunderbird.net/en-US/"
+"thunderbird/115.4.1/releasenotes/)."
 
 #. type: Plain text
 #, markdown-text
 msgid "- Update the *Linux* kernel to 6.1.55."
-msgstr ""
+msgstr "- Aktualisiert den *Linux*-Kernel auf 6.1.55."
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -176,8 +196,8 @@ msgid ""
 "For more details, read our [[!tails_gitweb debian/changelog "
 "desc=\"changelog\"]]."
 msgstr ""
-"Für weitere Details lesen Sie bitte unser [[!tails_gitweb debian/changelog "
-"desc=\"changelog\"]]."
+"Für weitere Details lesen Sie unser [[!tails_gitweb debian/changelog desc="
+"\"Änderungsprotokoll\"]]."
 
 #. type: Plain text
 #, markdown-text, no-wrap
@@ -203,8 +223,8 @@ msgstr ""
 #, markdown-text, no-wrap
 msgid "To upgrade your Tails USB stick and keep your Persistent Storage"
 msgstr ""
-"So aktualisieren Sie Ihren Tails-USB-Stick und behalten Ihren persistenten "
-"Speicher"
+"Um Ihren Tails-USB-Stick zu aktualisieren und Ihren beständigen "
+"Datenspeicher beizubehalten"
 
 #. type: Plain text
 #, markdown-text
@@ -228,19 +248,19 @@ msgid ""
 "automatic upgrade, please try to do a [[manual "
 "upgrade|doc/upgrade/#manual]]."
 msgstr ""
-"Wenn Sie kein automatisches Upgrade durchführen können oder wenn Tails nach "
+"Wenn Sie ein automatisches Upgrade nicht durchführen können oder Tails nach "
 "einem automatischen Upgrade nicht startet, versuchen Sie bitte ein [["
 "manuelles Upgrade|doc/upgrade/#manual]]."
 
 #. type: Title ##
 #, markdown-text, no-wrap
 msgid "To install Tails on a new USB stick"
-msgstr "So installieren Sie Tails auf einem neuen USB-Stick"
+msgstr "Um Tails auf einem neuen USB-Stick zu installieren"
 
 #. type: Plain text
 #, markdown-text
 msgid "Follow our installation instructions:"
-msgstr "Folgen Sie unserer Installationsanleitung:"
+msgstr "Befolgen Sie unsere Installationsanweisungen:"
 
 #. type: Bullet: '  - '
 #, markdown-text
@@ -273,14 +293,14 @@ msgid ""
 "lost if\n"
 "you install instead of upgrading.</p></div>\n"
 msgstr ""
-"<div class=\"caution\"><p>Der persistente Speicher auf dem USB-Stick geht "
-"verloren, \n"
-"wenn Sie die Installation statt des Upgrades durchführen.</p></div>\n"
+"<div class=\"caution\"><p>Der beständige Datenspeicher auf dem USB-Stick "
+"geht verloren,\n"
+"wenn Sie installieren anstatt zu aktualisieren.</p></div>\n"
 
 #. type: Title ##
 #, markdown-text, no-wrap
 msgid "To download only"
-msgstr "Nur zum Herunterladen"
+msgstr "Nur herunterladen"
 
 #. type: Plain text
 #, markdown-text
@@ -288,6 +308,8 @@ msgid ""
 "If you don't need installation or upgrade instructions, you can download "
 "Tails 5.19 directly:"
 msgstr ""
+"Wenn Sie keine Installations- oder Upgrade-Anleitungen benötigen, können Sie "
+"Tails 5.19 direkt herunterladen:"
 
 #. type: Bullet: '  - '
 #, markdown-text

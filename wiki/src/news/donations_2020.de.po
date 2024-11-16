@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2021-03-09 02:52+0000\n"
-"PO-Revision-Date: 2023-11-28 14:43+0000\n"
+"PO-Revision-Date: 2024-11-02 20:10+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -66,12 +66,17 @@ msgid ""
 "From the number of automatic upgrades, we know that Tails was used 20% more "
 "in 2020 than in 2019. It's our biggest increase since 2016."
 msgstr ""
+"Anhand der Anzahl der automatischen Upgrades wissen wir, dass Tails im Jahr "
+"2020 um 20 % mehr genutzt wurde als im Jahr 2019. Dies ist unser größter "
+"Anstieg seit 2016."
 
 #. type: Bullet: '- '
 msgid ""
 "**We designed and tested usability improvements to the Persistent Storage "
 "and the connection to Tor.**"
 msgstr ""
+"**Wir haben Benutzerfreundlichkeitsverbesserungen für den persistenten "
+"Speicher und die Verbindung zu Tor entworfen und getestet.**"
 
 #. type: Plain text
 #, no-wrap
@@ -81,6 +86,11 @@ msgid ""
 "  less technical users and people experiencing heavy online censorship,\n"
 "  for example in Asia.\n"
 msgstr ""
+"  Wir wissen aus früheren Umfragen und Usability-Forschung, dass dies 2 \n"
+"  kritische Aspekte sind, um die Benutzerfreundlichkeit von Tails zu "
+"verbessern, \n"
+"  insbesondere für weniger technisch versierte Benutzer und Personen, \n"
+"  die unter starker online Zensur leiden, beispielsweise in Asien.\n"
 
 #. type: Plain text
 #, no-wrap
@@ -91,6 +101,12 @@ msgid ""
 "  Persistent-Storage-redesign desc=\"Persistent Storage\"]] and the\n"
 "  [[!tails_blueprint network_connection desc=\"connection to Tor\"]].\n"
 msgstr ""
+"  Ihre Spenden werden uns helfen, so viele dieser Verbesserungen wie\n"
+"  möglich im Jahr 2021 umzusetzen. Sie können sich bereits die neuen\n"
+"  Designs in unseren Entwürfen zu [[!tails_blueprint\n"
+"  Persistent-Storage-redesign desc=\"Beständigem Datenspeicher\"]] und \n"
+"  [[!tails_blueprint network_connection desc=\"Verbindung zu Tor\"]] ansehen."
+"\n"
 
 #. type: Plain text
 #, no-wrap
@@ -102,6 +118,12 @@ msgid ""
 "  prototyping</a> with people in Greece, Mexico, Italy, Uganda, Germany,\n"
 "  Ireland, and Malaysia!\n"
 msgstr ""
+"  Wir testen immer die Benutzerfreundlichkeit wichtiger Funktionen\n"
+"    mit Benutzern, bevor wir sie veröffentlichen. Diesmal war es besonders \n"
+"    spannend, da wir unser Design remote mit <a href=\"https://simplysecure."
+"org/blog/formative-testing\">Papier-Prototyping</a>\n"
+"    mit Menschen in Griechenland, Mexiko, Italien, Uganda, Deutschland,\n"
+"    Irland und Malaysia getestet haben!\n"
 
 #. type: Bullet: '- '
 msgid ""
@@ -110,6 +132,11 @@ msgid ""
 "extension|verification_extension_deprecation]] with similar JavaScript code "
 "that runs [[directly on the download page|install/download]]."
 msgstr ""
+"**Wir haben das Verifizierungsverfahren auf unserer Download-Seite "
+"vereinfacht** durch [[Ersetzen der *Tails "
+"Verification*-Erweiterung|verification_extension_deprecation]] mit ähnlichem "
+"JavaScript-Code, der [[direkt auf der Download-Seite|install/download]] "
+"ausgeführt wird."
 
 #. type: Plain text
 #, no-wrap
@@ -118,10 +145,15 @@ msgid ""
 "  downloads are verified and secure now than with the verification\n"
 "  extension.\n"
 msgstr ""
+"  Diese einfache Usability-Verbesserung hatte einen großen Einfluss,\n"
+"  und nun sind 60 % mehr Downloads verifiziert und sicher als mit der\n"
+"  Verifizierungs-Erweiterung.\n"
 
 #. type: Plain text
 msgid "- **We automated the most time-consuming parts of our release process.**"
 msgstr ""
+"- **Wir haben die zeitaufwändigsten Teile unseres Veröffentlichungsprozesses "
+"automatisiert.**"
 
 #. type: Plain text
 #, no-wrap
@@ -129,6 +161,9 @@ msgid ""
 "  We estimate that we divided roughly by 2 the amount of time, work, and\n"
 "  stress needed for us to publish a new version of Tails.\n"
 msgstr ""
+"  Wir schätzen, dass wir die benötigte Zeit, Arbeit und den Stress für die "
+"Veröffentlichung\n"
+"  einer neuen Version von Tails ungefähr halbiert haben.\n"
 
 #. type: Plain text
 #, no-wrap
@@ -140,7 +175,7 @@ msgstr ""
 
 #. type: Plain text
 msgid "- **We hired a new core developer, boyska.**"
-msgstr ""
+msgstr "- **Wir haben einen neuen Hauptentwickler eingestellt, boyska.**"
 
 #. type: Plain text
 #, no-wrap
@@ -159,4 +194,4 @@ msgstr ""
 
 #. type: Plain text
 msgid "Thanks again for supporting Tails!"
-msgstr ""
+msgstr "Nochmals vielen Dank für die Unterstützung von Tails!"

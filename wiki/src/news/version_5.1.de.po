@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2023-08-24 19:56+0000\n"
-"PO-Revision-Date: 2024-05-16 22:54+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"PO-Revision-Date: 2024-11-13 13:37+0000\n"
+"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -54,31 +54,39 @@ msgid ""
 "release of *Tor Browser* [11.0.14](https://blog.torproject.org/new-release-"
 "tor-browser-11014/)."
 msgstr ""
+"Diese Veröffentlichung wurde vom 31. Mai auf den 5. Juni verschoben, da sich "
+"die Veröffentlichung von *Tor Browser* [11.0.14](https://blog.torproject.org/"
+"new-release-tor-browser-11014/) verzögert hat."
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"changes\">Changes and updates</h1>\n"
-msgstr "<h1 id=\"changes\">Änderungen und Aktualisierungen</h1>\n"
+msgstr "<h1 id=\"changes\">Änderungen und Updates</h1>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "Tor Connection assistant"
-msgstr ""
+msgstr "Tor Verbindungsassistent"
 
 #. type: Plain text
 msgid "Tails 5.1 includes many improvements to the Tor Connection assistant:"
 msgstr ""
+"Tails 5.1 umfasst zahlreiche Verbesserungen für den Tor-"
+"Verbindungsassistenten:"
 
 #. type: Bullet: '- '
 msgid ""
 "The *Tor Connection* assistant now automatically fixes the computer clock if "
 "you choose to connect to Tor automatically."
 msgstr ""
+"Der *Tor-Verbindungsassistent* korrigiert jetzt automatisch die Computeruhr, "
+"wenn Sie sich automatisch mit Tor verbinden."
 
 #. type: Plain text
 #, no-wrap
 msgid "  This makes is much easier for people in Asia to circumvent censorship.\n"
 msgstr ""
+"  Dies erleichtert es den Menschen in Asien erheblich, Zensur zu umgehen.\n"
 
 #. type: Plain text
 #, no-wrap
@@ -89,11 +97,20 @@ msgid ""
 "  exception to our policy of only making Internet connections through the Tor\n"
 "  network.\n"
 msgstr ""
+"  Tails lernt die aktuelle Uhrzeit, indem es sich mit dem Captive Portal-"
+"Erkennungsdienst \n"
+"   von [Fedora](https://getfedora.org/) verbindet, der von den meisten Linux-"
+"Distributionen \n"
+"   verwendet wird. Diese Verbindung erfolgt nicht über das Tor-Netzwerk und "
+"stellt eine \n"
+"   Ausnahme von unserer Richtlinie dar, nur über das Tor-Netzwerk "
+"Internetverbindungen \n"
+"herzustellen.\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "  <div class=\"next\">\n"
-msgstr ""
+msgstr "  <div class=\"next\">\n"
 
 #. type: Plain text
 #, no-wrap
@@ -102,6 +119,9 @@ msgid ""
 "  synchronization in our [[design documentation about non-Tor\n"
 "  traffic|contribute/design/Tor_enforcement#non-tor-traffic]].</p>\n"
 msgstr ""
+"  <p>Sie können mehr über unsere Sicherheitsbewertung dieser \n"
+"Zeit-Synchronisation in unserer [[Entwurfsdokumentation über Nicht-Tor-\n"
+"Verkehr|contribute/design/Tor_enforcement#non-tor-traffic]] erfahren.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -113,6 +133,8 @@ msgid ""
 "The time displayed in the top navigation uses the time zone selected when "
 "fixing the clock in the *Tor Connection* assistant."
 msgstr ""
+"Die oben angezeigte Uhrzeit in der Navigationsleiste verwendet die Zeitzone, "
+"die beim Einstellen der Uhr im *Tor Connection*-Assistenten ausgewählt wurde."
 
 #. type: Plain text
 #, no-wrap
@@ -127,16 +149,20 @@ msgid ""
 "The last screen of the *Tor Connection* assistant makes it clear whether you "
 "are connected using Tor bridges or not."
 msgstr ""
+"Der letzte Bildschirm des *Tor-Verbindungsassistenten* macht deutlich, ob "
+"Sie über Tor-Brücken verbunden sind oder nicht."
 
 #. type: Plain text
 #, no-wrap
 msgid "  [[!img bridges.png link=\"no\" alt=\"Connected to Tor successfully with bridges\"]]\n"
 msgstr ""
+"  [[!img bridges.png link=\"no\" alt=\"Erfolgreich mit Tor über Bridges "
+"verbunden\"]]\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "*Unsafe Browser* and captive portals"
-msgstr ""
+msgstr "*Unsicherer Browser* und Captive Portale"
 
 #. type: Bullet: '- '
 msgid ""
@@ -144,22 +170,31 @@ msgid ""
 "to the Tor network yet. This new version makes it easier to understand how "
 "to sign in to the network using a captive portal."
 msgstr ""
+"Wir haben eine neue Startseite für den *Unsicheren Browser* geschrieben, "
+"wenn Sie noch nicht mit dem Tor-Netzwerk verbunden sind. Diese neue Version "
+"erleichtert das Verständnis, wie man sich über ein Captive Portal mit dem "
+"Netzwerk anmeldet."
 
 #. type: Plain text
 #, no-wrap
 msgid "  [[!img doc/anonymous_internet/unsafe_browser/captive_portal.svg link=\"no\" alt=\"Example of captive portal: Free Wi-Fi hotspot\"]]\n"
 msgstr ""
+"  [[!img doc/anonymous_internet/unsafe_browser/captive_portal.svg link=\"no\""
+" alt=\"Beispiel für ein Captive Portal: Kostenloser Wi-Fi-Hotspot\"]]\n"
 
 #. type: Bullet: '- '
 msgid ""
 "Tails now asks for confirmation before restarting when the *Unsafe Browser* "
 "was not enabled in the Welcome Screen. This prevents losing work too easily."
 msgstr ""
+"Tails fragt jetzt um Bestätigung, bevor es neu startet, wenn der *Unsichere "
+"Browser* im Begrüßungsbildschirm nicht aktiviert war. Dies verhindert, dass "
+"Arbeiten zu leicht verloren gehen."
 
 #. type: Plain text
 #, no-wrap
 msgid "  [[!img confirmation.png link=\"no\" alt=\"\"]]\n"
-msgstr ""
+msgstr "  [[!img confirmation.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Title ##
 #, no-wrap
@@ -187,7 +222,7 @@ msgstr ""
 #. type: Title ##
 #, no-wrap
 msgid "Included software"
-msgstr "Enthaltene Software"
+msgstr "Inklusive Software"
 
 #. type: Plain text
 msgid "- Update *tor* to 0.4.7.7."
@@ -228,37 +263,45 @@ msgid ""
 "Give the same instructions on both screens where you have to configure a "
 "bridge. ([[!tails_ticket 18596]])"
 msgstr ""
+"Geben Sie die gleichen Anweisungen auf beiden Bildschirmen, auf denen Sie "
+"eine Bridge konfigurieren müssen. ([[!tails_ticket 18596]])"
 
 #. type: Bullet: '- '
 msgid ""
 "Help rename the default *KeePassXC* database to open it automatically in the "
 "future. ([[!tails_ticket 18966]])"
 msgstr ""
+"Helfen Sie dabei, die Standarddatenbank von *KeePassXC* umzubenennen, damit "
+"sie in Zukunft automatisch geöffnet wird. ([[!tails_ticket 18966]])"
 
 #. type: Bullet: '- '
 msgid ""
 "Fix sharing files using *OnionShare* from the *Files* browser.  ([[!"
 "tails_ticket 18990]])"
 msgstr ""
+"Behebt das Teilen von Dateien mit *OnionShare* im *Dateien*-Browser. ([["
+"!tails_ticket 18990]])"
 
 #. type: Plain text
 #, no-wrap
 msgid "  [[!img onionshare.png link=\"no\" alt=\"Share via OnionShare\"]]\n"
-msgstr ""
+msgstr "  [[!img onionshare.png link=\"no\" alt=\"Über OnionShare teilen\"]]\n"
 
 #. type: Bullet: '- '
 msgid ""
 "Disable search providers in the Activities overview: files, calculator, and "
 "terminal. ([[!tails_ticket 18952]])"
 msgstr ""
+"Deaktiviert die Suchanbieter in der Aktivitätenübersicht: Dateien, "
+"Taschenrechner und Terminal. ([[!tails_ticket 18952]])"
 
 #. type: Plain text
 msgid ""
 "For more details, read our [[!tails_gitweb debian/changelog desc=\"changelog"
 "\"]]."
 msgstr ""
-"Für weitere Details lesen Sie bitte unser [[!tails_gitweb debian/changelog "
-"desc=\"changelog\"]]."
+"Für weitere Details lesen Sie unser [[!tails_gitweb debian/changelog desc="
+"\"Änderungsprotokoll\"]]."
 
 #. type: Plain text
 #, no-wrap
@@ -276,14 +319,14 @@ msgstr "Siehe die Liste der [[Altlasten|support/known_issues]]."
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"get\">Get Tails 5.1</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"get\">Tails 5.1 herunterladen</h1>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To upgrade your Tails USB stick and keep your Persistent Storage"
 msgstr ""
-"So aktualisieren Sie Ihren Tails USB-Stick und behalten Ihren dauerhaften "
-"Speicher"
+"Um Ihren Tails-USB-Stick zu aktualisieren und Ihren beständigen "
+"Datenspeicher beizubehalten"
 
 #. type: Plain text
 msgid "- Automatic upgrades are available from Tails 5.0."
@@ -304,18 +347,18 @@ msgid ""
 "If you cannot do an automatic upgrade or if Tails fails to start after an "
 "automatic upgrade, please try to do a [[manual upgrade|doc/upgrade/#manual]]."
 msgstr ""
-"Wenn Sie kein automatisches Upgrade durchführen können oder wenn Tails nach "
+"Wenn Sie ein automatisches Upgrade nicht durchführen können oder Tails nach "
 "einem automatischen Upgrade nicht startet, versuchen Sie bitte ein [["
 "manuelles Upgrade|doc/upgrade/#manual]]."
 
 #. type: Title ##
 #, no-wrap
 msgid "To install Tails on a new USB stick"
-msgstr "So installieren Sie Tails auf einem neuen USB-Stick"
+msgstr "Um Tails auf einem neuen USB-Stick zu installieren"
 
 #. type: Plain text
 msgid "Follow our installation instructions:"
-msgstr "Folgen Sie unserer Installationsanleitung:"
+msgstr "Befolgen Sie unsere Installationsanweisungen:"
 
 #. type: Bullet: '  - '
 msgid "[[Install from Windows|install/windows]]"
@@ -343,20 +386,22 @@ msgid ""
 "<div class=\"caution\"><p>The Persistent Storage on the USB stick will be lost if\n"
 "you install instead of upgrading.</p></div>\n"
 msgstr ""
-"<div class=\"caution\"><p>Der persistente Speicher auf dem USB-Stick geht "
-"verloren, \n"
-"wenn Sie die Installation statt des Upgrades durchführen.</p></div>\n"
+"<div class=\"caution\"><p>Der beständige Datenspeicher auf dem USB-Stick "
+"geht verloren,\n"
+"wenn Sie installieren anstatt zu aktualisieren.</p></div>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To download only"
-msgstr "Nur zum Herunterladen"
+msgstr "Nur herunterladen"
 
 #. type: Plain text
 msgid ""
 "If you don't need installation or upgrade instructions, you can download "
 "Tails 5.1 directly:"
 msgstr ""
+"Wenn Sie keine Installations- oder Upgrade-Anleitungen benötigen, können Sie "
+"Tails 5.1 direkt herunterladen:"
 
 #. type: Bullet: '  - '
 msgid "[[For USB sticks (USB image)|install/download]]"
@@ -369,8 +414,10 @@ msgstr "[[Für DVDs und virtuelle Maschinen (ISO-Image)|install/download-iso]]"
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"next\">What's coming up?</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"next\">Was kommt als Nächstes?</h1>\n"
 
 #. type: Plain text
 msgid "Tails 5.2 is [[scheduled|contribute/calendar]] for June 28."
 msgstr ""
+"Tails 5.2 ist für den [[geplanten|contribute/calendar]] "
+"Veröffentlichungstermin am 28. Juni vorgesehen."

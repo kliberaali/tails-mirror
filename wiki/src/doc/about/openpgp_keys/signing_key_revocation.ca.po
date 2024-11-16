@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2022-05-24 14:10+0200\n"
-"PO-Revision-Date: 2023-12-17 14:19+0000\n"
+"POT-Creation-Date: 2024-10-07 10:47+0200\n"
+"PO-Revision-Date: 2024-10-15 21:09+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -30,6 +30,22 @@ msgid ""
 msgstr ""
 "Aquest document proposa un mecanisme per a la distribució i activació del "
 "certificat de revocació de la clau de signatura de Tails."
+
+#. type: Title =
+#, no-wrap
+msgid "Status"
+msgstr "Estat"
+
+#. type: Plain text
+msgid "This document is obsolete."
+msgstr "Aquest document és obsolet."
+
+#. type: Plain text
+msgid ""
+"It will be simplified or removed by [[!tails_gitlab tails/summit/-/"
+"issues/36]]."
+msgstr ""
+"Serà simplificat o eliminat per [[!tails_gitlab tails/summit/-/issues/36]]."
 
 #. type: Title =
 #, no-wrap
@@ -361,7 +377,7 @@ msgstr ""
 
 #. type: Plain text
 msgid "Note: In all this document, 'us' refers to the Board."
-msgstr "Nota: en tot aquest document, \"nosaltres\" fa referència a la Junta."
+msgstr "Nota: en tot aquest document, «nosaltres» fa referència a la Junta."
 
 #. type: Plain text
 msgid "You can read a complete description of the distribution mechanism on:"
@@ -427,7 +443,7 @@ msgid ""
 "Each person from the Board, group A, has a *different* share, A1, A2, ..., "
 "An."
 msgstr ""
-"Cada persona de la Junta, grup A, té una quota *diferent*, A1, A2, ..., An."
+"Cada persona de la Junta, grup A, té una part *diferent*, A1, A2, …, An."
 
 #. type: Plain text
 msgid ""
@@ -494,8 +510,8 @@ msgstr ""
 "No dubteu a fer una còpia de seguretat del fitxer, però també us podem "
 "demanar que l'elimineu en algun moment i hauríeu de poder saber si encara en "
 "teniu una còpia o no. Està bé perdre la vostra part sempre que ens digueu "
-"que l'heu perdut. De fet, és pitjor tenir encara una còpia de la quota \"en "
-"algun lloc\" mentre penseu que no, que perdre-la per error."
+"que l'heu perdut. De fet, és pitjor tenir encara una còpia de la quota «en "
+"algun lloc» mentre penseu que no, que perdre-la per error."
 
 #. type: Plain text
 msgid ""
@@ -581,12 +597,13 @@ msgid ""
 "might do so for example to:"
 msgstr ""
 "En cas que necessitem comunicar-nos amb vosaltres sobre aquest mecanisme de "
-"revocació en el futur, sempre ho farem a través de la llista de correu tails@"
-"boum.org. Ho podríem fer per exemple per:"
+"revocació en el futur, sempre ho farem a través de la llista de correu "
+"tails@boum.org. Ho podríem fer per exemple per:"
 
 #. type: Bullet: '  - '
 msgid "Ask you to send your share to a new member of your group."
-msgstr "Demanar-vos que envieu la vostra acció a un nou membre del vostre grup."
+msgstr ""
+"Demanar-vos que envieu la vostra acció a un nou membre del vostre grup."
 
 #. type: Bullet: '  - '
 msgid ""
@@ -727,8 +744,7 @@ msgid ""
 "   The tails@boum.org mailing list has its own OpenPGP key, which is\n"
 "   signed by the Tails signing key itself:\n"
 msgstr ""
-"   La llista de correu tails@boum.org té la seva pròpia clau OpenPGP, que "
-"està\n"
+"   La llista de correu tails@boum.org té la seva pròpia clau OpenPGP, que està\n"
 "   signada per la pròpia clau de signatura de Tails:\n"
 
 #. type: Plain text
@@ -791,8 +807,7 @@ msgid ""
 "</pre>\n"
 msgstr ""
 "XXX: Copieu el correu electrònic d'invitació:\n"
-"XXX: - Afegiu \"Podeu llegir una descripció completa del mecanisme de "
-"distribució a:\"\n"
+"XXX: - Afegiu \"Podeu llegir una descripció completa del mecanisme de distribució a:\"\n"
 "XXX: - Atureu-vos abans de \"Podem comptar amb vosaltres per a això?\"\n"
 "</pre>\n"
 
@@ -806,8 +821,8 @@ msgid ""
 "Send the [[invitation email|signing_key_revocation#invitation]] to the new "
 "member."
 msgstr ""
-"Envieu el [[correu electrònic d'invitació|signing_key_revocation#invitation]]"
-" al nou membre."
+"Envieu el [[correu electrònic d'invitació|"
+"signing_key_revocation#invitation]] al nou membre."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -823,8 +838,7 @@ msgid ""
 "   Unfortunately, this reveals some membership information to these two\n"
 "   people.\n"
 msgstr ""
-"   Malauradament, això revela informació sobre la pertinença d'aquestes "
-"dues\n"
+"   Malauradament, això revela informació sobre la pertinença d'aquestes dues\n"
 "   persones.\n"
 
 #. type: Bullet: '1. '

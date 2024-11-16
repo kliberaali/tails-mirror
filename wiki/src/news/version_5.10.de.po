@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-04-05 17:54+0000\n"
-"PO-Revision-Date: 2023-12-05 10:42+0000\n"
+"PO-Revision-Date: 2024-11-02 20:10+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -41,30 +41,38 @@ msgstr "[[!tag announce]]\n"
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"changes\">Changes and updates</h1>\n"
-msgstr "<h1 id=\"changes\">Änderungen und Aktualisierungen</h1>\n"
+msgstr "<h1 id=\"changes\">Änderungen und Updates</h1>\n"
 
 #. type: Plain text
 msgid ""
 "- Update *Tor Browser* to [12.0.3](https://blog.torproject.org/new-release-"
 "tor-browser-1203)."
 msgstr ""
+"- Updated *Tor Browser* auf [12.0.3](https://blog.torproject.org/new-release-"
+"tor-browser-1203)."
 
 #. type: Plain text
 msgid ""
 "- Ask for confirmation when starting without unlocking the Persistent "
 "Storage."
 msgstr ""
+"- Bestätigung anfordern, wenn ohne Entsperren des persistenten Speichers "
+"gestartet wird."
 
 #. type: Plain text
 #, no-wrap
 msgid "  [[!img unlock.png link=\"no\" alt=\"Do you really want to start Tails without unlocking your Persistent Storage?\"]]\n"
 msgstr ""
+"  [[!img unlock.png link=\"no\" alt=\"Möchten Sie Tails wirklich ohne das "
+"Entsperren Ihres persistenten Speichers starten?\"]]\n"
 
 #. type: Plain text
 msgid ""
 "- Update our [[documentation on the Persistent Storage|doc/"
 "persistent_storage]]."
 msgstr ""
+"- Aktualisiert unsere [[Dokumentation zum beständigen Datenspeicher|doc/"
+"persistent_storage]]."
 
 #. type: Plain text
 #, no-wrap
@@ -76,10 +84,12 @@ msgid ""
 "- Avoid crashing when the download of an upgrade is stopped and resumed. ([[!"
 "tails_ticket 18435]])"
 msgstr ""
+"- Vermeidet Abstürze, wenn der Download eines Upgrades gestoppt und "
+"fortgesetzt wird. ([[!tails_ticket 18435]])"
 
 #. type: Plain text
 msgid "- Solve a possible privilege escalation through a symlink attack."
-msgstr ""
+msgstr "- Behebt eine mögliche Privilegienerhöhung durch einen Symlink-Angriff."
 
 #. type: Plain text
 #, no-wrap
@@ -89,11 +99,17 @@ msgid ""
 "  to reading arbitrary files on the system. It might have been possible to use\n"
 "  this as part of an exploit chain to gain root privileges.\n"
 msgstr ""
+"  Dennis Brinkrolf entdeckte, dass ein Angreifer, der bereits beliebigen "
+"Code\n"
+"  als der Amnesie-Benutzer in Tails 5.9 ausführen konnte, seine Privilegien\n"
+"  hätte erhöhen können, um beliebige Dateien im System zu lesen. Es könnte\n"
+"  möglich gewesen sein, dies als Teil einer Exploit-Kette zu verwenden,\n"
+"  um Root-Rechte zu erlangen.\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h2>Persistent Storage</h2>\n"
-msgstr ""
+msgstr "<h2>Beständiger Datenspeicher</h2>\n"
 
 #. type: Bullet: '- '
 msgid ""
@@ -106,14 +122,17 @@ msgid ""
 "Solve some cases of failure to activate the Persistent Storage by bumping "
 "the unlocking timeout to 120 seconds. ([[!tails_ticket 19432]])"
 msgstr ""
+"Behebt einige Fälle, in denen der beständige Datenspeicher nicht aktiviert "
+"werden kann, indem das Entsperren-Timeout auf 120 Sekunden erhöht wurde. ([["
+"!tails_ticket 19432]])"
 
 #. type: Plain text
 msgid ""
 "For more details, read our [[!tails_gitweb debian/changelog "
 "desc=\"changelog\"]]."
 msgstr ""
-"Für weitere Details lesen Sie bitte unser [[!tails_gitweb debian/changelog "
-"desc=\"changelog\"]]."
+"Für weitere Details lesen Sie unser [[!tails_gitweb debian/changelog desc="
+"\"Änderungsprotokoll\"]]."
 
 #. type: Plain text
 #, no-wrap
@@ -150,12 +169,14 @@ msgstr "Siehe die Liste der [[Altlasten|support/known_issues]]."
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"get\">Get Tails 5.10</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"get\">Tails 5.10 herunterladen</h1>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To upgrade your Tails USB stick and keep your Persistent Storage"
-msgstr "So aktualisieren Sie Ihren Tails USB-Stick und behalten Ihren dauerhaften Speicher"
+msgstr ""
+"Um Ihren Tails-USB-Stick zu aktualisieren und Ihren beständigen "
+"Datenspeicher beizubehalten"
 
 #. type: Plain text
 msgid "- Automatic upgrades are available from Tails 5.0 or later to 5.10."
@@ -175,18 +196,18 @@ msgid ""
 "If you cannot do an automatic upgrade or if Tails fails to start after an "
 "automatic upgrade, please try to do a [[manual upgrade|doc/upgrade/#manual]]."
 msgstr ""
-"Wenn Sie kein automatisches Upgrade durchführen können oder wenn Tails nach "
-"einem automatischen Upgrade nicht startet, versuchen Sie bitte ein "
-"[[manuelles Upgrade|doc/upgrade/#manual]]."
+"Wenn Sie ein automatisches Upgrade nicht durchführen können oder Tails nach "
+"einem automatischen Upgrade nicht startet, versuchen Sie bitte ein [["
+"manuelles Upgrade|doc/upgrade/#manual]]."
 
 #. type: Title ##
 #, no-wrap
 msgid "To install Tails on a new USB stick"
-msgstr "So installieren Sie Tails auf einem neuen USB-Stick"
+msgstr "Um Tails auf einem neuen USB-Stick zu installieren"
 
 #. type: Plain text
 msgid "Follow our installation instructions:"
-msgstr "Folgen Sie unserer Installationsanleitung:"
+msgstr "Befolgen Sie unsere Installationsanweisungen:"
 
 #. type: Bullet: '  - '
 msgid "[[Install from Windows|install/windows]]"
@@ -214,19 +235,22 @@ msgid ""
 "<div class=\"caution\"><p>The Persistent Storage on the USB stick will be lost if\n"
 "you install instead of upgrading.</p></div>\n"
 msgstr ""
-"<div class=\"caution\"><p>Der persistente Speicher auf dem USB-Stick geht verloren, \n"
-"wenn Sie die Installation statt des Upgrades durchführen.</p></div>\n"
+"<div class=\"caution\"><p>Der beständige Datenspeicher auf dem USB-Stick "
+"geht verloren,\n"
+"wenn Sie installieren anstatt zu aktualisieren.</p></div>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To download only"
-msgstr "Nur zum Herunterladen"
+msgstr "Nur herunterladen"
 
 #. type: Plain text
 msgid ""
 "If you don't need installation or upgrade instructions, you can download "
 "Tails 5.10 directly:"
 msgstr ""
+"Wenn Sie keine Installations- oder Upgrade-Anweisungen benötigen, können Sie "
+"Tails 5.10 direkt herunterladen:"
 
 #. type: Bullet: '  - '
 msgid "[[For USB sticks (USB image)|install/download]]"
@@ -239,8 +263,8 @@ msgstr "[[Für DVDs und virtuelle Maschinen (ISO-Image)|install/download-iso]]"
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"next\">What's coming up?</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"next\">Was kommt als Nächstes?</h1>\n"
 
 #. type: Plain text
 msgid "Tails 5.11 is [[scheduled|contribute/calendar]] for March 14."
-msgstr ""
+msgstr "Tails 5.11 ist [[geplant|contribute/calendar]] für den 14. März."

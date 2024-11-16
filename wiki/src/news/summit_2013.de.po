@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-04-05 17:54+0000\n"
-"PO-Revision-Date: 2023-11-24 10:42+0000\n"
+"PO-Revision-Date: 2024-11-13 13:35+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -67,6 +67,12 @@ msgid ""
 "Tails: the 1.0, 1.1 and 2.0 milestones are now pretty well defined, and we "
 "even were bold enough to draft goals for 3.0."
 msgstr ""
+"Unsere Sichtweise spiegelt sich zunächst in unserer **aktualisierten "
+"Roadmap** wider: Wir haben jetzt eine klarere Vorstellung davon, worauf wir "
+"uns in den nächsten großen Tails-Versionen konzentrieren wollen. Die "
+"Meilensteine für die Versionen 1.0, 1.1 und 2.0 sind nun recht gut "
+"definiert, und wir waren sogar mutig genug, Ziele für Version 3.0 zu "
+"entwerfen."
 
 #. type: Plain text
 msgid ""
@@ -76,6 +82,12 @@ msgid ""
 "that could benefit most from a few new dedicated contributors. We will "
 "publish targeted calls for help in the next few months."
 msgstr ""
+"Ein weiterer wichtiger Aspekt zu diesem Thema war, dass wir **es einfacher "
+"machen müssen, zu Tails beizutragen**. Wir haben viele Verbesserungen "
+"aufgelistet, die in dieser Richtung vorgenommen werden könnten, insbesondere "
+"auf der Website. Wir haben auch Bereiche identifiziert, die am meisten von "
+"einigen neuen engagierten Mitwirkenden profitieren könnten. In den nächsten "
+"Monaten werden wir gezielte Aufrufe zur Hilfe veröffentlichen."
 
 #. type: Plain text
 msgid ""
@@ -83,6 +95,9 @@ msgid ""
 "contributors, to make more workload sharing possible, and to be able to "
 "provide better user support. In short:"
 msgstr ""
+"Wir haben auch unsere **Kommunikationskanäle neu gestaltet**, um die "
+"Beteiligung neuer Mitwirkender zu erleichtern, um mehr Arbeitsbelastung zu "
+"teilen und um besseren Benutzersupport bieten zu können. Kurz gesagt:"
 
 #. type: Bullet: '  * '
 msgid ""
@@ -91,24 +106,35 @@ msgid ""
 "private, encrypted one will receive bug reports, while a public one will be "
 "dedicated to user support."
 msgstr ""
+"Unsere Mailinglisten haben derzeit ziemlich viel Verkehr. Das könnte die "
+"Leute davon abhalten, sie zu lesen. Daher werden wir zwei spezialisierte "
+"Mailinglisten erstellen: Eine private, verschlüsselte Liste wird Bugberichte "
+"erhalten, während eine öffentliche Liste dem Benutzersupport gewidmet sein "
+"wird."
 
 #. type: Bullet: '  * '
 msgid ""
 "A growing FAQ will be assembled: it will be a tool for self-service help, "
 "and should make support work less repetitive."
 msgstr ""
+"Eine wachsende FAQ wird zusammengestellt: Sie wird ein Werkzeug für die "
+"Selbsthilfe sein und sollte die Support-Arbeit weniger repetitiv gestalten."
 
 #. type: Bullet: '  * '
 msgid ""
 "In a few months, we will evaluate how all this fares and we will reconsider "
 "web support, which is postponed for the moment."
 msgstr ""
+"In ein paar Monaten werden wir bewerten, wie sich all dies entwickelt, und "
+"wir werden den Websupport, der im Moment verschoben ist, erneut überdenken."
 
 #. type: Plain text
 msgid ""
 "Still, the tails-dev mailing list remains the main communication channel for "
 "development and project-wide discussions."
 msgstr ""
+"Dennoch bleibt die tails-dev-Mailingliste der Hauptkommunikationskanal für "
+"Entwicklungs- und projektweite Diskussionen."
 
 #. type: Plain text
 msgid ""
@@ -116,6 +142,9 @@ msgid ""
 "have set up a year ago, such as our time-based release schedule and a formal "
 "merge policy."
 msgstr ""
+"Dieser Gipfel gab uns die Möglichkeit, **Prozesse zu bewerten und zu "
+"verfeinern**, die wir vor einem Jahr eingerichtet haben, wie unseren "
+"zeitbasierten Release-Zeitplan und eine formelle Zusammenführungsrichtlinie."
 
 #. type: Plain text
 msgid ""
@@ -126,11 +155,18 @@ msgid ""
 "more of that in the future: these sessions are great times to **start "
 "contributing** to Tails!"
 msgstr ""
+"Abschließend wird das Experiment mit den **öffentlichen Entwicklungstreffen**"
+" verlängert, und wir werden weiterhin monatliche **Low Hanging Fruits-"
+"Sitzungen** abhalten. Diese Sitzungen sind nicht nur sehr nützlich, um Tails "
+"zu verbessern, sondern wir haben uns auch gefreut, kürzlich neue Leute bei "
+"diesen Treffen begrüßen zu dürfen. Wir hoffen, dass wir in Zukunft noch mehr "
+"davon sehen: Diese Sitzungen sind großartige Gelegenheiten, um "
+"**beizutragen** und Tails zu unterstützen!"
 
 #. type: Title #
 #, no-wrap
 msgid "Hack"
-msgstr ""
+msgstr "Hack"
 
 #. type: Plain text
 msgid ""
@@ -149,6 +185,13 @@ msgid ""
 "involved! Many thanks go to Riseup for hosting the Redmine instance we use.  "
 "Note that we will keep using ikiwiki for blueprints."
 msgstr ""
+"Die auffälligste technische Änderung, die während des Gipfels stattfand, war "
+"vielleicht unser **Umstieg auf Redmine** zur Verwaltung unserer Aufgaben und "
+"Pläne. Wir nutzen das volle Potenzial von Redmine noch nicht, aber es fühlt "
+"sich bereits viel weniger chaotisch an als zuvor. Hoffentlich wird dies "
+"anderen helfen, sich zu engagieren! Ein herzlicher Dank geht an Riseup für "
+"das Hosting der von uns verwendeten Redmine-Instanz. Bitte beachten Sie, "
+"dass wir weiterhin ikiwiki für die Blaupausen verwenden werden."
 
 #. type: Plain text
 msgid ""
@@ -166,12 +209,20 @@ msgid ""
 "6015 desc=\"a few dozens tickets\"]] were created. Did we mention that any "
 "kind of help is warmly welcome? :)"
 msgstr ""
+"Wir haben etwas Zeit damit verbracht, Probleme mit frühen Versionen von **"
+"Tails basierend auf Debian Wheezy** aufzulisten. Jetzt ist uns klarer, was "
+"noch zu tun ist: [[!tails_ticket 6015 desc=\"ein paar Dutzend Tickets\"]] "
+"wurden erstellt. Haben wir erwähnt, dass jede Art von Hilfe herzlich "
+"willkommen ist? :)"
 
 #. type: Plain text
 msgid ""
 "Our **Jenkins instance** also had been taken care of: it is getting closer "
 "to something we can use and rely upon as part of our daily workflow."
 msgstr ""
+"Unsere **Jenkins-Instanz** wurde ebenfalls betreut: Sie kommt näher an "
+"etwas, das wir als Teil unseres täglichen Arbeitsablaufs nutzen und auf das "
+"wir uns verlassen können."
 
 #. type: Plain text
 msgid ""
@@ -179,6 +230,9 @@ msgid ""
 "the installation of Dasher and a first step towards the replacement of "
 "TrueCrypt."
 msgstr ""
+"Viele Branches wurden **für die bevorstehende Version 0.20 zusammengeführt**"
+", einschließlich der Installation von Dasher und einem ersten Schritt in "
+"Richtung der Ablösung von TrueCrypt."
 
 #. type: Plain text
 msgid ""
@@ -186,11 +240,16 @@ msgid ""
 "precise, as well as our explanation of the way random nicknames are "
 "generated for Pidgin accounts."
 msgstr ""
+"Die **Dokumentation zu Pidgin und OTR** wurde überarbeitet, um klarer und "
+"präziser zu sein, ebenso wie unsere Erklärung zur Generierung zufälliger "
+"Spitznamen für Pidgin-Konten."
 
 #. type: Plain text
 msgid ""
 "More steps have also been done towards **not starting Iceweasel** on startup."
 msgstr ""
+"Es wurden weitere Schritte unternommen, um **Iceweasel** beim Start nicht zu "
+"starten."
 
 #. type: Title #
 #, no-wrap

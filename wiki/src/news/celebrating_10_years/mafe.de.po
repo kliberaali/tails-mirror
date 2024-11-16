@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2023-09-04 09:56+0200\n"
-"PO-Revision-Date: 2023-11-28 14:42+0000\n"
+"PO-Revision-Date: 2024-10-21 08:09+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -52,32 +52,32 @@ msgstr "3 Würfel dehydrierte Gemüsebrühe"
 
 #. type: Bullet: '* '
 msgid "2 teaspoons of chili powder (or fresh)"
-msgstr ""
+msgstr "2 Teelöffel Chilipulver (oder frisch)"
 
 #. type: Bullet: '* '
 msgid "Salt"
-msgstr ""
+msgstr "Salz"
 
 #. type: Title ##
 #, no-wrap
 msgid "Main ingredients"
-msgstr ""
+msgstr "Hauptzutaten"
 
 #. type: Bullet: '* '
 msgid "3 big onions"
-msgstr ""
+msgstr "3 große Zwiebeln"
 
 #. type: Bullet: '* '
 msgid "2.5 kg sweet potatoes 🍠 (yes! U+1F360 is \"ROASTED SWEET POTATO\"!)"
-msgstr ""
+msgstr "2,5 kg Süßkartoffeln 🍠 (ja! U+1F360 ist \"GERÖSTETE SÜßKARTOFFEL\"!)"
 
 #. type: Bullet: '* '
 msgid "800 g. crushed tomatoes (canned is fine)"
-msgstr ""
+msgstr "800 gr. zerdrückte Tomaten (aus der Dose ist in Ordnung)"
 
 #. type: Bullet: '* '
 msgid "400 g. smooth peanut butter"
-msgstr ""
+msgstr "400 g glatte Erdnussbutter"
 
 #. type: Bullet: '* '
 msgid ""
@@ -87,7 +87,7 @@ msgstr ""
 
 #. type: Bullet: '* '
 msgid "4 table spoons sunflower oil"
-msgstr ""
+msgstr "4 Esslöffel Sonnenblumenöl"
 
 #. type: Bullet: '* '
 msgid ""
@@ -113,19 +113,26 @@ msgid ""
 "Prepare the yof by mixing (preferably with an electrical mixer)  all "
 "ingredients into a paste."
 msgstr ""
+"Bereiten Sie den Joghurt vor, indem Sie alle Zutaten (vorzugsweise mit einem "
+"elektrischen Mixer) zu einer Paste vermischen."
 
 #. type: Bullet: '2.  '
 msgid "Peel and chop both onions and sweet potatoes into big pieces."
 msgstr ""
+"Schälen und schneiden Sie sowohl die Zwiebeln als auch die Süßkartoffeln in "
+"große Stücke."
 
 #. type: Bullet: '3.  '
 msgid ""
 "Heat the sunflower oil in a pot (will need a lid later!) for the main dish."
 msgstr ""
+"Erhitzen Sie das Sonnenblumenöl in einem Topf (später wird ein Deckel "
+"benötigt!) für das Hauptgericht."
 
 #. type: Bullet: '4.  '
 msgid "Add the yof and stir for 2 minutes on medium heat."
 msgstr ""
+"Fügen Sie das Yof hinzu und rühren Sie 2 Minuten bei mittlerer Hitze um."
 
 #. type: Bullet: '5.  '
 msgid "Add onions."

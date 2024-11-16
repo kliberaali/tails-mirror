@@ -1,5 +1,5 @@
 {# Jinja2 template used by bin/generate-call-for-manual-testers -#}
-To: tails-manual-testers@boum.org
+To: rm@tails.net, sajolida@pimienta.org
 Subject: Testing Tails {{version}}
 
 Hi,

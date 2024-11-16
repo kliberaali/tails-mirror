@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2023-12-21 23:11+0000\n"
-"PO-Revision-Date: 2023-11-28 14:43+0000\n"
+"PO-Revision-Date: 2024-11-02 20:10+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -53,18 +53,15 @@ msgstr "Dieses neue Prüfverfahren ist:"
 
 #. type: Plain text
 msgid "- Simpler and faster for first-time users"
-msgstr ""
+msgstr "- Einfacher und schneller für Erstbenutzer"
 
 #. type: Plain text
 msgid "- Compatible with more web browsers, for example, Edge and Safari"
-msgstr ""
+msgstr "- Kompatibel mit mehr Webbrowsern, zum Beispiel Edge und Safari"
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "[[!meta title=\"Deprecation of the Tails Verification extension\"]]\n"
 msgid "- As secure as the *Tails Verification* extension"
-msgstr "[[!meta title=\"Abschaffung der Tails-Verifizierungserweiterung\"]]\n"
+msgstr "- So sicher wie die *Tails Verification*-Erweiterung"
 
 #. type: Plain text
 msgid ""
@@ -73,40 +70,57 @@ msgid ""
 "procedure will greatly increase the number of downloads being verified and "
 "improve the security of our users."
 msgstr ""
+"Aus den Protokollen auf unserer Website scheint es, dass derzeit nur eine "
+"Minderheit der Downloads verifiziert wird. Wir glauben, dass dieses "
+"vereinfachte Verifizierungsverfahren die Anzahl der verifizierten Downloads "
+"erheblich erhöhen und die Sicherheit unserer Nutzer verbessern wird."
 
 #. type: Plain text
 msgid ""
 "Users of the *Tails Verification* extension can safely remove it from their "
 "browser. They will be reminded to do so on the download page."
 msgstr ""
+"Benutzer der *Tails Verification*-Erweiterung können sie sicher aus ihrem "
+"Browser entfernen. Sie werden auf der Download-Seite daran erinnert, dies zu "
+"tun."
 
 #. type: Plain text
 msgid ""
 "We will remove the *Tails Verification* extension from the Firefox and "
 "Chrome stores in a few days."
 msgstr ""
+"Wir werden die *Tails Verification*-Erweiterung in den nächsten Tagen aus "
+"den Firefox- und Chrome-Stores entfernen."
 
 #. type: Plain text
 msgid "The other 2 verification techniques are still available:"
-msgstr ""
+msgstr "Die anderen 2 Verifizierungstechniken sind weiterhin verfügbar:"
 
 #. type: Bullet: '- '
 msgid ""
 "If you download Tails using BitTorrent, your BitTorrent client automatically "
 "verifies the checksum of the Tails image when the download finishes."
 msgstr ""
+"Wenn Sie Tails über BitTorrent herunterladen, überprüft Ihr BitTorrent-"
+"Client automatisch die Prüfziffer des Tails-Images, wenn der Download "
+"abgeschlossen ist."
 
 #. type: Bullet: '- '
 msgid ""
 "If you know OpenPGP, you can verify your Tails image using an OpenPGP "
 "signature."
 msgstr ""
+"Wenn Sie OpenPGP kennen, können Sie Ihr Tails-Image mit einer OpenPGP-"
+"Signatur verifizieren."
 
 #. type: Plain text
 msgid ""
 "Special thanks to [Mike Meixler](https://www.meixler-tech.com/) who donated "
 "his time to help us with the verification JavaScript!"
 msgstr ""
+"Ein besonderer Dank geht an [Mike Meixler](https://www.meixler-tech.com/), "
+"der uns seine Zeit gespendet hat, um uns mit dem Verifizierungs-JavaScript "
+"zu helfen!"
 
 #. type: Plain text
 msgid ""
@@ -122,6 +136,9 @@ msgid ""
 "See also our [[design document on the security and threat model of the "
 "download verification|contribute/design/download_verification]]."
 msgstr ""
+"Siehen Sie auch unser [[Entwurfsdokument zum Sicherheits- und "
+"Bedrohungsmodell der Download-Verifizierung|contribute/design/"
+"download_verification]]."
 
 #~ msgid ""
 #~ "- Simpler and faster for first-time users - Compatible with more web "

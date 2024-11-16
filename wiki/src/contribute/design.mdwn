@@ -824,7 +824,7 @@ Users can send feedback in several ways to Tails developers.
 A [[!tails_gitlab desc="task tracker"]] is available.
 Users can also send email to the private [[developers mailing
 list|about/contact#tails]] or to the private [[support mailing
-list|about/contact#tails-support-private]].
+list|about/contact#support]].
 
 A dedicated application called *WhisperBack*
 is also available in every running Tails copy. WhisperBack allows
@@ -902,6 +902,10 @@ Status extension provides a permanent visual indication of whether Tor
 has bootstrapped already.
 
 - [[!tails_gitweb_dir config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js]]
+
+### 3.6.2 IPv6
+
+See [[the dedicated design document|design/ipv6]].
 
 <a id="dns"></a>
 

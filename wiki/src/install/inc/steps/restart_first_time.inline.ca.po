@@ -7,9 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-06-04 11:39+0000\n"
-"PO-Revision-Date: 2024-06-04 21:53+0000\n"
-"Last-Translator: Ricard Rodríguez <rcard@insicuri.net>\n"
+"POT-Creation-Date: 2024-10-09 13:39+0000\n"
+"PO-Revision-Date: 2024-10-15 21:09+0000\n"
+"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
@@ -422,13 +422,14 @@ msgstr "<div class=\"step-image windows linux mac\">[[!img install/inc/infograph
 
 #. type: Plain text
 #, no-wrap
-msgid "<h2 class=\"clone upgrade\">Starting Tails</h2>\n"
-msgstr "<h2 class=\"clone upgrade\">Iniciar Tails</h2>\n"
+msgid "<h2 class=\"upgrade-os upgrade-tails\">Starting the intermediary Tails</h2>\n"
+msgstr ""
+"<h2 class=\"upgrade-os upgrade-tails\">Iniciar el Tails intermediari</h2>\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "<div class=\"step-image clone upgrade\">[[!img install/inc/infography/tails.png link=\"no\" alt=\"\"]]</div>\n"
-msgstr "<div class=\"step-image clone upgrade\">[[!img install/inc/infography/tails.png link=\"no\" alt=\"\"]]</div>\n"
+msgid "<h2 class=\"clone upgrade-clone\">Starting the other Tails</h2>\n"
+msgstr "<h2 class=\"clone upgrade-clone\">Iniciar l'altre Tails</h2>\n"
 
 #. type: Bullet: '1. '
 msgid "After the Boot Menu, a loading screen appears."
@@ -437,9 +438,7 @@ msgstr "Després del Menú d'Arrencada, apareix una pantalla de càrrega."
 #. type: Plain text
 #, no-wrap
 msgid "   [[!img inc/screenshots/plymouth.png class=\"screenshot\" link=\"no\" alt=\"\"]]\n"
-msgstr ""
-"   [[!img inc/screenshots/plymouth.png class=\"screenshot\" link=\"no\" alt="
-"\"\"]]\n"
+msgstr "   [[!img inc/screenshots/plymouth.png class=\"screenshot\" link=\"no\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -482,6 +481,10 @@ msgstr "Després de 15&ndash;30 segons, apareix l'escriptori de Tails."
 #, no-wrap
 msgid "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\"\"]]\n"
+
+#, no-wrap
+#~ msgid "<div class=\"step-image clone upgrade\">[[!img install/inc/infography/tails.png link=\"no\" alt=\"\"]]</div>\n"
+#~ msgstr "<div class=\"step-image clone upgrade\">[[!img install/inc/infography/tails.png link=\"no\" alt=\"\"]]</div>\n"
 
 #, fuzzy, no-wrap
 #~ msgid "<div class=\"state-image\">[[!img install/inc/infography/tails-usb.png link=\"no\" alt=\"Tails USB stick\"]]</div>\n"

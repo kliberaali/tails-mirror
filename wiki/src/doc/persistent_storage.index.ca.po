@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-02-26 12:26+0100\n"
-"PO-Revision-Date: 2024-02-28 19:50+0000\n"
+"POT-Creation-Date: 2024-10-07 10:47+0200\n"
+"PO-Revision-Date: 2024-10-18 20:09+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -38,13 +38,6 @@ msgstr ""
 
 #. type: Bullet: '  * '
 msgid ""
-"[[Installing additional software|persistent_storage/additional_software]]"
-msgstr ""
-"[[Instal·lació de programari addicional|persistent_storage/"
-"additional_software]]"
-
-#. type: Bullet: '  * '
-msgid ""
 "[[Making a backup of your Persistent Storage|persistent_storage/backup]]"
 msgstr ""
 "[[Fer una còpia de seguretat de l'Emmagatzematge Persistent|"
@@ -53,6 +46,21 @@ msgstr ""
 #. type: Bullet: '  * '
 msgid "[[Deleting the Persistent Storage|persistent_storage/delete]]"
 msgstr "[[Suprimir l'Emmagatzematge Persistent|persistent_storage/delete]]"
+
+#. type: Plain text
+msgid ""
+"- [[Installing additional software|persistent_storage/additional_software]]"
+msgstr ""
+"- [[Instal·lació de programari addicional|persistent_storage/"
+"additional_software]]"
+
+#. type: Bullet: '  * '
+msgid ""
+"[[Converting dangerous documents to safe PDFs using *Dangerzone*|"
+"persistent_storage/additional_software/dangerzone]]"
+msgstr ""
+"[[Conversió de documents perillosos en fitxers PDF segurs mitjançant "
+"*Dangerzone*|persistent_storage/additional_software/dangerzone]]"
 
 #. type: Plain text
 msgid "- Advanced topics on the Persistent Storage"
@@ -75,17 +83,36 @@ msgstr ""
 "persistent_storage/open]]"
 
 #. type: Bullet: '  * '
+msgid "Recovering data from the Persistent Storage"
+msgstr "Recuperació de dades de l'Emmagatzematge Persistent"
+
+#. type: Bullet: '    - '
+#, fuzzy
+#| msgid ""
+#| "[[Recover the Persistent Storage of a broken Tails|persistent_storage/"
+#| "recover]]"
 msgid ""
-"[[Recover the Persistent Storage of a broken Tails|persistent_storage/"
-"recover]]"
+"[[Recovering data from the Persistent Storage when Tails doesn't start|"
+"persistent_storage/recover]]"
 msgstr ""
 "[[Recuperació de l'Emmagatzematge Persistent d'un Tails trencat|"
 "persistent_storage/recover]]"
 
-#. type: Bullet: '  * '
+#. type: Bullet: '    - '
+#, fuzzy
+#| msgid ""
+#| "[[Recover the Persistent Storage of a broken Tails|persistent_storage/"
+#| "recover]]"
 msgid ""
-"[[Checking the file system of the Persistent Storage|persistent_storage/"
-"check]]"
+"[[Recovering data from the Persistent Storage when it has file system errors|"
+"persistent_storage/fsck]]"
 msgstr ""
-"[[Comprovació del sistema de fitxers de l'Emmagatzematge Persistent|"
-"persistent_storage/check]]"
+"[[Recuperació de l'Emmagatzematge Persistent d'un Tails trencat|"
+"persistent_storage/recover]]"
+
+#~ msgid ""
+#~ "[[Checking the file system of the Persistent Storage|persistent_storage/"
+#~ "check]]"
+#~ msgstr ""
+#~ "[[Comprovació del sistema de fitxers de l'Emmagatzematge Persistent|"
+#~ "persistent_storage/check]]"

@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-05-27 21:54+0000\n"
-"PO-Revision-Date: 2024-05-11 12:53+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"PO-Revision-Date: 2024-10-17 09:09+0000\n"
+"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -87,21 +87,17 @@ msgid ""
 "connection can know that. In this case, your MAC address can **reveal that you are\n"
 "a Tor user**.\n"
 msgstr ""
+"1. Es sei denn, Sie entscheiden sich, [[zu verbergen, dass Sie sich mit dem "
+"Tor-Netzwerk verbinden|anonymous_internet/tor]], kann jemand, der Ihre "
+"Internetverbindung überwacht, dies feststellen. In diesem Fall kann Ihre MAC-"
+"Adresse **offenbaren, dass Sie ein Tor-Nutzer sind**.\n"
 
 #. type: Title =
-#, fuzzy, no-wrap
-#| msgid "What is MAC address spoofing?"
+#, no-wrap
 msgid "What is MAC address anonymization?"
-msgstr "Was ist MAC-Addressen Spoofing?"
+msgstr "Was ist MAC-Addressen Anonymisierung?"
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "Tails can temporarily change the MAC address of your network interfaces "
-#| "to random values for the time of a working session. This is what we call "
-#| "\"MAC address spoofing\". MAC address spoofing in Tails hides the serial "
-#| "number of your network interface, and so to some extend, who you are, to "
-#| "the local network."
 msgid ""
 "When MAC address anonymization is enabled, Tails temporarily changes the MAC "
 "addresses of your network interfaces to random values for the time of your "
@@ -109,21 +105,13 @@ msgid ""
 "network interface, and so, to some extent, who you are, from the local "
 "network."
 msgstr ""
-"Tails kann vorübergehend die MAC-Adresse Ihrer Netzwerkschnittstellen "
-"während Ihrer Sitzung auf zufällige Werte ändern. Das nennen wir "
-"\"Verschleierung der MAC-Adresse\" oder \"MAC-Addressen Spoofing\". Die "
-"Verschleierung der MAC-Adresse unter Tails versteckt die Seriennummern Ihrer "
-"Netzwerkschnittstelle und kann somit bis zu einem gewissen Grad verbergen, "
-"wer Sie aus Sicht des lokalen Netzwerks sind."
+"Wenn die MAC-Adressen-Anonymisierung aktiviert ist, ändert Tails "
+"vorübergehend die MAC-Adressen Ihrer Netzwerk-Schnittstellen während Ihrer "
+"Tails-Sitzung in zufällige Werte. Die MAC-Adressen-Anonymisierung verbirgt "
+"die Seriennummer Ihrer Netzwerk-Schnittstelle und damit auch, in gewissem "
+"Maße, wer Sie sind, vor dem lokalen Netzwerk."
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "MAC address spoofing is enabled by default in Tails because it is usually "
-#| "beneficial. But in some situations it might also lead to connectivity "
-#| "problems or make your network activity look suspicious. This "
-#| "documentation explains whether to use MAC spoofing or not, depending on "
-#| "your situation."
 msgid ""
 "MAC address anonymization is enabled by default in Tails because it is "
 "usually beneficial. But in some situations it might also lead to "
@@ -149,6 +137,9 @@ msgid ""
 "<p>To learn how Tails implements MAC address anonymization, see our\n"
 "[[design documentation about MAC address anonymization|contribute/design/MAC_address]].</p>\n"
 msgstr ""
+"<p>Um zu erfahren, wie Tails die MAC-Adressen-Anonymisierung implementiert,\n"
+"siehe unsere [[Entwurfsdokumentation zur MAC-Adressen-Anonymisierung|"
+"contribute/design/MAC_address]].</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -156,56 +147,39 @@ msgid "</div>\n"
 msgstr "</div>\n"
 
 #. type: Title =
-#, fuzzy, no-wrap
-#| msgid "When to keep MAC address spoofing enabled"
+#, no-wrap
 msgid "When to keep MAC address anonymization enabled"
-msgstr "Wann Sie die MAC-Adresse verschleiern sollten"
+msgstr "Wann die MAC-Adressen-Anonymisierung aktiviert bleiben sollte"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "**MAC address spoofing is enabled by default for all network interfaces.** This is\n"
-#| "usually beneficial, even if you don't want to hide your geographical location.\n"
+#, no-wrap
 msgid ""
 "**MAC address anonymization is enabled by default for all network interfaces.** This is\n"
 "usually beneficial, even if you don't want to hide your geographical location.\n"
 msgstr ""
-"**Das Verschleiern der MAC-Adresse ist standardmäßig auf allen Netzwerkschnittstellen\n"
-"aktiviert.** Dies ist meistens nützlich, auch wenn Sie Ihren geografischen Standort nicht\n"
-"verbergen wollen.\n"
+"**Die MAC-Adressen-Anonymisierung ist standardmäßig für alle "
+"Netzwerkschnittstellen aktiviert.**\n"
+"Dies ist in der Regel vorteilhaft, selbst wenn Sie Ihre geografische Lage "
+"nicht verbergen möchten.\n"
 
 #. type: Plain text
 msgid "Here are a few examples:"
 msgstr "Hier sind einige Beispiele:"
 
 #. type: Bullet: '* '
-#, fuzzy
-#| msgid ""
-#| "**Using your own computer on an public network without registration**, "
-#| "for example a free Wi-Fi service in a restaurant where you don't need to "
-#| "register with your identity. In this case, MAC address spoofing hides the "
-#| "fact that your computer is connected to this network."
 msgid ""
 "**Using your own computer on an public network without registration**, for "
 "example a free Wi-Fi service in a restaurant where you don't need to "
 "register with your identity. In this case, MAC address anonymization hides "
 "the fact that your computer is connected to this network."
 msgstr ""
-"**Die Nutzung Ihres Rechners in öffentlichen Netzwerken ohne "
-"Registrierung**, beispielsweise kostenlose WLANs in Restaurants, in denen "
-"Sie sich nicht mit Ihrer Identität registrieren müssen. In diesem Falle "
-"verbirgt das Verschleiern der MAC-Adresse die Tatsache, dass Ihr Rechner mit "
-"dem Netzwerk verbunden ist."
+"**Die Nutzung Ihres Rechners in öffentlichen Netzwerken ohne Registrierung**"
+", beispielsweise kostenlose WLANs in Restaurants, in denen Sie sich nicht "
+"mit Ihrer Identität registrieren müssen. In diesem Falle verbirgt das "
+"Verschleiern der MAC-Adresse die Tatsache, dass Ihr Rechner mit dem Netzwerk "
+"verbunden ist."
 
 #. type: Bullet: '* '
-#, fuzzy
-#| msgid ""
-#| "**Using your own computer on a network that you use frequently**, for "
-#| "example at a friend's place, at work, at university, etc. You already "
-#| "have a strong relationship with this place but MAC address spoofing hides "
-#| "the fact that your computer is connected to this network *at a particular "
-#| "time*. It also hides the fact that *you* are running Tails on this "
-#| "network."
 msgid ""
 "**Using your own computer on a network that you use frequently**, for "
 "example at a friend's place, at work, at university, etc. You already have a "
@@ -223,37 +197,28 @@ msgstr ""
 "verschleiert."
 
 #. type: Title =
-#, fuzzy, no-wrap
-#| msgid "When to disable MAC address spoofing"
+#, no-wrap
 msgid "When to disable MAC address anonymization"
-msgstr "Wann Sie die MAC-Adresse nicht verschleiern sollten"
+msgstr "Wann die MAC-Adressen-Anonymisierung deaktiviert werden sollte"
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "In some situations MAC address spoofing is not useful but can instead be "
-#| "problematic. In such cases, you might want to [[disable MAC address "
-#| "spoofing|mac_spoofing#disable]]."
 msgid ""
 "In some situations MAC address anonymization is not useful but can instead "
 "be problematic. In such cases, you might want to disable MAC address "
 "anonymization as instructed below."
 msgstr ""
-"In manchen Fällen ist das Verschleiern von MAC-Adressen nicht nützlich und "
-"kann sogar problematisch sein. In solchen Situationen sollten Sie [[das "
-"Verschleiern der MAC-Adresse deaktivieren|mac_spoofing#disable]]."
+"In einigen Situationen ist die MAC-Adressen-Anonymisierung nicht nützlich "
+"und kann stattdessen problematisch sein. In solchen Fällen möchten Sie "
+"möglicherweise die MAC-Adressen-Anonymisierung deaktivieren, wie unten "
+"beschrieben."
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "Note that even if MAC spoofing is disabled, your anonymity on the "
-#| "Internet is preserved:"
 msgid ""
 "Note that even if MAC address anonymization is disabled, your anonymity on "
 "the Internet is preserved:"
 msgstr ""
-"Beachten Sie bitte, dass Ihre Anonymität im Internet bewahrt wird, selbst "
-"wenn Ihre MAC-Adresse nicht verschleiert wird:"
+"Beachten Sie, dass Ihre Anonymität im Internet auch dann gewahrt bleibt, "
+"wenn die Anonymisierung der MAC-Adresse deaktiviert ist:"
 
 #. type: Bullet: '- '
 msgid ""
@@ -272,12 +237,6 @@ msgstr ""
 "besuchen, übertragen."
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "However, disabling MAC address spoofing makes it possible again for the "
-#| "local network to track your geographical location. If this is "
-#| "problematic, consider using a different network device or moving to "
-#| "another network."
 msgid ""
 "However, as [[discussed above|doc/first_steps/welcome_screen/"
 "mac_spoofing#what-is-mac-address]], disabling MAC address anonymization "
@@ -286,20 +245,15 @@ msgid ""
 "Wi-Fi adapter|doc/anonymous_internet/no-wifi#wifi-adapters]], or moving to "
 "another network."
 msgstr ""
-"Allerdings ermöglicht das Deaktivieren der Verschleierung Ihrer MAC-Adresse "
-"wieder, dass Ihr lokales Netzwerk Ihre geografische Position nachvollzieht. "
-"Falls dies problematisch sein könnte, sollten Sie ein anderes Netzwerkgerät "
-"bzw. Netzwerk benutzen."
+"Allerdings, wie [[oben beschrieben|doc/first_steps/welcome_screen/"
+"mac_spoofing#what-is-mac-address]], ermöglicht das Deaktivieren der "
+"Anonymisierung der MAC-Adresse jemandem, Ihren geografischen Standort zu "
+"verfolgen. Wenn dies problematisch ist, sollten Sie in Erwägung ziehen, eine "
+"andere Netzwerkoberfläche zu verwenden, wie einen [[USB-WLAN-Adapter|doc/"
+"anonymous_internet/no-wifi#wifi-adapters]], oder zu einem anderen Netzwerk "
+"zu wechseln."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "**Using a public computer**, for example in an Internet café or a "
-#| "library.  This computer is regularly used on this local network, and its "
-#| "MAC address is not associated with your identity. In this case, MAC "
-#| "address spoofing can make it impossible to connect. It can even **look "
-#| "suspicious** to the network administrators to see an unknown MAC address "
-#| "being used on that network."
 msgid ""
 "**Using a public computer**, for example in an Internet café or a library.  "
 "This computer is regularly used on this local network, and its MAC address "
@@ -317,12 +271,6 @@ msgstr ""
 "Adresse in ihrem Netzwerk bemerken."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "On some network interfaces, **MAC address spoofing is impossible** due to "
-#| "limitations in the hardware or in Linux. Tails temporarily disables such "
-#| "network interfaces. You might disable MAC address spoofing to be able to "
-#| "use them."
 msgid ""
 "On some network interfaces, **MAC address anonymization is impossible** due "
 "to limitations in the hardware or in Linux. Tails temporarily disables such "
@@ -336,32 +284,19 @@ msgstr ""
 "nutzen."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "Some networks **only allow connections from a list of authorized MAC "
-#| "addresses**. In this case, MAC address spoofing makes it impossible to "
-#| "connect to such networks. If you were granted access to such network in "
-#| "the past, then MAC address spoofing might prevent you from connecting."
 msgid ""
 "Some networks **only allow connections from a list of authorized MAC "
 "addresses**. In this case, MAC address anonymization makes it impossible to "
 "connect to such networks. If you were granted access to such network in the "
 "past, then MAC address anonymization might prevent you from connecting."
 msgstr ""
-"Manche Netzwerke **erlauben nur Verbindungen von autorisierten MAC-"
-"Adressen**. In diesem Falle macht es Ihnen das Verschleiern der MAC-Adresse "
-"unmöglich, sich mit diesen Netzen zu verbinden. Wenn Ihnen zuvor Zugang zu "
-"einem solchen Netz möglich war, kann dieser durch eine verschleierte MAC-"
-"Adresse verwehrt werden."
+"Manche Netzwerke **erlauben nur Verbindungen von autorisierten MAC-Adressen**"
+". In diesem Falle macht es Ihnen das Verschleiern der MAC-Adresse unmöglich, "
+"sich mit diesen Netzen zu verbinden. Wenn Ihnen zuvor Zugang zu einem "
+"solchen Netz möglich war, kann dieser durch eine verschleierte MAC-Adresse "
+"verwehrt werden."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "**Using your own computer at home**. Your identity and the MAC address of "
-#| "your computer are already associated to this local network, so MAC "
-#| "address spoofing is probably useless. But if access to your local network "
-#| "is restricted based on MAC addresses it might be impossible to connect "
-#| "with a spoofed MAC address."
 msgid ""
 "**Using your own computer at home**. Your identity and the MAC address of "
 "your computer are already associated to this local network, so MAC address "
@@ -382,8 +317,7 @@ msgid "<a id=\"disable\"></a>\n"
 msgstr "<a id=\"disable\"></a>\n"
 
 #. type: Title =
-#, fuzzy, no-wrap
-#| msgid "Disable MAC address spoofing"
+#, no-wrap
 msgid "Disable MAC address anonymization"
 msgstr "Verschleiern der MAC-Adresse deaktivieren"
 
@@ -396,18 +330,13 @@ msgstr ""
 "welcome_screen]] deaktivieren:"
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid ""
-#| "When <span class=\"application\">Tails Greeter</span> appears, click on "
-#| "the <span class=\"bold\">[[!img lib/list-add.png alt=\"Expand\" "
-#| "class=\"symbolic\" link=\"no\"]]</span> button."
 msgid ""
 "When the Welcome Screen appears, click on the **[[!img lib/list-add.png "
 "alt=\"Add Additional Setting\" class=\"symbolic\" link=\"no\"]]** button."
 msgstr ""
-"Sobald der <span class=\"application\">Tails Greeter</span> erscheint, "
-"klicken Sie auf die Schaltfläche <span class=\"bold\">[[!img lib/list-add."
-"png alt=\"Erweitern\" class=\"symbolic\" link=\"no\"]]</span>."
+"Wenn der Willkommensbildschirm erscheint, klicken Sie auf die Schaltfläche "
+"**[[!img lib/list-add.png alt=\"Zusätzliche Einstellung hinzufügen\" class="
+"\"symbolic\" link=\"no\"]]**."
 
 #. type: Plain text
 #, no-wrap
@@ -418,18 +347,16 @@ msgstr "   [[!img additional.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
 msgid ""
 "Choose **MAC Address Anonymization** in the **Additional Settings** dialog."
 msgstr ""
+"Wählen Sie **Anonymisierung der MAC-Adresse** im Dialogfeld **Zusätzliche "
+"Einstellungen** aus."
 
 #. type: Bullet: '3. '
-#, fuzzy
-#| msgid ""
-#| "Select the <span class=\"guilabel\">Don't spoof MAC addresses</span> "
-#| "option."
 msgid ""
 "Select the <span class=\"guilabel\">Don't anonymize MAC addresses</span> "
 "option."
 msgstr ""
 "Wählen Sie die Option <span class=\"guilabel\">MAC-Adressen nicht "
-"manipulieren</span> aus."
+"anonymisieren</span> aus."
 
 #. type: Title =
 #, no-wrap
@@ -466,12 +393,6 @@ msgstr ""
 "Mobilfunkbetreiber sichtbar."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "Some [[!wikipedia captive portals]] might send your MAC address over the "
-#| "Internet to their authentication servers. This should not affect your "
-#| "decision regarding MAC address spoofing. If you decide to disable MAC "
-#| "address spoofing your computer can already be identified by your ISP."
 msgid ""
 "Some [[!wikipedia captive portals]] might send your MAC address over the "
 "Internet to their authentication servers. This should not affect your "

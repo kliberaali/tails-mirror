@@ -1,1 +1,1 @@
-d53c712d68cd77add4c620aa4d68ea6b9ba9ade3ab857e0c68c0f03c4108ca8a  tor-browser-linux-x86_64-13.5.1.tar.xz
+0d06ca31a5e011734a1cfa27405ed16754ed12a0919ef0fcd5a8725549249d8f  tor-browser-linux-x86_64-14.0.1.tar.xz

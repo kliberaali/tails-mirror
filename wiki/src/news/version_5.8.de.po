@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2023-09-04 09:56+0200\n"
-"PO-Revision-Date: 2023-12-05 10:42+0000\n"
+"PO-Revision-Date: 2024-11-02 20:10+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -53,10 +53,15 @@ msgid ""
 "This work has been made possible by donations from users like you. If you "
 "like these changes and want more, donate now to fund our work in 2023."
 msgstr ""
+"Diese Arbeit wurde durch Spenden von Nutzern wie Ihnen ermöglicht. Wenn "
+"Ihnen diese Änderungen gefallen und Sie mehr davon möchten, spenden Sie "
+"jetzt, um unsere Arbeit im Jahr 2023 zu unterstützen."
 
 #. type: Plain text
 msgid "[[**Donate now to fund our work in 2023.**|donate]]"
 msgstr ""
+"[[**Spenden Sie jetzt, um unsere Arbeit im Jahr 2023 zu "
+"unterstützen.**|donate]]"
 
 #. type: Plain text
 #, no-wrap
@@ -71,13 +76,15 @@ msgstr "<h1 id=\"features\">Neue Funktionen</h1>\n"
 #. type: Title ##
 #, no-wrap
 msgid "New Persistent Storage"
-msgstr ""
+msgstr "Neuer persistenter Speicher"
 
 #. type: Plain text
 msgid ""
 "After 2 years of hard work, we are extremely proud to present you a complete "
 "redesign of the Persistent Storage."
 msgstr ""
+"Nach 2 Jahren harter Arbeit sind wir äußerst stolz darauf, Ihnen ein "
+"vollständiges Redesign des beständigen Datenspeichers zu präsentieren."
 
 #. type: Plain text
 msgid ""
@@ -86,16 +93,21 @@ msgid ""
 "that the Persistent Storage could do a lot more for you if it had more "
 "features and was easier to use."
 msgstr ""
+"Der beständige Datenspeicher hat sich seit seiner ersten Veröffentlichung im "
+"Jahr 2012 nicht viel verändert, da der Code schwer zu modifizieren und zu "
+"verbessern war. Aber wir haben von den Benutzern gelernt, dass der "
+"beständige Datenspeicher viel mehr für Sie tun könnte, wenn er mehr "
+"Funktionen hätte und einfacher zu bedienen wäre."
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!img create.png link=\"no\" alt=\"\"]]\n"
-msgstr ""
+msgstr "[[!img create.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!img configure.png link=\"no\" alt=\"\"]]\n"
-msgstr ""
+msgstr "[[!img configure.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Bullet: '- '
 msgid ""
@@ -108,6 +120,8 @@ msgid ""
 "You can change the password of your Persistent Storage from this new "
 "application."
 msgstr ""
+"Sie können das Passwort Ihres beständigen Datenspeichers über diese neue "
+"Anwendung ändern."
 
 #. type: Bullet: '- '
 msgid ""
@@ -120,7 +134,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "  [[!img onboard.png link=\"no\" alt=\"\"]]\n"
-msgstr ""
+msgstr "  [[!img onboard.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Title ##
 #, no-wrap
@@ -129,7 +143,7 @@ msgstr ""
 
 #. type: Plain text
 msgid "We replaced the deprecated X.Org display system with Wayland."
-msgstr ""
+msgstr "Wir haben das veraltete X.Org-Anzeigesystem durch Wayland ersetzt."
 
 #. type: Plain text
 msgid ""
@@ -137,6 +151,10 @@ msgid ""
 "in depth to Tails by making it harder for a compromised application in Tails "
 "to compromise or misuse another application."
 msgstr ""
+"Auch wenn Sie keinen visuellen Unterschied bemerken, bringt Wayland mehr "
+"Sicherheitstiefe für Tails, indem es es einer kompromittierten Anwendung in "
+"Tails erschwert, eine andere Anwendung zu kompromittieren oder "
+"missbräuchlich zu nutzen."
 
 #. type: Plain text
 msgid ""
@@ -145,6 +163,11 @@ msgid ""
 "in Tails could start an invisible *Unsafe Browser*, reveal your IP address, "
 "and [[deanonymize you|doc/anonymous_internet/unsafe_browser#security]]."
 msgstr ""
+"Zum Beispiel wurde seit [[Tails 4.8|news/version_4.8]] der *Unsichere "
+"Browser* standardmäßig deaktiviert, da eine Sicherheitsanfälligkeit in einer "
+"anderen Anwendung in Tails einen unsichtbaren *Unsicheren Browser* starten, "
+"Ihre IP-Adresse offenbaren und [[Sie deanonymisieren|doc/anonymous_internet/"
+"unsafe_browser#security]] konnte."
 
 #. type: Plain text
 msgid ""
@@ -152,12 +175,17 @@ msgid ""
 "Browser* by default. You can still disable the *Unsafe Browser* in the "
 "Welcome Screen."
 msgstr ""
+"Wayland behebt diese Sicherheitsanfälligkeit und ermöglicht es, den *"
+"Unsicheren Browser* standardmäßig wieder zu aktivieren. Sie können den *"
+"Unsicheren Browser* im Begrüßungsbildschirm weiterhin deaktivieren."
 
 #. type: Plain text
 msgid ""
 "Wayland also brings in other features that were not working yet in the "
 "*Unsafe Browser*:"
 msgstr ""
+"Wayland bringt auch andere Funktionen mit sich, die im *Unsicheren Browser* "
+"noch nicht funktionierten:"
 
 #. type: Plain text
 msgid ""
@@ -165,6 +193,9 @@ msgid ""
 "other non-Latin languages - Accessibility features like the screen reader "
 "and virtual keyboard"
 msgstr ""
+"- Sound - Uploads und Downloads - Alternative Eingabemethoden für Chinesisch "
+"und andere nicht-lateinische Sprachen - Barrierefreiheitsfunktionen wie der "
+"Bildschirmleser und die virtuelle Tastatur"
 
 #. type: Title ##
 #, no-wrap
@@ -208,7 +239,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"changes\">Changes and updates</h1>\n"
-msgstr "<h1 id=\"changes\">Änderungen und Aktualisierungen</h1>\n"
+msgstr "<h1 id=\"changes\">Änderungen und Updates</h1>\n"
 
 #. type: Plain text
 msgid ""
@@ -224,11 +255,11 @@ msgstr ""
 
 #. type: Plain text
 msgid "- Update *Tor* to 0.4.7.12."
-msgstr ""
+msgstr "- Update *Tor* auf 0.4.7.12."
 
 #. type: Plain text
 msgid "- Remove the *Dasher* graphical text entry application."
-msgstr ""
+msgstr "- Entfernen Sie die grafische Texteingabeanwendung *Dasher*."
 
 #. type: Plain text
 #, no-wrap
@@ -237,36 +268,40 @@ msgstr "<h1 id=\"fixes\">Behobene Probleme</h1>\n"
 
 #. type: Plain text
 msgid "We fixed 3 usability issues in the *Tor Connection* assistant:"
-msgstr ""
+msgstr "Wir haben 3 Usability-Probleme im *Tor-Verbindungsassistenten* behoben:"
 
 #. type: Plain text
 msgid ""
 "- Display a percentage on the connection progress bar. ([[!tails_ticket "
 "19208]])"
 msgstr ""
+"- Anzeige eines Prozentsatzes in der Verbindungsfortschrittsanzeige. ([["
+"!tails_ticket 19208]])"
 
 #. type: Plain text
 #, no-wrap
 msgid "  [[!img progress.png link=\"no\" alt=\"\"]]\n"
-msgstr ""
+msgstr "  [[!img progress.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 msgid "- Fix links to documentation. ([[!tails_ticket 19172]])"
-msgstr ""
+msgstr "- Repariert Links zur Dokumentation. ([[!tails_ticket 19172]])"
 
 #. type: Plain text
 msgid ""
 "- Add a **Bridge** label in front of the line to enter a custom bridge. ([[!"
 "tails_ticket 19169]])"
 msgstr ""
+"- Fügen Sie ein **Bridge**-Label vor der Zeile hinzu, um eine "
+"benutzerdefinierte Brücke einzugeben. ([[!tails_ticket 19169]])"
 
 #. type: Plain text
 msgid ""
 "For more details, read our [[!tails_gitweb debian/changelog "
 "desc=\"changelog\"]]."
 msgstr ""
-"Für weitere Details lesen Sie bitte unser [[!tails_gitweb debian/changelog "
-"desc=\"changelog\"]]."
+"Für weitere Details lesen Sie unser [[!tails_gitweb debian/changelog desc="
+"\"Änderungsprotokoll\"]]."
 
 #. type: Plain text
 #, no-wrap
@@ -278,6 +313,8 @@ msgid ""
 "If you are facing some of these issues, try downgrading to Tails 5.7. To do "
 "so:"
 msgstr ""
+"Wenn Sie mit einigen dieser Probleme konfrontiert sind, versuchen Sie, auf "
+"Tails 5.7 zurückzugreifen. Gehen Sie dazu wie folgt vor:"
 
 #. type: Plain text
 msgid ""
@@ -303,17 +340,19 @@ msgstr ""
 
 #. type: Plain text
 msgid "To fix this:"
-msgstr ""
+msgstr "Um dies zu beheben:"
 
 #. type: Bullet: '1. '
 msgid ""
 "Choose **Applications**&nbsp;▸ **Utilities**&nbsp;▸ **Terminal** to open a "
 "terminal."
 msgstr ""
+"Wählen Sie **Anwendungen**&nbsp;▸ **Dienstprogramme**&nbsp;▸ **Terminal**, "
+"um ein Terminal zu öffnen."
 
 #. type: Bullet: '1. '
 msgid "Execute the following command in the terminal:"
-msgstr ""
+msgstr "Führen Sie den folgenden Befehl im Terminal aus:"
 
 #. type: Plain text
 #, no-wrap
@@ -336,20 +375,25 @@ msgstr ""
 #, no-wrap
 msgid "AppImages like *Feather* wallet and *Bitcoin-Qt* fail to load ([[!tails_ticket 19326]])"
 msgstr ""
+"AppImages wie *Feather* Wallet und *Bitcoin-Qt* können nicht geladen werden "
+"([[!tails_ticket 19326]])"
 
 #. type: Bullet: '1. '
 msgid "Navigate to your AppImage in the *Files* browser."
-msgstr ""
+msgstr "Navigieren Sie zu Ihrem AppImage im *Dateien*-Browser."
 
 #. type: Bullet: '1. '
 msgid ""
 "Do right-click (on Mac, click with two fingers) in the folder and choose "
 "**Open in Terminal**."
 msgstr ""
+"Klicken Sie mit der rechten Maustaste (bei Mac klicken Sie mit zwei Fingern) "
+"im Ordner und wählen Sie **Im Terminal öffnen** aus."
 
 #. type: Bullet: '1. '
 msgid "Execute the following command in the terminal to start your AppImage."
 msgstr ""
+"Führen Sie den folgenden Befehl im Terminal aus, um Ihr AppImage zu starten."
 
 #. type: Plain text
 #, no-wrap
@@ -361,6 +405,8 @@ msgid ""
 "<span class=\"command-placeholder\">application.AppImage</span> by the file "
 "name of your AppImage."
 msgstr ""
+"<span class=\"command-placeholder\">application.AppImage</span> durch den "
+"Dateinamen Ihres AppImage ersetzen."
 
 #. type: Plain text
 #, no-wrap
@@ -371,6 +417,8 @@ msgstr ""
 #, no-wrap
 msgid "   For example, to start the *Feather* wallet version 2.1.2, execute:\n"
 msgstr ""
+"   Um die *Feather* Wallet Version 2.1.2 zu starten, führen Sie Folgendes "
+"aus:\n"
 
 #. type: Plain text
 #, no-wrap
@@ -381,20 +429,24 @@ msgstr ""
 #, no-wrap
 msgid "<h2 id=\"graphics\">Some graphics cards stopped working in Tails 5.8 ([[!tails_ticket 19353]])</h2>\n"
 msgstr ""
+"<h2 id=\"graphics\">Einige Grafikkarten funktionieren in Tails 5.8 nicht "
+"mehr ([[!tails_ticket 19353]])</h2>\n"
 
 #. type: Plain text
 msgid ""
 "People have reported us several graphics cards that used to work in Tails "
 "5.7 and stopped working in Tails 5.8:"
 msgstr ""
+"Benutzer haben uns mehrere Grafikkarten gemeldet, die in Tails 5.7 "
+"funktionierten, aber in Tails 5.8 nicht mehr funktionieren:"
 
 #. type: Bullet: '- '
 msgid "Nvidia"
-msgstr ""
+msgstr "Nvidia"
 
 #. type: Bullet: '  * '
 msgid "`10de:0a70` GeForce 310M"
-msgstr ""
+msgstr "`10de:0a70` GeForce 310M"
 
 #. type: Bullet: '  * '
 msgid "`10de:1f82` GeForce GTX 1650: this is fixed in Tails 5.9"
@@ -402,15 +454,15 @@ msgstr ""
 
 #. type: Bullet: '  * '
 msgid "`10de:220a` RTX 3080"
-msgstr ""
+msgstr "`10de:220a` RTX 3080"
 
 #. type: Bullet: '  * '
 msgid "`10de:2482` GA104 GeForce RTX 3070 Ti"
-msgstr ""
+msgstr "`10de:2482` GA104 GeForce RTX 3070 Ti"
 
 #. type: Bullet: '  * '
 msgid "`10de:2486` GA104 GeForce RTX 3060 Ti: this is fixed in Tails 5.9"
-msgstr ""
+msgstr "`10de:2486` GA104 GeForce RTX 3060 Ti: Dies wurde in Tails 5.9 behoben"
 
 #. type: Bullet: '  * '
 msgid "`10de:2488` RTX 3070: this is fixed in Tails 5.9"
@@ -513,7 +565,7 @@ msgstr ""
 
 #. type: Bullet: '  * '
 msgid "`8086:46a8`"
-msgstr ""
+msgstr "`8086:46a8`"
 
 #. type: Bullet: '    - '
 msgid ""
@@ -521,6 +573,9 @@ msgid ""
 "boot_options]] and [let us know](mailto:tails-bugs@boum.org) whether it "
 "helps."
 msgstr ""
+"Fügen Sie die `i915.force_probe=46a8` [[Boot-Option|doc/advanced_topics/"
+"boot_options]] hinzu und [lassen Sie es uns wissen](mailto:tails-bugs@boum."
+"org), ob es hilft."
 
 #. type: Bullet: '  * '
 msgid "`8086:4e55`"
@@ -598,7 +653,7 @@ msgstr ""
 
 #. type: Bullet: '- '
 msgid "If the error message lists multiple graphics cards:"
-msgstr ""
+msgstr "Wenn die Fehlermeldung mehrere Grafikkarten auflistet:"
 
 #. type: Bullet: '  - '
 msgid ""
@@ -789,22 +844,27 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid "Choose **Minimize** or **Maximize**."
-msgstr ""
+msgstr "Choose **Minimize** or **Maximize**."
 
 #. type: Title ##
 #, no-wrap
 msgid "Welcome Screen and Tor Connection don't fit on 800×600 ([[!tails_ticket 19324]])"
 msgstr ""
+"Begrüßungsbildschirm und Tor-Verbindung passen nicht auf 800×600 ([["
+"!tails_ticket 19324]])"
 
 #. type: Plain text
 msgid ""
 "The top of the Welcome Screen and some button of the Tor Connection "
 "assistant are cut out on small displays (800×600), like virtual machines."
 msgstr ""
+"Der obere Bereich des Begrüßungsbildschirms und einige Schaltflächen des Tor-"
+"Verbindungsassistenten sind auf kleinen Bildschirmen (800×600), wie z.B. in "
+"virtuellen Maschinen, abgeschnitten."
 
 #. type: Plain text
 msgid "You can press **Alt+S** to start Tails."
-msgstr ""
+msgstr "Sie können **Alt+S** drücken, um Tails zu starten."
 
 #. type: Title ##
 #, no-wrap
@@ -823,12 +883,17 @@ msgstr ""
 #, no-wrap
 msgid "Progress bar of *Tor Connection* gets stuck around 50% ([[!tails_ticket 19173]])"
 msgstr ""
+"Fortschrittsanzeige der *Tor-Verbindung* bleibt bei etwa 50 % stehen ([["
+"!tails_ticket 19173]])"
 
 #. type: Plain text
 msgid ""
 "When using a custom Tor `obfs4` bridge, the progress bar of *Tor Connection* "
 "sometimes gets stuck halfway through and becomes extremely slow."
 msgstr ""
+"Beim Verwenden einer benutzerdefinierten Tor `obfs4`-Bridges bleibt die "
+"Fortschrittsanzeige der *Tor-Verbindung* manchmal in der Mitte stehen und "
+"wird extrem langsam."
 
 #. type: Plain text
 msgid "To fix this, you can either:"
@@ -837,10 +902,12 @@ msgstr "Um dies zu beheben, können Sie entweder:"
 #. type: Bullet: '* '
 msgid "Close and reopen *Tor Connection* to speed up the initial connection."
 msgstr ""
+"Schließen Sie die *Tor-Verbindung* und öffnen Sie sie erneut, um die "
+"initiale Verbindung zu beschleunigen."
 
 #. type: Bullet: '* '
 msgid "Try a different `obfs4` bridge."
-msgstr ""
+msgstr "Versuchen Sie eine andere `obfs4`-Bridge."
 
 #. type: Plain text
 #, no-wrap
@@ -862,8 +929,8 @@ msgstr ""
 #, no-wrap
 msgid "To upgrade your Tails USB stick and keep your Persistent Storage"
 msgstr ""
-"So aktualisieren Sie Ihren Tails USB-Stick und behalten Ihren dauerhaften "
-"Speicher"
+"Um Ihren Tails-USB-Stick zu aktualisieren und Ihren beständigen "
+"Datenspeicher beizubehalten"
 
 #. type: Plain text
 msgid "- Automatic upgrades are available from Tails 5.0 or later to 5.8."
@@ -884,18 +951,18 @@ msgid ""
 "If you cannot do an automatic upgrade or if Tails fails to start after an "
 "automatic upgrade, please try to do a [[manual upgrade|doc/upgrade/#manual]]."
 msgstr ""
-"Wenn Sie kein automatisches Upgrade durchführen können oder wenn Tails nach "
+"Wenn Sie ein automatisches Upgrade nicht durchführen können oder Tails nach "
 "einem automatischen Upgrade nicht startet, versuchen Sie bitte ein [["
 "manuelles Upgrade|doc/upgrade/#manual]]."
 
 #. type: Title ##
 #, no-wrap
 msgid "To install Tails on a new USB stick"
-msgstr "So installieren Sie Tails auf einem neuen USB-Stick"
+msgstr "Um Tails auf einem neuen USB-Stick zu installieren"
 
 #. type: Plain text
 msgid "Follow our installation instructions:"
-msgstr "Folgen Sie unserer Installationsanleitung:"
+msgstr "Befolgen Sie unsere Installationsanweisungen:"
 
 #. type: Bullet: '  - '
 msgid "[[Install from Windows|install/windows]]"
@@ -923,14 +990,14 @@ msgid ""
 "<div class=\"caution\"><p>The Persistent Storage on the USB stick will be lost if\n"
 "you install instead of upgrading.</p></div>\n"
 msgstr ""
-"<div class=\"caution\"><p>Der persistente Speicher auf dem USB-Stick geht "
-"verloren, \n"
-"wenn Sie die Installation statt des Upgrades durchführen.</p></div>\n"
+"<div class=\"caution\"><p>Der beständige Datenspeicher auf dem USB-Stick "
+"geht verloren,\n"
+"wenn Sie installieren anstatt zu aktualisieren.</p></div>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To download only"
-msgstr "Nur zum Herunterladen"
+msgstr "Nur herunterladen"
 
 #. type: Plain text
 msgid ""

@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2018-09-18 06:11+0200\n"
-"PO-Revision-Date: 2023-11-24 10:42+0000\n"
+"PO-Revision-Date: 2024-10-17 13:09+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -69,14 +69,16 @@ msgid ""
 "Some applications establish direct connections through the Internet, not "
 "using the Tor network at all."
 msgstr ""
+"Einige Anwendungen stellen direkte Verbindungen über das Internet her, ohne "
+"das Tor-Netzwerk zu nutzen."
 
 #. type: Plain text
 msgid "Details:"
-msgstr ""
+msgstr "Details:"
 
 #. type: Bullet: '* '
 msgid "iceweasel is not affected, thanks to the torbutton extension"
-msgstr ""
+msgstr "Iceweasel ist nicht betroffen, dank der Torbutton-Erweiterung"
 
 #. type: Bullet: '* '
 msgid ""
@@ -84,31 +86,38 @@ msgid ""
 "(namely `http_proxy`, `HTTP_PROXY`, `SOCKS_SERVER` and `SOCKS5_SERVER`) are "
 "not affected"
 msgstr ""
+"Anwendungen, die die relevanten Umgebungsvariablen (nämlich `http_proxy`, "
+"`HTTP_PROXY`, `SOCKS_SERVER` und `SOCKS5_SERVER`) berücksichtigen, sind "
+"nicht betroffen"
 
 #. type: Bullet: '* '
 msgid ""
 "any other application, such as Pidgin or Thunderbird, is probably affected."
 msgstr ""
+"Andere Anwendungen wie Pidgin oder Thunderbird sind wahrscheinlich ebenfalls "
+"betroffen."
 
 #. type: Title #
 #, no-wrap
 msgid "Solution"
-msgstr ""
+msgstr "Lösung"
 
 #. type: Plain text
 msgid ""
 "This problem has been fixed in [[Git|contribute/git]] commit "
 "9c425e8de13e6b4f885."
 msgstr ""
+"Dieses Problem wurde im [[Git|contribute/git]]-Commit 9c425e8de13e6b4f885 "
+"behoben."
 
 #. type: Title #
 #, no-wrap
 msgid "Affected versions"
-msgstr ""
+msgstr "Betroffene Versionen"
 
 #. type: Plain text
 msgid "No released amnesia version is affected."
-msgstr ""
+msgstr "Keine veröffentlichte Amnesie-Version ist betroffen."
 
 #. type: Plain text
 msgid ""

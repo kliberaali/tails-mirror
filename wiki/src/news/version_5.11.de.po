@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2023-08-24 19:55+0000\n"
-"PO-Revision-Date: 2023-12-05 10:42+0000\n"
+"PO-Revision-Date: 2024-11-02 20:10+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -58,6 +58,10 @@ msgid ""
 "  Tails will handle more load before freezing and become slow more\n"
 "  progressively.\n"
 msgstr ""
+"  Sie können mehr Anwendungen ausführen oder Ihre Sitzung über längere "
+"Zeiträume nutzen.\n"
+"  Tails wird mehr Last bewältigen, bevor es einfriert, und allmählicher "
+"langsamer werden.\n"
 
 #. type: Bullet: '- '
 msgid ""
@@ -65,40 +69,50 @@ msgid ""
 "configured this feature to allow unlimited screencasts. See [[screenshot and "
 "screencast|doc/sensitive_documents/screenshot_and_screencast]]."
 msgstr ""
+"Sie können Screencasts mit der integrierten Funktion von GNOME aufnehmen. "
+"Wir haben diese Funktion so konfiguriert, dass unbegrenzte Screencasts "
+"erlaubt sind. Siehe [[Screenshot und Screencast|doc/sensitive_documents/"
+"screenshot_and_screencast]]."
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"changes\">Changes and updates</h1>\n"
-msgstr "<h1 id=\"changes\">Änderungen und Aktualisierungen</h1>\n"
+msgstr "<h1 id=\"changes\">Änderungen und Updates</h1>\n"
 
 #. type: Plain text
 msgid ""
 "- Update *Tor Browser* to [12.0.4](https://blog.torproject.org/new-release-"
 "tor-browser-1204)."
 msgstr ""
+"- Update *Tor Browser* auf [12.0.4](https://blog.torproject.org/new-release-"
+"tor-browser-1204)."
 
 #. type: Plain text
 msgid ""
 "- Update *Thunderbird* to [102.9.0](https://www.thunderbird.net/en-US/"
 "thunderbird/102.9.0/releasenotes/)."
 msgstr ""
+"- Aktualisiert *Thunderbird* auf [102.9.0](https://www.thunderbird.net/en-US/"
+"thunderbird/102.9.0/releasenotes/)."
 
 #. type: Plain text
 msgid "- Redesigned the unlocking section of the Welcome Screen."
-msgstr ""
+msgstr "- Die Entsperrsektion des Willkommensbildschirms wurde neu gestaltet."
 
 #. type: Plain text
 #, no-wrap
 msgid "  [[!img doc/first_steps/welcome_screen/unlock_persistent_storage.png link=\"no\" alt=\"\"]]\n"
 msgstr ""
+"  [[!img doc/first_steps/welcome_screen/unlock_persistent_storage.png link="
+"\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 msgid ""
 "For more details, read our [[!tails_gitweb debian/changelog desc=\"changelog"
 "\"]]."
 msgstr ""
-"Für weitere Details lesen Sie bitte unser [[!tails_gitweb debian/changelog "
-"desc=\"changelog\"]]."
+"Für weitere Details lesen Sie unser [[!tails_gitweb debian/changelog desc="
+"\"Änderungsprotokoll\"]]."
 
 #. type: Plain text
 #, no-wrap
@@ -135,18 +149,19 @@ msgstr "Siehe die Liste der [[Altlasten|support/known_issues]]."
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"get\">Get Tails 5.11</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"get\">Tails 5.11 herunterladen</h1>⬤\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To upgrade your Tails USB stick and keep your Persistent Storage"
 msgstr ""
-"So aktualisieren Sie Ihren Tails USB-Stick und behalten Ihren dauerhaften "
-"Speicher"
+"Um Ihren Tails-USB-Stick zu aktualisieren und Ihren beständigen "
+"Datenspeicher beizubehalten"
 
 #. type: Plain text
 msgid "- Automatic upgrades are available from Tails 5.0 or later to 5.11."
 msgstr ""
+"- Automatische Upgrades sind von Tails 5.0 oder höher auf 5.11 verfügbar."
 
 #. type: Plain text
 #, no-wrap
@@ -163,18 +178,18 @@ msgid ""
 "If you cannot do an automatic upgrade or if Tails fails to start after an "
 "automatic upgrade, please try to do a [[manual upgrade|doc/upgrade/#manual]]."
 msgstr ""
-"Wenn Sie kein automatisches Upgrade durchführen können oder wenn Tails nach "
+"Wenn Sie ein automatisches Upgrade nicht durchführen können oder Tails nach "
 "einem automatischen Upgrade nicht startet, versuchen Sie bitte ein [["
 "manuelles Upgrade|doc/upgrade/#manual]]."
 
 #. type: Title ##
 #, no-wrap
 msgid "To install Tails on a new USB stick"
-msgstr "So installieren Sie Tails auf einem neuen USB-Stick"
+msgstr "Um Tails auf einem neuen USB-Stick zu installieren"
 
 #. type: Plain text
 msgid "Follow our installation instructions:"
-msgstr "Folgen Sie unserer Installationsanleitung:"
+msgstr "Befolgen Sie unsere Installationsanweisungen:"
 
 #. type: Bullet: '  - '
 msgid "[[Install from Windows|install/windows]]"
@@ -202,14 +217,14 @@ msgid ""
 "<div class=\"caution\"><p>The Persistent Storage on the USB stick will be lost if\n"
 "you install instead of upgrading.</p></div>\n"
 msgstr ""
-"<div class=\"caution\"><p>Der persistente Speicher auf dem USB-Stick geht "
-"verloren, \n"
-"wenn Sie die Installation statt des Upgrades durchführen.</p></div>\n"
+"<div class=\"caution\"><p>Der beständige Datenspeicher auf dem USB-Stick "
+"geht verloren,\n"
+"wenn Sie installieren anstatt zu aktualisieren.</p></div>\n"
 
 #. type: Title ##
 #, no-wrap
 msgid "To download only"
-msgstr "Nur zum Herunterladen"
+msgstr "Nur herunterladen"
 
 #. type: Plain text
 msgid ""
@@ -228,8 +243,8 @@ msgstr "[[Für DVDs und virtuelle Maschinen (ISO-Image)|install/download-iso]]"
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"next\">What's coming up?</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"next\">Was kommt als Nächstes?</h1>\n"
 
 #. type: Plain text
 msgid "Tails 5.12 is [[scheduled|contribute/calendar]] for April 18."
-msgstr ""
+msgstr "Tails 5.12 ist [[geplant|contribute/calendar]] für den 18. April."

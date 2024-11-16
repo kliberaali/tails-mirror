@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2021-11-29 17:12+0000\n"
-"PO-Revision-Date: 2023-11-28 11:42+0000\n"
-"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
+"PO-Revision-Date: 2024-10-21 15:09+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -68,32 +68,37 @@ msgstr ""
 #. type: Plain text
 msgid "The tests will take place in Berlin (Wedding) in January on:"
 msgstr ""
+"Die Tests finden im Januar in Berlin (Wedding) an folgenden Terminen statt:"
 
 #. type: Plain text
 msgid "- Saturday 27 - Sunday 28 - Monday 29"
-msgstr ""
+msgstr "- Samstag, 27 - Sonntag, 28 - Montag, 29"
 
 #. type: Plain text
 msgid "Plan to stay with us for 1 hour."
-msgstr ""
+msgstr "Planen Sie, 1 Stunde mit uns zu verbringen."
 
 #. type: Plain text
 msgid "We will give you a Tails T-shirt as a token of our thanks."
-msgstr ""
+msgstr "Wir werden Ihnen ein Tails-T-Shirt als Zeichen unseres Dankes schenken."
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!img 33c3/t-shirt.jpg link=\"no\"]]\n"
-msgstr ""
+msgstr "[[!img 33c3/t-shirt.jpg link=\"no\"]]\n"
 
 #. type: Plain text
 msgid "Please, take this survey so we can organize our schedule:"
 msgstr ""
+"Bitte nehmen Sie an dieser Umfrage teil, damit wir unseren Zeitplan "
+"organisieren können:"
 
 #. type: Plain text
 #, no-wrap
 msgid "<strike>https://survey.tails.boum.org/</strike> (We have enough people already!)\n"
 msgstr ""
+"<strike>https://survey.tails.boum.org/</strike> (Wir haben bereits genügend "
+"Personen!)\n"
 
 #. type: Plain text
 msgid ""

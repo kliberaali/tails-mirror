@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-02-08 03:39+0000\n"
-"PO-Revision-Date: 2023-11-28 14:42+0000\n"
+"PO-Revision-Date: 2024-11-13 13:36+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -74,6 +74,14 @@ msgid ""
 "unpredictable, they are hard to fund through grants and we instead usually "
 "rely on donations."
 msgstr ""
+"Selbst ohne etwas Neues in Tails zu entwickeln, ist die Veröffentlichung "
+"unserer **Versionen** alle 6 Wochen eine Menge Arbeit, da dies auch "
+"bedeutet, die in vorherigen Versionen gefundenen Probleme zu beheben, die "
+"Änderungen zu dokumentieren, auf neuere Versionen von Debian, GNOME und Tor "
+"Browser zu migrieren und sicherzustellen, dass die **Fundamente** von Tails "
+"relevant bleiben. Da der Zeitplan für Notfallversionen unvorhersehbar ist, "
+"ist es schwierig, diese über Fördermittel zu finanzieren, und wir sind "
+"stattdessen in der Regel auf Spenden angewiesen."
 
 #. type: Bullet: '- '
 msgid ""
@@ -81,28 +89,36 @@ msgid ""
 "almost exclusively covered by grants or developed by volunteers. Since 2015, "
 "new features that were not funded by grants included:"
 msgstr ""
+"Die Entwicklung **neuer Funktionen** macht nicht den größten Anteil unseres "
+"Budgets aus. Diese werden fast ausschließlich durch Fördermittel finanziert "
+"oder von Freiwilligen entwickelt. Seit 2015 umfassten die neuen Funktionen, "
+"die nicht durch Zuschüsse finanziert wurden:"
 
 #. type: Bullet: '  - '
 msgid "Integrating the *Electrum* Bitcoin client."
-msgstr ""
+msgstr "Integration des *Electrum* Bitcoin-Clients."
 
 #. type: Bullet: '  - '
 msgid "Replacing *Vidalia* with *Onion Circuits*."
-msgstr ""
+msgstr "Ersetzen von *Vidalia* durch *Onion Circuits*."
 
 #. type: Bullet: '  - '
 msgid "Continue working on a new version of *Tails Greeter*."
-msgstr ""
+msgstr "Arbeiten weiter an einer neuen Version von *Tails Greeter*."
 
 #. type: Bullet: '  - '
 msgid ""
 "Mentoring a Google Summer of Code on *Tails Server* to allow running onion "
 "services from Tails (websites, collaboration tools, etc.)."
 msgstr ""
+"Mentoring eines Google Summer of Code zu *Tails Server*, um das Betreiben "
+"von Onion-Diensten von Tails aus zu ermöglichen (Websites, "
+"Kollaborationstools usw.)."
 
 #. type: Bullet: '  - '
 msgid "Adding an offline mode that disables all networking."
 msgstr ""
+"Hinzufügen eines Offline-Modus, der alle Netzwerkeinstellungen deaktiviert."
 
 #. type: Bullet: '  - '
 msgid "Adding support for `obfs4` Tor bridges."
@@ -110,7 +126,7 @@ msgstr ""
 
 #. type: Bullet: '  - '
 msgid "Writing numerous additions to our website and documentation."
-msgstr ""
+msgstr "Schreiben zahlreicher Ergänzungen zu unserer Website und Dokumentation."
 
 #. type: Bullet: '- '
 msgid ""
@@ -165,6 +181,10 @@ msgid ""
 "worked on the prototype of a web translation platform to allow more "
 "translators to contribute and more diverse people to use Tails."
 msgstr ""
+"Seit 2015 haben wir Farsi- und Italienisch-Übersetzungen auf unserer Website "
+"hinzugefügt und an einem Prototyp einer Web-Übersetzungsplattform "
+"gearbeitet, um mehr Übersetzer zu ermöglichen und eine vielfältigere "
+"Nutzerbasis für Tails zu schaffen."
 
 #. type: Plain text
 msgid "If you like our work, please take one minute to keep Tails alive."
@@ -174,4 +194,4 @@ msgstr ""
 
 #. type: Plain text
 msgid "[[Donate]]"
-msgstr ""
+msgstr "[[Spenden|donate]]"

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2024-01-23 00:41+0000\n"
-"PO-Revision-Date: 2024-05-08 17:19+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"PO-Revision-Date: 2024-11-02 20:10+0000\n"
+"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -68,12 +68,16 @@ msgid ""
 "Enable or disable JavaScript on some websites using the *NoScript* "
 "interface, if you use it."
 msgstr ""
+"Aktivieren oder deaktivieren Sie JavaScript auf bestimmten Websites über die "
+"*NoScript*-Oberfläche, wenn Sie es verwenden."
 
 #. type: Plain text
 msgid ""
 "If *NoScript* is activated, the *NoScript* icon appears in the top-right "
 "corner and *Tor Browser* is safe:"
 msgstr ""
+"Wenn *NoScript* aktiviert ist, erscheint das *NoScript*-Symbol in der oberen "
+"rechten Ecke und *Tor Browser* ist sicher:"
 
 #. type: Plain text
 #, no-wrap
@@ -85,6 +89,8 @@ msgid ""
 "If *NoScript* is deactivated, the *NoScript* icon is absent from the top-"
 "right corner and *Tor Browser* is unsafe:"
 msgstr ""
+"Wenn *NoScript* deaktiviert ist, fehlt das *NoScript*-Symbol in der oberen "
+"rechten Ecke und *Tor Browser* ist unsicher:"
 
 #. type: Plain text
 #, no-wrap
@@ -95,13 +101,15 @@ msgstr ""
 #. type: Title ##
 #, no-wrap
 msgid "Activate *NoScript* manually"
-msgstr ""
+msgstr "*NoScript* manuell aktivieren"
 
 #. type: Plain text
 msgid ""
 "To secure *Tor Browser* in Tails 3.13.1 or earlier, you must activate "
 "*NoScript* every time you start Tails:"
 msgstr ""
+"Um *Tor Browser* in Tails 3.13.1 oder früher abzusichern, müssen Sie "
+"*NoScript* jedes Mal aktivieren, wenn Sie Tails starten:"
 
 #. type: Bullet: '1. '
 msgid "Open the address `about:config` in *Tor Browser*."
@@ -118,7 +126,7 @@ msgstr "Klicken Sie auf die Schaltfläche **Ich akzeptiere das Risiko!**."
 
 #. type: Bullet: '1. '
 msgid "At the top of the page, search for `xpinstall.signatures.required`."
-msgstr ""
+msgstr "Suchen Sie oben auf der Seite nach `xpinstall.signatures.required`."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -128,7 +136,7 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid "Verify that *NoScript* is activated again."
-msgstr ""
+msgstr "Überprüfen Sie, ob *NoScript* erneut aktiviert ist."
 
 #. type: Plain text
 #, no-wrap

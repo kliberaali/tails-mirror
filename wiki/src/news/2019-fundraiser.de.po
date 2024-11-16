@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2024-02-08 03:39+0000\n"
-"PO-Revision-Date: 2023-11-28 14:42+0000\n"
+"PO-Revision-Date: 2024-11-13 13:36+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -70,27 +70,36 @@ msgid ""
 "Activists use Tails to avoid surveillance and organize their struggles for "
 "liberatory social change."
 msgstr ""
+"Aktivisten nutzen Tails, um Überwachung zu vermeiden und ihre Kämpfe für "
+"einen befreienden sozialen Wandel zu organisieren."
 
 #. type: Bullet: '- '
 msgid ""
 "Human-rights defenders use Tails to avoid censorship and report human-rights "
 "violations."
 msgstr ""
+"Menschenrechtsverteidiger nutzen Tails, um Zensur zu vermeiden und "
+"Menschenrechtsverletzungen zu melden."
 
 #. type: Bullet: '- '
 msgid ""
 "Domestic violence survivors use Tails to escape surveillance in their homes."
 msgstr ""
+"Überlebende von häuslicher Gewalt nutzen Tails, um Überwachung in ihren "
+"Wohnungen zu entkommen."
 
 #. type: Bullet: '- '
 msgid "Privacy-concerned citizens use Tails to avoid online tracking."
 msgstr ""
+"Privatsphäre-bewusste Bürger nutzen Tails, um Online-Tracking zu vermeiden."
 
 #. type: Plain text
 msgid ""
 "And we give out Tails for free because nobody should have to pay to be safe "
 "while using computers."
 msgstr ""
+"Und wir geben Tails kostenlos heraus, weil niemand dafür bezahlen sollte, "
+"sicher mit Computern zu arbeiten."
 
 #. type: Plain text
 msgid ""
@@ -99,11 +108,15 @@ msgid ""
 "for giving to an anti-surveillance tool or simply because they don't have "
 "the money."
 msgstr ""
+"Tails benötigt jedoch Mittel, um den Kampf fortzusetzen, und wir wissen, "
+"dass die Menschen, die Tails am dringendsten benötigen, nicht immer spenden "
+"können: entweder weil sie Schwierigkeiten bekommen würden, wenn sie ein Anti-"
+"Überwachungstool unterstützen, oder einfach, weil sie das Geld nicht haben."
 
 #. type: Title =
 #, no-wrap
 msgid "Why supporting Tails is more important than ever"
-msgstr ""
+msgstr "Warum die Unterstützung von Tails wichtiger ist als je zuvor"
 
 #. type: Plain text
 msgid ""
@@ -114,6 +127,13 @@ msgid ""
 "journalists can work in complete security, continues to decline, while "
 "authoritarian regimes continue to tighten their grip on the media."
 msgstr ""
+"Der [Weltpressefreiheitsindex 2019](https://rsf.org/en/2019-world-press-"
+"freedom-index-cycle-fear), der von Reporter ohne Grenzen (RSF) erstellt "
+"wurde, zeigt, wie die Feindseligkeit gegenüber Journalisten in Gewalt "
+"umgeschlagen ist, was zur Zunahme von Angst beiträgt. Die Anzahl der Länder, "
+"die als sicher gelten, in denen Journalisten in vollständiger Sicherheit "
+"arbeiten können, nimmt weiter ab, während autoritäre Regierungen ihren "
+"Einfluss auf die Medien weiter verstärken."
 
 #. type: Plain text
 msgid ""
@@ -126,6 +146,14 @@ msgid ""
 "arbitrary detention, sometimes to torture and possibly to extrajudicial "
 "killings."
 msgstr ""
+"Laut dem [2019 Bericht des Sonderberichterstatters der Vereinten Nationen, "
+"David Kaye](https://daccess-ods.un.org/access.nsf/Get?Open&DS=A/HRC/41/"
+"35&Lang=E), gedeiht die Überwachung von Einzelpersonen – oft Journalisten, "
+"Aktivisten, Oppositionellen, Kritikern und anderen, die ihr Recht auf "
+"Meinungsfreiheit ausüben – aufgrund schwacher Kontrollen über Exporte und "
+"Transfers von Überwachungstechnologie an repressive Regierungen. Diese "
+"Überwachung führt bekanntermaßen zu willkürlicher Inhaftierung, manchmal zu "
+"Folter und möglicherweise zu außergerichtlichen Tötungen."
 
 #. type: Plain text
 msgid ""
@@ -169,16 +197,21 @@ msgid ""
 "This is why it's so important to be sustained by users like you: our "
 "independence depends on you."
 msgstr ""
+"Deshalb ist es so wichtig, von Nutzern wie Ihnen unterstützt zu werden: "
+"Unsere Unabhängigkeit hängt von Ihnen ab."
 
 #. type: Plain text
 msgid ""
 "We are extremely proud that our primary source of funding in the last years "
 "has been donations from passionate people like you. Let's keep it this way!"
 msgstr ""
+"Wir sind äußerst stolz darauf, dass unsere Hauptfinanzierungsquelle in den "
+"letzten Jahren Spenden von leidenschaftlichen Menschen wie Ihnen waren. "
+"Lassen Sie uns das so beibehalten!"
 
 #. type: Plain text
 msgid "In 2017&ndash;2019, our money came from:"
-msgstr ""
+msgstr "In den Jahren 2017–2019 kamen unsere Mittel aus:"
 
 #. type: Plain text
 #, no-wrap
@@ -202,6 +235,38 @@ msgid ""
 "</div>\n"
 "</div>\n"
 msgstr ""
+"<div class=\"chart\">\n"
+"<div class=\"chart-content\">\n"
+"<svg width=\"75%\" height=\"75%\" viewBox=\"0 0 64 64\">\n"
+"<circle cx=\"32\" cy=\"32\" r=\"15.91549430918954\" fill=\"transparent\" "
+"stroke=\"#5da5da\" stroke-width=\"32\" stroke-dasharray=\"36 64\" stroke-"
+"dashoffset=\"25\" aria-labelledby=\"\"></circle>\n"
+"<circle cx=\"32\" cy=\"32\" r=\"15.91549430918954\" fill=\"transparent\" "
+"stroke=\"#faa43a\" stroke-width=\"32\" stroke-dasharray=\"30 70\" stroke-"
+"dashoffset=\"89\" aria-labelledby=\"\"></circle>\n"
+"<circle cx=\"32\" cy=\"32\" r=\"15.91549430918954\" fill=\"transparent\" "
+"stroke=\"#60bd68\" stroke-width=\"32\" stroke-dasharray=\"25 75\" stroke-"
+"dashoffset=\"59\" aria-labelledby=\"\"></circle>\n"
+"<circle cx=\"32\" cy=\"32\" r=\"15.91549430918954\" fill=\"transparent\" "
+"stroke=\"#f17cb0\" stroke-width=\"32\" stroke-dasharray=\"9 91\" stroke-"
+"dashoffset=\"34\" aria-labelledby=\"\"></circle>\n"
+"</svg>\n"
+"</div>\n"
+"<div class=\"chart-key\">\n"
+"<ul class=\"chart-key-list\">\n"
+"<li class=\"blue\"><div class=\"key-label\">Engagierte Menschen wie Sie</"
+"div><div class=\"key-percent\">(36%)</div></li>\n"
+"<li class=\"orange\"><div class=\"key-label\">Stiftungen & NGOs</div><div "
+"class=\"key-percent\">(30%)</div><br/>wie Mozilla oder die Handshake "
+"Foundation</li>\n"
+"<li class=\"green\"><div class=\"key-label\">Einrichtungen, die mit der US-"
+"Regierung verbunden sind</div><div class=\"key-percent\">(25%)</div><br/>wie "
+"der Open Technology Fund oder das ISC-Projekt</li>\n"
+"<li class=\"pink\"><div class=\"key-label\">Private Unternehmen</div><div "
+"class=\"key-percent\">(9%)</div><br/>wie DuckDuckGo oder Lush</li>\n"
+"</ul>\n"
+"</div>\n"
+"</div>\n"
 
 #. type: Title =
 #, no-wrap
@@ -221,7 +286,7 @@ msgstr ""
 
 #. type: Plain text
 msgid "- Monero:"
-msgstr ""
+msgstr "- Monero:"
 
 #. type: Plain text
 #, no-wrap
@@ -252,4 +317,4 @@ msgstr ""
 
 #. type: Plain text
 msgid "[[Donate]]"
-msgstr ""
+msgstr "[[Spenden|donate]]"

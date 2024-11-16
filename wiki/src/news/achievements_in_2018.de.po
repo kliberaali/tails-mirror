@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-02-08 03:39+0000\n"
-"PO-Revision-Date: 2023-11-28 14:42+0000\n"
+"PO-Revision-Date: 2024-11-13 13:36+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -66,6 +66,8 @@ msgstr ""
 #, no-wrap
 msgid "  [[!img doc/encryption_and_privacy/veracrypt/unlock-veracrypt-volumes-with-partition.png link=\"no\" alt=\"\"]]\n"
 msgstr ""
+"  [[!img doc/encryption_and_privacy/veracrypt/unlock-veracrypt-volumes-with-"
+"partition.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -73,23 +75,32 @@ msgid ""
 "  This work was done upstream in GNOME and will be available outside of\n"
 "  Tails in Debian 10 (Buster) and Ubuntu 18.10 (Cosmic Cuttlefish).\n"
 msgstr ""
+"  Diese Arbeit wurde upstream in GNOME durchgeführt und wird außerhalb von \n"
+"  Tails in Debian 10 (Buster) und Ubuntu 18.10 (Cosmic Cuttlefish) verfügbar "
+"sein.\n"
 
 #. type: Bullet: '- '
 msgid ""
 "*Additional Software* allows you to install additional software "
 "automatically when starting Tails."
 msgstr ""
+"*Zusätzliche Software* ermöglicht es Ihnen, zusätzliche Software automatisch "
+"beim Starten von Tails zu installieren."
 
 #. type: Bullet: '- '
 msgid ""
 "We added a [[screen locker|doc/first_steps/desktop#screen-locker]] to give "
 "you some protection if you leave your Tails unattended, willingly or not."
 msgstr ""
+"Wir haben einen [[Bildschirmschoner|doc/first_steps/desktop#screen-locker]] "
+"hinzugefügt, um Ihnen einen gewissen Schutz zu bieten, wenn Sie Ihr Tails "
+"unbeaufsichtigt lassen, ob absichtlich oder nicht."
 
 #. type: Plain text
 #, no-wrap
 msgid "  [[!img doc/first_steps/desktop/screen-locker.png alt=\"\" link=\"no\"]]\n"
 msgstr ""
+"  [[!img doc/first_steps/desktop/screen-locker.png alt=\"\" link=\"no\"]]\n"
 
 #. type: Bullet: '- '
 msgid ""
@@ -97,21 +108,28 @@ msgid ""
 "verification extension to make it easier to get and verify Tails. It is also "
 "now possible to verify Tails from Chrome."
 msgstr ""
+"Wir haben unsere [[Download-Seite|install/download]] und die "
+"Verifizierungserweiterung vollständig neu gestaltet, um es einfacher zu "
+"machen, Tails zu erhalten und zu verifizieren. Es ist jetzt auch möglich, "
+"Tails von Chrome aus zu verifizieren."
 
 #. type: Title =
 #, no-wrap
 msgid "Adoption"
-msgstr ""
+msgstr "Übernahme"
 
 #. type: Plain text
 msgid "- Tails was used approximately 22 000 times a day."
-msgstr ""
+msgstr "- Tails wurde ungefähr 22.000 Mal täglich genutzt."
 
 #. type: Bullet: '- '
 msgid ""
 "We did more usability work than ever before. Every new feature was tested "
 "with actual users to make sure Tails becomes easier to use."
 msgstr ""
+"Wir haben mehr Usability-Arbeit geleistet als je zuvor. Jede neue Funktion "
+"wurde mit tatsächlichen Benutzern getestet, um sicherzustellen, dass Tails "
+"benutzerfreundlicher wird."
 
 #. type: Bullet: '- '
 msgid ""
@@ -138,6 +156,10 @@ msgid ""
 "reproducible_Tails]], which brings even more trust in the ISO images that we "
 "are distributing, a faster release process, and slightly smaller upgrades."
 msgstr ""
+"Wir haben den Build von Tails vollständig [[reproduzierbar|news/"
+"reproducible_Tails]] gemacht, was das Vertrauen in die ISO-Images, die wir "
+"verteilen, erhöht, einen schnelleren Freigabeprozess ermöglicht und die "
+"Upgrades etwas kleiner macht."
 
 #. type: Bullet: '- '
 msgid ""
@@ -145,6 +167,10 @@ msgid ""
 "share of donations that we got from individuals increased from 17% to 34%. "
 "This made our organization more robust and independent."
 msgstr ""
+"Wir haben unsere Einkommensquellen erheblich diversifiziert. Dank all Ihrer "
+"Unterstützung ist der Anteil der Spenden, den wir von Einzelpersonen "
+"erhalten haben, von 17 % auf 34 % gestiegen. Dies hat unsere Organisation "
+"robuster und unabhängiger gemacht."
 
 #. type: Title =
 #, no-wrap
@@ -156,6 +182,9 @@ msgid ""
 "We published a [[social contract|news/social_contract]] to clarify the "
 "social commitments that we stand by as Tails contributors."
 msgstr ""
+"Wir haben einen [[sozialen Vertrag|news/social_contract]] veröffentlicht, um "
+"die sozialen Verpflichtungen, zu denen wir als Tails-Beitragsleistende "
+"stehen, zu klären."
 
 #. type: Bullet: '- '
 msgid ""
@@ -165,6 +194,11 @@ msgid ""
 "Meeting (Italy and Mexico), Debian Conference (Taiwan), and CryptoRave "
 "(Brazil)."
 msgstr ""
+"Wir haben an 12 Konferenzen teilgenommen und Verbindungen zu Gemeinschaften "
+"für freie Software und Internetfreiheit in 8 verschiedenen Ländern geknüpft, "
+"darunter der Chaos Computer Congress (Deutschland), FOSDEM (Belgien), das "
+"Internet Freedom Festival (Spanien), das Tor-Meeting (Italien und Mexiko), "
+"die Debian-Konferenz (Taiwan) und CryptoRave (Brasilien)."
 
 #. type: Bullet: '- '
 msgid ""
@@ -188,4 +222,4 @@ msgstr ""
 
 #. type: Plain text
 msgid "[[Donate]]"
-msgstr ""
+msgstr "[[Spenden|donate]]"

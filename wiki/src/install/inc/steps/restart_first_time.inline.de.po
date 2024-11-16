@@ -7,9 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-06-04 11:39+0000\n"
-"PO-Revision-Date: 2024-06-05 05:53+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"POT-Creation-Date: 2024-10-09 13:39+0000\n"
+"PO-Revision-Date: 2024-10-21 14:03+0000\n"
+"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -56,7 +56,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "  <p>You have installed Tails on your USB stick.</p>\n"
-msgstr ""
+msgstr "  <p>Sie haben Tails auf Ihrem USB-Stick installiert.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -69,6 +69,8 @@ msgid ""
 "  <p>Tails might not work on your computer, so good luck!</p>\n"
 "</div>\n"
 msgstr ""
+"  <p>Tails funktioniert möglicherweise nicht auf Ihrem Computer, also viel Glück!</p>\n"
+"</div>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -86,6 +88,8 @@ msgid ""
 "<p>If you already started on the other Tails, go directly to step 3:\n"
 "<a href=\"#verify-other\">Verify that the other Tails is up-to-date</a>.</p>\n"
 msgstr ""
+"<p>Wenn Sie bereits mit dem anderen Tails begonnen haben, gehen Sie direkt zu Schritt 3: \n"
+"<a href=\"#verify-other\">Überprüfen Sie, ob das andere Tails auf dem neuesten Stand ist</a>.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -98,20 +102,16 @@ msgid "<div class=\"step-image\">[[!img install/inc/infography/switch-context.pn
 msgstr "<div class=\"step-image\">[[!img install/inc/infography/switch-context.png link=\"no\" alt=\"\"]]</div>\n"
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "In the next step, you will shut down the computer. To be able to follow "
-#| "the rest of the instructions afterwards, we recommend you either:"
 msgid ""
 "In the next step, you will shut down the computer. To be able to follow the "
 "rest of the instructions afterwards, you can either:"
 msgstr ""
-"Im nächsten Schritt werden Sie den Computer herunterfahren. Um später die "
-"restlichen Anweisungen befolgen zu können, empfehlen wir entweder:"
+"Im nächsten Schritt werden Sie den Computer herunterfahren. Um die "
+"restlichen Anweisungen anschließend befolgen zu können, können Sie entweder:"
 
 #. type: Bullet: '   - '
 msgid "Scan this QR code on your smartphone or tablet:"
-msgstr ""
+msgstr "Scannen Sie diesen QR-Code mit Ihrem Smartphone oder Tablet:"
 
 #. type: Plain text
 #, no-wrap
@@ -182,19 +182,7 @@ msgstr ""
 "Die URL dieser Seite aufzuschreiben, damit Sie später wiederkommen können:"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "     <span class=\"command windows\">`https://tails.net/install/windows?back=1`</span>\n"
-#| "     <span class=\"command mac\">`https://tails.net/install/mac?back=1`</span>\n"
-#| "     <span class=\"command linux\">`https://tails.net/install/linux?back=1`</span>\n"
-#| "     <span class=\"command expert\">`https://tails.net/install/expert?back=1`</span>\n"
-#| "     <span class=\"command pc-clone\">`https://tails.net/install/clone/pc?back=1`</span>\n"
-#| "     <span class=\"command mac-clone\">`https://tails.net/install/clone/mac?back=1`</span>\n"
-#| "     <span class=\"command upgrade-tails\">`https://tails.net/upgrade/tails?back=1`</span>\n"
-#| "     <span class=\"command upgrade-windows\">`https://tails.net/upgrade/windows?back=1`</span>\n"
-#| "     <span class=\"command upgrade-mac\">`https://tails.net/upgrade/mac?back=1`</span>\n"
-#| "     <span class=\"command upgrade-linux\">`https://tails.net/upgrade/linux?back=1`</span>\n"
-#| "     <span class=\"command upgrade-clone\">`https://tails.net/upgrade/clone?back=1`</span>\n"
+#, no-wrap
 msgid ""
 "     <p class=\"code windows\">https://tails.net/install/windows?back=1</p>\n"
 "     <p class=\"code mac\">https://tails.net/install/mac?back=1</p>\n"
@@ -208,17 +196,17 @@ msgid ""
 "     <p class=\"code upgrade-linux\">https://tails.net/upgrade/linux?back=1</p>\n"
 "     <p class=\"code upgrade-clone\">https://tails.net/upgrade/clone?back=1</p>\n"
 msgstr ""
-"     <span class=\"command windows\">`https://tails.net/install/windows?back=1`</span>\n"
-"     <span class=\"command mac\">`https://tails.net/install/mac?back=1`</span>\n"
-"     <span class=\"command linux\">`https://tails.net/install/linux?back=1`</span>\n"
-"     <span class=\"command expert\">`https://tails.net/install/expert?back=1`</span>\n"
-"     <span class=\"command pc-clone\">`https://tails.net/install/clone/pc?back=1`</span>\n"
-"     <span class=\"command mac-clone\">`https://tails.net/install/clone/mac?back=1`</span>\n"
-"     <span class=\"command upgrade-tails\">`https://tails.net/upgrade/tails?back=1`</span>\n"
-"     <span class=\"command upgrade-windows\">`https://tails.net/upgrade/windows?back=1`</span>\n"
-"     <span class=\"command upgrade-mac\">`https://tails.net/upgrade/mac?back=1`</span>\n"
-"     <span class=\"command upgrade-linux\">`https://tails.net/upgrade/linux?back=1`</span>\n"
-"     <span class=\"command upgrade-clone\">`https://tails.net/upgrade/clone?back=1`</span>\n"
+"     <p class=\"code windows\">https://tails.net/install/windows/index.de.html?back=1</p>\n"
+"     <p class=\"code mac\">https://tails.net/install/mac/index.de.html?back=1</p>\n"
+"     <p class=\"code linux\">https://tails.net/install/linux/index.de.html?back=1</p>\n"
+"     <p class=\"code expert\">https://tails.net/install/expert/index.de.html?back=1</p>\n"
+"     <p class=\"code pc-clone\">https://tails.net/install/clone/pc/index.de.html?back=1</p>\n"
+"     <p class=\"code mac-clone\">https://tails.net/install/clone/mac/index.de.html?back=1</p>\n"
+"     <p class=\"code upgrade-tails\">https://tails.net/upgrade/tails/index.de.html?back=1</p>\n"
+"     <p class=\"code upgrade-windows\">https://tails.net/upgrade/windows/index.de.html?back=1</p>\n"
+"     <p class=\"code upgrade-mac\">https://tails.net/upgrade/mac/index.de.html?back=1</p>\n"
+"     <p class=\"code upgrade-linux\">https://tails.net/upgrade/linux/index.de.html?back=1</p>\n"
+"     <p class=\"code upgrade-clone\">https://tails.net/upgrade/clone/index.de.html?back=1</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -272,7 +260,7 @@ msgstr "[[!inline pages=\"install/inc/steps/windows_boot_menu.inline.de\" raw=\"
 #. type: Plain text
 #, no-wrap
 msgid "<div class=\"linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">\n"
-msgstr ""
+msgstr "<div class=\"linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">\n"
 
 #. type: Plain text
 #, no-wrap
@@ -293,6 +281,7 @@ msgstr "[[!inline pages=\"install/inc/steps/mac_startup_disks.inline.de\" raw=\"
 #, no-wrap
 msgid "<h2 id=\"troubleshoot-start\">Troubleshoot Tails not starting</h2>\n"
 msgstr ""
+"<h2 id=\"troubleshoot-start\">Tails startet nicht - Fehlerbehebung</h2>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -307,6 +296,10 @@ msgid ""
 "the Boot Menu key|doc/first_steps/start/pc#boot-menu-key]].</p>\n"
 "</li>\n"
 msgstr ""
+"<li class=\"windows upgrade-windows\">\n"
+"<p>Wenn kein Boot-Menü erscheint, siehe die [[Anweisungen zum Starten von "
+"Tails mit der Boot-Menü-Taste|doc/first_steps/start/pc#boot-menu-key]].</p>\n"
+"</li>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -317,6 +310,13 @@ msgid ""
 "all|doc/first_steps/start/pc#not-at-all]].</p>\n"
 "</li>\n"
 msgstr ""
+"<li class=\"linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\""
+">\n"
+"<p>Wenn keine der möglichen Boot-Menü-Tasten aus der vorherigen Technik "
+"funktioniert,\n"
+"siehe die [[Fehlerbehebungsanweisungen zum Thema Tails startet überhaupt\n"
+"nicht|doc/first_steps/start/pc#not-at-all]].</p>\n"
+"</li>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -329,6 +329,17 @@ msgid ""
 "  </ol>\n"
 "</li>\n"
 msgstr ""
+"<li class=\"windows upgrade-windows linux expert pc-clone upgrade-clone "
+"upgrade-tails upgrade-linux\">  \n"
+"<p>Wenn das Boot-Menü erscheint, Ihr USB-Stick jedoch nicht im Boot-Menü "
+"aufgeführt ist:</p>  \n"
+"  <ol>  \n"
+"  <li><p>Warten Sie 2–3 Minuten und versuchen Sie es erneut. Einige USB-"
+"Sticks benötigen nach der Installation eine Ruhepause.</p></li>  \n"
+"  <li><p>Versuchen Sie alle anderen USB-Ports am Computer. Einige USB-Ports "
+"können nicht zum Booten verwendet werden.</p></li>  \n"
+"  </ol>  \n"
+"</li>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -337,6 +348,13 @@ msgid ""
 "<p class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">If your USB stick is listed in the Boot Menu but the Boot Loader does not appear:</p>\n"
 "<p class=\"mac mac-clone upgrade-mac\">If your USB stick appears in the list of startup disks but the Boot Loader does not appear:</p>\n"
 msgstr ""
+"<li>  \n"
+"<p class=\"windows upgrade-windows linux expert pc-clone upgrade-clone "
+"upgrade-tails upgrade-linux\">Wenn Ihr USB-Stick im Boot-Menü aufgeführt "
+"ist, der Bootloader jedoch nicht erscheint:</p>  \n"
+"<p class=\"mac mac-clone upgrade-mac\">Wenn Ihr USB-Stick in der Liste der "
+"Startlaufwerke angezeigt wird, der Bootloader jedoch nicht erscheint:</p>  \n"
+"</li>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -379,12 +397,18 @@ msgid ""
 "regularly.</p>\n"
 "</div>\n"
 msgstr ""
+"<div class=\"tip windows upgrade-windows\">  \n"
+"<p>Das Starten des Computers mit einer Boot-Menü-Taste kann schneller sein,\n"
+"als den Computer zuerst auf Windows und dann auf Tails zu starten. \n"
+"Wir empfehlen Ihnen, zu lernen, wie Sie [[Tails mit der Boot-Menü-Taste "
+"starten|doc/first_steps/start/pc#boot-menu-key]],\n"
+"wenn Sie Tails regelmäßig verwenden.</p>  \n"
+"</div>\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "   <div class=\"mac-usb mac-clone\">\n"
+#, no-wrap
 msgid "<div class=\"tip mac upgrade-mac\">\n"
-msgstr "<div class=\"mac mac-clone upgrade-mac\">\n"
+msgstr "<div class=\"tip mac upgrade-mac\">\n"
 
 #. type: Plain text
 #, no-wrap
@@ -394,6 +418,10 @@ msgid ""
 "working with Linux, and thus Tails. PC hardware tends to be more open and work\n"
 "better with Linux.</p>\n"
 msgstr ""
+"<p>Apple priorisiert die Zusammenarbeit mit Free Software-Projekten nicht. "
+"Ihre neueste Hardware ist in der Regel sehr schwer für Entwickler von Free "
+"Software, um sie mit Linux und somit auch mit Tails zum Laufen zu bringen. "
+"PC-Hardware ist tendenziell offener und funktioniert besser mit Linux.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -407,52 +435,44 @@ msgstr "<div class=\"step-image windows linux mac\">[[!img install/inc/infograph
 
 #. type: Plain text
 #, no-wrap
-msgid "<h2 class=\"clone upgrade\">Starting Tails</h2>\n"
+msgid "<h2 class=\"upgrade-os upgrade-tails\">Starting the intermediary Tails</h2>\n"
 msgstr ""
+"<h2 class=\"upgrade-os upgrade-tails\">Starten des Zwischen-Tails</h2>\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "<div class=\"step-image clone upgrade\">[[!img install/inc/infography/tails.png link=\"no\" alt=\"\"]]</div>\n"
-msgstr "<div class=\"step-image clone upgrade\">[[!img install/inc/infography/tails.png link=\"no\" alt=\"\"]]</div>\n"
+msgid "<h2 class=\"clone upgrade-clone\">Starting the other Tails</h2>\n"
+msgstr "<h2 class=\"clone upgrade-clone\">Das andere Tails starten</h2>\n"
 
 #. type: Bullet: '1. '
 msgid "After the Boot Menu, a loading screen appears."
-msgstr ""
+msgstr "Nach dem Boot-Menü erscheint ein Ladebildschirm."
 
 #. type: Plain text
 #, no-wrap
 msgid "   [[!img inc/screenshots/plymouth.png class=\"screenshot\" link=\"no\" alt=\"\"]]\n"
-msgstr ""
-"   [[!img inc/screenshots/plymouth.png class=\"screenshot\" link=\"no\" alt="
-"\"\"]]\n"
+msgstr "   [[!img inc/screenshots/plymouth.png class=\"screenshot\" link=\"no\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
 msgid ""
 "One to two minutes after the Boot Loader and the loading screen, the Welcome "
 "Screen appears."
 msgstr ""
+"Ein bis zwei Minuten nach dem Bootloader und dem Ladebildschirm erscheint "
+"der Willkommensbildschirm."
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "   [[!img doc/first_steps/welcome_screen/tails-greeter-welcome-to-tails.png link=\"no\"]]\n"
+#, no-wrap
 msgid "   [[!img doc/first_steps/welcome_screen/welcome_screen.png class=\"screenshot\" alt=\"Welcome to Tails!\"]]\n"
-msgstr "   [[!img doc/first_steps/welcome_screen/tails-greeter-welcome-to-tails.png link=\"no\"]]\n"
+msgstr "   [[!img doc/first_steps/welcome_screen/welcome_screen.png class=\"screenshot\" alt=\"Willkommen bei Tails!\"]]\n"
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid ""
-#| "1. In the Welcome Screen, select your language and\n"
-#| "keyboard layout in the <span class=\"guilabel\">Language & Region</span> "
-#| "section.\n"
-#| "Click <span class=\"bold\">Start Tails</span>.\n"
 msgid ""
 "In the Welcome Screen, select your language and keyboard layout in the "
 "<b>Language and Formats</b> section.  Click <b>Start Tails</b>."
 msgstr ""
-"1.     Im Willkommensbildschirm wählen Sie Ihre Sprache und \n"
-"Ihr Tastaturlayout im Abschnitt <span class=\"guilabel\">Sprache & Region</"
-"span> aus.\n"
-"    Klicken Sie auf <span class=\"bold\">Tails starten</span>.\n"
+"Wählen Sie im Willkommensbildschirm Ihre Sprache und das Tastaturlayout im "
+"<b>Sprache und Formate</b>-Bereich aus. Klicken Sie auf <b>Tails starten</b>."
 
 #. type: Plain text
 #, no-wrap
@@ -461,6 +481,10 @@ msgid ""
 "   <p>If your keyboard or touchpad doesn't work, try using a USB keyboard or mouse.</p>\n"
 "   </div>\n"
 msgstr ""
+"   <div class=\"bug mac upgrade-mac\">  \n"
+"<p>Wenn Ihre Tastatur oder Ihr Touchpad nicht funktioniert, versuchen Sie, "
+"eine USB-Tastatur oder -Maus zu verwenden.</p>  \n"
+"</div>\n"
 
 #. type: Bullet: '1. '
 msgid "After 15&ndash;30 seconds, the Tails desktop appears."
@@ -470,6 +494,10 @@ msgstr "Nach 15&ndash;30 Sekunden erscheint der Desktop von Tails."
 #, no-wrap
 msgid "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\"\"]]\n"
+
+#, no-wrap
+#~ msgid "<div class=\"step-image clone upgrade\">[[!img install/inc/infography/tails.png link=\"no\" alt=\"\"]]</div>\n"
+#~ msgstr "<div class=\"step-image clone upgrade\">[[!img install/inc/infography/tails.png link=\"no\" alt=\"\"]]</div>\n"
 
 #, fuzzy, no-wrap
 #~| msgid "<div class=\"step-image\">[[!img install/inc/infography/switch-context.png link=\"no\" alt=\"\"]]</div>\n"

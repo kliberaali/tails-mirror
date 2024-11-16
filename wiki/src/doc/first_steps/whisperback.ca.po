@@ -7,9 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-05-14 22:57+0000\n"
-"PO-Revision-Date: 2024-06-04 21:53+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"POT-Creation-Date: 2024-10-30 10:01+0100\n"
+"PO-Revision-Date: 2024-11-02 15:10+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
@@ -61,8 +61,7 @@ msgid ""
 "*WhisperBack* allows you to report errors anonymously from inside Tails. Reports\n"
 "are sent to us encrypted and over the Tor network.\n"
 msgstr ""
-"*WhisperBack* us permet informar d'errors de manera anònima des de Tails. "
-"Els\n"
+"*WhisperBack* us permet informar d'errors de manera anònima des de Tails. Els\n"
 "informes ens arriben encriptats i a través de la xarxa Tor.\n"
 
 #. type: Plain text
@@ -123,8 +122,8 @@ msgid "**Write clearly and precisely.**"
 msgstr "**Escriviu de manera clara i precisa.**"
 
 #. type: Bullet: '1. '
-msgid "Optionally, enter an optional email address."
-msgstr "Opcionalment, introduïu una adreça de correu electrònic opcional."
+msgid "You can also enter an email address."
+msgstr "També podeu introduir una adreça de correu electrònic."
 
 #. type: Plain text
 #, no-wrap
@@ -253,12 +252,8 @@ msgid "Restart on your regular operating system."
 msgstr "Reinicieu el vostre sistema operatiu habitual."
 
 #. type: Bullet: '1. '
-msgid ""
-"Send your report to [[tails-support-private@boum.org|about/contact#tails-"
-"support-private]]."
-msgstr ""
-"Envieu el vostre informe a [[tails-support-private@boum.org|about/"
-"contact#tails-support-private]]."
+msgid "Send your report to [[support@tails.net|about/contact#support]]."
+msgstr "Envieu el vostre informe a [[support@tails.net|about/contact#support]]."
 
 #. type: Plain text
 #, no-wrap

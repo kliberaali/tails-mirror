@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2024-02-26 12:26+0100\n"
-"PO-Revision-Date: 2023-11-28 14:43+0000\n"
+"PO-Revision-Date: 2024-10-17 09:09+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 
 #. type: Plain text
 #, no-wrap
@@ -67,11 +67,15 @@ msgid ""
 "on the Welcome Screen|install/windows#tails]].</p>\n"
 "</div>\n"
 msgstr ""
+"<div class=\"next\">\n"
+"<p>Wenn der Bootloader erscheint, können Sie unseren [[Anweisungen \n"
+"auf dem Willkommensbildschirm|install/windows#tails]] folgen.</p>\n"
+"</div>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"boot-menu-key\">Starting with the Boot Menu key</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"boot-menu-key\">Starten mit der Boot-Menü-Taste</h1>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -82,31 +86,31 @@ msgstr "[[!inline pages=\"install/inc/steps/pc_boot_menu.inline.de\" raw=\"yes\"
 #, no-wrap
 msgid "<h1 id=\"not-at-all\">Troubleshooting Tails not starting at all</h1>\n"
 msgstr ""
+"<h1 id=\"not-at-all\">Fehlerbehebung: Tails startet überhaupt nicht</h1>\n"
 
 #. type: Plain text
 msgid ""
 "Use this section if the computer does not start from the USB stick and the "
 "Boot Loader does not display:"
 msgstr ""
+"Verwenden Sie diesen Abschnitt, wenn der Computer nicht von dem USB-Stick "
+"startet und der Boot-Loader nicht angezeigt wird:"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "[[!img install/inc/screenshots/grub.png link=\"no\" alt=\"Black screen\n"
-#| "('GNU GRUB') with Tails logo and 2 options: 'Tails' and 'Tails\n"
-#| "(Troubleshooting Mode)'.\"]]\n"
+#, no-wrap
 msgid ""
 "[[!img install/inc/screenshots/grub.png class=\"screenshot\" alt=\"Black screen ('GNU GRUB') with Tails\n"
 "logo and 3 options: 'Tails' and 'Tails (Troubleshooting Mode)' and 'Tails (External Hard Disk)'.\"]]\n"
 msgstr ""
-"[[!img install/inc/screenshots/grub.png link=\"no\" alt=\"Schwarzer Bildschirm\n"
-"('GNU GRUB') mit Tails-Logo und 2 Optionen: 'Tails' und 'Tails\n"
-"(Fehlerbehebungsmodus)'.\"]]\n"
+"[[!img install/inc/screenshots/grub.png class=\"screenshot\" alt=\"Schwarzer "
+"Bildschirm ('GNU GRUB') mit Tails-Logo \n"
+"und 3 Optionen: 'Tails', 'Tails (Fehlermodus)' und 'Tails (Externe "
+"Festplatte)'.\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h2 id=\"verify\">Verify your Tails USB stick</h2>\n"
-msgstr ""
+msgstr "<h2 id=\"verify\">Überprüfen Sie Ihren Tails-USB-Stick</h2>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -121,17 +125,19 @@ msgstr "<div class=\"note\">\n"
 #. type: Plain text
 #, no-wrap
 msgid "<p>If you get the following error message in Windows:</p>\n"
-msgstr ""
+msgstr "<p>Wenn Sie die folgende Fehlermeldung in Windows erhalten:</p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<p class=\"code\">The disc image file is corrupted.</p>\n"
-msgstr ""
+msgstr "<p class=\"code\">Die Disc-Image-Datei ist beschädigt.</p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<p>Then, you have to [[install Tails using <i>balenaEtcher</i>|install/windows#etcher]].</p>\n"
 msgstr ""
+"<p>Dann müssen Sie [[Tails mit <i>balenaEtcher</i> installieren|install/"
+"windows#etcher]].</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -142,6 +148,7 @@ msgstr "</div>\n"
 #, no-wrap
 msgid "<h2 id=\"known-issues\">Check our list of known issues</h2>\n"
 msgstr ""
+"<h2 id=\"known-issues\">Überprüfen Sie unsere Liste bekannter Probleme</h2>\n"
 
 #. type: Plain text
 msgid ""
@@ -149,17 +156,25 @@ msgid ""
 "our [[list of known issues about Tails not starting at all|support/"
 "known_issues#pc-not-at-all]]."
 msgstr ""
+"Ähnliche Probleme wurden möglicherweise bereits für Ihr Computer-Modell in "
+"unserer [[Liste der bekannten Probleme, dass Tails überhaupt nicht startet|"
+"support/known_issues#pc-not-at-all]] gemeldet."
 
 #. type: Plain text
 #, no-wrap
 msgid "<h2 id=\"bios-settings\">Edit the BIOS or UEFI settings (advanced users)</h2>\n"
 msgstr ""
+"<h2 id=\"bios-settings\">Bearbeiten Sie die BIOS- oder UEFI-Einstellungen ("
+"fortgeschrittene Benutzer)</h2>\n"
 
 #. type: Plain text
 msgid ""
 "To learn how to edit the BIOS or UEFI settings, search for the user manual "
 "of the computer on the support website of the manufacturer."
 msgstr ""
+"Um zu erfahren, wie Sie die BIOS- oder UEFI-Einstellungen bearbeiten, suchen "
+"Sie auf der Support-Website des Herstellers nach dem Benutzerhandbuch des "
+"Computers."
 
 #. type: Plain text
 #, no-wrap
@@ -173,10 +188,17 @@ msgid ""
 "can revert the changes if they prevent the computer from starting on its usual\n"
 "operating system.</p>\n"
 msgstr ""
+"<p>Notieren Sie sich die Änderungen, die Sie an den BIOS- oder UEFI-"
+"Einstellungen vornehmen. \n"
+"So können Sie die Änderungen rückgängig machen, falls sie verhindern, dass "
+"der Computer mit \n"
+"seinem üblichen Betriebssystem startet.</p>\n"
 
 #. type: Plain text
 msgid "In the BIOS or UEFI settings, try to apply the following changes:"
 msgstr ""
+"Versuchen Sie in den BIOS- oder UEFI-Einstellungen folgende Änderungen "
+"vorzunehmen:"
 
 #. type: Bullet: '- '
 msgid ""
@@ -184,6 +206,9 @@ msgid ""
 "This option might be called **Boot Device List** or something similar, "
 "depending on the computer."
 msgstr ""
+"Stellen Sie sicher, dass die Boot-Menü-Taste in Ihren BIOS- oder UEFI-"
+"Optionen aktiviert ist.   Diese Option könnte als **Boot Device List** oder "
+"ähnlich bezeichnet werden, je nach Computer."
 
 #. type: Bullet: '- '
 msgid ""
@@ -191,14 +216,18 @@ msgid ""
 "**USB media**. Move this entry to the top of the list to force the computer "
 "to start from the USB stick before starting from the internal hard disk."
 msgstr ""
+"Bearbeiten Sie die **Boot-Reihenfolge**. Möglicherweise sehen Sie einen "
+"Eintrag für **Entfernbare Geräte** oder **USB-Medien**. Verschieben Sie "
+"diesen Eintrag an die Spitze der Liste, um den Computer zu zwingen, von dem "
+"USB-Stick zu starten, bevor er von der internen Festplatte startet."
 
 #. type: Plain text
 msgid "- Disable **Fast Boot**."
-msgstr ""
+msgstr "- Deaktivieren Sie **Fast Boot**."
 
 #. type: Plain text
 msgid "- Enable **CSM Boot**."
-msgstr ""
+msgstr "- Aktivieren Sie **CSM Boot**."
 
 #. type: Bullet: '- '
 msgid ""
@@ -206,17 +235,24 @@ msgid ""
 "anymore on its regular operating system if you disable UEFI completely or if "
 "you only enable Legacy boot."
 msgstr ""
+"Aktivieren Sie **Legacy Boot** zusätzlich zu UEFI.    Der Computer könnte "
+"nicht mehr mit seinem regulären Betriebssystem starten, wenn Sie UEFI "
+"vollständig deaktivieren oder nur Legacy Boot aktivieren."
 
 #. type: Bullet: '- '
 msgid ""
 "Try to upgrade the BIOS or UEFI. To do so, refer to the support website of "
 "the computer manufacturer."
 msgstr ""
+"Versuchen Sie, das BIOS oder UEFI zu aktualisieren. Dazu gehen Sie bitte auf "
+"die Support-Website des Computerherstellers."
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"not-entirely\">Troubleshooting Tails not starting after the Boot Loader</h1>\n"
 msgstr ""
+"<h1 id=\"not-entirely\">Fehlerbehebung bei Tails, das nach dem Boot Loader "
+"nicht startet</h1>\n"
 
 #. type: Plain text
 #, no-wrap

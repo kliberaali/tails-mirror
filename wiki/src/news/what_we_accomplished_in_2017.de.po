@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-02-08 03:39+0000\n"
-"PO-Revision-Date: 2023-11-10 04:12+0000\n"
+"PO-Revision-Date: 2024-11-13 13:36+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: \n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.3\n"
 "X-Poedit-Bookmarks: -1,14,-1,-1,-1,-1,-1,-1,-1,-1\n"
 
 #. type: Plain text
@@ -115,39 +115,28 @@ msgid "- **Community**"
 msgstr "- **Gemeinschaft**"
 
 #. type: Bullet: '  - '
-#, fuzzy
-#| msgid ""
-#| "We published our **[[Social contract|/contribute/working_together/"
-#| "social_contract]]**, the guiding principles that reflect the commitment "
-#| "to our ideals."
 msgid ""
 "We published our **[[Social contract|/doc/about/social_contract]]**, the "
 "guiding principles that reflect the commitment to our ideals."
 msgstr ""
-"Wir haben unseren **[[Sozialvertrag|/contribute/working_together/"
-"social_contract]]** veröffentlicht, ein Leitkonzept, welches unsere "
-"Verpflichtung zu unseren Idealen widerspiegelt."
+"Wir haben unseren **[[Sozialvertrag|/doc/about/social_contract]]** "
+"veröffentlicht, die Leitprinzipien, die unser Engagement für unsere Ideale "
+"widerspiegeln."
 
 #. type: Plain text
 msgid "- **Fundraising**"
 msgstr "- **Spendenaktion**"
 
 #. type: Bullet: '  - '
-#, fuzzy
-#| msgid ""
-#| "**Have more reliable and steady sources of income**: We created a page "
-#| "presenting our [[past, present and future partners|partners/]] and "
-#| "hopefully inciting more companies and individuals to make substantial "
-#| "donations."
 msgid ""
 "**Have more reliable and steady sources of income**: We created a page "
 "presenting our past and present sponsors and hopefully inciting more "
 "companies and individuals to make substantial donations."
 msgstr ""
-"**Mehr verlässliche und stabile Einnahmequellen besitzen**: Wir haben eine "
-"Seite erstellt, die unsere [[bisherigen, momentanen und zukünftigen Partner|"
-"partners/]] vorstellt und hoffentlich mehr Unternehmen und Einzelpersonen "
-"dazu bringt, bedeutsame Spenden zu machen."
+"**Zuverlässigere und stabilere Einkommensquellen haben**: Wir haben eine "
+"Seite erstellt, die unsere vergangenen und gegenwärtigen Sponsoren "
+"präsentiert und hoffentlich mehr Unternehmen und Einzelpersonen dazu anregt, "
+"erhebliche Spenden zu leisten."
 
 #. type: Plain text
 msgid ""
@@ -252,7 +241,7 @@ msgstr ""
 
 #. type: Plain text
 msgid "[[Donate]]"
-msgstr ""
+msgstr "[[Spenden|donate]]"
 
 #, fuzzy, no-wrap
 #~| msgid "<div class=\"donate-button\"><a href=\"https://tails.net/donate/?r=whatweaccomplished\">Donate</a></div>\n"

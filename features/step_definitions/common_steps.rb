@@ -211,10 +211,7 @@ def expand_gnome_shell_menu_section(label)
                                       .child(label, roleName: 'label')
                                       .parent
                                       .button('')
-  try_for(5) do
-    expand_button.grabFocus
-    expand_button.focused
-  end
+  expand_button.grabFocus
   @screen.press('Return')
 end
 
@@ -513,7 +510,7 @@ Given /^I log in to a new session(?: in ([^ ]*) \(([^ ]*)\))?( without activatin
   login_button_region.click
 
   begin
-    @screen.wait('PersistentStorageNotUnlocked.png', 3)
+    @screen.wait('PersistentStorageNotUnlocked.png', 4)
     assert(!expect_no_warning)
     saw_warning = true
     @screen.press('Right')
@@ -945,13 +942,8 @@ When /^I run "([^"]+)" in GNOME Terminal$/ do |command|
           launch_gnome_terminal
         end
   terminal = app.child('Terminal', roleName: 'terminal')
-
-  try_for(5) do
-    terminal.text['amnesia@amnesia:']
-    terminal.grabFocus
-    terminal.focused
-  end
-
+  terminal.text['amnesia@amnesia:']
+  terminal.grabFocus
   try_for(20) do
     @screen.paste(command, app: :terminal)
     if terminal.text[command]
@@ -964,6 +956,7 @@ When /^I run "([^"]+)" in GNOME Terminal$/ do |command|
       app.child('Close', roleName: 'push button').click
       app = launch_gnome_terminal
       terminal = app.child('Terminal', roleName: 'terminal')
+      terminal.text['amnesia@amnesia:']
       false
     end
   end
@@ -983,6 +976,11 @@ end
 
 When /^the file "([^"]+)" does not exist$/ do |file|
   assert(!$vm.file_exist?(file))
+end
+
+When /^the file "([^"]+)" is empty$/ do |file|
+  assert($vm.file_exist?(file))
+  assert($vm.file_empty?(file))
 end
 
 When /^the directory "([^"]+)" exists$/ do |directory|
@@ -1245,7 +1243,7 @@ Given /^a web server is running on the LAN$/ do
 end
 
 def start_web_server
-  @web_server_ip_addr = $vmnet.bridge_ip_addr
+  @web_server_ip_addr = $vmnet.bridge_ip_address.to_s
   @web_server_port = 8000
   @web_server_url = "http://#{@web_server_ip_addr}:#{@web_server_port}"
 
@@ -1669,9 +1667,9 @@ def select_path_in_file_chooser(file_chooser, path, button_label: 'Open')
     file_chooser.focused_child.roleName == 'text'
   end
   file_chooser.focused_child.text = path
-  try_for(10) { file_chooser.button(button_label).sensitive }
+  try_for(10) { file_chooser.button(button_label).sensitive? }
   file_chooser.button(button_label).click
-  try_for(10) { !file_chooser.showing }
+  try_for(10) { !file_chooser.showing? }
 end
 
 def save_qrcode(str)
@@ -1743,4 +1741,15 @@ Then /^the system journal includes message "([^"]+)"$/ do |message|
   lines = $vm.execute('journalctl -b -o cat').stdout.split("\n")
 
   assert(lines.any? { |l| l.include?(message) })
+end
+
+Then /^WhisperBack is prefilled for (.*) with summary: "(.*)"$/ do |app, summary|
+  whisperback = Dogtail::Application.new('whisperback')
+  prefilled_checkbox = whisperback.child('information about the error being reported',
+                                         showingOnly: false)
+  assert(prefilled_checkbox.checked?)
+  prefilled_text = prefilled_checkbox.parent.child(roleName:    'text',
+                                                   showingOnly: false).text
+  assert_equal("Bug-specific app: #{app}\nBug-specific summary: #{summary}\n",
+               prefilled_text)
 end

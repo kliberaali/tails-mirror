@@ -6,11 +6,13 @@
 
   * [[Unlocking and using the Persistent Storage|persistent_storage/use]]
 
-  * [[Installing additional software|persistent_storage/additional_software]]
-
   * [[Making a backup of your Persistent Storage|persistent_storage/backup]]
 
   * [[Deleting the Persistent Storage|persistent_storage/delete]]
+
+- [[Installing additional software|persistent_storage/additional_software]]
+
+  * [[Converting dangerous documents to safe PDFs using *Dangerzone*|persistent_storage/additional_software/dangerzone]]
 
 - Advanced topics on the Persistent Storage
 
@@ -18,6 +20,8 @@
 
   * [[Opening your Persistent Storage from another operating system|persistent_storage/open]]
 
-  * [[Recover the Persistent Storage of a broken Tails|persistent_storage/recover]]
+  * Recovering data from the Persistent Storage
 
-  * [[Checking the file system of the Persistent Storage|persistent_storage/check]]
+    - [[Recovering data from the Persistent Storage when Tails doesn't start|persistent_storage/recover]]
+
+    - [[Recovering data from the Persistent Storage when it has file system errors|persistent_storage/fsck]]

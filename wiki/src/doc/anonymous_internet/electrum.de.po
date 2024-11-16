@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-04-30 17:02+0000\n"
-"PO-Revision-Date: 2024-05-18 15:44+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"PO-Revision-Date: 2024-10-21 14:02+0000\n"
+"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -80,16 +80,12 @@ msgstr ""
 "</span>.\n"
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "To learn how to use *Electrum*, read the [documentation on the *Electrum* "
-#| "wiki](http://electrum.readthedocs.io)."
 msgid ""
 "To learn how to use *Electrum*, read the [*Electrum* documentation](https://"
 "electrum.readthedocs.io/)."
 msgstr ""
-"Um zu lernen, wie *Electrum* benutzt wird, lesen Sie die [Dokumentation im "
-"*Electrum*-Wiki](http://electrum.readthedocs.io)."
+"Um zu erfahren, wie man *Electrum* verwendet, lesen Sie die "
+"[*Electrum*-Dokumentation](https://electrum.readthedocs.io/)."
 
 #. type: Plain text
 msgid ""
@@ -97,6 +93,9 @@ msgid ""
 "Guide to Bitcoin That Won’t Leave You Frustrated](https://www.vpnmentor.com/"
 "blog/ultimate-guide-bitcoin/)."
 msgstr ""
+"Für eine einfache Erklärung, wie Bitcoin funktioniert, lesen Sie [Der "
+"umfassende Leitfaden zu Bitcoin, der Sie nicht frustriert "
+"zurücklässt](https://www.vpnmentor.com/blog/ultimate-guide-bitcoin/)."
 
 #. type: Plain text
 #, no-wrap
@@ -178,7 +177,7 @@ msgstr ""
 
 #. type: Plain text
 msgid "That's why we recommend you both:"
-msgstr ""
+msgstr "Deshalb empfehlen wir Ihnen beides:"
 
 #. type: Bullet: '- '
 msgid ""
@@ -196,16 +195,18 @@ msgid ""
 "Backup your seed outside of Tails. For example, you can write it down on a "
 "piece of paper and keep it with you."
 msgstr ""
+"Sichern Sie Ihren Seed außerhalb von Tails. Zum Beispiel können Sie ihn auf "
+"ein Stück Papier schreiben und bei sich aufbewahren."
 
 #. type: Plain text
 #, no-wrap
 msgid "<a name=\"corrupted\"></a>\n"
-msgstr ""
+msgstr "<a name=\"corrupted\"></a>\n"
 
 #. type: Title -
 #, no-wrap
 msgid "Fixing a corrupted wallet"
-msgstr ""
+msgstr "Eine beschädigte Wallet reparieren"
 
 #. type: Plain text
 #, no-wrap
@@ -225,23 +226,17 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid "Open your <span class=\"filename\">Home</span> folder."
-msgstr ""
+msgstr "Öffnen Sie Ihren <span class=\"filename\">Home</span>-Ordner."
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid ""
-#| "Click on the <span class=\"guimenu\">[[!img lib/pan-down.png alt=\"menu "
-#| "toggle\" class=\"symbolic\" link=\"no\"]]</span> button in the title bar "
-#| "and choose <span class=\"guilabel\">Show Hidden Files</span>."
 msgid ""
 "Click the [[!img lib/open-menu.png alt=\"Main Menu\" class=\"symbolic\" "
 "link=\"no\"]] button in the title bar and turn on the option **Show Hidden "
 "Files**."
 msgstr ""
-"Klicken Sie auf den <span class=\"guimenu\">[[!img lib/pan-down.png "
-"alt=\"Menü umschalten\" class=\"symbolic\" link=\"no\"]]</span> Knopf in der "
-"Titelleiste und wählen Sie <span class=\"guilabel\">Versteckte Dateien "
-"anzeigen</span>."
+"Klicken Sie auf die [[!img lib/open-menu.png alt=\"Hauptmenü\" class="
+"\"symbolic\" link=\"no\"]] Schaltfläche in der Titelleiste und aktivieren "
+"Sie die Option **Verborgene Dateien anzeigen**."
 
 #. type: Bullet: '1. '
 msgid "Open the <span class=\"filename\">.electrum</span> folder."

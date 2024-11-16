@@ -7,9 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-02-08 22:01+0000\n"
-"PO-Revision-Date: 2024-05-03 22:51+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"POT-Creation-Date: 2024-10-09 13:39+0000\n"
+"PO-Revision-Date: 2024-11-13 13:36+0000\n"
+"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
@@ -39,38 +39,32 @@ msgid "Only for Tails!"
 msgstr "Nur für Tails!"
 
 #. type: Content of: <div><div><p>
-#, fuzzy
-#| msgid "<small>8 GB minimum</small>"
 msgid "8 GB minimum"
-msgstr "<small>mindestens 8 GB</small>"
+msgstr "mindestens 8 GB"
 
 #. type: Content of: <div><div><p>
-msgid "Your Tails"
-msgstr "Ihr Tails"
+msgid "Your primary Tails"
+msgstr "Ihr primäres Tails"
 
 #. type: Content of: <div><div>
 msgid "[[!img install/inc/icons/intermediary.png link=\"no\" alt=\"\"]]"
 msgstr "[[!img install/inc/icons/intermediary.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><div><p>
-#, fuzzy
-#| msgid "<small>All data will be lost!"
 msgid "All data will be lost!"
-msgstr "<small>Alle Daten gehen verloren!"
+msgstr "Alle Daten gehen verloren!"
 
 #. type: Content of: <div><div><p>
-#, fuzzy
-#| msgid "[[!toggle id=\"why_extra\" text=\"Why?\"]]</small>"
 msgid "[[!toggle id=\"why_extra\" text=\"Why?\"]]"
-msgstr "[[!toggle id=\"why_extra\" text=\"Wieso?\"]]</small>"
+msgstr "[[!toggle id=\"why_extra\" text=\"Wieso?\"]]"
 
 #. type: Content of: <div><div><div>
 msgid ""
 "[[!toggleable id=\"why_extra\" text=\"\"\" [[!toggle id=\"why_extra\" "
 "text=\"\"]]"
 msgstr ""
-"[[!toggleable id=\"why_extra\" text=\"\"\" [[!toggle id=\"why_extra\" text=\""
-"\"]]"
+"[[!toggleable id=\"why_extra\" text=\"\"\" [[!toggle id=\"why_extra\" "
+"text=\"\"]]"
 
 #. type: Content of: <div><div><div><p>
 msgid ""
@@ -78,6 +72,10 @@ msgid ""
 "running from itself. This scenario requires creating an intermediary Tails "
 "on another USB stick, from which to upgrade your Tails."
 msgstr ""
+"Derzeit ist es unmöglich, einen Tails-USB-Stick manuell zu aktualisieren, "
+"während man von ihm selbst aus läuft. Dieses Szenario erfordert das "
+"Erstellen eines Zwischen-Tails auf einem anderen USB-Stick, von dem aus Sie "
+"Ihren Tails aktualisieren können."
 
 #. type: Content of: <div><div><div>
 msgid "\"\"\"]]"
@@ -89,11 +87,11 @@ msgstr "[[!img install/inc/icons/windows.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><div><p>
 msgid "Windows 7"
-msgstr ""
+msgstr "Windows 7"
 
 #. type: Content of: <div><div><p>
 msgid "or later"
-msgstr ""
+msgstr "oder später"
 
 #. type: Content of: <div><div>
 msgid "[[!img install/inc/icons/apple.png link=\"no\" alt=\"\"]]"
@@ -105,7 +103,7 @@ msgstr "macOS 10.10"
 
 #. type: Content of: <div><div><p>
 msgid "Yosemite"
-msgstr ""
+msgstr "Yosemite"
 
 #. type: Content of: <div><div>
 msgid "[[!img install/inc/icons/linux.png link=\"no\" alt=\"\"]]"
@@ -113,11 +111,11 @@ msgstr "[[!img install/inc/icons/linux.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><div><p>
 msgid "Linux"
-msgstr ""
+msgstr "Linux"
 
 #. type: Content of: <div><div><p>
 msgid "any distribution"
-msgstr ""
+msgstr "jede Distribution"
 
 #. type: Content of: <div><div>
 msgid "[[!img install/inc/icons/debian.png link=\"no\" alt=\"\"]]"
@@ -125,7 +123,7 @@ msgstr "[[!img install/inc/icons/debian.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><div><p>
 msgid "Debian"
-msgstr ""
+msgstr "Debian"
 
 #. type: Content of: <div><div><p>
 msgid "Ubuntu"
@@ -181,22 +179,16 @@ msgid "[[!img install/inc/icons/phone.png link=\"no\" alt=\"\"]]"
 msgstr "[[!img install/inc/icons/phone.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><div><p>
-#, fuzzy
-#| msgid "a smartphone"
 msgid "Smartphone"
-msgstr "Ein Smartphone"
+msgstr "Smartphone"
 
 #. type: Content of: <div><div><p>
-#, fuzzy
-#| msgid "or a printer"
 msgid "or printer"
 msgstr "oder einen Drucker,"
 
 #. type: Content of: <div><div><p>
-#, fuzzy
-#| msgid "to follow the instructions </small>"
 msgid "to follow the instructions"
-msgstr "um den Anweisungen zu folgen </small>"
+msgstr "um den Anweisungen zu folgen"
 
 #. type: Content of: <div><div>
 msgid "[[!img install/inc/icons/clock.png link=\"no\" alt=\"\"]]"
@@ -204,7 +196,7 @@ msgstr "[[!img install/inc/icons/clock.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><div><p>
 msgid "1 hour in total"
-msgstr ""
+msgstr "1 Stunde insgesamt"
 
 #. type: Content of: <div><div><p>
 msgid "½ hour"
@@ -212,35 +204,31 @@ msgstr ""
 
 #. type: Content of: <div><div><p>
 msgid "¼ hour"
-msgstr ""
+msgstr "¼ Stunde"
 
 #. type: Content of: <div><div><p>
-#, fuzzy
-#| msgid ""
-#| "<span class=\"windows linux mac debian expert upgrade-tails\"> <small>[[!"
-#| "inline pages=\"inc/stable_amd64_iso_size\" raw=\"yes\" sort=\"age\"]] to "
-#| "download</small>"
 msgid ""
 "[[!inline pages=\"inc/stable_amd64_iso_size\" raw=\"yes\" sort=\"age\"]] to "
 "download"
 msgstr ""
-"<span class=\"windows linux mac debian expert upgrade-tails\"> <small>[[!"
-"inline pages=\"inc/stable_amd64_iso_size\" raw=\"yes\" sort=\"age\"]] zum "
-"herunterladen</small>"
+"[[!inline pages=\"inc/stable_amd64_iso_size\" raw=\"yes\" sort=\"age\"]] zum "
+"Herunterladen"
 
 #. type: Content of: <div><div><p>
 msgid "½ hour to install"
-msgstr ""
+msgstr "½ Stunde für die Installation"
 
 #. type: Content of: <div><div><p>
 msgid "½ hour to upgrade"
-msgstr ""
+msgstr "½ Stunde für das Upgrade"
 
 #. type: Content of: <p>
 msgid ""
 "[[!toggle id=\"requirements\" text=\"Detailed system requirements and "
 "recommended hardware.\"]]"
 msgstr ""
+"[[!toggle id=\"requirements\" text=\"Detaillierte Systemanforderungen und "
+"empfohlene Hardware.\"]]"
 
 #. type: Content of: outside any tag (error?)
 msgid ""
@@ -283,7 +271,7 @@ msgstr ""
 
 #. type: Content of: <div><a><p>
 msgid "Download the upgrade"
-msgstr ""
+msgstr "Laden Sie das Upgrade herunter"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -322,10 +310,8 @@ msgstr ""
 "install/inc/infography/restart-on-other-tails.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><a><p>
-#, fuzzy
-#| msgid "1 other Tails"
 msgid "Restart on the other Tails"
-msgstr "1 anderes Tails"
+msgstr "Neustart auf dem anderen Tails"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -337,11 +323,11 @@ msgstr ""
 
 #. type: Content of: <div><a><p>
 msgid "Download <i>balenaEtcher</i>"
-msgstr ""
+msgstr "Download <i>balenaEtcher</i>"
 
 #. type: Content of: <div><a><p>
 msgid "Install <i>balenaEtcher</i>"
-msgstr ""
+msgstr "Installieren Sie <i>balenaEtcher</i>"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -350,8 +336,8 @@ msgid ""
 "alt=\"\"]]"
 msgstr ""
 "</a> <a href=\"#etcher\" class=\"upgrade-windows upgrade-mac\"> [[!img "
-"install/inc/infography/install-etcher-with-intermediary.png link=\"no\" alt="
-"\"\"]]"
+"install/inc/infography/install-etcher-with-intermediary.png link=\"no\" "
+"alt=\"\"]]"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -363,15 +349,15 @@ msgstr ""
 
 #. type: Content of: <div><a><p>
 msgid "Install Tails using <i>balenaEtcher</i>"
-msgstr ""
+msgstr "Installieren Sie Tails mit <i>balenaEtcher</i>"
 
 #. type: Content of: <div><a><p>
 msgid "Install Tails using <i>GNOME Disks</i>"
-msgstr ""
+msgstr "Installieren Sie Tails mit <i>GNOME Disks</i>"
 
 #. type: Content of: <div><a><p>
 msgid "Install Tails using <code>dd</code>"
-msgstr ""
+msgstr "Tails mit <code>dd</code> installieren"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -383,7 +369,7 @@ msgstr ""
 
 #. type: Content of: <div><a><p>
 msgid "Install intermediary using <i>balenaEtcher</i>"
-msgstr ""
+msgstr "Installieren Sie das Intermediärprogramm mit <i>balenaEtcher</i>"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -395,7 +381,7 @@ msgstr ""
 
 #. type: Content of: <div><a><p>
 msgid "Install intermediary using <i>GNOME Disks</i>"
-msgstr ""
+msgstr "Installieren Sie das Zwischen-Tails mit <i>GNOME Disks</i>"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -462,7 +448,7 @@ msgstr ""
 "[[!img install/inc/infography/clone-tails.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><a><p>
-msgid "Upgrade your Tails by cloning"
+msgid "Upgrade your primary Tails by cloning"
 msgstr ""
 
 #. type: Content of: <div><a>

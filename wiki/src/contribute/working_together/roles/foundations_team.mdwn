@@ -38,19 +38,7 @@ The Tails Foundations Team is responsible for:
   desc="unassigned Merge Requests (MRs) that are not marked as
   drafts"]]
 
-* triaging issues forwarded by [[Help Desk]].
-
-  The members of the Foundations Team who share the "frontdesk" workload are
-  subscribed to the mailing list that receives bug reports:
-  <tails-bugs@boum.org>. In order to raise FT's attention on a specific report,
-  Help Desk replies to it on that mailing list, adding a `[FT]` tag in
-  the subject.
-
-  Then, Foundations Team "frontdesk" checks how important each issue forwarded
-  by Help Desk is, whether it's worth documenting it, and validates the
-  workarounds. If it's worth documenting the problem and possibly the
-  workarounds, either put it on our Technical Writers' plate, or draft something
-  directly, or merge a draft proposed by Technical Writer apprentices;
+* [Front Desk duties](https://gitlab.tails.boum.org/tails/team/-/wikis/roles/#front-desk)
 
 * triaging
   [newly created issues](https://gitlab.tails.boum.org/groups/tails/-/issues?scope=all&utf8=%E2%9C%93&state=opened&not[label_name][]=To%20Do&not[label_name][]=Doing&not[label_name][]=Needs%20Validation&not[label_name][]=Rejected&assignee_id=None&sort=created_date)
@@ -146,11 +134,16 @@ The Tails Foundations Team is responsible for:
   For example, update it to new versions of the Forge library. See its
   [[release process|contribute/release_process/verification_javascript]].
 
+* Help maintaining the configuration of our Jenkins jobs
+
+  See the [[documentation|contribute/working_together/roles/sysadmins/Jenkins]]
+  of the setup in the sysadmins area.
+
 <a id="meetings"></a>
 
 # Meetings
 
-This was migrated to <https://gitlab.tails.boum.org/tails/summit/-/wikis/Teams/Foundations_Team/meetings>.
+See <https://gitlab.tails.boum.org/tails/team/-/wikis/meetings>.
 
 <a id="tasks-management"></a>
 
@@ -278,12 +271,14 @@ added to the list of Foundations Team tasks.
 Foundations Team members are on the <foundations@tails.net>
 Schleuder mailing list.
 
-## Private wikis
+## Public wiki
 
-- [Foundations Team's section in the summit wiki](https://gitlab.tails.boum.org/tails/summit/-/wikis/Teams/Foundations_Team)
+[Tails Team's public wiki](https://gitlab.tails.boum.org/tails/team/-/wikis/home)
 
-- Only Foundations Team members have access to the [team's private
-  wiki](https://gitlab.tails.boum.org/tails/foundations/-/wikis/home).
+## Private wiki
+
+Only Foundations Team members have access to the [team's private
+wiki](https://gitlab.tails.boum.org/tails/foundations/-/wikis/home).
 
 <a id="contact"></a>
 

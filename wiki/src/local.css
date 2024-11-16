@@ -107,8 +107,11 @@ h4 {
   font-weight: bold;
 }
 
-p, h1, h2, h3, h4, h5, h6, blockquote {
+p, h1, h2, h3, h4, h5, h6, blockquote, hr {
   max-width: 45em; /* Avoid super-long lines */
+}
+hr {
+    margin: 2em 0;
 }
 
 li > p {
@@ -167,10 +170,17 @@ blockquote {
   border: 1px solid var(--light-gray);
   padding: 15px 30px;
   border-radius: 5px;
+  margin-bottom: 0;
+  margin-top: 0;
 }
 
 blockquote p:last-child {
   margin: 0;
+}
+
+blockquote p.signature {
+    text-align: right;
+    font-style: italic;
 }
 
 /* Tables */
@@ -210,16 +220,16 @@ tr:last-of-type {
 }
 
 td.check, td.cross {
-  padding-left: 42px;
+  padding-left: 60px;
   background-size: 20px !important;
 }
 
 td.check {
-  background: url(lib/check.png) no-repeat 10px 12px;
+  background: url(lib/check.png) no-repeat 24px 12px;
 }
 
 td.cross {
-  background: url(lib/cross.png) no-repeat 10px 12px;
+  background: url(lib/cross.png) no-repeat 24px 12px;
 }
 
 /* Images */

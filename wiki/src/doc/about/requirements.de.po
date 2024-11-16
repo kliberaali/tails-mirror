@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-05-27 21:53+0000\n"
-"PO-Revision-Date: 2024-05-06 09:51+0000\n"
+"PO-Revision-Date: 2024-10-19 21:09+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Tails translators <tails-l10n@boum.org>\n"
 "Language: de\n"
@@ -29,45 +29,28 @@ msgid "Summary"
 msgstr "Zusammenfassung"
 
 #. type: Plain text
-#, fuzzy
-#| msgid "Tails might not work on:"
 msgid "- Tails works on:"
-msgstr "Tails läuft möglicherweise nicht auf:"
+msgstr "- Tails funktioniert auf:"
 
 #. type: Bullet: '  * '
-#, fuzzy
-#| msgid "Tails works on most PC computers that are less than 10 years old."
 msgid "Most PC computers that are less than 10 years old"
-msgstr ""
-"Tails läuft auf den meisten Rechnern die nicht älter als 10 Jahre sind."
+msgstr "Die meisten PC-Computer, die weniger als 10 Jahre alt sind"
 
 #. type: Bullet: '  * '
-#, fuzzy
-#| msgid "Tails works on some older Mac computers with an Intel processor."
 msgid "Some older Mac computers with an Intel processor"
-msgstr ""
-"Tails läuft auf den meisten Macs mit Intel-Chips die nicht älter als 10 "
-"Jahre sind."
+msgstr "Einige ältere Mac-Computer mit einem Intel-Prozessor"
 
 #. type: Plain text
-#, fuzzy
-#| msgid "Tails might not work on:"
 msgid "- Tails does not work:"
-msgstr "Tails läuft möglicherweise nicht auf:"
+msgstr "- Tails läuft nicht auf:"
 
 #. type: Bullet: '  * '
-#, fuzzy
-#| msgid ""
-#| "Tails does not work on newer Mac computers with an Apple processor (M1 or "
-#| "M2)."
 msgid "Newer Mac computers with an Apple processor (M1 or M2)"
-msgstr ""
-"Tails läuft nicht auf neueren Mac-Computern mit einem ARM-Apple-Prozessor "
-"(M1 , M2 oder M3)."
+msgstr "Neuere Mac-Computer mit einem Apple-Prozessor (M1 oder M2)"
 
 #. type: Bullet: '  * '
 msgid "Smartphones or tablets"
-msgstr ""
+msgstr "Smartphones oder Tablets"
 
 #. type: Bullet: '  * '
 msgid "Raspberry Pi"
@@ -78,24 +61,19 @@ msgid "- Tails might not work on:"
 msgstr "- Tails läuft möglicherweise nicht auf:"
 
 #. type: Bullet: '  * '
-#, fuzzy
-#| msgid "Some older computers, for example, if they don't have enough RAM."
 msgid "Some older computers, for example, if they don't have 2 GB of RAM."
 msgstr ""
-"Einige ältere Computer haben zum Beispiel nicht genügend Arbeitsspeicher."
+"Einige ältere Computer, zum Beispiel, wenn sie nicht über 2 GB RAM verfügen."
 
 #. type: Bullet: '  * '
-#, fuzzy
-#| msgid ""
-#| "Some newer computers, for example, if their [[graphics card is "
-#| "incompatible with Linux|support/known_issues/graphics]]."
 msgid ""
 "Some newer computers, for example, if their [[graphics card is incompatible "
 "with Linux|support/known_issues/graphics]].  Nvidia or AMD Radeon cards "
 "often do not work in Tails."
 msgstr ""
-"Einige neuere Computer, zum Beispiel, wenn ihre [[Grafikkarte nicht mit "
-"Linux kompatibel ist|support/known_issues/graphics]]."
+"Einige neuere Computer, zum Beispiel, wenn ihre [[Grafikkarte mit Linux "
+"nicht kompatibel ist|support/known_issues/graphics]]. Nvidia- oder AMD "
+"Radeon-Karten funktionieren oft nicht in Tails."
 
 #. type: Plain text
 #, no-wrap
@@ -110,20 +88,20 @@ msgid "</div>\n"
 msgstr "</div>\n"
 
 #. type: Title =
-#, fuzzy, no-wrap
-#| msgid "Hardware requirements"
+#, no-wrap
 msgid "Detailed hardware requirements"
-msgstr "Hardware Voraussetzungen"
+msgstr "Detaillierte Hardwarevoraussetzungen"
 
 #. type: Plain text
 msgid "- A USB stick of 8 GB minimum or a recordable DVD."
 msgstr "- Ein USB Stick mit mindestens 8 GB oder eine beschreibbare DVD."
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "  All the data on this USB stick or DVD will be lost when installing Tails.\n"
+#, no-wrap
 msgid "  All the data on this USB stick or DVD is lost when installing Tails.\n"
-msgstr "  Alle Daten auf dem USB Stick oder der DVD werden beim Installieren von Tails überschrieben.\n"
+msgstr ""
+"  Alle Daten auf diesem USB-Stick oder DVD gehen beim Installieren von Tails "
+"verloren.\n"
 
 #. type: Plain text
 msgid "- The ability to start from a USB stick or a DVD reader."
@@ -131,21 +109,18 @@ msgstr ""
 "- Die Möglichkeit, von einem USB-Stick oder einem DVD-Lesegerät zu starten."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "A 64-bit <span class=\"definition\">[[!wikipedia x86-64]]</span> "
-#| "compatible processor:"
 msgid ""
 "A 64-bit [[!wikipedia x86-64]] [[!wikipedia IBM PC compatible]] processor."
 msgstr ""
-"Ein 64-bit <span class=\"definition\">[[!wikipedia_de X64]]</span> "
-"kompatibler Prozessor:"
+"Ein 64-Bit [[!wikipedia x86-64]] [[!wikipedia_de IBM-PC-kompatibler Computer]] Prozessor."
 
 #. type: Bullet: '  * '
 msgid ""
 "Tails does not works on [[!wikipedia ARM_architecture desc=\"ARM\"]] or [[!"
 "wikipedia PowerPC]] processors."
 msgstr ""
+"Tails funktioniert nicht auf [[!wikipedia_de Arm-Architektur desc=\"ARM\"]] "
+"oder [[!wikipedia_de PowerPC]]-Prozessoren."
 
 #. type: Bullet: '  * '
 msgid ""

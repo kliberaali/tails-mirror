@@ -285,7 +285,7 @@ When /^I download some file in the Tor Browser$/ do
   button = @torbrowser
            .child("Opening #{@some_file}")
            .button('Save File')
-  try_for(10) { button.sensitive }
+  try_for(10) { button.sensitive? }
   button.press
   @torbrowser
     .child(roleName: 'file chooser')
@@ -314,33 +314,39 @@ Then /^the Tails homepage loads in the Unsafe Browser$/ do
 end
 
 def headings_in_page(browser, page_title)
-  browser.child(page_title, roleName: 'frame').children(roleName: 'heading')
+  browser.child(page_title, roleName: 'document web').children(roleName: 'heading')
 end
 
 def page_has_heading(browser, page_title, heading)
-  headings_in_page(browser, page_title).any? { |h| h.text == heading }
+  headings_in_page(browser, page_title).any? { |h| h.name == heading }
 end
 
-Then /^the Tor Browser shows the "([^"]+)" error$/ do |error|
+Then /^the (Tor|Unsafe) Browser shows the "([^"]+)" error$/ do |browser_name, error|
+  browser = if browser_name == 'Tor'
+              @torbrowser
+            else
+              @unsafe_browser
+            end
+
   try_for(60, delay: 3) do
-    page_has_heading(@torbrowser, 'Problem loading page — Tor Browser', error)
+    page_has_heading(browser, 'Problem loading page', error)
   end
 end
 
 Then /^Tor Browser displays a "([^"]+)" heading on the "([^"]+)" page$/ do |heading, page_title|
   try_for(60, delay: 3) do
-    page_has_heading(@torbrowser, "#{page_title} — Tor Browser", heading)
+    page_has_heading(@torbrowser, page_title, heading)
   end
 end
 
 Then /^Tor Browser displays a '([^']+)' heading on the "([^"]+)" page$/ do |heading, page_title|
   try_for(60, delay: 3) do
-    page_has_heading(@torbrowser, "#{page_title} — Tor Browser", heading)
+    page_has_heading(@torbrowser, page_title, heading)
   end
 end
 
 Then /^I can listen to an Ogg audio track in Tor Browser$/ do
-  test_url = 'https://archive.org/download/MussorgskyPicturesAtAnExhibitionorch.Ravel/09Mussorgsky_PicturesAtAnExhibition-LimogesTheMarketPlace.ogg'
+  test_url = 'https://upload.wikimedia.org/wikipedia/commons/1/1e/HTTP_cookie.ogg'
   info = xul_application_info('Tor Browser')
   open_test_url = proc do
     step "I open the address \"#{test_url}\" in the Tor Browser"
@@ -533,47 +539,47 @@ When /^I (can|cannot) save the current page as "([^"]+[.]html)" to the (.*) (dir
 
   file_dialog = save_page_as
 
-  case output_dir
-  when 'persistent Tor Browser'
-    output_dir = "/home/#{LIVE_USER}/Persistent/Tor Browser"
-    # Select the "Tor Browser (persistent)" bookmark in the file chooser's
-    # sidebar. It doesn't expose an action via the accessibility API, so we
-    # have to grab focus and use the keyboard to activate it.
-    file_dialog.child(description: output_dir, roleName: 'list item').grabFocus
-    # Give the UI some time to update the selection. This is workaround
-    # for #20159.
-    sleep 3
-    @screen.press('Space')
-  when 'default downloads'
-    output_dir = "/home/#{LIVE_USER}/Tor Browser"
-  else
-    if is_gnome_bookmark
-      output_dir = "/home/#{LIVE_USER}/#{output_dir}"
-      file_dialog.child(description: output_dir, roleName: 'list item').grabFocus
-      # Give the UI some time to update the selection. This is workaround
-      # for #20159.
-      sleep 3
+  output_dir = case output_dir
+               when 'persistent Tor Browser'
+                 "/home/#{LIVE_USER}/Persistent/Tor Browser"
+               when 'default downloads'
+                 "/home/#{LIVE_USER}/Tor Browser"
+               else
+                 "/home/#{LIVE_USER}/#{output_dir}"
+               end
+
+  if is_gnome_bookmark
+    output_dir_bookmark = file_dialog.child(description: output_dir,
+                                            roleName:    'list item')
+    output_dir_bookmark.grabFocus
+    # We have had problems with the Space press not causing the
+    # bookmark to be selected despite it being focused (tails#20356,
+    # tails#20159)
+    try_for(10, delay: 2) do
       @screen.press('Space')
-    else
-      # Enter the output directory in the text entry
-      text_entry = file_dialog.child('Name', roleName: 'label').labelee
-      text_entry.text = output_dir
-      # Do the "activate" action of the text entry (same effect as
-      # pressing Enter) to open the directory.
-      text_entry.activate
+      output_dir_bookmark.selected?
     end
+  else
+    # Enter the output directory in the text entry
+    text_entry = file_dialog.child('Name', roleName: 'label').labelee
+    text_entry.text = output_dir
+    # Do the "activate" action of the text entry (same effect as
+    # pressing Enter) to open the directory.
+    text_entry.activate
   end
 
   # Enter the output filename in the text entry
   text_entry = file_dialog.child('Name', roleName: 'label').labelee
   text_entry.text = output_file
-  file_dialog.child('Save', roleName: 'push button').click
+  save_button = file_dialog.child('Save', roleName: 'push button')
+  # When changing output directory the Save button turns insensitive
+  # for a few moments
+  try_for(10) { save_button.sensitive? }
+  save_button.click
 
   if should_work
     try_for(20,
             msg: "The page was not saved to #{output_dir}/#{output_file}") do
-      # List the content of the output directory for debugging #20356
-      $vm.execute("ls -l '#{output_dir}'")
       $vm.file_exist?("#{output_dir}/#{output_file}")
     end
   else
