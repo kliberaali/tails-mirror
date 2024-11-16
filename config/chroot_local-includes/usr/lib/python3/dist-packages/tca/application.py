@@ -61,6 +61,7 @@ class TCAApplication(Gtk.Application):
         write_config_fn = functools.partial(self.portal.call_async, "write-tca-config")
         self.configurator = TorLauncherUtils(
             self.controller,
+            self.portal,
             read_config_fn,
             write_config_fn,
             self.state_buf,
