@@ -426,6 +426,15 @@ class TorConnectionConfig:
         log.debug("TorOpts=%s", r)
         return r
 
+    def to_arti_conf(self) -> list[tuple[str, Any]]:
+        changes = {}
+        changes['bridges.enabled'] = bool(self.bridges)
+        changes['bridges.bridges'] = self.bridges if self.bridges else []
+        # XXX: set appropriate options for self.proxy
+        log.debug("ArtiOpts=%s", changes)
+
+        return list(changes.items())
+
     def can_use_sandbox(self) -> bool:
         """
         Returns True iff. we can enable Tor's Sandbox configuration option.
@@ -439,6 +448,7 @@ class TorLauncherUtils:
     def __init__(
         self,
         stem_controller: Controller,
+        tca_portal,
         read_config_fn: AsyncCallback,
         write_config_fn: AsyncCallback,
         state_buf,
@@ -447,12 +457,14 @@ class TorLauncherUtils:
         """
         Arguments:
         stem_controller -- an already connected and authorized stem Controller
+        portal -- 
         read_config_fn -- a Callable that returns the contents of tca.conf
         write_config_fn -- a Callable that writes its argument to tca.conf
         state_buf -- an already open read-write buffer to the state file
         set_tor_sandbox_fn -- a Callable whose argument sets Tor's Sandbox value
         """
         self.stem_controller = stem_controller
+        self.portal = tca_portal
         self.read_config_fn = read_config_fn
         self.write_config_fn = write_config_fn
         self.state_buf = state_buf
@@ -540,6 +552,10 @@ class TorLauncherUtils:
         tor_conf = self.tor_connection_config.to_tor_conf()
         log.debug("applying TorConf: %s", tor_conf)
         self.stem_controller.set_options(tor_conf)
+
+        arti_conf = self.tor_connection_config.to_arti_conf()
+        log.debug("applying ArtiConf: %s", tor_conf)
+        self.portal.call_async('update-arti-config', None, json.dumps(arti_conf))
 
         # We have seen a very odd bug where issuing "DisableNetwork 0"
         # when it already is 0 kills tor. There is a lot of
