@@ -176,7 +176,9 @@ class TCAApplication(Gtk.Application):
 
     @property
     def is_network_link_ok(self) -> bool:
-        return self.last_nm_state is not None and self.last_nm_state >= 60
+        if self.last_nm_state is None:
+            self.do_fetch_nm_state()
+        return self.last_nm_state >= 60
 
     def on_portal_response(self, portal, result: dict, errordata):
         self.log.debug("response from portal : %s", result)
