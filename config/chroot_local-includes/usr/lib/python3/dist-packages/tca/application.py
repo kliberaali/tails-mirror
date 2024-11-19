@@ -70,7 +70,11 @@ class TCAApplication(Gtk.Application):
         self.debug = args.debug
         self.window = None
         self.sys_dbus = dbus.SystemBus()
-        self.last_nm_state = None
+        nm_obj = self.sys_dbus.get_object(
+            "org.freedesktop.NetworkManager", "/org/freedesktop/NetworkManager"
+        )
+        self.nm = dbus.Interface(nm_obj, "org.freedesktop.NetworkManager")
+        self.last_nm_state = self.nm.state()
         # If tor has bootstrapped and we reconnect the network it
         # keeps its old state, so we cannot depend on it.
         if self.is_network_link_ok:
@@ -146,6 +150,11 @@ class TCAApplication(Gtk.Application):
     def has_been_started_already(self):
         return self.configurator.read_tca_state() != {}
 
+    def do_monitor_nm_state(self):
+        self.nm.connect_to_signal("StateChanged", self.cb_dbus_nm_state)
+
+        return False
+
     def do_monitor_tor_is_working(self):
         # init tor-ready monitoring
 
@@ -181,8 +190,6 @@ class TCAApplication(Gtk.Application):
 
     @property
     def is_network_link_ok(self) -> bool:
-        if self.last_nm_state is None:
-            self.do_fetch_nm_state()
         return self.last_nm_state >= 60
 
     def on_portal_response(self, portal, result: dict, errordata):
@@ -246,7 +253,7 @@ class TCAApplication(Gtk.Application):
         self.add_action(action)
 
         # one time only
-        GLib.idle_add(self.do_fetch_nm_state)
+        GLib.idle_add(self.do_monitor_nm_state)
         GLib.idle_add(self.do_monitor_tor_conf_state)
         GLib.idle_add(self.do_monitor_tor_is_working)
 
@@ -278,19 +285,6 @@ class TCAApplication(Gtk.Application):
         # do_activate (i.e. when we're handling the `activate`
         # signal).
         GLib.timeout_add(100, self.finish_startup_if_configuration_has_been_loaded)
-
-    def do_fetch_nm_state(self):
-        nm_obj = self.sys_dbus.get_object(
-            "org.freedesktop.NetworkManager", "/org/freedesktop/NetworkManager"
-        )
-        nm = dbus.Interface(nm_obj, "org.freedesktop.NetworkManager")
-
-        # get immediately
-        self.last_nm_state = nm.state()
-        # subscribe for changes
-        nm.connect_to_signal("StateChanged", self.cb_dbus_nm_state)
-
-        return False
 
     def set_time_from_network(self, callback):
         def on_set_system_time(portal, result, error, errordata):
