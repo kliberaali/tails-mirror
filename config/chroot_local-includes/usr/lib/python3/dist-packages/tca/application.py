@@ -270,17 +270,13 @@ class TCAApplication(Gtk.Application):
         GLib.timeout_add(100, self.finish_startup_if_configuration_has_been_loaded)
 
     def do_fetch_nm_state(self):
-        def handle_hello_error(*args, **kwargs):
-            self.log.warn("Error getting information from NetworkManager")
-            self.last_nm_state = None
-
         nm_obj = self.sys_dbus.get_object(
             "org.freedesktop.NetworkManager", "/org/freedesktop/NetworkManager"
         )
         nm = dbus.Interface(nm_obj, "org.freedesktop.NetworkManager")
 
         # get immediately
-        nm.state(reply_handler=self.cb_dbus_nm_state, error_handler=handle_hello_error)
+        self.last_nm_state = nm.state()
         # subscribe for changes
         nm.connect_to_signal("StateChanged", self.cb_dbus_nm_state)
 
