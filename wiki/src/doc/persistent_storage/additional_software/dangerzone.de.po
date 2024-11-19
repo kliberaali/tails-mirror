@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2024-10-08 12:50+0000\n"
-"PO-Revision-Date: 2024-10-21 14:06+0000\n"
+"PO-Revision-Date: 2024-11-13 13:37+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -121,7 +121,7 @@ msgstr ""
 #. type: Title =
 #, no-wrap
 msgid "Differences between *Dangerzone* and *Metadata Cleaner*"
-msgstr ""
+msgstr "Unterschiede zwischen *Dangerzone* und *Metadata Cleaner*"
 
 #. type: Plain text
 msgid ""
@@ -474,8 +474,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "   Click the button **Select suspicious documents**.\n"
-msgstr ""
-"   Klicken Sie auf die Schaltfläche **Verdächtige Dokumente auswählen**.\n"
+msgstr "   Klicken Sie auf die Schaltfläche **Select suspicious documents**.\n"
 
 #. type: Plain text
 #, no-wrap
