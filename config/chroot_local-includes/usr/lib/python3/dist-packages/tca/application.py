@@ -71,9 +71,14 @@ class TCAApplication(Gtk.Application):
         self.window = None
         self.sys_dbus = dbus.SystemBus()
         self.last_nm_state = None
-        self.tor_is_working: bool = (
-            self.controller.get_info("status/circuit-established") == "1"
-        )
+        # If tor has bootstrapped and we reconnect the network it
+        # keeps its old state, so we cannot depend on it.
+        if self.is_network_link_ok:
+            self.tor_is_working: bool = (
+                self.controller.get_info("status/circuit-established") == "1"
+            )
+        else:
+            self.tor_is_working: bool = False
         self.tor_disable_network: bool = (
             self.controller.get_conf("DisableNetwork") == "1"
         )
@@ -193,6 +198,9 @@ class TCAApplication(Gtk.Application):
             changed = True
 
         self.last_nm_state = val
+
+        if not self.is_network_link_ok:
+            self.tor_is_working = False
 
         def wait_window():
             if self.window is None:
