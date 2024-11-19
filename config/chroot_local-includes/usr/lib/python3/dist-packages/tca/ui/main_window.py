@@ -978,6 +978,9 @@ class TCAMainWindow(
             if self.state["progress"]["success"]:
                 self.state["step"] = "progress"
 
+        # Adapt state to the current network state
+        GLib.idle_add(self.on_network_changed)
+
         self.current_language = "en"
         self.connect("delete-event", self.cb_window_delete_event, None)
         self.set_position(Gtk.WindowPosition.CENTER)

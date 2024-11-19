@@ -209,10 +209,10 @@ class TCAApplication(Gtk.Application):
             return False
 
         if changed:
+            # When the window inits it will call on_network_changed()
+            # itself so in that case we don't have to do that here.
             if self.window is not None:
                 GLib.idle_add(self.window.on_network_changed)
-            else:
-                GLib.timeout_add(100, wait_window)
 
     def finish_startup_if_configuration_has_been_loaded(self):
         """If configuration has been loaded, finish startup of the app."""
