@@ -4,6 +4,13 @@ set -u
 set -x
 
 . /etc/default/tails-emergency-shutdown-warning
+. gettext.sh
+TEXTDOMAIN="tails"
+export TEXTDOMAIN
+
+dialog_title=$(gettext 'Emergency shutdown')
+# shellcheck disable=SC2059
+dialog_text=$(printf "$(gettext '<b>Unplugging your USB stick can damage your Persistent Storage.</b>\n\nUse the Power Off button in the System Menu instead.\n\nTails will shut down automatically in %d seconds.\n')" "${EMERGENCY_SHUTDOWN_WAIT_SECS}")
 
 progress() {
     for i in $(/usr/bin/seq 0 $((100 / EMERGENCY_SHUTDOWN_WAIT_SECS)) 100); do
@@ -15,8 +22,8 @@ progress() {
         fi
         sleep 1
     done | /usr/bin/zenity --progress \
-        --title "Emergency shutdown" \
-        --text "<b>Unplugging your USB stick can damage your Persistent Storage.</b>\n\nUse the Power Off button in the System Menu instead.\n\nTails will shut down automatically in ${EMERGENCY_SHUTDOWN_WAIT_SECS} seconds.\n" \
+        --title "${dialog_title}" \
+        --text "${dialog_text}" \
         --cancel-label="Shutdown Now" --ok-label="" --auto-close
     exit 0
 }
