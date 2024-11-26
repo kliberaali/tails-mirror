@@ -39,7 +39,7 @@ UDISKS_BLOCK_DEVICES_PATH = "/org/freedesktop/UDisks2/block_devices"
 # OOM killer.
 MEMORY_LEFT_TO_SYSTEM_KIB = 200 * 1024
 
-# Use at least 256 MiB of memory for Argon2id. That should be low enough
+# Use at least 200 MiB of memory for Argon2id. That should be low enough
 # that even when the system doesn't have enough available memory, the
 # user can free up some memory by closing applications and try again.
 # It's also well within the range that's chosen by cryptsetup by default
