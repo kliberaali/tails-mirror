@@ -6,7 +6,7 @@ set -x
 . /etc/default/tails-emergency-shutdown-warning
 
 progress() {
-    for i in $(seq 0 $((100 / EMERGENCY_SHUTDOWN_WAIT_SECS)) 100); do
+    for i in $(/usr/bin/seq 0 $((100 / EMERGENCY_SHUTDOWN_WAIT_SECS)) 100); do
         if ! echo "$i"; then
             # if we're here, it means that the stdout is closed, that is, zenity exited. This happens when the
             # user press the cancel button
@@ -14,7 +14,7 @@ progress() {
             break
         fi
         sleep 1
-    done | zenity --progress \
+    done | /usr/bin/zenity --progress \
         --title "Emergency shutdown" \
         --text "<b>Unplugging your USB stick can damage your Persistent Storage.</b>\n\nUse the Power Off button in the System Menu instead.\n\nTails will shut down automatically in ${EMERGENCY_SHUTDOWN_WAIT_SECS} seconds.\n" \
         --cancel-label="Shutdown Now" --ok-label="" --auto-close
