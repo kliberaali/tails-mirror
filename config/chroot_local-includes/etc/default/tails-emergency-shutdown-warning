@@ -1,5 +1,14 @@
 #!/bin/sh
 # shellcheck disable=SC2034
 
+# The user-visible dialog will be visible for EMERGENCY_SHUTDOWN_WAIT_SECS
+# But in case anything is wrong with that logic, the shutdown will be triggered anyway after
+# EMERGENCY_SHUTDOWN_FORCE_AFTER.
+# Keep in mind that those counters start at a slightly different time, though:
+# EMERGENCY_SHUTDOWN_WAIT_SECS is tracked by config/chroot_local-includes/usr/local/lib/tails-emergency-shutdown-warning
+# EMERGENCY_SHUTDOWN_FORCE_AFTER is tracked by config/chroot_local-includes/usr/local/lib/udev-watchdog-wrapper
+# We want EMERGENCY_SHUTDOWN_FORCE_AFTER to be EMERGENCY_SHUTDOWN_WAIT_SECS+5 (or similar low value) to
+# account for potential glitches, without making the dialog even shorter than it actually is.
 EMERGENCY_SHUTDOWN_WAIT_SECS=5
+EMERGENCY_SHUTDOWN_FORCE_AFTER=10
 EMERGENCY_SHUTDOWN_FIFO="/run/user/1000/emergency-shutdown-ui.fifo"

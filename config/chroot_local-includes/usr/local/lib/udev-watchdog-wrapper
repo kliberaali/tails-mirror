@@ -73,7 +73,7 @@ on_removed() {
         (echo >"$EMERGENCY_SHUTDOWN_FIFO") &
         # let's wait for it to be over; again, this is over cautious, but we really don't want to wait too
         # much
-        /usr/bin/timeout --kill-after=1 "$EMERGENCY_SHUTDOWN_WAIT_SECS" /usr/bin/pidwait --uid amnesia --exact --full '/bin/sh /usr/local/lib/tails-emergency-shutdown-warning' || true
+        /usr/bin/timeout --kill-after=1 "$EMERGENCY_SHUTDOWN_FORCE_AFTER" /usr/bin/pidwait --uid amnesia --exact --full '/bin/sh /usr/local/lib/tails-emergency-shutdown-warning' || true
     fi
     echo "on_removed(): shutdown no matter what"
     do_stop
