@@ -61,7 +61,7 @@ do_stop() {
 on_removed() {
     set -x
     echo "on_removed(): called"
-    # You might think that "/usr/local/lib/tpscli is-unlocked" is the right command to run, but it isn't
+    # You might think that "/usr/local/lib/tpscli is-unlocked" is the right command to run, but it isn't.
     # In fact, when the stick is removed, it's too late to make such a check, so we resort to something
     # simpler.
     if [ -d /live/persistence/TailsData_unlocked ]; then
