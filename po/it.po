@@ -2768,7 +2768,7 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/local/lib/tails-emergency-shutdown-warning:11
 msgid "Emergency shutdown"
-msgstr ""
+msgstr "Spegnimento di emergenza"
 
 #: config/chroot_local-includes/usr/local/lib/tails-emergency-shutdown-warning:13
 msgid ""
@@ -2776,6 +2776,9 @@ msgid ""
 "b>\\n\\nUse the Power Off button in the System Menu instead.\\n\\nTails will "
 "shut down automatically in %d seconds.\\n"
 msgstr ""
+"<b>Scollegare la tua pennetta USB può danneggiare il tuo Storage persistente."
+"</b>\\n\\nUtilizza il pulsante Spegni nel menu di sistema invece.\\n\\nTails "
+"si spegnerà  automaticamente in %d secondi.\\n"
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:2
 msgid ""
