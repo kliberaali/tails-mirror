@@ -46,7 +46,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tor Project\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-28 11:34+0100\n"
+"POT-Creation-Date: 2024-12-04 17:46+0100\n"
 "PO-Revision-Date: 2024-11-06 21:04+0000\n"
 "Last-Translator: Kasey Ryder <Monoxide699@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/tor/tails-gui/ru/"
@@ -2755,6 +2755,17 @@ msgstr ""
 "В этом режиме невозможно подключиться к сети Tor.\n"
 "Чтобы подключиться к Tor и сети Интернет, перезапустите Tails без оффлайн-"
 "режима."
+
+#: config/chroot_local-includes/usr/local/lib/tails-emergency-shutdown-warning:11
+msgid "Emergency shutdown"
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/lib/tails-emergency-shutdown-warning:13
+msgid ""
+"<b>Unplugging your USB stick can damage your Persistent Storage.</"
+"b>\\n\\nUse the Power Off button in the System Menu instead.\\n\\nTails will "
+"shut down automatically in %d seconds.\\n"
+msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:2
 msgid ""

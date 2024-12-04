@@ -23,7 +23,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tor Project\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-11-28 11:34+0100\n"
+"POT-Creation-Date: 2024-12-04 17:46+0100\n"
 "PO-Revision-Date: 2024-10-23 15:15+0000\n"
 "Last-Translator: emma peel <emma.peel@riseup.net>\n"
 "Language-Team: Danish <https://hosted.weblate.org/projects/tor/tails-gui/da/"
@@ -2658,6 +2658,17 @@ msgid ""
 "You turned on Offline Mode in the Welcome Screen.\n"
 "It is impossible to connect to Tor in Offline Mode.\n"
 "To connect to Tor and the Internet, restart Tails without Offline Mode."
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/lib/tails-emergency-shutdown-warning:11
+msgid "Emergency shutdown"
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/lib/tails-emergency-shutdown-warning:13
+msgid ""
+"<b>Unplugging your USB stick can damage your Persistent Storage.</"
+"b>\\n\\nUse the Power Off button in the System Menu instead.\\n\\nTails will "
+"shut down automatically in %d seconds.\\n"
 msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:2
