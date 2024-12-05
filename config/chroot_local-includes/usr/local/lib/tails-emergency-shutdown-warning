@@ -20,7 +20,7 @@ progress() {
             # If we don't break out of the loop, the user will still have to wait until the whole loop is run.
             break
         fi
-        sleep 1
+        /bin/sleep 1
     done | /usr/bin/zenity --progress \
         --title "${dialog_title}" \
         --text "${dialog_text}" \
