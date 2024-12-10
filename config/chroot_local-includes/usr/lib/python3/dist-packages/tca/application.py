@@ -165,7 +165,8 @@ class TCAApplication(Gtk.Application):
                 self.is_tor_working = True
 
         self.controller.add_event_listener(
-            tor_client_status_event_cb, EventType.STATUS_CLIENT
+            lambda *args: GLib.idle_add(tor_client_status_event_cb, *args),
+            EventType.STATUS_CLIENT,
         )
 
         return False
