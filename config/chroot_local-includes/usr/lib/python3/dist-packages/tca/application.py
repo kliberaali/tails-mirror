@@ -175,7 +175,12 @@ class TCAApplication(Gtk.Application):
             if "DisableNetwork" in event.config:
                 self.tor_disable_network = event.config["DisableNetwork"] == "1"
 
-        self.controller.add_event_listener(tor_conf_changed_cb, EventType.CONF_CHANGED)
+        self.controller.add_event_listener(
+            # Stem has its own event loop, so let's make sure it
+            # cooperates with the GLib event loop.
+            lambda *args: GLib.idle_add(tor_conf_changed_cb, *args),
+            EventType.CONF_CHANGED,
+        )
 
         return False
 
