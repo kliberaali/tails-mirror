@@ -78,11 +78,11 @@ class TCAApplication(Gtk.Application):
         # If tor has bootstrapped and we reconnect the network it
         # keeps its old state, so we cannot depend on it.
         if self.is_network_link_ok:
-            self.tor_is_working: bool = (
+            self.is_tor_working: bool = (
                 self.controller.get_info("status/circuit-established") == "1"
             )
         else:
-            self.tor_is_working: bool = False
+            self.is_tor_working: bool = False
         self.tor_disable_network: bool = (
             self.controller.get_conf("DisableNetwork") == "1"
         )
@@ -99,20 +99,20 @@ class TCAApplication(Gtk.Application):
         }
 
     @property
-    def tor_is_working(self) -> bool:
-        return self._tor_is_working
+    def is_tor_working(self) -> bool:
+        return self._is_tor_working
 
-    @tor_is_working.setter
-    def tor_is_working(self, value: bool):
+    @is_tor_working.setter
+    def is_tor_working(self, value: bool):
         try:
-            if self._tor_is_working == value:
+            if self._is_tor_working == value:
                 return
         except AttributeError:
-            # self._tor_is_working was not set yet
+            # self._is_tor_working was not set yet
             pass
-        self._tor_is_working = value
-        self.log.info(f"tor_is_working = {self._tor_is_working}")
-        if self._tor_is_working:
+        self._is_tor_working = value
+        self.log.info(f"is_tor_working = {self._is_tor_working}")
+        if self._is_tor_working:
             self.portal.call_async("start-tor-has-bootstrapped", None)
         else:
             self.portal.call_async("stop-tor-has-bootstrapped", None)
@@ -155,14 +155,14 @@ class TCAApplication(Gtk.Application):
 
         return False
 
-    def do_monitor_tor_is_working(self):
+    def do_monitor_is_tor_working(self):
         # init tor-ready monitoring
 
         def tor_client_status_event_cb(event):
             if event.action == "BOOTSTRAP":
-                self.tor_is_working = event.arguments.get("PROGRESS") == "100"
+                self.is_tor_working = event.arguments.get("PROGRESS") == "100"
             elif event.action == "CIRCUIT_ESTABLISHED":
-                self.tor_is_working = True
+                self.is_tor_working = True
 
         self.controller.add_event_listener(
             tor_client_status_event_cb, EventType.STATUS_CLIENT
@@ -183,10 +183,6 @@ class TCAApplication(Gtk.Application):
         )
 
         return False
-
-    @property
-    def is_tor_working(self) -> bool:
-        return bool(self.tor_is_working)
 
     @property
     def is_tor_over_bridges(self) -> bool:
@@ -212,7 +208,7 @@ class TCAApplication(Gtk.Application):
         self.last_nm_state = val
 
         if not self.is_network_link_ok:
-            self.tor_is_working = False
+            self.is_tor_working = False
 
         def wait_window():
             if self.window is None:
@@ -260,7 +256,7 @@ class TCAApplication(Gtk.Application):
         # one time only
         GLib.idle_add(self.do_monitor_nm_state)
         GLib.idle_add(self.do_monitor_tor_conf_state)
-        GLib.idle_add(self.do_monitor_tor_is_working)
+        GLib.idle_add(self.do_monitor_is_tor_working)
 
         try:
             systemd.daemon.notify("READY=1")
