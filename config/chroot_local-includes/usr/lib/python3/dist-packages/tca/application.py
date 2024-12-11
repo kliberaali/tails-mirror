@@ -6,7 +6,7 @@ import logging
 import gettext
 from argparse import ArgumentParser, ArgumentDefaultsHelpFormatter
 from pathlib import Path
-from typing import Any
+from typing import Any, ClassVar
 
 from stem.control import Controller, EventType
 import prctl
@@ -30,14 +30,21 @@ from tailslib.logutils import configure_logging
 
 gi.require_version("GLib", "2.0")
 gi.require_version("Gtk", "3.0")
-from gi.repository import GLib, Gtk, Gio  # noqa: E402
-
+from gi.repository import GLib, Gtk, Gio, GObject  # noqa: E402
 
 dbus.mainloop.glib.DBusGMainLoop(set_as_default=True)
 
 
 class TCAApplication(Gtk.Application):
     """main controller for TCA."""
+
+    __gsignals__: ClassVar[dict] = {
+        "tor-disable-network-changed": (
+            GObject.SignalFlags.RUN_LAST,
+            None,
+            (GObject.TYPE_BOOLEAN,),
+        ),
+    }
 
     def __init__(self, args):
         super().__init__(
@@ -133,10 +140,7 @@ class TCAApplication(Gtk.Application):
         self.log.info(
             f"tor conf state changed: DisableNetwork={self._tor_disable_network}"
         )
-        if hasattr(self.window, "on_tor_disable_network_changed"):
-            GLib.idle_add(
-                self.window.on_tor_disable_network_changed, self._tor_disable_network
-            )
+        self.emit("tor-disable-network-changed", self.tor_disable_network)
 
     def load_configuration(self):
         """Load our configuration, possibly asynchronously."""

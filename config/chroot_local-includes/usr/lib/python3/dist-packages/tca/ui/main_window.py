@@ -943,6 +943,9 @@ class TCAMainWindow(
             self, title=tca.config.LOCALIZED_APPLICATION_TITLE, application=app
         )
         self.app = app
+        self.app.connect(
+            "tor-disable-network-changed", self.on_tor_disable_network_changed
+        )
 
     def finish_init(self) -> None:
         # self.state collects data from user interactions. Its main key is the step name
@@ -1218,7 +1221,7 @@ class TCAMainWindow(
         self._move_to_right_step()
         log.debug(self.state["step"])
 
-    def on_tor_disable_network_changed(self, disable_network: bool):
+    def on_tor_disable_network_changed(self, emitter, disable_network: bool):
         """Reacts to DisableNetwork changes."""
         log.info(f"DisableNetwork changed {disable_network}")
         self._move_to_right_step()
