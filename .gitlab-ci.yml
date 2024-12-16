@@ -70,6 +70,7 @@ build-website:
         --set exclude='^misc\/.*|\.(ar|fa|id|pl|sr_Latn|tr|zh|zh_TW)\.po$' \
         --include '^contribute\/how\/promote\/material\/.*' \
         --set-yaml add_underlays="['${UNDERLAYS_DIR}/etcher-binary','${UNDERLAYS_DIR}/promotion-material']"
+    - ls -lR config/chroot_local-includes/usr/share/doc/tails/website
 
 deploy-website:
   needs: [build-website, lint-po, check-website-core-pages, check-po-msgfmt, check-po-meta-date, check-translatable-live-website-urls]
