@@ -8,11 +8,17 @@ if [ -z "$1" ] || [ "$1" = "lo" ]; then
     exit 0
 fi
 
-if [ "$2" != "up" ]; then
+BASENAME=$(basename "$0")
+
+if [ "$2" = "up" ]; then
+    : # go on, that's what this script is for
+elif [ "${2}" = "down" ]; then
+    echo >&2 "$BASENAME: $1 down: stopping tails-tor-has-bootstrapped.target"
+    systemctl --no-block stop tails-tor-has-bootstrapped.target
+    exit 0
+else
     exit 0
 fi
-
-BASENAME=$(basename "$0")
 
 # We would like Tor to be started during init time, even before the
 # network is up, and then send it a SIGHUP here to make it start
