@@ -13,8 +13,13 @@ BASENAME=$(basename "$0")
 if [ "$2" = "up" ]; then
     : # go on, that's what this script is for
 elif [ "${2}" = "down" ]; then
-    echo >&2 "$BASENAME: $1 down: stopping tails-tor-has-bootstrapped.target"
-    systemctl --no-block stop tails-tor-has-bootstrapped.target
+    if [ -z "$( (
+        . /usr/local/lib/tails-shell-library/hardware.sh
+        get_all_ethernet_nics
+    ) | xargs --no-run-if-empty -L1 ip -oneline address show dev)" ]; then
+        echo >&2 "$BASENAME: $1 down: stopping tails-tor-has-bootstrapped.target"
+        systemctl --no-block stop tails-tor-has-bootstrapped.target
+    fi
     exit 0
 else
     exit 0
