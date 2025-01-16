@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-10-30 10:00+0100\n"
-"PO-Revision-Date: 2024-11-08 10:19+0000\n"
+"POT-Creation-Date: 2025-01-15 11:18+0000\n"
+"PO-Revision-Date: 2024-11-22 18:42+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: Spanish <http://translate.tails.net/projects/tails/contact/es/"
 ">\n"
@@ -50,11 +50,15 @@ msgid "<div class=\"caution\">\n"
 msgstr "<div class=\"caution\">\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "<p>These mailing lists are public: subscription is open to anyone. Don't\n"
+#| "send compromising information. Please respect the\n"
+#| "[[code of conduct|contribute/working_together/code_of_conduct/]].</p>\n"
 msgid ""
 "<p>These mailing lists are public: subscription is open to anyone. Don't\n"
 "send compromising information. Please respect the\n"
-"[[code of conduct|contribute/working_together/code_of_conduct/]].</p>\n"
+"<a href=\"https://community.torproject.org/policies/code_of_conduct/\">Tor Project Code of Conduct</a>.</p>\n"
 msgstr ""
 "<p>Estas listas de correos son públicas: la subscripción está abierta a cualquier persona. No\n"
 "envíes información comprometedora. Por favor respeta el\n"
@@ -247,8 +251,7 @@ msgid ""
 "<p>You can write encrypted emails to <a href=\"mailto:support@tails.net\">support@tails.net</a> if\n"
 "you need help in private.</p>\n"
 msgstr ""
-"<p>Puedes escribir correos electrónicos cifrados a <a href=\"mailto"
-":support@tails.net\">support@tails.net</a> si\n"
+"<p>Puedes escribir correos electrónicos cifrados a <a href=\"mailto:support@tails.net\">support@tails.net</a> si\n"
 "necesitas ayuda en privado.</p>\n"
 
 #. type: Plain text
@@ -284,25 +287,6 @@ msgid ""
 msgstr ""
 "<p>[[Llave OpenPGP|press-tails-net.key]]\n"
 "([[detalles|doc/about/openpgp_keys#press]])</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<h2 id=\"tails-accounting\">accounting</h2>\n"
-msgstr "<h2 id=\"tails-accounting\">accounting</h2>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<p>If you want to contact our accounting team, write to <a href=\"mailto:accounting@tails.net\">accounting@tails.net</a>.</p>\n"
-msgstr "<p>Si quieres contactar nuestro equipo de contabilidad, escribe a <a href=\"mailto:accounting@tails.net\">accounting@tails.net</a>.</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"<p>[[OpenPGP key|accounting-tails-net.key]]\n"
-"([[details|doc/about/openpgp_keys#accounting]])</p>\n"
-msgstr ""
-"<p>[[Llave OpenPGP|accounting-tails-net.key]]\n"
-"([[detalles|doc/about/openpgp_keys#accounting]])</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -396,11 +380,14 @@ msgid "<h2 id=\"board\">board</h2>\n"
 msgstr "<h2 id=\"board\">board</h2>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid ""
-"<p>You can write to the Board at <a href=\"mailto:board@tails.net\">board@tails.net</a> about sponsorship requests\n"
-"and governance issues.</p>\n"
+#, fuzzy, no-wrap
+#| msgid ""
+#| "<p>You can write encrypted emails to <a href=\"mailto:support@tails.net\">support@tails.net</a> if\n"
+#| "you need help in private.</p>\n"
+msgid "<p>You can write to the Board at <a href=\"mailto:board@tails.net\">board@tails.net</a>.</p>\n"
 msgstr ""
+"<p>Puedes escribir correos electrónicos cifrados a <a href=\"mailto:support@tails.net\">support@tails.net</a> si\n"
+"necesitas ayuda en privado.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -412,29 +399,22 @@ msgstr ""
 "([[detalles|doc/about/openpgp_keys#board]])</p>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h2 id=\"tails\">tails</h2>\n"
-msgstr "<h2 id=\"tails\">tails</h2>\n"
+#, fuzzy, no-wrap
+#| msgid "<h2 id=\"support\">support</h2>\n"
+msgid "<h2 id=\"security\">security</h2>\n"
+msgstr "<h2 id=\"support\">support</h2>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<p>For matters that are listed in none of the above and for\n"
-"vulnerabilities disclosures, you can write encrypted emails to\n"
-"<a href=\"mailto:info@tails.net\">info@tails.net</a>.</p>\n"
+"<p>For vulnerabilities disclosures, email\n"
+"<a href=\"mailto:security@torproject.org\">security@torproject.org</a>.</p>\n"
 msgstr ""
-"<p>Para asuntos que no se enumeran en ninguno de los anteriores y para\n"
-"reportar vulnerabilidades, puedes escribir un correo electrónico cifrado a\n"
-"<a href=\"mailto:info@tails.net\">info@tails.net</a>.</p>\n"
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"<p>[[OpenPGP key|info-tails-net.key]]\n"
-"([[details|doc/about/openpgp_keys#private]])</p>\n"
+msgid "<p><a href=\"https://keys.openpgp.org/search?q=security%40torproject.org\">OpenPGP key</a></p>\n"
 msgstr ""
-"<p>[[Llave OpenPGP|info-tails-net.key]]\n"
-"([[detalles|doc/about/openpgp_keys#private]])</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -453,6 +433,44 @@ msgstr ""
 "[[sala chat de desarrolladores|contribute/chat]]. Sólo unos pocos\n"
 "desarrolladores de Tails están por esas salas, así que el correo electrónico es el medio preferido\n"
 "para cualquier cosa que pueda ser interesante para toda la comunidad.</p>\n"
+
+#, no-wrap
+#~ msgid "<h2 id=\"tails-accounting\">accounting</h2>\n"
+#~ msgstr "<h2 id=\"tails-accounting\">accounting</h2>\n"
+
+#, no-wrap
+#~ msgid "<p>If you want to contact our accounting team, write to <a href=\"mailto:accounting@tails.net\">accounting@tails.net</a>.</p>\n"
+#~ msgstr "<p>Si quieres contactar nuestro equipo de contabilidad, escribe a <a href=\"mailto:accounting@tails.net\">accounting@tails.net</a>.</p>\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "<p>[[OpenPGP key|accounting-tails-net.key]]\n"
+#~ "([[details|doc/about/openpgp_keys#accounting]])</p>\n"
+#~ msgstr ""
+#~ "<p>[[Llave OpenPGP|accounting-tails-net.key]]\n"
+#~ "([[detalles|doc/about/openpgp_keys#accounting]])</p>\n"
+
+#, no-wrap
+#~ msgid "<h2 id=\"tails\">tails</h2>\n"
+#~ msgstr "<h2 id=\"tails\">tails</h2>\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "<p>For matters that are listed in none of the above and for\n"
+#~ "vulnerabilities disclosures, you can write encrypted emails to\n"
+#~ "<a href=\"mailto:info@tails.net\">info@tails.net</a>.</p>\n"
+#~ msgstr ""
+#~ "<p>Para asuntos que no se enumeran en ninguno de los anteriores y para\n"
+#~ "reportar vulnerabilidades, puedes escribir un correo electrónico cifrado a\n"
+#~ "<a href=\"mailto:info@tails.net\">info@tails.net</a>.</p>\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "<p>[[OpenPGP key|info-tails-net.key]]\n"
+#~ "([[details|doc/about/openpgp_keys#private]])</p>\n"
+#~ msgstr ""
+#~ "<p>[[Llave OpenPGP|info-tails-net.key]]\n"
+#~ "([[detalles|doc/about/openpgp_keys#private]])</p>\n"
 
 #, no-wrap
 #~ msgid "<h2 id=\"tails-support-private\">tails-support-private</h2>\n"

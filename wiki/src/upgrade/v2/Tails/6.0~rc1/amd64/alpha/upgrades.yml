@@ -4,17 +4,17 @@ channel: alpha
 initial-install-version: 6.0~rc1
 product-name: Tails
 upgrades:
-- details-url: https://tails.net/news/version_6.9/
+- details-url: https://tails.net/news/version_6.11/
   type: major
   upgrade-paths:
   - target-files:
-    - sha256: 3b7140eac01dac3f2013dcfc85f87f9956b51fbf0c9849c6dbd95fb4fd9569dd
-      size: 1562804224
-      url: https://download.tails.net/tails/stable/tails-amd64-6.9/tails-amd64-6.9.iso
+    - sha256: 86c9c5cabb4df399e663781faedf3f38304cab6e4fe7684099bb3600c2839e76
+      size: 1579253760
+      url: https://download.tails.net/tails/stable/tails-amd64-6.11/tails-amd64-6.11.iso
     type: full
   - target-files:
-    - sha256: ba6ec0dc8cc9dae1217b7f3d381ffc2295a4f864c2d1141cbbecce7d32db5e22
-      size: 856608768
-      url: https://download.tails.net/tails/stable/iuk/v2/Tails_amd64_6.0~rc1_to_6.9.iuk
+    - sha256: b3e8144f35b0b2fbce335b60b1d5b628061bf5239385bd395a30da7b9ee4ef48
+      size: 879636480
+      url: https://download.tails.net/tails/stable/iuk/v2/Tails_amd64_6.0~rc1_to_6.11.iuk
     type: incremental
-  version: '6.9'
+  version: '6.11'

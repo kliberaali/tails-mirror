@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-10-08 12:50+0000\n"
-"PO-Revision-Date: 2024-11-18 15:24+0000\n"
+"POT-Creation-Date: 2024-11-20 11:02+0000\n"
+"PO-Revision-Date: 2024-11-28 17:44+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -40,15 +40,13 @@ msgstr "[[!tag announce]]\n"
 
 #. type: Plain text
 msgid ""
-"We had written and adopted a [[Code of Conduct|contribute/working_together/"
-"code_of_conduct]] since our first public hackfest in Paris in 2014. This "
-"code was and is meant as a guide to make our public spaces welcoming and "
-"friendly to every sentient being."
+"We had written and adopted a Code of Conduct since our first public hackfest "
+"in Paris in 2014. This code was and is meant as a guide to make our public "
+"spaces welcoming and friendly to every sentient being."
 msgstr ""
-"Vam escriure i adoptar un [[Codi de Conducta|contribute/working_together/"
-"code_of_conduct]] des del nostre primer hackfest públic a París el 2014. "
-"Aquest codi era i està pensat com una guia per fer que els nostres espais "
-"públics siguin acollidors i amigables per a tothom."
+"Vam escriure i adoptar un Codi de Conducta des del nostre primer hackfest "
+"públic a París el 2014. Aquest codi era i està pensat com una guia per fer "
+"que els nostres espais públics siguin acollidors i amigables per a tothom."
 
 #. type: Plain text
 msgid ""
@@ -57,6 +55,24 @@ msgid ""
 msgstr ""
 "Des de llavors hem treballat en un [[Contracte Social|doc/about/"
 "social_contract]] que avui presentem amb orgull!"
+
+#. type: Plain text
+#, no-wrap
+msgid "<div class=\"note\">\n"
+msgstr "<div class=\"note\">\n"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"<p>This social contract has been replaced in 2024 by the\n"
+"<a href=\"https://community.torproject.org/policies/social_contract/\">Tor\n"
+"Project Social Contract</a>.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "</div>\n"
+msgstr "</div>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -69,8 +85,8 @@ msgid ""
 "the Tails project stand by. This work is derived from the Debian Social "
 "Contract and the Tor Social Contract."
 msgstr ""
-"El Contracte Social de Tails és un conjunt de compromisos que, com a col·"
-"laboradors del projecte Tails, mantenim. Aquest treball es deriva del "
+"El Contracte Social de Tails és un conjunt de compromisos que, com a "
+"col·laboradors del projecte Tails, mantenim. Aquest treball es deriva del "
 "Contracte social de Debian i del Contracte social de Tor."
 
 #. type: Plain text
@@ -203,11 +219,11 @@ msgstr ""
 
 #. type: Plain text
 msgid ""
-"To make our community a welcoming place for everybody we agreed on a [[Code "
-"of Conduct|contribute/working_together/code_of_conduct]]."
+"To make our community a welcoming place for everybody we agreed on a Code of "
+"Conduct."
 msgstr ""
 "Per fer de la nostra comunitat un lloc acollidor per a tothom, vam acordar "
-"un [[Codi de Conducta|contribute/working_together/code_of_conduct]]."
+"un Codi de Conducta."
 
 #. type: Title ##
 #, no-wrap

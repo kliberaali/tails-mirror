@@ -386,7 +386,7 @@ Gitlab follow a very different path:
 ## How to participate in discussions
 
 You can comment on issues and merge requests.
-Our [[contribute/working_together/code_of_conduct]] applies.
+The [Tor Project Code of Conduct](https://community.torproject.org/policies/code_of_conduct/) applies.
 
 If you want to start a new discussion, please use _Start thread_ instead of
 _Comment_: a thread can be marked as resolved, while a comment cannot.
@@ -548,7 +548,7 @@ don't require building or booting Tails images.
 ## Feedback and patches are welcome
 
 Please [[give feedback and
-input|contribute/working_together/roles/sysadmins/#contact]] about this
+input|https://gitlab.torproject.org/tpo/tpa/team/-/wikis/tails/role-description#contact]] about this
 topic to Tails sysadmins.
 
 For example, you can propose new tests that we could run on GitLab CI.
@@ -556,7 +556,7 @@ Please explain what the expected benefit would be for your work or for Tails
 users: this will help us prioritize our work.
 
 Finally, you can send merge requests that improve the existing jobs
-or add new ones: [[!tails_gitweb .gitlab-ci.yml]].
+or add new ones: [[!tails_gitweb .gitlab-ci-pipeline.yml]].
 
 ## Container images policy
 
@@ -575,7 +575,7 @@ our GitLab.
 
 If you need to do something in GitLab and you appear to lack the
 needed credentials, please ask the Tails
-[[system administrators|working_together/roles/sysadmins#contact]]
+[[system administrators|https://gitlab.torproject.org/tpo/tpa/team/-/wikis/tails/role-description#contact]]
 to grant you more power. Except if you're asking "Maintainer"
 or "Developer" access, in which case please ask the [[Board|about/contact#board]] first.
 
@@ -596,7 +596,7 @@ Do not grant access via the web interface:
 
 Instead, after following the relevant process (if any),
 request the access modification from the Tails
-[[system administrators|working_together/roles/sysadmins#contact]].
+[[system administrators|https://gitlab.torproject.org/tpo/tpa/team/-/wikis/tails/role-description#contact]].
 
 ## Relevant GitLab doc
 
@@ -638,4 +638,4 @@ desc="Protected branch flow"]]:
 # Operations
 
 See our documentation about [[GitLab for Tails
-sysadmins|contribute/working_together/roles/sysadmins/GitLab]].
+sysadmins|https://gitlab.torproject.org/tpo/tpa/team/-/wikis/tails/services/gitlab]].
