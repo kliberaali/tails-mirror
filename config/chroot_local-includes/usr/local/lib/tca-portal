@@ -329,10 +329,6 @@ class Handler(socketserver.StreamRequestHandler):
             ("/bin/systemctl", "start", "tails-tor-has-bootstrapped-flag-file.service"),
             False,
         ),
-        "stop-tor-has-bootstrapped": RootCommand(
-            ("/bin/systemctl", "stop", "tails-tor-has-bootstrapped-flag-file.service"),
-            False,
-        ),
     }
     valid_commands: ClassVar = set(spawn_commands.keys())
 

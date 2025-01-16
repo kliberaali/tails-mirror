@@ -121,8 +121,6 @@ class TCAApplication(Gtk.Application):
         self.log.info(f"is_tor_working = {self._is_tor_working}")
         if self._is_tor_working:
             self.portal.call_async("start-tor-has-bootstrapped", None)
-        else:
-            self.portal.call_async("stop-tor-has-bootstrapped", None)
 
     @property
     def tor_disable_network(self) -> bool:
