@@ -5,12 +5,12 @@ set -eu
 # Check that no argument begins with a '-', so that URIs can be passed
 # but options cannot. See #19595.
 for arg in "$@"; do
-  case "$arg" in
-  -*)
-    echo "Error: option '$arg' not supported" >&2
-    exit 1
-    ;;
-  esac
+    case "$arg" in
+    -*)
+        echo "Error: option '$arg' not supported" >&2
+        exit 1
+        ;;
+    esac
 done
 
 # If this script is run as amnesia, re-run it as root, so that we have
@@ -19,10 +19,10 @@ done
 # Before doing so, save the environment in a file, so that we can pass
 # it to the Tor Browser process later.
 if [ "$(id -u)" = 1000 ]; then
-  ENVFILE=$(mktemp --suffix -env)
-  export ENVFILE
-  env --null >"${ENVFILE}"
-  exec sudo "$0" "$@"
+    ENVFILE=$(mktemp --suffix -env)
+    export ENVFILE
+    env --null >"${ENVFILE}"
+    exec sudo "$0" "$@"
 fi
 
 # Explanation of the following command:
@@ -55,10 +55,10 @@ fi
 # 6. `/usr/bin/tor-browser` runs the actual Tor Browser process.
 
 exec \
-  /bin/ip netns exec tbb \
-  sudo -u amnesia -- \
-  /usr/local/lib/run-with-env --env-file="${ENVFILE}" --delete -- \
-  bwrap \
+    /bin/ip netns exec tbb \
+    sudo -u amnesia -- \
+    /usr/local/lib/run-with-env --env-file="${ENVFILE}" --delete -- \
+    bwrap \
     --share-net \
     --proc /proc \
     --dev-bind /dev/dri /dev/dri \
@@ -84,5 +84,5 @@ exec \
     --bind /home/amnesia/.mozilla /home/amnesia/.mozilla \
     --bind /home/amnesia/.tor-browser /home/amnesia/.tor-browser \
     -- \
-  /usr/local/lib/run-with-ibus-and-a11y-bus-proxy -- \
-  /usr/bin/tor-browser "$@"
+    /usr/local/lib/run-with-ibus-and-a11y-bus-proxy -- \
+    /usr/bin/tor-browser "$@"
