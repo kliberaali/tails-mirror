@@ -80,6 +80,7 @@ exec \
     --bind /run/user/1000 /run/user/1000 \
     --dir /home/amnesia \
     --bind /home/amnesia/.cache/fontconfig /home/amnesia/.cache/fontconfig \
+    --ro-bind /usr/share/tails/tor-browser-portals.conf /home/amnesia/.config/xdg-desktop-portal/portals.conf \
     --bind /home/amnesia/.mozilla /home/amnesia/.mozilla \
     --bind /home/amnesia/.tor-browser /home/amnesia/.tor-browser \
     -- \
