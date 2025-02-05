@@ -41,15 +41,47 @@ fi
 #    config/chroot_local-includes/usr/lib/python3/dist-packages/tailslib/userenv.py
 #    for the list of allowed variables).
 #
-# 4. `run-with-ibus-and-a11y-bus-proxy` sets up the accessibility bus
+# 4. `bwrap ...` is primarily used to fool xdg-desktop-portal that Tor
+#    Browser runs as a flatpak by inserting /.flatpak-info in its
+#    filesystem, which is necessary for e.g. the File Chooser portal
+#    to handle files in a way so they are not affected by Tor
+#    Browser's restrictive AppArmor profile. While we're at it we also
+#    do some similar locking down of the filesystem as flatpak does.
+#
+# 5. `run-with-ibus-and-a11y-bus-proxy` sets up the accessibility bus
 #    proxy and the IBus bus proxy, so that Tor Browser can use them even
 #    though it is running in a separate network namespace.
 #
-# 5. `/usr/bin/tor-browser` runs the actual Tor Browser process.
+# 6. `/usr/bin/tor-browser` runs the actual Tor Browser process.
 
 exec \
   /bin/ip netns exec tbb \
   sudo -u amnesia -- \
   /usr/local/lib/run-with-env --env-file="${ENVFILE}" --delete -- \
+  bwrap \
+    --share-net \
+    --proc /proc \
+    --dev-bind /dev/dri /dev/dri \
+    --dev /dev \
+    --ro-bind /usr/share/tails/tor-browser-flatpak-info /.flatpak-info \
+    --ro-bind /etc /etc \
+    --ro-bind /usr /usr \
+    --symlink usr/bin /bin \
+    --symlink usr/lib /lib \
+    --symlink usr/lib64 /lib64 \
+    --symlink usr/sbin /sbin \
+    --ro-bind /sys /sys \
+    --perms 0777 \
+    --dir /tmp \
+    --dir /run \
+    --ro-bind /run/dbus /run/dbus \
+    --ro-bind /run/systemd /run/systemd \
+    --ro-bind /run/tor-has-bootstrapped /run/tor-has-bootstrapped \
+    --bind /run/user/1000 /run/user/1000 \
+    --dir /home/amnesia \
+    --bind /home/amnesia/.cache/fontconfig /home/amnesia/.cache/fontconfig \
+    --bind /home/amnesia/.mozilla /home/amnesia/.mozilla \
+    --bind /home/amnesia/.tor-browser /home/amnesia/.tor-browser \
+    -- \
   /usr/local/lib/run-with-ibus-and-a11y-bus-proxy -- \
   /usr/bin/tor-browser "$@"
