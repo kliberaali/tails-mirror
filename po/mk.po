@@ -2743,11 +2743,11 @@ msgstr "Инсталирај го, клонирај го, ажурирај го 
 msgid "Connect Tails to the Tor network"
 msgstr "Поврзи го Tails на Тор мрежата"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:1
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:1
 msgid "Tor Browser"
 msgstr "Тор прелистувач"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:2
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:2
 msgid "Anonymous Web Browser"
 msgstr "Анонимен веб прелистувач"
 

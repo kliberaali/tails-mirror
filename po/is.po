@@ -2720,11 +2720,11 @@ msgstr "Setja upp, klóna eða uppfæra Tails"
 msgid "Connect Tails to the Tor network"
 msgstr "Tengja Tails við Tor-netið"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:1
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:1
 msgid "Tor Browser"
 msgstr "Tor-vafrinn"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:2
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:2
 msgid "Anonymous Web Browser"
 msgstr "Nafnlaus netvafri"
 

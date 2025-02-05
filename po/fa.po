@@ -2691,11 +2691,11 @@ msgstr "نصب، همسانه‌سازی، ارتقا تیلز"
 msgid "Connect Tails to the Tor network"
 msgstr "اتصال تیلز به شبکه تور"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:1
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:1
 msgid "Tor Browser"
 msgstr "مرورگر تور"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:2
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:2
 msgid "Anonymous Web Browser"
 msgstr "مرورگر ناشناس"
 

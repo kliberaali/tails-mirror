@@ -2759,11 +2759,11 @@ msgstr "Cài đặt, tạo bản sao clone, nâng cấp Tails"
 msgid "Connect Tails to the Tor network"
 msgstr "Kết nối Tails tới mạng lưới Tor Network"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:1
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:1
 msgid "Tor Browser"
 msgstr "Trình duyệt Tor Browser"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:2
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:2
 msgid "Anonymous Web Browser"
 msgstr "Trình duyệt Web ẩn danh"
 

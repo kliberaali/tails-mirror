@@ -2852,11 +2852,11 @@ msgstr "Installiere, klone, aktualisiere Tails"
 msgid "Connect Tails to the Tor network"
 msgstr "Verbinde Tails mit dem Tor-Netzwerk"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:1
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:1
 msgid "Tor Browser"
 msgstr "Tor-Browser"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:2
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:2
 msgid "Anonymous Web Browser"
 msgstr "Anonymer Internet-Browser"
 

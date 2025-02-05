@@ -2639,11 +2639,11 @@ msgstr "安裝、複製、升級 Tails"
 msgid "Connect Tails to the Tor network"
 msgstr "連線 Tails 到 Tor 網絡"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:1
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:1
 msgid "Tor Browser"
 msgstr "Tor 瀏覽器"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:2
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:2
 msgid "Anonymous Web Browser"
 msgstr "匿名網路瀏覽器"
 
