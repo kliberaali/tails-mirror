@@ -810,7 +810,7 @@ class Service(DBusObject, ServiceUsingJobs):
                     Id = f"CustomFeature{i}"
                     translatable_name = f"Custom Feature ({binding.dest_orig})"
                     Description = str(binding.dest_orig)
-                    Bindings = [binding]  # noqa: RUF012
+                    Bindings = (binding,)
 
                 custom_feature = CustomFeature(self, is_custom=True)
                 custom_feature.register(self.connection)
