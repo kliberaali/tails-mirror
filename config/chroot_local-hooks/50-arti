@@ -11,7 +11,7 @@ echo "Fetch and install arti"
 # 1. Go to https://gitlab.torproject.org/tpo/core/arti/-/tags
 # 2. Click the commit for the latest tag
 # 3. Click the link for the report for the pipeline that ran for this commit
-# 4. Click on the repro-build job
+# 4. Click on the build-repro-linux job
 # 5. In the Job Artifacts section on the right sidebar, click Browse
 # 6. Click arti-linux
 # 7. Get the URL from the Download link and update ARTI_BINARY_URL
