@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-04-11 14:09+0000\n"
+"POT-Creation-Date: 2025-02-05 10:34+0100\n"
 "PO-Revision-Date: 2024-11-13 13:36+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
@@ -33,13 +33,18 @@ msgstr ""
 "Kanälen und Verbindungen von Tor an.\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "To open **Onion Circuits**, click on the\n"
+#| "Tor status icon ([[!img lib/symbolic/tor-disconnected.png alt=\"Tor status menu\" link=\"no\" class=\"symbolic\"]]\n"
+#| "or [[!img lib/symbolic/tor-connected.png alt=\"Tor status menu\" link=\"no\"\n"
+#| "class=\"symbolic\"]]) in the top-right corner and choose **Open Onion\n"
+#| "Circuits**.\n"
 msgid ""
 "To open **Onion Circuits**, click on the\n"
 "Tor status icon ([[!img lib/symbolic/tor-disconnected.png alt=\"Tor status menu\" link=\"no\" class=\"symbolic\"]]\n"
 "or [[!img lib/symbolic/tor-connected.png alt=\"Tor status menu\" link=\"no\"\n"
-"class=\"symbolic\"]]) in the top-right corner and choose **Open Onion\n"
-"Circuits**.\n"
+"class=\"symbolic\"]]) in the top-right corner and choose **View Tor Circuits**.\n"
 msgstr ""
 "Um **Onion Circuits** zu öffnen, klicken Sie auf das\n"
 "Tor-Statussymbol ([!img lib/symbolic/tor-disconnected.png alt=\"Tor-Status-Menu\" link=\"no\" class=\"symbolic\"]]\n"
@@ -61,11 +66,15 @@ msgstr ""
 "Fensterbereich von *Onion Circuits*."
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "<!-- Note for translators: the entry guard in use when you take the screenshot\n"
+#| "onion-circuits.png is in a position to identify you. You might prefer to leave it\n"
+#| "untranslated.-->\n"
 msgid ""
-"<!-- Note for translators: the entry guard in use when you take the screenshot\n"
+"<!-- Note for translators: the entry guards in use when you take the screenshot\n"
 "onion-circuits.png is in a position to identify you. You might prefer to leave it\n"
-"untranslated.-->\n"
+"untranslated. -->\n"
 msgstr ""
 "<!-- Note for translators: the entry guard in use when you take the screenshot\n"
 "onion-circuits.png is in a position to identify you. You might prefer to leave it\n"
@@ -109,8 +118,40 @@ msgstr "Der erste Relay, hier **drk**, wird als *Eingangs-Gardist* bezeichnet."
 
 #. type: Plain text
 #, no-wrap
-msgid "   If you configured a Tor bridge, your bridge is your entry guard.\n"
-msgstr "   Wenn Sie eine Tor-Brücke konfiguriert haben, ist Ihre Brücke Ihr Entry Guard.\n"
+msgid "   If you use a Tor bridge:\n"
+msgstr ""
+
+#. type: Bullet: '   - '
+#, fuzzy
+#| msgid ""
+#| "   If you configured a Tor bridge, your bridge is your entry guard.\n"
+msgid "Tor uses the bridge as your entry guard."
+msgstr ""
+"   Wenn Sie eine Tor-Brücke konfiguriert haben, ist Ihre Brücke Ihr Entry "
+"Guard.\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   If you don't use a Tor bridge:\n"
+msgstr ""
+
+#. type: Bullet: '   - '
+msgid ""
+"Tor uses only 2 different relays as your entry guards, as a way of "
+"[protecting against *end-to-end correlation* attacks](https://"
+"support.torproject.org/about/entry-guards/)."
+msgstr ""
+
+#. type: Bullet: '   - '
+msgid "Your entry guards change every time you restart Tails."
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"     To keep the same entry guard across different Tails sessions, use a\n"
+"     Tor bridge instead.\n"
+msgstr ""
 
 #. type: Bullet: '2. '
 msgid "The second relay, here **kicka**, is called the *middle relay*."
@@ -125,10 +166,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "[[!img doc/anonymous_internet/tor/tor.png link=\"no\" alt=\"Schematics of a connection to Tor with the client, the 3 relays, and the destination server.\"]]\n"
-msgstr ""
-"[[!img doc/anonymous_internet/tor/tor.png link=\"no\" alt=\"Schematische "
-"Darstellung einer Verbindung zu Tor mit dem Client, den 3 Relais und dem "
-"Zielserver.\"]]\n"
+msgstr "[[!img doc/anonymous_internet/tor/tor.png link=\"no\" alt=\"Schematische Darstellung einer Verbindung zu Tor mit dem Client, den 3 Relais und dem Zielserver.\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -162,8 +200,7 @@ msgid ""
 "   When you close a circuit that is being used by an application, your\n"
 "   application gets disconnected from this destination service.\n"
 msgstr ""
-"   Wenn Sie einen Circuit schließen, der von einer Anwendung verwendet wird,"
-"\n"
+"   Wenn Sie einen Circuit schließen, der von einer Anwendung verwendet wird,\n"
 "   wird Ihre Anwendung von diesem Ziel-Dienst getrennt.\n"
 
 #. type: Plain text
@@ -187,6 +224,19 @@ msgstr ""
 #, no-wrap
 msgid "   For example, if you download the same file again, Tor uses a new circuit.\n"
 msgstr "   Wenn Sie zum Beispiel die gleiche Datei noch einmal herunterladen, verwendet Tor eine neue Verbindung.\n"
+
+#. type: Plain text
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"change\">Closing and replacing a Tor circuit</h1>\n"
+msgid "<h1 id=\"restart\">Closing and replacing all Tor circuits</h1>\n"
+msgstr "<h1 id=\"change\">Schließen und Ersetzen eines Tor-Circuits</h1>\n"
+
+#. type: Plain text
+msgid ""
+"Tails restarts Tor and all circuits are replaced if you disconnect and "
+"reconnect from your local network, for example, by turning the Wi-Fi off and "
+"on again."
+msgstr ""
 
 #, fuzzy, no-wrap
 #~| msgid ""

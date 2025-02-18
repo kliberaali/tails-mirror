@@ -190,6 +190,7 @@ class GreeterMainWindow(Gtk.Window, TranslatableWindow):
 
         self.box_storage = builder.get_object("box_storage")
         self.box_storagecreate = builder.get_object("box_storagecreate")
+        self.create_tps_switch = builder.get_object("create_tps_switch")
         self.box_storage_unlock = builder.get_object("box_storage_unlock")
         self.box_storage_unlock_status = builder.get_object("box_storage_unlock_status")
         self.label_storage_unlock_status = builder.get_object(
@@ -200,6 +201,7 @@ class GreeterMainWindow(Gtk.Window, TranslatableWindow):
         )
 
         self.box_storage_error = builder.get_object("box_storage_error")
+        self.box_partition_errors = builder.get_object("box_partition_errors")
         self.button_storage_unlock = builder.get_object("button_storage_unlock")  # type: Gtk.Button
         self.checkbutton_storage_show_passphrase = builder.get_object(
             "checkbutton_storage_show_passphrase"
@@ -248,6 +250,29 @@ class GreeterMainWindow(Gtk.Window, TranslatableWindow):
                 )
                 self.linkbutton_storage_readonly_help.set_visible(True)
             self.box_storage_error.set_visible(not can_unlock)
+        else:
+            partition_error_flag_file = (
+                "/var/lib/live/config/tails.disk-partitioning-errors"
+            )
+            if os.path.isfile(partition_error_flag_file):
+                with open(partition_error_flag_file) as f:
+                    error_reason = f.read().strip()
+                    if error_reason == "partitioning-corruption":
+                        # This is "case 3", which we might want to
+                        # make fatal as well, see tails#20705.
+                        self.create_tps_switch.set_sensitive(False)
+                    else:
+                        self.button_start.set_sensitive(False)
+                        self.box_storagecreate.set_visible(False)
+                        self.box_settings.set_sensitive(False)
+                        # The first element is language, which we
+                        # skip, the other two are keyboard layout and
+                        # formats. We only want language to still be
+                        # available so the user can see the error
+                        # message in their preferred language.
+                        for row in list(self.listbox_region)[1:]:
+                            row.set_sensitive(False)
+                        self.box_partition_errors.set_visible(True)
 
     # Utility methods
 
@@ -411,7 +436,9 @@ class GreeterMainWindow(Gtk.Window, TranslatableWindow):
 
                 # Reset the label in case it was altered by
                 # on_tps_upgrading() above.
-                self.label_storage_unlock_status.set_label(_("Unlocking…"))
+                glib_idle_add_once(
+                    self.label_storage_unlock_status.set_label, _("Unlocking…")
+                )
 
                 # If unlocking takes a long time we assume it is
                 # because the filesystem integrity check is taking a
@@ -718,47 +745,53 @@ class GreeterMainWindow(Gtk.Window, TranslatableWindow):
     def cb_tps_unlocked(self):
         logging.debug("Storage unlocked")
 
-        # Activate the Persistent Storage
-        try:
-            self.persistence_setting.activate_persistent_storage()
-        except FeatureActivationFailedError as e:
-            label = (
-                str(e)
-                + "\n"
-                + _(
-                    "Start Tails and open the Persistent Storage settings to find out more."
-                )
+        def on_tps_activation_success():
+            self.box_storage_unlock.set_visible(False)
+            self.spinner_storage_unlock.set_visible(False)
+            self.image_storage_state.set_from_icon_name(
+                "tails-unlocked", Gtk.IconSize.BUTTON
             )
-            self.on_tps_activation_failed(label)
-            return
-        except PersistentStorageError as e:
-            logging.error(e)
-            self.on_tps_activation_failed()
-            return
-        else:
+
+            self.image_storage_state.set_visible(True)
+            self.image_storage_unlock_failed.set_visible(False)
+            self.label_storage_unlock_status.set_label(
+                _(
+                    "Your Persistent Storage is unlocked. Its content will be available until you shut down Tails."
+                ),
+            )
+            self.button_start.set_sensitive(True)
+
+        def do_activate_tps():
+            try:
+                self.persistence_setting.activate_persistent_storage()
+            except FeatureActivationFailedError as e:
+                label = (
+                    str(e)
+                    + "\n"
+                    + _(
+                        "Start Tails and open the Persistent Storage settings to find out more."
+                    )
+                )
+                glib_idle_add_once(self.on_tps_activation_failed, label)
+                return
+            except PersistentStorageError as e:
+                logging.error(e)
+                glib_idle_add_once(self.on_tps_activation_failed)
+                return
+
+            if not os.listdir(persistent_settings_dir):
+                self.apply_settings()
+            else:
+                self.load_settings()
+
             if self.tps_upgrade_failed:
-                self.on_tps_upgrade_failed()
+                glib_idle_add_once(self.on_tps_upgrade_failed)
+                return
 
-        self.box_storage_unlock.set_visible(False)
-        self.spinner_storage_unlock.set_visible(False)
-        self.image_storage_state.set_from_icon_name(
-            "tails-unlocked", Gtk.IconSize.BUTTON
-        )
+            glib_idle_add_once(on_tps_activation_success)
 
-        if not os.listdir(persistent_settings_dir):
-            self.apply_settings()
-        else:
-            self.load_settings()
-
-        # We're done unlocking and activating the Persistent Storage
-        self.image_storage_state.set_visible(True)
-        self.image_storage_unlock_failed.set_visible(False)
-        self.label_storage_unlock_status.set_label(
-            _(
-                "Your Persistent Storage is unlocked. Its content will be available until you shut down Tails."
-            ),
-        )
-        self.button_start.set_sensitive(True)
+        activation_thread = threading.Thread(target=do_activate_tps)
+        activation_thread.start()
 
     def cb_checkbutton_storage_show_passphrase_toggled(self, widget):
         self.entry_storage_passphrase.set_visibility(widget.get_active())

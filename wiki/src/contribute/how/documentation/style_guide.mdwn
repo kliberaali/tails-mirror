@@ -100,8 +100,8 @@ Style and usage
 
   *For example*:
 
-  - `<a id="2014">` in `doc/about/finances` to be able to point to
-    `https://tails.net/finances#2014`.
+  - `h2 id="debian">` in `support/faq` to be able to point to
+    `https://tails.net/support/faq#debian`.
 
   When adding an anchor to a section on a page that has a table of
   content, add the `id` attribute directly to
@@ -684,7 +684,7 @@ Style and usage
   and a border of blue background to clarify the context and the nature of
   the image. To take such a screenshot:
 
-  1. In *Gimp* choose **File**&nbsp;▸ **Create**&nbsp;▸ **Screenshot**.
+  1. In *GIMP* choose **File**&nbsp;▸ **Create**&nbsp;▸ **Screenshot**.
 
   2. Select **Include windows decoration**.
 
@@ -703,7 +703,7 @@ Style and usage
 
   When an element of a screenshot needs to be highlighted, for example
   because the element is small, has no label or is in a place that is hard
-  to describe, highlight it in red using Gimp:
+  to describe, highlight it in red using *GIMP*:
 
   1. Create the base screenshot.
 

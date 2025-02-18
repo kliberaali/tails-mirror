@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/python3 -I
 
 # This script exports allow-listed environment variables from the file
 # specified in the ENVFILE argument and then executes the specified
@@ -10,9 +10,9 @@
 #
 # ENVFILE must be null-terminated.
 
+import argparse
 import os
 import sys
-import argparse
 
 from tailslib.userenv import read_allowed_env_from_file
 

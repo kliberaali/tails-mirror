@@ -163,18 +163,26 @@ To release Tails you need:
      the `role-release-automation` GitLab user's API token, which you'll find in
      `rm.git`'s keyringer. Test it with:
 
-         python-gitlab --gitlab TailsRM -o json  project-issue get --project-id 3 --iid 18122 | jq .title
+         python-gitlab --gitlab TailsRM -o json  project-issue get --project-id 2 --iid 6094 | jq .title
 
    - In the `Tails` section, set the value of the `private_token` option to a
      GitLab API token for your own user. Test it with:
 
-         python-gitlab --gitlab Tails -o json  project-issue get --project-id 3 --iid 18122 | jq .title
+         python-gitlab --gitlab Tails -o json  project-issue get --project-id 2 --iid 6094 | jq .title
 
 * `~/.config/tails/release_management/local.yml`
 
   If you have no such file yet, copy
   `config/release_management/examples/local.yml` there and adjust to your
   local environment.
+
+* SSH client (`~/.ssh/config`)
+
+  Ensure your SSH client is configured to connect to the APT server:
+
+        Host apt.lizard
+            HostName lizard.tails.boum.org
+            Port 3003
 
 * Optional: configure _automailer_ by running `./bin/automailer.py --long-help`,
   which will give you tips on how to configure it. This will make sending emails
@@ -256,7 +264,7 @@ found in the Debian [security tracker][web]'s [Git repository][git] and in
 the [debian-security-announce mailing list][ml].
 
 [ml]: https://lists.debian.org/debian-security-announce/recent
-[web]: http://security-tracker.debian.org/tracker/
+[web]: https://security-tracker.debian.org/tracker/
 [git]: https://salsa.debian.org/security-tracker-team/security-tracker
 [DSA needed]: https://salsa.debian.org/security-tracker-team/security-tracker/blob/master/data/dsa-needed.txt
 
@@ -266,6 +274,9 @@ may be worth delaying a Tails release a bit, while waiting for a DSA to happen.
 
 Sanity check
 ============
+
+Jenkins
+-------
 
 Visit the [Jenkins RM view](https://jenkins.tails.boum.org/view/RM/)
 and check that the jobs for the release branch have good enough results:
@@ -285,6 +296,12 @@ and check that the jobs for the release branch have good enough results:
    If it does not pass, evaluate whether the problems fixed in the missing
    package update are worth delaying the release. If not, create an issue
    to track them.
+
+GitLab CI
+---------
+
+Verify that the latest [[!tails_gitlab desc="pipeline" tails/tails/-/pipelines]]
+for the branch this release will be built from succeeded.
 
 Freeze
 ======
@@ -587,7 +604,7 @@ version's `.packages` file and the one from the to-be-released images:
    - new upstream releases of other important components such as the
      Linux kernel
 
-   And those changes in `debian/changelog`
+   Add those changes in `debian/changelog`.
 
 3. Sanity check the version, commit, and push:
 
@@ -760,6 +777,28 @@ Feel free to skip this section when preparing an emergency release.
             config/binary_rootfs/squashfs.sort && \
         rm -f config/binary_rootfs/squashfs.sort.old
 
+Sanity check: need to redo some steps?
+======================================
+
+If you did some above steps out-of-order, in particular if you merged changes
+after you went through the *Freeze* section:
+
+1. Open a new, full copy of the release process (not the one you're reading
+   right now, in which you've deleted the steps that you've completed).
+
+2. Read everything until this section, looking for steps that have been
+   invalidated by the actions done out-of-order. For example, you might need to
+   update the changelog again. Take note of every such step, keeping it mind
+   that redoing 1 step may in turn invalidate some other subsequent steps.
+
+3. Redo the steps that were invalidated.
+
+   Note: many of these steps are not idempotent, so in some cases you'll need to
+   do something smarter than following the instructions is-is a second time.
+
+4. Close the full copy of the release process that you have used for
+   this section.
+
 Build images
 ============
 
@@ -873,14 +912,14 @@ Jenkins workers.
    immediately. Take note of which job number was used for later (see
    `matching_jenkins_images_build_id` below).
 
-   Note that jenkins automatically started a build earlier when you
+   Note that Jenkins automatically started a build earlier when you
    pushed the tag, but since the versioned APT suite wasn't finished
-   by then we avoid using that build and rely on the manually started
+   by then, we avoid using that build and rely on the manually started
    one to be safe.
 
 1. Make sure the Jenkins build is right: you can recognize this is the case,
    when you see Jenkins starts building the website (which should happen in
-   \~2-3 minutes, at least on `dragon`). Jenkins will take
+   \~2-3 minutes, at least on `dragon` and `iguana`). Jenkins will take
    20-65 minutes to complete the build, depending on the `isoworkerN`
    that is used.
 
@@ -1094,6 +1133,9 @@ To build the IUKS, run this command:
           echo "ERROR! Not enough free space in ${OUR_TMPDIR:?}"
           exit 2
        fi
+       CPU_CORES=$(grep '^core id' /proc/cpuinfo | sort -u | wc -l)
+       MAX_JOBS=4
+       JOBS=$(( CPU_CORES > MAX_JOBS ? MAX_JOBS : CPU_CORES ))
        time                                                                   \
        sudo                                                                   \
        nice                                                                   \
@@ -1107,7 +1149,7 @@ To build the IUKS, run this command:
            --source-versions "${IUK_SOURCE_VERSIONS?:}"                       \
            --new-version "${VERSION?:}"                                       \
            --verbose                                                          \
-           --jobs "$(grep '^core id' /proc/cpuinfo | sort -u | wc -l)"        \
+           --jobs "${JOBS?:}"                                                 \
            2>&1 | tee "$IUK_CREATION_LOG"
     ) && \
      cd "${IUKS_DIR?:}" && \
@@ -1453,7 +1495,7 @@ back semi-mechanically later on.
 
 **Beware!** If your have to plug your OpenPGP smart card or reassemble the
 key again after this point it invalidates *everything* done for
-the [[reproduction of this release|#reproducibility-final-check]]
+the [[reproduction of this release|release_process#reproducibility-final-check]]
 so it has to be started from the beginning:
 
 * the original text is restored on the pad, and
@@ -1945,19 +1987,6 @@ Wait for each of these pages to include:
  - at least 6 working mirrors
  - at least one among the fallback mirrors: https://download.tails.net/tails/?mirrorlist
 
-
-To disable mirrors that are lagging behind:
-
-1. Set their weight to 0 in the
-   [mirrors pool](https://gitlab.tails.boum.org/tails/mirror-pool/-/blob/master/mirrors.json).
-
-2. Push to the [[!tails_gitlab tails/mirror-pool]] `master` branch.
-
-3. Verify that the CI pipeline passed on `https://gitlab.tails.boum.org/tails/mirror-pool/-/pipelines`.
-
-4. Notify <sysadmins@tails.net>, so they communicate with the operators of the
-   outdated mirrors.
-
 Sanity checks
 -------------
 
@@ -2352,17 +2381,17 @@ Check that you are indeed preparing a final release:
 
          Hi,
 
-         XXX will be the RM for Tails ${NEXT_PLANNED_VERSION:?}
+         XXX will be the RM for Tails ${NEXT_PLANNED_VERSION:?}.
 
          The current plan is:
 
-          - Monday, XXX: build images, start testing
-          - Tuesday, XXX: release
+          - Wednesday, XXX: build images, start testing
+          - Thursday, XXX: release
 
          Developers, please:
 
            - Book time for automated and manual QA during office hours,
-             from Monday 15:00 to Tuesday 11:00 (Europe/Berlin).
+             from Wednesday 13:00 to Thursday 11:00 (Europe/Berlin).
              If you can't, please let the RM know.
 
            - During these 2 days, don't push any change to the branch
@@ -2501,7 +2530,9 @@ Check that you are indeed preparing a RC:
         mv ~/.config/tails/release_management/current.yml \
            ~/.config/tails/release_management/old/${VERSION:?}.yml.disabled
 
-1. Delete your local copy of the IUKs [XXX:automate]
+1. Delete your local copy of the IUKs
+
+        rm -f "${IUKS_DIR:?}/"Tails_amd64_*_to_${VERSION?:}.iuk "${IUKS_HASHES?:}"
 
 1. Delete logs
 

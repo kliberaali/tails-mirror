@@ -446,8 +446,21 @@ class VM
     raise 'unsupported OS loader type' unless type == 'UEFI'
 
     update do |xml|
-      xml.elements['domain/os'].add_attribute('firmware', 'efi')
-      xml.elements['domain/os'].add_element('loader', { 'secure' => 'yes' })
+      # In recent versions of Libvirt the old way we configured UEFI
+      # boot breaks when AppArmor is enabled (tails#20549) but the
+      # alternative way that works with AppArmor causes issues with
+      # UEFI booting (at least on Jenkins, see tails#20681).
+      libvirt_version = cmd_helper(
+        "dpkg-query --show --showformat='${source:Upstream-Version}' libvirt0"
+      )
+      if Gem::Version.new(libvirt_version) < Gem::Version.new(10)
+        xml.elements['domain/os'].add_element(
+          REXML::Document.new('<loader>/usr/share/ovmf/OVMF.fd</loader>')
+        )
+      else
+        xml.elements['domain/os'].add_attribute('firmware', 'efi')
+        xml.elements['domain/os'].add_element('loader', { 'secure' => 'yes' })
+      end
     end
   end
 
@@ -639,6 +652,17 @@ class VM
     end
   end
 
+  def patch_l10n
+    tempfile = "#{$config['TMPDIR']}/patch.mo"
+    Dir['po/*.po'].each do |po|
+      language = File.basename(po, '.po')
+      cmd_helper(['msgfmt', '--check', '-o', tempfile, po])
+      vm_mo = "/usr/share/locale/#{language}/LC_MESSAGES/tails.mo"
+      $vm.file_copy_local(tempfile, vm_mo)
+      File.unlink(tempfile)
+    end
+  end
+
   # rubocop:disable Metrics/AbcSize
   # rubocop:disable Metrics/CyclomaticComplexity
   # rubocop:disable Metrics/MethodLength
@@ -700,6 +724,8 @@ class VM
         debug_log("Error in --late-patch: #{src} not a file or a dir")
       end
     end
+
+    patch_l10n
   end
   # rubocop:enable Metrics/AbcSize
   # rubocop:enable Metrics/MethodLength

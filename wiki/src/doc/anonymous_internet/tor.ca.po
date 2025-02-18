@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2024-07-30 22:52+0000\n"
-"PO-Revision-Date: 2024-10-25 23:09+0000\n"
+"POT-Creation-Date: 2025-02-05 10:34+0100\n"
+"PO-Revision-Date: 2025-02-06 18:32+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -497,6 +497,21 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
+msgid "<h1 id=\"troubleshoot-tor\">Troubleshooting connecting to Tor</h1>\n"
+msgstr "<h1 id=\"troubleshoot-tor\">Resolució de problemes de connexió a Tor</h1>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "<div class=\"next\">\n"
+msgstr "<div class=\"next\">\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "<p>See our documentation on [[troubleshooting connecting to Tor|tor/troubleshoot]].</p>\n"
+msgstr "<p>Consulteu la nostra documentació sobre la [[resolució de problemes de connexió a Tor|tor/troubleshoot]].</p>\n"
+
+#. type: Plain text
+#, no-wrap
 msgid "<h1 id=\"status\">Viewing the status of Tor</h1>\n"
 msgstr "<h1 id=\"status\">Veure l'estat de Tor</h1>\n"
 
@@ -521,19 +536,11 @@ msgstr ""
 "link=no class=\"symbolic\"]] No esteu connectat a Tor."
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"troubleshoot-tor\">Troubleshooting connecting to Tor</h1>\n"
-msgstr "<h1 id=\"troubleshoot-tor\">Resolució de problemes de connexió a Tor</h1>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<div class=\"next\">\n"
-msgstr "<div class=\"next\">\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<p>See our documentation on [[troubleshooting connecting to Tor|tor/troubleshoot]].</p>\n"
-msgstr "<p>Consulteu la nostra documentació sobre la [[resolució de problemes de connexió a Tor|tor/troubleshoot]].</p>\n"
+msgid ""
+"To view the list of Tor circuits that are used by your different "
+"applications, click on the Tor status icon and choose **View Tor Circuits**. "
+"Learn more about [[managing Tor circuits|circuits]]."
+msgstr ""
 
 #, no-wrap
 #~ msgid "[[!img doc/first_steps/desktop/tor-status.png link=\"no\"]]\n"
@@ -548,11 +555,11 @@ msgstr "<p>Consulteu la nostra documentació sobre la [[resolució de problemes 
 #~ msgstr "  Per sol·licitar un pont personalitzat, podeu:\n"
 
 #~ msgid ""
-#~ "Request a bridge on [https://bridges.torproject.org/](https://bridges."
-#~ "torproject.org/bridges?transport=obfs4)."
+#~ "Request a bridge on [https://bridges.torproject.org/](https://"
+#~ "bridges.torproject.org/bridges?transport=obfs4)."
 #~ msgstr ""
-#~ "Sol·licitar un pont a [https://bridges.torproject.org/](https://bridges."
-#~ "torproject.org/bridges?transport=obfs4)."
+#~ "Sol·licitar un pont a [https://bridges.torproject.org/](https://"
+#~ "bridges.torproject.org/bridges?transport=obfs4)."
 
 #, no-wrap
 #~ msgid ""
@@ -565,12 +572,13 @@ msgstr "<p>Consulteu la nostra documentació sobre la [[resolució de problemes 
 #~ "     Tor.\n"
 
 #~ msgid ""
-#~ "Send an empty email to <a href=\"mailto:bridges@torproject."
-#~ "org\">bridges@torproject.org</a> from a Gmail or Riseup email address."
+#~ "Send an empty email to <a "
+#~ "href=\"mailto:bridges@torproject.org\">bridges@torproject.org</a> from a "
+#~ "Gmail or Riseup email address."
 #~ msgstr ""
-#~ "Envieu un correu electrònic buit a <a href=\"mailto:bridges@torproject."
-#~ "org\">bridges@torproject.org</a> des d'una adreça de correu electrònic de "
-#~ "Gmail o Riseup."
+#~ "Envieu un correu electrònic buit a <a "
+#~ "href=\"mailto:bridges@torproject.org\">bridges@torproject.org</a> des "
+#~ "d'una adreça de correu electrònic de Gmail o Riseup."
 
 #, no-wrap
 #~ msgid "     For example, you can send the email from your phone and type the bridge in Tails.\n"

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-10-07 10:47+0200\n"
-"PO-Revision-Date: 2024-10-18 20:09+0000\n"
+"POT-Creation-Date: 2025-01-15 00:25+0000\n"
+"PO-Revision-Date: 2025-02-13 23:56+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -63,6 +63,12 @@ msgstr ""
 "*Dangerzone*|persistent_storage/additional_software/dangerzone]]"
 
 #. type: Plain text
+msgid "- [[Installing additional fonts|persistent_storage/additional_fonts]]"
+msgstr ""
+"- [[Instal·lació de tipus de lletra addicionals|persistent_storage/"
+"additional_fonts]]"
+
+#. type: Plain text
 msgid "- Advanced topics on the Persistent Storage"
 msgstr "- Temes avançats sobre l'Emmagatzematge Persistent"
 
@@ -87,28 +93,20 @@ msgid "Recovering data from the Persistent Storage"
 msgstr "Recuperació de dades de l'Emmagatzematge Persistent"
 
 #. type: Bullet: '    - '
-#, fuzzy
-#| msgid ""
-#| "[[Recover the Persistent Storage of a broken Tails|persistent_storage/"
-#| "recover]]"
 msgid ""
 "[[Recovering data from the Persistent Storage when Tails doesn't start|"
 "persistent_storage/recover]]"
 msgstr ""
-"[[Recuperació de l'Emmagatzematge Persistent d'un Tails trencat|"
+"[[Recuperació de dades de l'Emmagatzematge Persistent quan Tails no s'inicia|"
 "persistent_storage/recover]]"
 
 #. type: Bullet: '    - '
-#, fuzzy
-#| msgid ""
-#| "[[Recover the Persistent Storage of a broken Tails|persistent_storage/"
-#| "recover]]"
 msgid ""
 "[[Recovering data from the Persistent Storage when it has file system errors|"
 "persistent_storage/fsck]]"
 msgstr ""
-"[[Recuperació de l'Emmagatzematge Persistent d'un Tails trencat|"
-"persistent_storage/recover]]"
+"[[Recuperació de dades de l'Emmagatzematge Persistent quan té errors del "
+"sistema de fitxers|persistent_storage/fsck]]"
 
 #~ msgid ""
 #~ "[[Checking the file system of the Persistent Storage|persistent_storage/"
