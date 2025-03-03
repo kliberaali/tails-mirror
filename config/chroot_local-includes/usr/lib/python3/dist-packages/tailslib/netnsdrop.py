@@ -23,10 +23,17 @@ def run_in_netns_as_amnesia(*args, netns, root="/", bind_mounts=None, close_from
     if bind_mounts is None:
         bind_mounts = []
 
+    hidden_directories = [
+        "/home/amnesia/.local/share/",
+        "/home/amnesia/.local/lib/",
+    ]
+
     # base bwrap sharing most of the system
     bwrap = ["bwrap", "--bind", root, "/", "--proc", "/proc", "--dev", "/dev"]
     for src, dest in bind_mounts:
         bwrap += ["--bind", src, dest]
+    for path in hidden_directories:
+        bwrap += ["--perms", "0700", "--tmpfs", path]
 
     bwrap += [
         "--bind",
