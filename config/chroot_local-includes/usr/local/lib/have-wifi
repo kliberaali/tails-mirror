@@ -45,6 +45,23 @@ class NmDeviceType(IntEnum):
     VETH = 20  # a VETH interface
 
 
+class NmDeviceState(IntEnum):
+    # from https://www.networkmanager.dev/docs/api/1.42.4/nm-dbus-types.html#NMDeviceState
+    UNKNOWN = 0
+    UNMANAGED = 10
+    UNAVAILABLE = 20
+    DISCONNECTED = 30
+    PREPARE = 40
+    CONFIG = 50
+    NEED_AUTH = 60
+    IP_CONFIG = 70
+    IP_CHECK = 80
+    SECONDARIES = 90
+    ACTIVATED = 100
+    DEACTIVATING = 110
+    FAILED = 120
+
+
 def has_wifi() -> bool:
     devices = dbus.call_sync(
         NM_BUS_NAME,
@@ -78,6 +95,25 @@ def has_wifi() -> bool:
             logger.debug("%s has unknown type", dev)
             continue
         if devtype == NmDeviceType.WIFI:
+            devstate = dbus.call_sync(
+                NM_BUS_NAME,
+                dev,
+                "org.freedesktop.DBus.Properties",  # interface
+                "Get",  # method name
+                GLib.Variant(
+                    "(ss)",
+                    ("org.freedesktop.NetworkManager.Device", "State"),
+                ),  # parameters
+                None,
+                flags=Gio.DBusCallFlags.NONE,
+                timeout_msec=1000,
+                cancellable=None,
+            )[0]
+            if devstate == NmDeviceState.UNAVAILABLE:
+                logger.info(
+                    "%s is Wi-Fi, but it is unavailable (Firmware missing?)", dev
+                )
+                continue
             logger.info("%s is Wi-Fi", dev)
             return True
         else:
