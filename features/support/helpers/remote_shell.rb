@@ -43,8 +43,10 @@ module RemoteShell
       attempts = 0
       loop do
         attempts += 1
-        debug_log("XXX #20263: read attempt #{attempts}")
-        debug_log("XXX #20263: line_init = #{line_init}")
+        debug_log("XXX #20263: new iteration: #{attempts}")
+        if line_init != nil
+          debug_log("XXX #20263: line_init = '#{line_init}' in the beginning of a new iteration, interesting!")
+        end
         # Calling socket.readline() and then just wait for the data to
         # arrive is prone to stalling for some reason. A timed read()
         # works much better.
@@ -62,11 +64,12 @@ module RemoteShell
         rescue SocketReadTimeout
           next
         end
+        debug_log("XXX #20263: after read(1): line_init = '#{line_init}'")
         if line_init != '['
           line_init = "[#{line_init}"
         end
         line = line_init + socket.readline("\n").chomp("\n")
-        debug_log("XXX #20263: line = #{line}")
+        debug_log("XXX #20263: after readline(): line_init = '#{line_init}', line = '#{line}'")
         response_id, status, *rest = JSON.parse(line)
         if response_id == id
           if status != 'success'
