@@ -164,32 +164,48 @@ class PythonSession:
             """.replace("            ", "").lstrip()
         indented_code = textwrap.indent(code, prefix=" " * 4)
         wrapped_code = wrapper.format(code=indented_code)
+        logging.info("XXX #20263: PythonSession → execute(): before: write()")
         self.process.stdin.write(wrapped_code)
+        logging.info("XXX #20263: PythonSession → execute(): after: write(), before: flush()")
         self.process.stdin.flush()
+        logging.info("XXX #20263: PythonSession → execute(): after: flush()")
 
         if self.process.poll() is not None:
+            logging.info("XXX #20263: PythonSession → execute(): self.process.poll() is not None")
             exc_str = (
                 f"Python process exited unexpectedly with {self.process.returncode}"
             )
             out_str = self.process.stdout.read()
+            logging.info("XXX #20263: PythonSession → execute(): after: out_str = self.process.stdout.read()")
             err_str = self.process.stderr.read()
+            logging.info(f"XXX #20263: PythonSession → execute(): returning: ['{exc_str}', '{out_str}', '{err_str}']")
             return exc_str, out_str, err_str
+        logging.info("XXX #20263: PythonSession → execute(): self.process.poll() is None")
 
+        logging.info("XXX #20263: PythonSession → execute(): before: return_str = self.process.stdout.readline().strip()")
         return_str = self.process.stdout.readline().strip()
+        logging.info("XXX #20263: PythonSession → execute(): after: return_str = self.process.stdout.readline().strip()")
         try:
             exc_str, out_str, err_str = json.loads(return_str)
+            logging.info(f"XXX #20263: PythonSession → execute(): returning: ['{exc_str}', '{out_str}', '{err_str}']")
             return exc_str, out_str, err_str
         except Exception as e:
+            logging.info(f"XXX #20263: PythonSession → execute(): caught exception: {type(e).__name__}: {e!s}")
             time.sleep(1)
             if self.process.poll() is not None:
+                logging.info("XXX #20263: PythonSession → execute(): self.process.poll() is not None")
                 exc_str = (
                     f"Python process exited unexpectedly with {self.process.returncode}"
                 )
                 out_str = self.process.stdout.read()
+                logging.info("XXX #20263: PythonSession → execute(): after: out_str = self.process.stdout.read()")
                 err_str = self.process.stderr.read()
+                logging.info(f"XXX #20263: PythonSession → execute(): returning: ['{exc_str}', '{out_str}', '{err_str}']")
                 return exc_str, out_str, err_str
+            logging.info("XXX #20263: PythonSession → execute(): self.process.poll() is None")
 
             exc_str = f"{type(e).__name__}: {e!s}"
+            logging.info(f"XXX #20263: PythonSession → execute(): returning: ['{exc_str}', '', '']")
             return exc_str, "", ""
 
 
