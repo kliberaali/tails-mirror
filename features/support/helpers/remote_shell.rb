@@ -39,7 +39,12 @@ module RemoteShell
       socket.flush
       return if opts[:spawn]
 
+      line_init = nil
+      attempts = 0
       loop do
+        attempts += 1
+        debug_log("XXX #20263: read attempt #{attempts}")
+        debug_log("XXX #20263: line_init = #{line_init}")
         # Calling socket.readline() and then just wait for the data to
         # arrive is prone to stalling for some reason. A timed read()
         # works much better.
@@ -50,7 +55,6 @@ module RemoteShell
         # we lose that data! However, if we limit the timed read to
         # only the first byte, which we always know what it's supposed
         # to be, then we can easily detect and correct this race.
-        line_init = nil
         begin
           Object::Timeout.timeout(1, SocketReadTimeout) do
             line_init = socket.read(1)
@@ -62,6 +66,7 @@ module RemoteShell
           line_init = "[#{line_init}"
         end
         line = line_init + socket.readline("\n").chomp("\n")
+        debug_log("XXX #20263: line = #{line}")
         response_id, status, *rest = JSON.parse(line)
         if response_id == id
           if status != 'success'
