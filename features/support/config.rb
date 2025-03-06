@@ -103,6 +103,7 @@ LIBVIRT_NETWORK_NAME = 'TailsToasterNet'.freeze
 LIBVIRT_NETWORK_UUID = 'f2305af3-2a64-4f16-afe6-b9dbf02a597e'.freeze
 VIRTIO_JOURNAL_DUMPER = 'org.tails.journal_dumper.0'.freeze
 VIRTIO_REMOTE_SHELL = 'org.tails.remote_shell.0'.freeze
+VIRTIO_REMOTE_SHELL_DEBUG = 'org.tails.remote_shell_debug.0'.freeze
 MISC_FILES_DIR = "#{Dir.pwd}/features/misc_files".freeze
 SERVICES_EXPECTED_ON_ALL_IFACES =
   [

@@ -75,7 +75,7 @@ end
 # XXX: giving up on a few worst offenders for now
 # rubocop:disable Metrics/ClassLength
 class VM
-  attr_reader :domain, :domain_name, :display, :vmnet, :storage
+  attr_reader :domain, :domain_name, :display, :vmnet, :storage, :virtio_remote_shell
 
   # XXX: giving up on a few worst offenders for now
   # rubocop:disable Metrics/AbcSize
@@ -121,6 +121,8 @@ class VM
     @virtio_channel_sockets = {}
     add_virtio_channel(VIRTIO_JOURNAL_DUMPER)
     add_virtio_channel(VIRTIO_REMOTE_SHELL)
+    add_virtio_channel(VIRTIO_REMOTE_SHELL_DEBUG)
+    @virtio_remote_shell = VIRTIO_REMOTE_SHELL
   rescue StandardError => e
     destroy_and_undefine
     raise e
@@ -468,6 +470,14 @@ class VM
     @domain.active?
   rescue StandardError
     false
+  end
+
+  def switch_remote_shell_virtio_channel
+    if @virtio_remote_shell == VIRTIO_REMOTE_SHELL
+      @virtio_remote_shell = VIRTIO_REMOTE_SHELL_DEBUG
+    else
+      @virtio_remote_shell = VIRTIO_REMOTE_SHELL
+    end
   end
 
   def execute(cmd, **options)

@@ -1,0 +1,13 @@
+[Unit]
+Description=Remote shell used in Tails test suite
+Documentation=https://tails.net/contribute/release_process/test/automated_tests/
+ConditionKernelCommandLine=autotest_never_use_this_option
+
+[Service]
+Type=simple
+ExecStart=/usr/local/lib/tails-autotest-remote-shell /dev/virtio-ports/org.tails.remote_shell_debug.0
+OOMScoreAdjust=-1000
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

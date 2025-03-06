@@ -48,8 +48,6 @@ import logging
 
 from tailslib.userenv import read_user_env
 
-REMOTE_SHELL_DEV = "/dev/virtio-ports/org.tails.remote_shell.0"
-
 
 def mk_switch_user_fn(user):
     pwd_user = pwd.getpwnam(user)
@@ -228,7 +226,7 @@ def execute_cmd_as_user(cmd, env: dict, user, **kwargs):
 def main():
     logging.basicConfig(level=logging.DEBUG)
     python_sessions = dict()
-    fd = os.open(REMOTE_SHELL_DEV, os.O_RDWR)
+    fd = os.open(sys.argv[1], os.O_RDWR)
     port = open(fd, "wb+", buffering=0)
     # In order to avoid busy-waiting when polling the above character
     # device for new data sent from clients, we borrow the approach used
@@ -243,7 +241,8 @@ def main():
     fcntl.fcntl(fd, fcntl.F_SETFL, flags | os.O_ASYNC)
     fcntl.fcntl(fd, fcntl.F_SETOWN, os.getpid())
 
-    systemd.daemon.notify('STATUS=Wait for "signal ready" from remote shell...\n')
+    if sys.argv[1] == "/dev/virtio-ports/org.tails.remote_shell.0":
+        systemd.daemon.notify('STATUS=Wait for "signal ready" from remote shell...\n')
 
     while True:
         # We can avoid an unnecessary delay of up to one second during the

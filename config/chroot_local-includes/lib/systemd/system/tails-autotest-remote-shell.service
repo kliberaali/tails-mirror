@@ -6,7 +6,7 @@ Before=gdm.service
 
 [Service]
 Type=notify
-ExecStart=/usr/local/lib/tails-autotest-remote-shell
+ExecStart=/usr/local/lib/tails-autotest-remote-shell /dev/virtio-ports/org.tails.remote_shell.0
 OOMScoreAdjust=-1000
 Restart=always
 
