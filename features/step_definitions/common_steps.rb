@@ -1760,3 +1760,9 @@ Then /^WhisperBack is prefilled for (.*) with summary: "(.*)"$/ do |app, summary
   assert_equal("Bug-specific app: #{app}\nBug-specific summary: #{summary}\n",
                prefilled_text)
 end
+
+Then /^the remote shell has not crashed$/ do
+  Timeout.timeout(10) do
+    gnome_shell = Dogtail::Application.new('gnome-shell')
+  end
+end
