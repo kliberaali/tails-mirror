@@ -328,6 +328,10 @@ end
 # truly be last.
 # rubocop:disable Metrics/BlockNesting
 After('@product') do |scenario|
+  if scenario.exception.instance_of?(RemoteShell::Timeout)
+    $vm.save_snapshot("timeout")
+    pause 'RemoteShell::Timeout'
+  end
   # we want this to always exist, even if it's empty
   FileUtils.touch("#{ARTIFACTS_DIR}/skipped.txt")
 
