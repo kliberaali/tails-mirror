@@ -328,7 +328,7 @@ end
 # truly be last.
 # rubocop:disable Metrics/BlockNesting
 After('@product') do |scenario|
-  if scenario.exception.instance_of?(RemoteShell::Timeout)
+  if !$running_apt && scenario.exception.instance_of?(RemoteShell::Timeout)
     $vm.save_snapshot("timeout")
     pause 'RemoteShell::Timeout'
   end

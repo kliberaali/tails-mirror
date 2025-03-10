@@ -56,12 +56,14 @@ When /^I update APT using apt$/ do
     ensure_process_is_terminated('apt')
     $vm.execute('rm -rf /var/lib/apt/lists/*')
   end
+  $running_apt = true
   retry_tor(recovery_proc) do
     Timeout.timeout(15 * 60) do
       $vm.execute_successfully("echo #{@sudo_password} | " \
                                'sudo -S apt --error-on=any update', user: LIVE_USER)
     end
   end
+  $running_apt = false
 end
 
 def wait_for_package_installation(package)
