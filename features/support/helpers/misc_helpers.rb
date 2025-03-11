@@ -264,7 +264,7 @@ def wait_until_tor_is_working
     )
     $vm.execute_successfully(
       "journalctl _SYSTEMD_INVOCATION_ID=#{arti_current_invocation} | " \
-      "grep -q 'arti: Sufficiently bootstrapped; system SOCKS now functional.'"
+      "grep -q 'arti.* Sufficiently bootstrapped; system SOCKS now functional.'"
     )
     true
   end
