@@ -109,7 +109,7 @@ def has_wifi() -> bool:
                 timeout_msec=1000,
                 cancellable=None,
             )[0]
-            if devstate == NmDeviceState.UNAVAILABLE:
+            if devstate in (NmDeviceState.UNAVAILABLE, NmDeviceState.UNMANAGED):
                 logger.info(
                     "%s is Wi-Fi, but it is unavailable (Firmware missing?)", dev
                 )
