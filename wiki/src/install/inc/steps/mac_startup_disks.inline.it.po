@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-02-26 12:26+0100\n"
+"POT-Creation-Date: 2025-03-12 09:15+0000\n"
 "PO-Revision-Date: 2024-12-04 17:08+0000\n"
 "Last-Translator: la_r_go* <largo@tracciabi.li>\n"
 "Language-Team: ita <transitails@inventati.org>\n"
@@ -31,7 +31,9 @@ msgid "[[<i>balenaEtcher</i> from macOS|install/mac#etcher]]"
 msgstr "[[<i>balenaEtcher</i> da macOS|install/mac#etcher]]"
 
 #. type: Content of: <ol><li><ul><li>
-msgid "[[<i>balenaEtcher</i> from Windows|install/windows#etcher]]"
+#, fuzzy
+#| msgid "[[<i>balenaEtcher</i> from Windows|install/windows#etcher]]"
+msgid "[[<i>Rufus</i> from Windows|install/windows#rufus]]"
 msgstr "[[<i>balenaEtcher</i> da Windows|install/windows#etcher]]"
 
 #. type: Content of: <ol><li><ul><li>
@@ -102,10 +104,16 @@ msgstr ""
 "span> come nella seguente immagine da schermo:"
 
 #. type: Content of: <ol><li><p>
+#, fuzzy
+#| msgid ""
+#| "[[!img install/inc/screenshots/mac_startup_usb.png link=\"no\" "
+#| "alt=\"Screen with the logo of an internal hard disk labeled 'Macintosh "
+#| "HD' and an external hard disk labelled 'Windows' (selected)\"]]"
 msgid ""
-"[[!img install/inc/screenshots/mac_startup_usb.png link=\"no\" alt=\"Screen "
-"with the logo of an internal hard disk labeled 'Macintosh HD' and an "
-"external hard disk labelled 'Windows' (selected)\"]]"
+"[[!img install/inc/screenshots/mac_startup_usb.png link=\"no\" "
+"class=\"screenshot\" alt=\"Screen with the logo of an internal hard disk "
+"labeled 'Macintosh HD' and an external hard disk labelled "
+"'Windows' (selected)\"]]"
 msgstr ""
 "[[!img install/inc/screenshots/mac_startup_usb.png link=\"no\" alt=\"Schermo "
 "con il logo di un disco rigido interno etichettato 'Macintosh HD' e un disco "
@@ -120,8 +128,8 @@ msgid ""
 "[[!inline pages=\"install/inc/steps/basic_troubleshooting.inline\" "
 "raw=\"yes\" sort=\"age\"]]"
 msgstr ""
-"[[!inline pages=\"install/inc/steps/basic_troubleshooting.inline.it\" raw="
-"\"yes\" sort=\"age\"]]"
+"[[!inline pages=\"install/inc/steps/basic_troubleshooting.inline.it\" "
+"raw=\"yes\" sort=\"age\"]]"
 
 #. type: Content of: <ol><li><div><p>
 msgid ""
@@ -183,9 +191,13 @@ msgstr ""
 "relativa password."
 
 #. type: Content of: <ol><li><p>
+#, fuzzy
+#| msgid ""
+#| "[[!img install/inc/screenshots/startup-security-utility.png link=\"no\" "
+#| "alt=\"Startup Security Utility\"]]"
 msgid ""
 "[[!img install/inc/screenshots/startup-security-utility.png link=\"no\" "
-"alt=\"Startup Security Utility\"]]"
+"class=\"screenshot\" alt=\"Startup Security Utility\"]]"
 msgstr ""
 "[[!img install/inc/screenshots/startup-security-utility.png link=\"no\" "
 "alt=\"Avvio dell'utilità di sicurezza\"]]"
