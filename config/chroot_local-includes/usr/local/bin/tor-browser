@@ -14,9 +14,14 @@ from tailslib.website import (
 def main():
     args = sys.argv[1:]
     skip_offline = False
+    target = None
     if len(args) == 1:
+        target = args[0]
+    elif len(args) == 3 and args[0] == "@@u" and args[2] == "@@":
+        target = args[1]
+    if target:
         with contextlib.suppress(DocumentationPageNotFound):
-            resolved = resolve_if_tails_website(args[0])
+            resolved = resolve_if_tails_website(target)
             args = [resolved]
             skip_offline = is_local_page(resolved)
 
