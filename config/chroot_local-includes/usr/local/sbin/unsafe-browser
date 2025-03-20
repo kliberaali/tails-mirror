@@ -143,7 +143,7 @@ WM_CLASS='Unsafe Browser'
 PROFILE="$(browser_profile_dir "${BROWSER_NAME}" "${BROWSER_USER}")"
 CHROOT_USER_UID="$(id --user "${BROWSER_USER}")"
 
-# We use brwap here to make the /var/lib/unsafe-browser/chroot directory
+# We use bwrap here to make the /var/lib/unsafe-browser/chroot directory
 # accessible at /chroot to make it accessible to amnesia.
 # The former is not accessible by amnesia because it's below
 # /var/lib/unsafe-browser which has permissions 0700. That's to avoid
