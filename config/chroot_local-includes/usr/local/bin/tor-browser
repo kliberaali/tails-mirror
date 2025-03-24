@@ -22,6 +22,21 @@ def main():
     if target:
         with contextlib.suppress(DocumentationPageNotFound):
             resolved = resolve_if_tails_website(target)
+
+            # The next line seems wrong: if len(args) == 3, then we're missing @@u … @@ !
+            # This is intentional, read on:
+            # the "@@u ... @@" magic makes `flatpak run` use the doc portal.
+            # See flapak-run(1)
+            # But the doc portal is not at all suitable for our documentation
+            # since it only share single files, and our documentation relies
+            # heavily on links to other documents, images, css, etc. However,
+            # even with that magic present, `flatpak run` normally allows
+            # accessing files passed as arguments directly without using the
+            # doc portal as long as the are shared into the flatpak, which the
+            # documentation is in the Tor Browser flatpak context, but flatpak
+            # makes an exception for /usr, where our documentation is located,
+            # forcing the doc portal to share the single HTML file instead of
+            # direct access.
             args = [resolved]
             skip_offline = is_local_page(resolved)
 
