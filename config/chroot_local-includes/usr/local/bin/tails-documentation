@@ -34,7 +34,6 @@ def sanitize_page_uri(page: str) -> str:
 
 def get_parser():
     p = ArgumentParser()
-    p.add_argument("--force-local", default=False, action="store_true")
     p.add_argument("--doctest", default=False, action="store_true")
     p.add_argument("--dry-run", default=False, action="store_true")
     p.add_argument("page", default="doc", nargs="?")
@@ -60,10 +59,6 @@ def parse_args(_args=None):
     >>> parse_args(['foo', 'bar']).anchor
     'bar'
 
-    >>> parse_args(['--force-local', 'foo', 'bar']).page
-    'foo'
-    >>> parse_args(['--force-local', 'foo', 'bar']).anchor
-    'bar'
     """
     return get_parser().parse_args(_args)
 
@@ -85,7 +80,7 @@ def main():
         return
 
     try:
-        uri = resolve(page, anchor, args.force_local)
+        uri = resolve(page, anchor)
     except DocumentationPageNotFound as exc:
         sys.exit(exc.message)
 
