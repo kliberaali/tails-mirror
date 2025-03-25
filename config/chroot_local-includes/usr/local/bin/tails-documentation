@@ -65,8 +65,6 @@ def parse_args(_args=None):
 
 def main():
     args = parse_args()
-    page = sanitize_page_uri(args.page)
-    anchor = args.anchor
 
     if args.doctest:
         import doctest
@@ -79,9 +77,14 @@ def main():
             sys.exit(0)
         return
 
-    uri = f"https://tails.net/{page}"
-    if anchor:
-        uri = f"{uri}#{anchor}"
+    if args.page.startswith(WEBSITE_URL):
+        uri = args.page
+    else:
+        page = sanitize_page_uri(args.page)
+        uri = f"https://tails.net/{page}"
+
+    if args.anchor:
+        uri = f"{uri}#{args.anchor}"
 
     if args.dry_run:
         print(uri)
