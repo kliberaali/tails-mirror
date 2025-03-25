@@ -6,8 +6,8 @@ import sys
 
 from tailslib.website import (
     WEBSITE_URL,
+    WEBSITE_LOCAL_PATH,
     DocumentationPageNotFound,
-    is_local_page,
     resolve_if_tails_website,
 )
 
@@ -20,10 +20,13 @@ def main():
         target = args[0]
     elif len(args) == 3 and args[0] == "@@u" and args[2] == "@@":
         target = args[1]
-    if target and target.startswith(WEBSITE_URL):
-        with contextlib.suppress(DocumentationPageNotFound):
-            resolved = resolve_if_tails_website(target)
+    if target:
+        if target.startswith(WEBSITE_URL):
+            with contextlib.suppress(DocumentationPageNotFound):
+                target = resolve_if_tails_website(target)
 
+        if target.removeprefix('file://').startswith(WEBSITE_LOCAL_PATH):
+            skip_offline = True
             # The next line seems wrong: if len(args) == 3, then we're missing @@u … @@ !
             # This is intentional, read on:
             # the "@@u ... @@" magic makes `flatpak run` use the doc portal.
@@ -38,8 +41,7 @@ def main():
             # makes an exception for /usr, where our documentation is located,
             # forcing the doc portal to share the single HTML file instead of
             # direct access.
-            args = [resolved]
-            skip_offline = is_local_page(resolved)
+            args = [target]
 
     if skip_offline:
         os.environ["TOR_BROWSER_SKIP_OFFLINE_WARNING"] = "yes"
