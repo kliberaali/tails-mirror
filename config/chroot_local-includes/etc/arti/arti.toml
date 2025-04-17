@@ -1,3 +1,5 @@
+# example file on https://gitlab.torproject.org/tpo/core/arti/-/blob/main/crates/arti/src/arti-example-config.toml
+
 [proxy]
 socks_listen = [
     # Default
@@ -14,3 +16,24 @@ dns_listen = "127.0.0.1:5353"
 [storage]
 cache_dir = "/var/lib/arti/cache"
 state_dir = "/var/lib/arti/state"
+
+[rpc]
+enable = true
+
+[rpc.listen."user-default"]
+enable = false
+
+[rpc.listen."system-default"]
+enable = false
+
+[rpc.listen.tbb]
+enable = true
+file = "/etc/arti-rpc/tbb.toml"
+
+[rpc.listen.onioncircs]
+enable = true
+file = "/etc/arti-rpc/onioncircs.toml"
+
+[rpc.listen.tca]
+enable = true
+file = "/etc/arti-rpc/tca.toml"

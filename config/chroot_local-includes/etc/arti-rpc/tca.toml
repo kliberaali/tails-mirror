@@ -1,0 +1,4 @@
+[connect]
+socket = "unix:/run/rpcns/tca/socket"
+auth = "none"
+

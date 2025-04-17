@@ -1,0 +1,4 @@
+[connect]
+socket = "unix:/run/rpcns/onioncircs/socket"
+auth = "none"
+

@@ -139,8 +139,8 @@ We want:
 
 So that's what we do:
 
- - _Tor Connection_ is started in a dedicated, privileged, network namespace;
-   this is needed to be able to reach onion-grater properly; see
+ - _Tor Connection_ is started with a specific mount namespace, allowing it to
+   reach Arti RPC and tca-portal
    [[!tails_ticket 18123]]
  - `tca-portal` is run. This is a daemon that runs as root and runs specific
    commands if you can access its listening socket. The listening socket is a

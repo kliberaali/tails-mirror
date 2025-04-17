@@ -32,10 +32,8 @@ fi
 
 # Explanation of the following command:
 #
-# 1. `ip netns exec tbb` runs the command in the network namespace
-#    named "tbb", which enforces that the tor control port traffic is
-#    filtered by the Tor Browser onion-grater profile configured in
-#    config/chroot_local-includes/etc/onion-grater.d/tor-browser.yml.
+# 1. `bwrap` runs the command in a mount namespace
+#    which allows the Tor Browser to reach Arti RPC
 #
 # 2. `sudo -u amnesia` drops root privileges to run the command as
 #    amnesia, so that the Tor Browser process is not running as root.
@@ -50,7 +48,7 @@ fi
 #    the actual Tor Browser process in a Flatpak sandbox.
 
 exec \
-    /bin/ip netns exec tbb \
+    /usr/bin/bwrap --bind / / --proc /proc --dev /dev --tmpfs /var/run/rpcns/ --bind /var/run/rpcns/tbb/ /var/run/rpcns/tbb/ \
     sudo -u amnesia -- \
     /usr/local/lib/run-with-env --env-file="${ENVFILE}" --delete -- \
     flatpak run --allow=unconfined --file-forwarding --command=tor-browser org.boum.tails.TorBrowser "$@"

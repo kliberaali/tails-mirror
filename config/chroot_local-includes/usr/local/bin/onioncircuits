@@ -12,7 +12,8 @@ if [ "$(id -u)" = 1000 ]; then
   exec sudo "$0" "$@"
 fi
 
-exec /bin/ip netns exec onioncircs \
+exec /usr/bin/bwrap --bind / / --proc /proc --dev /dev --tmpfs /run/rpcns \
+    --bind /run/rpcns/onioncircs/ /run/rpcns/onioncircs/ \
   sudo -u amnesia -- \
   /usr/local/lib/run-with-env --env-file="${ENVFILE}" --delete -- \
   /usr/local/lib/run-with-ibus-and-a11y-bus-proxy -- \
