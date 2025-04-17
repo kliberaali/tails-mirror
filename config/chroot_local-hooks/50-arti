@@ -15,7 +15,7 @@ echo "Fetch and install arti"
 # 5. In the Job Artifacts section on the right sidebar, click Browse
 # 6. Click arti-linux
 # 7. Get the URL from the Download link and update ARTI_BINARY_URL
-ARTI_BINARY_URL='https://gitlab.torproject.org/tpo/core/arti/-/jobs/839794/artifacts/raw/arti-linux'
+ARTI_BINARY_URL='https://gitlab.torproject.org/tpo/core/arti/-/jobs/921018/artifacts/raw/arti-linux'
 
 # When using the vmproxy or building on jenkins we know that
 # apt-cacher-ng is used, so we fetch and cache over https using the
