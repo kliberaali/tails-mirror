@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-03-11 09:51+0000\n"
-"PO-Revision-Date: 2025-01-28 15:56+0000\n"
+"POT-Creation-Date: 2025-04-03 11:17+0000\n"
+"PO-Revision-Date: 2025-04-04 18:56+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
 "Language: fr\n"
@@ -359,6 +359,10 @@ msgid "- [[Personas|contribute/personas]]"
 msgstr "- [[Personas|contribute/personas]]"
 
 #. type: Plain text
+msgid "- [[Security issue response policy|contribute/security_policy]]"
+msgstr "- [[Security issue response policy|contribute/security_policy]]"
+
+#. type: Plain text
 #, no-wrap
 msgid "<a id=\"tools\"></a>\n"
 msgstr "<a id=\"tools\"></a>\n"
@@ -630,8 +634,8 @@ msgid ""
 "To talk to other Tails contributors, subscribe to [[the relevant mailing "
 "lists|about/contact]]."
 msgstr ""
-"Pour discuter avec d'autres personnes contribuant à Tails, inscrivez-vous "
-"aux [[listes de discussion correspondantes|about/contact]]."
+"To talk to other Tails contributors, subscribe to [[the relevant mailing "
+"lists|about/contact]]."
 
 #~ msgid ""
 #~ "[[Ticket gardeners|contribute/working_together/roles/ticket_gardener]]"

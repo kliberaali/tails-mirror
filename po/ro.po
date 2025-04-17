@@ -30,10 +30,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tor Project\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-03-05 08:57+0100\n"
-"PO-Revision-Date: 2025-02-18 23:02+0000\n"
-"Last-Translator: Weblate Translation Memory <noreply-mt-weblate-translation-"
-"memory@weblate.org>\n"
+"POT-Creation-Date: 2025-04-14 15:41+0200\n"
+"PO-Revision-Date: 2025-04-03 14:14+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Romanian <https://hosted.weblate.org/projects/tor/tails-gui/"
 "ro/>\n"
 "Language: ro\n"
@@ -42,7 +41,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2;\n"
-"X-Generator: Weblate 5.10.1-dev\n"
+"X-Generator: Weblate 5.11-dev\n"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:209
 #, python-brace-format
@@ -141,7 +140,7 @@ msgid "This will stop installing {packages} automatically."
 msgstr "Acest lucru va opri instalarea {packages} în mod automat."
 
 #: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:165
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:180
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:188
 msgid "Remove"
 msgstr "Eliminare"
 
@@ -149,7 +148,7 @@ msgstr "Eliminare"
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/add_settings_dialog.py:40
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:178
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:483
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:840
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:834
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:728
 #: config/chroot_local-includes/usr/local/bin/tails-screen-locker:119
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:376
@@ -227,7 +226,7 @@ msgstr ""
 "persistentă la pornirea sistemului Tails."
 
 #: config/chroot_local-includes/usr/share/tails/additional-software/configuration-window.ui:135
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:197
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:205
 msgid ""
 "To add more, install some software using <a href=\"synaptic."
 "desktop\">Synaptic Package Manager</a> or <a href=\"org.gnome.Terminal."
@@ -822,6 +821,7 @@ msgid "Start Without Persistent Storage"
 msgstr "Continuati fara Stocarea Permanenta"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:247
+#, fuzzy
 msgid ""
 "Impossible to unlock the Persistent Storage because the USB stick is read-"
 "only."
@@ -880,7 +880,12 @@ msgid ""
 "system again."
 msgstr ""
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:759
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:756
+msgid "Start Tails and open the Persistent Storage settings to find out more."
+msgstr ""
+"Porniti Tails si deschideti Stocarea Permanenta pentru a afla mai multe."
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:785
 #, fuzzy
 msgid ""
 "Your Persistent Storage is unlocked. Its content will be available until you "
@@ -889,31 +894,26 @@ msgstr ""
 "Mediul de stocare persistent este deblocat. Reporniţi Tails pentru a-l bloca "
 "din nou."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:772
-msgid "Start Tails and open the Persistent Storage settings to find out more."
-msgstr ""
-"Porniti Tails si deschideti Stocarea Permanenta pentru a afla mai multe."
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:806
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:800
 msgid "Incorrect passphrase. Please try again."
 msgstr ""
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:817
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:811
 #, fuzzy
 msgid ""
 "Error reading data from your Persistent Storage. The hardware of your USB "
 "stick is probably failing."
 msgstr "Probail cedeaza componenta fizica a stick-ului USB."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:819
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:813
 msgid "Start Tails to learn how to recover your data."
 msgstr ""
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:830
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:824
 msgid "File System Errors"
 msgstr ""
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:832
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:826
 msgid ""
 "Errors were detected in the file system of your Persistent Storage.\n"
 "                \n"
@@ -927,30 +927,30 @@ msgid ""
 "of your Persistent Storage first."
 msgstr ""
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:841
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:835
 msgid "Repair File System"
 msgstr ""
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:842
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:836
 #, fuzzy
 msgid "Create Partition Image"
 msgstr "Creaţi Stocare Persistentă"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:853
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:847
 #, fuzzy
 msgid ""
 "Start Tails to learn how to create a partition image of your Persistent "
 "Storage."
 msgstr "Nu s-a putut crea Stocarea Permanentă"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:862
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:856
 #, fuzzy
 msgid "Failed to unlock the Persistent Storage due to file system errors."
 msgstr ""
 "Deblocarea Stocării Persistente a eșuat. Vă rugăm să porniți Tails și să "
 "trimiteți un raport de eroare."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:871
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:865
 #, fuzzy
 msgid ""
 "Failed to upgrade the Persistent Storage. Please start Tails and send an "
@@ -959,7 +959,7 @@ msgstr ""
 "Activarea Stocării Persistente a eșuat. Vă rugăm să porniți Tails și să "
 "trimiteți un raport de eroare."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:878
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:872
 msgid ""
 "Failed to unlock the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -967,7 +967,7 @@ msgstr ""
 "Deblocarea Stocării Persistente a eșuat. Vă rugăm să porniți Tails și să "
 "trimiteți un raport de eroare."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:886
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:880
 msgid ""
 "Failed to activate the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -975,7 +975,7 @@ msgstr ""
 "Activarea Stocării Persistente a eșuat. Vă rugăm să porniți Tails și să "
 "trimiteți un raport de eroare."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:897
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:891
 #, fuzzy
 msgid "Upgrading the Persistent Storage. This might take a while…"
 msgstr "Actualizarea Stocarii Permanente.. Poate dura ceva timp . . ."
@@ -1020,7 +1020,7 @@ msgid "Unable to write on %(device)s, skipping."
 msgstr "Nu se poate scrie pe %(device)s, ignor."
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:370
-#, python-format
+#, fuzzy, python-format
 msgid "Wrote to device at %(speed)d MB/s"
 msgstr "Se scrie pe dispozitiv cu viteza de  %(speed)d MB/sec"
 
@@ -1625,7 +1625,7 @@ msgstr "Cladit de la %s"
 msgid "Documentation"
 msgstr "Documentație"
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:106
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:114
 #, python-brace-format
 msgid ""
 "Remove {package} from your additional software? This will stop installing "
@@ -1635,22 +1635,22 @@ msgstr ""
 "opri instalarea automată a pachetului."
 
 #. Translators: Don't translate {pkg}, it's a placeholder and will be replaced.
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:119
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:127
 #, python-brace-format
 msgid "Failed to remove {pkg}"
 msgstr "Nu s-a reușit eliminarea {pkg}"
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:147
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:155
 msgid "Failed to read additional software configuration"
 msgstr "Nu s-a putut citi configurația aplicațiilor adiționale"
 
 #. Translators: Don't translate {package}, it's a placeholder and will be replaced.
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:176
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:184
 #, python-brace-format
 msgid "Stop installing {package} automatically"
 msgstr "Oprește instalarea automată a {package}"
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:207
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:215
 msgid ""
 "To do so, install some software using <a href=\"synaptic.desktop\">Synaptic "
 "Package Manager</a> or <a href=\"org.gnome.Terminal.desktop\">APT on the "
@@ -1660,7 +1660,7 @@ msgstr ""
 "href=\"synaptic.desktop\">Synaptic Package Manager</a> sau <a href=\"org."
 "gnome.Terminal.desktop\">APT în linia de comandă</a>."
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:219
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:227
 msgid ""
 "To do so, unlock your Persistent Storage when starting Tails and install "
 "some software using <a href=\"synaptic.desktop\">Synaptic Package Manager</"
@@ -1671,7 +1671,7 @@ msgstr ""
 "desktop\">Synaptic Package Manager</a> sau <a href=\"org.gnome.Terminal."
 "desktop\">APT în linia de comandă</a>."
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:232
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:240
 msgid ""
 "To do so, create a Persistent Storage and install some software using <a "
 "href=\"synaptic.desktop\">Synaptic Package Manager</a> or <a href=\"org."
@@ -1681,17 +1681,17 @@ msgstr ""
 "aplicații folosind <a href=\"synaptic.desktop\">Synaptic Package Manager</a> "
 "sau <a href=\"org.gnome.Terminal.desktop\">APT în linia de comandă</a>."
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:250
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:258
 msgid "To do so, install Tails on a USB stick and create a Persistent Storage."
 msgstr ""
 "Pentru a face aceasta, instalați Tails pe un stick USB și creați un spațiu "
 "de Stocare Permanent."
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:296
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:304
 msgid "[package not available]"
 msgstr "[pachet indisponibil]"
 
-#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:303
+#: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:311
 #, fuzzy
 msgid "[description not available]"
 msgstr "[pachet indisponibil]"
@@ -1885,6 +1885,7 @@ msgstr ""
 "stocarea persistentă</a>."
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:249
+#, fuzzy
 msgid ""
 "To save your bridge, <a href=\"doc/persistent_storage\">create a Persistent "
 "Storage</a> on your Tails USB stick."
@@ -1894,7 +1895,7 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:269
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:798
-#, python-brace-format
+#, fuzzy, python-brace-format
 msgid "Invalid: {exception}"
 msgstr "Invalid: {exception}"
 
@@ -2022,19 +2023,19 @@ msgstr "_Deschideți Instrucțiunile de Migrare"
 msgid "_Migrate Later"
 msgstr "_Migrează mai târziu"
 
-#: config/chroot_local-includes/usr/bin/tor-browser:49
+#: config/chroot_local-includes/usr/local/lib/launch-tor-browser:38
 msgid "Tor is not ready"
 msgstr "Tor nu este pregatit"
 
-#: config/chroot_local-includes/usr/bin/tor-browser:50
+#: config/chroot_local-includes/usr/local/lib/launch-tor-browser:39
 msgid "Tor is not ready. Start Tor Browser anyway?"
 msgstr "Tor nu este pregătit. Se pornește navigatorul Tor Browser oricum?"
 
-#: config/chroot_local-includes/usr/bin/tor-browser:51
+#: config/chroot_local-includes/usr/local/lib/launch-tor-browser:40
 msgid "Start Tor Browser Offline"
 msgstr "Porneste browser-ul Tor offline"
 
-#: config/chroot_local-includes/usr/bin/tor-browser:52
+#: config/chroot_local-includes/usr/local/lib/launch-tor-browser:41
 msgid "Open Tor Connection"
 msgstr "Deschide conexiunea Tor"
 
@@ -2594,6 +2595,7 @@ msgid "Failed to restart the system."
 msgstr "Repornirea sistemului a esuat."
 
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:74
+#, fuzzy
 msgid "Starting the Unsafe Browser..."
 msgstr "Se pornește navigatorul neprotejat Unsafe Browser"
 
@@ -2782,11 +2784,11 @@ msgstr "Instalare, clonare, actualizare Tails"
 msgid "Connect Tails to the Tor network"
 msgstr "Conectează Tails la rețeaua Tor"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:1
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:1
 msgid "Tor Browser"
 msgstr "Tor Browser"
 
-#: ../config/chroot_local-includes/usr/share/applications/tor-browser.desktop.in.h:2
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:2
 msgid "Anonymous Web Browser"
 msgstr "Navigator Web Anonim"
 
@@ -2925,6 +2927,7 @@ msgid "Offline Mode"
 msgstr "Modul Offline"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:405
+#, fuzzy
 msgid ""
 "If you want to work completely offline, you can disable all networking for "
 "increased security."
@@ -2994,6 +2997,7 @@ msgid "_Persistent Storage"
 msgstr "_Stocare Persistentă"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:245
+#, fuzzy
 msgid ""
 "You can save some of your files and configuration in an encrypted Persistent "
 "Storage on your Tails USB stick: your documents, browser bookmarks, Wi-Fi "
@@ -3453,6 +3457,7 @@ msgid "Lock this volume"
 msgstr "Blochează acest volum"
 
 #: ../config/chroot_local-includes/usr/share/tails/unlock-veracrypt-volumes/volume.ui.in:52
+#, fuzzy
 msgid "_Unlock"
 msgstr "_Unlock"
 
@@ -3665,6 +3670,7 @@ msgid "• Wrong clock"
 msgstr "• Ceas incorect"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:756
+#, fuzzy
 msgid "Your clock and time zone need to be correct to connect to Tor."
 msgstr ""
 "Ceasul si fusul orar trebuie sa fie corecte pentru a va putea conecta la Tor"
@@ -3780,6 +3786,7 @@ msgstr ""
 "cenzura."
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1309
+#, fuzzy
 msgid ""
 "Tails will try different ways of connecting to Tor until it succeeds.\n"
 "\n"
@@ -3857,7 +3864,7 @@ msgstr ""
 "conecteaza la Tor</a>"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1634
-msgid "No Wi-Fi Hardware detected"
+msgid "No Wi-Fi hardware detected"
 msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1652
@@ -3939,6 +3946,7 @@ msgid "Start Tor Browser"
 msgstr "Porniți Tor Browser"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2103
+#, fuzzy
 msgid "Open Network Monitor"
 msgstr "Deschide monitorul de retea."
 
