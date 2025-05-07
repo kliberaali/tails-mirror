@@ -14,25 +14,16 @@ echo "Fetch and install arti"
 # 4. Click on the build-repro-linux job
 # 5. In the Job Artifacts section on the right sidebar, click Browse
 # 6. Click arti-linux
-# 7. Get the URL from the Download link and update ARTI_BINARY_URL
-ARTI_BINARY_URL='https://gitlab.torproject.org/tpo/core/arti/-/jobs/921018/artifacts/raw/arti-linux'
+# 7. Download
+# 8. Add it to the submodules/tails-workarounds repository, push
+# 9. Bump the submodule commit
 
-# When using the vmproxy or building on jenkins we know that
-# apt-cacher-ng is used, so we fetch and cache over https using the
-# HTTPS/// trick.
-if [ "${TAILS_PROXY_TYPE}" = 'vmproxy' ] || [ -n "${JENKINS_URL:-}" ]; then
-    apt_proxy="$(apt-config --format '%v' dump Acquire::http::Proxy)"
-    ARTI_BINARY_URL="$(echo "$ARTI_BINARY_URL" | sed "s@^https://@${apt_proxy}/HTTPS///@")"
-    unset http_proxy HTTP_PROXY https_proxy HTTPS_PROXY
-fi
+install tmp/submodules/tails-workarounds/arti-linux --mode=0755 --owner=root --group=root /usr/bin/arti
 
-cd /usr/bin
-/usr/bin/curl --fail-with-body --retry 20 --output arti "${ARTI_BINARY_URL}"
-if ! file --brief arti | grep -q "^ELF 64-bit LSB pie executable"; then
+if ! file --brief /usr/bin/arti | grep -q "^ELF 64-bit LSB pie executable"; then
     echo "When fetching arti we got something else than an ELF executable" >&2
     exit 1
 fi
-chmod a+x arti
 
 addgroup --system --quiet arti
 adduser --system --quiet --no-create-home arti
