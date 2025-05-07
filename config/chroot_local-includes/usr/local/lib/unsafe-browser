@@ -20,6 +20,7 @@ def main():
         "/bin/sh",
         "-c",
         f". /usr/local/lib/tails-shell-library/tor-browser.sh && \
+        export GTK_USE_PORTAL=1 && \
         export TOR_TRANSPROXY=1 && \
         export MOZ_ENABLE_WAYLAND=1 && \
         exec_firefox_helper firefox.unsafe-browser \
@@ -31,6 +32,10 @@ def main():
             ("/home", "/home"),
             (f"{args.chroot}/{args.profile}", args.profile),
             ("/etc/resolv-over-clearnet.conf", "/etc/resolv.conf"),
+            (
+                f"/run/user/{args.chroot_user_uid}/bus",
+                f"/run/user/{args.chroot_user_uid}/bus",
+            ),
             (
                 f"/run/user/{args.chroot_user_uid}/pipewire-0",
                 f"/run/user/{args.chroot_user_uid}/pipewire-0",

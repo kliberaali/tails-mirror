@@ -43,3 +43,10 @@ user_pref("dom.security.https_only_mode", false);
 // supposed to be doing meaningful work in the Unsafe Browser, that we
 // should avoid losing. This makes our test suite simpler.
 user_pref("browser.warnOnQuitShortcut", false);
+
+// We enable Desktop Portals to fix various things (#20860) but the
+// FileChooser portal requires the Unsafe Browser to run as a Flatpak
+// (#19409) to work properly (you can browse all directories
+// accessible by the live user, but choosing files restricted by the
+// AppArmor profile results in errors) so we disable that portal.
+user_pref("widget.use-xdg-desktop-portal.file-picker", 0);
