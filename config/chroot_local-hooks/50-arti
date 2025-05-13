@@ -30,3 +30,4 @@ adduser --system --quiet --no-create-home arti
 chown -R arti:arti /etc/arti/
 mkdir -p /var/lib/arti/cache /var/lib/arti/state
 chown -R arti:arti /var/lib/arti
+chmod -R go-rwx /var/lib/arti
