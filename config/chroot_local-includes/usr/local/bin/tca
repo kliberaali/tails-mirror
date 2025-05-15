@@ -35,6 +35,14 @@ chmod 700 "$(dirname "${CONFIG_FILE}")" "$(dirname "${STATE_FILE}")"
 touch "${CONFIG_FILE}" "${STATE_FILE}"
 chmod 600 "${CONFIG_FILE}" "${STATE_FILE}"
 
+# This is an hack, which is needed until arti won't give us the ability to set the intended permissions for
+# socket files.
+# This hack does *not* support the restart of arti during tca execution, as that would break permissions again
+chmod 750 /run/rpcns/tca/
+find /run/rpcns/tca/ '!' -type d -exec chmod g+rw {} \;
+chown -R :amnesia /run/rpcns/tca/
+
+
 # Explanation of the following command:
 #
 # 1. `/usr/local/lib/inherit-fd` opens the state file read-write as
