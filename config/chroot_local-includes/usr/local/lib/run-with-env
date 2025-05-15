@@ -17,6 +17,11 @@ import sys
 from tailslib.userenv import read_allowed_env_from_file
 
 
+def parse_single_env(value: str) -> tuple[str, str]:
+    key, value = value.split('=', 1)
+    return (key, value)
+
+
 def main():
     if os.geteuid() != 1000:
         print(f"{sys.argv[0]}: This script must be run as amnesia", file=sys.stderr)
@@ -25,6 +30,11 @@ def main():
     # Parse arguments
     parser = argparse.ArgumentParser()
     parser.add_argument("--env-file", required=True)
+    parser.add_argument("--set", metavar='KEY=value',
+                        dest='extra_options',
+                        type=parse_single_env, action='append',
+                        help='Set extra options on top of those set in --env-file',
+                        )
     parser.add_argument("--delete", action="store_true", default=False)
     parser.add_argument("CMD", help="Command to run")
     parser.add_argument(
@@ -33,6 +43,10 @@ def main():
     args = parser.parse_args()
 
     env = read_allowed_env_from_file(args.env_file)
+    if args.extra_options:
+        for key, value in args.extra_options:
+            env[key] = value
+
 
     # Update with environment variables from the current environment
     # (because those should take precedence)

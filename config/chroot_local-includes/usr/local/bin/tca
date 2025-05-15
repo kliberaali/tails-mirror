@@ -40,10 +40,9 @@ chmod 600 "${CONFIG_FILE}" "${STATE_FILE}"
 # 1. `/usr/local/lib/inherit-fd` opens the state file read-write as
 #    file descriptor 3 and the portal socket as file descriptor 4.
 #
-# 2. `ip netns exec tca` runs the following command in the `tca` network
-#    namespace, which enforces that the tor control port traffic is
-#    filtered by the tca onion-grater profile configured in
-#    config/chroot_local-includes/etc/onion-grater.d/tor-connection-assistant.yml.
+# 2. `bwrap` runs the following command in a mount namespace which grants
+#    access to the /run/rpcns/tca/ directory, which allows tca to connect
+#    to arti through its own connect point
 #
 # 3. `sudo --close-from=5 -u amnesia` drops privileges to the amnesia
 #    user and closes all file descriptors greater than 4, with 3 and 4
@@ -57,6 +56,8 @@ chmod 600 "${CONFIG_FILE}" "${STATE_FILE}"
 #    config/chroot_local-includes/usr/lib/python3/dist-packages/tailslib/userenv.py
 #    for the list of allowed variables).
 #
+#    ARTI_RPC_CONNECT_PATH_OVERRIDE is added, so tca knows how to connect to arti rpc
+#
 # 5. `run-with-ibus-and-a11y-bus-proxy` sets up the accessibility bus
 #    proxy and the IBus bus proxy, so that tca can use them even though
 #    it is running in a separate network namespace.
@@ -66,8 +67,11 @@ chmod 600 "${CONFIG_FILE}" "${STATE_FILE}"
 
 exec \
     /usr/local/lib/inherit-fd --file "${STATE_FILE}" --socket "${PORTAL_SOCKET}" \
-    /bin/ip netns exec tca \
+    /usr/bin/bwrap --bind / / --proc /proc --dev /dev --tmpfs /run/rpcns/ --bind /run/rpcns/tca/ /run/rpcns/tca/ \
     sudo --close-from=5 -u amnesia \
-    /usr/local/lib/run-with-env --env-file="${ENVFILE}" --delete -- \
+    /usr/local/lib/run-with-env \
+    --env-file="${ENVFILE}" \
+    --set ARTI_RPC_CONNECT_PATH_OVERRIDE=/etc/arti-rpc/tca.toml \
+    --delete -- \
     /usr/local/lib/run-with-ibus-and-a11y-bus-proxy -- \
     /usr/lib/python3/dist-packages/tca/application.py
