@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2025-05-07 15:38+0000\n"
-"PO-Revision-Date: 2024-05-08 17:43+0000\n"
+"PO-Revision-Date: 2025-05-22 19:51+0000\n"
 "Last-Translator: Chre <tor@renaudineau.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: fr\n"
@@ -18,19 +18,14 @@ msgstr ""
 "X-Generator: Weblate 5.3\n"
 
 #. type: Content of: <a>
-#, fuzzy
-#| msgid ""
-#| "[[!meta robots=\"noindex\"]] <a id=\"donate-random\" class=\"random-"
-#| "message\" href=\"https://tails.net/donate/\" data-display-"
-#| "probability=\"0.05\">"
 msgid ""
 "[[!meta robots=\"noindex\"]] <a id=\"donate-random\" class=\"random-"
 "message\" href=\"https://torproject.org/donate/donate-ts-sc2025\" "
 "target=\"_blank\" data-display-probability=\"1\">"
 msgstr ""
-"[[!meta robots=\"noindex\"]] <a id=\"donate-random\" class=\"random-"
-"message\" href=\"https://tails.net/donate/index.fr.html\" data-display-"
-"probability=\"0.05\">"
+"[[!meta robots=\"noindex\"]] <a id=\"donate-random\" class=\"random-message\""
+" href=\"https://torproject.org/donate/donate-ts-sc2025\" target=\"_blank\" "
+"data-display-probability=\"1\">"
 
 #. type: Content of: <a><p><strong>
 msgid ""
@@ -47,14 +42,8 @@ msgid "All donations to the Tor Project support Tails.  </strong>"
 msgstr ""
 
 #. type: Content of: <a><p>
-#, fuzzy
-#| msgid ""
-#| "<span class=\"link\">Donate now to fight surveillance and censorship!</"
-#| "span>"
 msgid "<span class=\"link\">Donate today</span>"
-msgstr ""
-"<span class=\"link\">Faire un don maintenant pour lutter contre la "
-"surveillance et la censure !</span>"
+msgstr "<span class=\"link\">Faire un don aujourd'hui</span>"
 
 #. type: Content of: outside any tag (error?)
 msgid "</a>"
