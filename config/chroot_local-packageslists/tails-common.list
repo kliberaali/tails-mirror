@@ -80,6 +80,7 @@ cryptsetup-bin
 rsync
 bash-completion
 bookletimposer
+pdfarranger
 cracklib-runtime
 dbus-user-session
 desktop-base
