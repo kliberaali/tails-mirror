@@ -36,6 +36,12 @@ fi
 echo >&2 "$BASENAME: $1 up: restarting tor@default.service"
 systemctl restart tor@default.service
 
+# We already know there will be a bootstrap (because tor has been restarted) and we can be sure that the
+# bootstrap will be unlocked (because we're starting tca), so by locking soon, we can be sure that htpdate
+# will wait for the lock to be removed. Otherwise, htpdate might well be running before tca had a chance to
+# create the lock (tails/tails#21014)
+touch /var/lib/tca/bootstrapping.lock
+
 echo >&2 "$BASENAME: $1 up: starting tca.service"
 /usr/local/lib/run-with-user-env systemctl --user start tca.service
 
