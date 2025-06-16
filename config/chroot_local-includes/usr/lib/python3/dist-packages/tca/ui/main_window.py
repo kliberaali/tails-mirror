@@ -1247,6 +1247,10 @@ class TCAMainWindow(
 
         cmd = "unlock-bootstrap" if working else "lock-bootstrap"
         def move_to_right_step(gjsonrpcclient, res, error, errordata):
+            if res.get("returncode") == 0:
+                log.debug("%s success", cmd)
+            else:
+                log.warning("%s failed (%s)", cmd, res.get("returncode"))
             self._move_to_right_step()
             log.debug(self.state["step"])
 
