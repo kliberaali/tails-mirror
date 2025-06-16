@@ -9,6 +9,8 @@ def chutney_status_log(cmd)
              'stopping'
            when 'stop_old'
              'cleaning up old instance'
+           when 'kill'
+             'killing leftover processes'
            when 'configure'
              'configuring'
            when 'wait_for_bootstrap'
@@ -46,51 +48,70 @@ def chutney_data_dir_cleanup
   end
 end
 
-# rubocop:disable Metrics/MethodLength
-def initialize_chutney
-  # Ensure that a fresh chutney instance is running, and that it will
-  # be cleaned upon exit. We only do it once, though, since the same
-  # setup can be used throughout the same test suite run.
-  return if $chutney_initialized
+def chutney_processes_match_args
+  [
+    '--full',
+    '--exact',
+    "tor -f #{chutney_env['CHUTNEY_DATA_DIR']}/nodes.*/.*/torrc (--quiet|--hush)",
+  ]
+end
 
+def chutney_processes_running?
+  cmd_helper(['pgrep', *chutney_processes_match_args])
+rescue CommandFailed
+  false
+else
+  true
+end
+
+def kill_chutney_processes(sigkill: false)
+  pkill_args = (sigkill ? ['-KILL'] : []) + chutney_processes_match_args
+  begin
+    cmd_helper(['pkill', *pkill_args])
+  rescue CommandFailed
+    # Either nothing matched, which means we're done, or the
+    # signalling failed, which means we're not done, so we're treating
+    # pkill failure and success the same.
+  end
+
+  try_for(30) do
+    assert_raise(CommandFailed) do
+      cmd_helper(['pgrep', *chutney_processes_match_args])
+    end
+    true
+  end
+end
+
+def clean_up_old_chutney_processes
   # After an unclean shutdown of the test suite (e.g. Ctrl+C) the
   # tor processes are left running, listening on the same ports we
   # are about to use. If chutney's data dir also was removed, this
   # will prevent chutney from starting the network unless the tor
   # processes are killed manually.
   if File.directory?(chutney_env['CHUTNEY_DATA_DIR'])
-    chutney_cmd('stop_old')
-  else
-    args = [
-      '--full',
-      '--exact',
-      "tor -f #{chutney_env['CHUTNEY_DATA_DIR']}/nodes/.*/torrc --quiet",
-    ]
     begin
-      cmd_helper(['pkill', *args])
+      chutney_cmd('stop_old')
+      return unless chutney_processes_running?
     rescue CommandFailed
-      # Nothing to kill
-    else
-      begin
-        try_for(30) do
-          assert_raise(CommandFailed) { cmd_helper(['pgrep', *args]) }
-          true
-        end
-      rescue Timeout::Error
-        begin
-          cmd_helper(['pkill', '-KILL', *args])
-        rescue CommandFailed
-          # Nothing to kill
-        else
-          try_for(30) do
-            assert_raise(CommandFailed) { cmd_helper(['pgrep', *args]) }
-            true
-          end
-        end
-      end
+      # Chutney raised an error while attempting to cleanly kill the
+      # old processes, so we fall back to our more abrupt approach.
     end
   end
+  chutney_status_log('kill')
+  begin
+    kill_chutney_processes
+  rescue StandardError
+    kill_chutney_processes(sigkill: true)
+  end
+end
 
+def initialize_chutney
+  # Ensure that a fresh chutney instance is running, and that it will
+  # be cleaned upon exit. We only do it once, though, since the same
+  # setup can be used throughout the same test suite run.
+  return if $chutney_initialized
+
+  clean_up_old_chutney_processes
   if KEEP_CHUTNEY
     # We sometimes look for strings in the Chutney nodes' logs so we
     # clear them so previous runs do not affect the current one.
@@ -143,8 +164,6 @@ def wait_until_chutney_is_working
   begin
     chutney_cmd('wait_for_bootstrap', suppress_output: true)
   rescue CommandFailed => e
-    # raise ChutneyBootstrapFailure.new(e.message)
-
     # The output from this command is massive, so let's just keep the
     # last status report from the failed command's output.
     message = "#{e.message}\n#{e.command_output[/^Bootstrap failed:.*/m]}"
@@ -165,13 +184,14 @@ def wait_until_chutney_is_working
   # After bootstrapping it still takes time for bridges (especially
   # those with pluggable transports) to become usable.
   try_for(120) do
-    Dir.glob("#{$config['TMPDIR']}/chutney-data/nodes/*") do |node_dir|
-      next unless File.directory?(node_dir)
+    Dir.glob("#{$config['TMPDIR']}/chutney-data/nodes/*") do |node_path|
+      torrc_path = "#{node_path}/torrc"
+      next unless File.directory?(node_path) && File.exist?(torrc_path)
 
-      torrc = File.read("#{node_dir}/torrc")
+      torrc = File.read(torrc_path)
       next unless torrc[/BridgeRelay 1/]
 
-      log = File.read("#{node_dir}/notice.log")
+      log = File.read("#{node_path}/notice.log")
       unless log[/Self-testing indicates your ORPort .* is reachable from the outside/]
         raise
       end
