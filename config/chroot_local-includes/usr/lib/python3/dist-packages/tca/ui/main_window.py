@@ -1244,11 +1244,13 @@ class TCAMainWindow(
     def on_tor_working_changed(self, prop):
         working: bool = prop.value
         log.info("Tor working changed %s", working)
-        self.app.portal.call_async(
-            "unlock-bootstrap" if working else "lock-bootstrap", None
-        )
-        self._move_to_right_step()
-        log.debug(self.state["step"])
+
+        cmd = "unlock-bootstrap" if working else "lock-bootstrap"
+        def move_to_right_step(gjsonrpcclient, res, error, errordata):
+            self._move_to_right_step()
+            log.debug(self.state["step"])
+
+        self.app.portal.call_async(cmd, move_to_right_step)
 
     def on_tor_state_changed(self, prop):
         """Reacts to DisableNetwork changes."""
