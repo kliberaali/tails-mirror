@@ -543,6 +543,7 @@ def info_log(message = '', **options)
   # one-off basis.
   cucumber_console = Class.new.extend(Cucumber::Formatter::Console)
   puts cucumber_console.format_string(message, options[:color])
+  JournalDumper.instance.log(message, **options)
 end
 
 def debug_log(message, **options)

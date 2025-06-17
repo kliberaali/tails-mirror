@@ -102,16 +102,19 @@ unless defined? SCENARIO_INDENT
     options[:color] = :green unless options.key?(:color)
     options[:timestamp] = false unless options.key?(:timestamp)
     debug_log("#{STEP_INDENT}#{message} (passed)", **options)
+    JournalDumper.instance.log("Step #{message} (passed)")
   end
 
   def log_step_failed(message, **options)
     options[:color] = :red unless options.key?(:color)
     options[:timestamp] = false unless options.key?(:timestamp)
     debug_log("#{STEP_INDENT}#{message} (failed)", **options)
+    JournalDumper.instance.log("Step #{message} (failed)")
   end
 
   def log_substep(message, **options)
     debug_log(SUBSTEP_INDENT + message, **options)
+    JournalDumper.instance.log("SubStep #{message}")
   end
 
   require 'cucumber/formatter/pretty'
