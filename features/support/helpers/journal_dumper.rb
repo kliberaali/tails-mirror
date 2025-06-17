@@ -21,7 +21,20 @@ class JournalDumper
 
   attr_accessor :path
 
+  def initialize
+    @out_fd_lock = Mutex.new
+    @out_fd = nil
+  end
+
+  def setup
+    @out_fd = File.open(@path, 'w')
+  end
+
   def start
+    return if @path.nil?
+
+    setup if @out_fd.nil?
+
     stop unless @thread.nil?
     socket_path = $vm.virtio_channel_socket_path(VIRTIO_JOURNAL_DUMPER)
     @path ||= "#{$config['TMPDIR']}/artifact.journal"
@@ -29,17 +42,28 @@ class JournalDumper
     @thread = Thread.new do
       Thread.current.report_on_exception = false
       UNIXSocket.open(socket_path) do |socket|
-        File.open(@path, 'w') do |journal|
-          until socket.closed?
-            journal.write(socket.readline.force_encoding('UTF-8'))
-            journal.flush
-          end
-        end
+        write(socket.readline.force_encoding('UTF-8')) until socket.closed?
       end
     end
   end
 
+  def write(msg)
+    return if @path.nil?
+
+    setup if @out_fd.nil?
+
+    @out_fd_lock.synchronize do
+      @out_fd.write(msg)
+      @out_fd.flush
+    end
+  end
+
+  def log(msg, **_options)
+    write("    #{msg}\n")
+  end
+
   def stop
+    @out_fd = nil
     @thread&.kill
   end
 end
