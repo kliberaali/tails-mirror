@@ -128,7 +128,7 @@ class Config:
 
     def load_config_files(self):
         """
-        Load all relevant configuration files and return the resulting
+        Loads all relevant configuration files and return the resulting
         configuration dict
         """
         data = {}
@@ -251,7 +251,7 @@ def generate_environment(stage: str):
 
 
 def validate_configuration(stage: str):
-    """Validate configuration for STAGE, raise exception if invalid"""
+    """Validates configuration for STAGE, raise exception if invalid"""
     log.debug("Validating configuration for stage '%s'", stage)
     Config(stage=stage)
     log.info("Configuration is valid")
