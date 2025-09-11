@@ -179,6 +179,8 @@ class Service(DBusObject, ServiceUsingJobs):
 
     def Reload(self):
         """Reload the state of the service and all features"""
+        logger.info(f"XXX: current locale: {os.environ['LANG']}")
+        self.State = State.NOT_CREATED
         self.refresh_state()
         self.refresh_features()
 

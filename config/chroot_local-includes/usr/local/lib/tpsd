@@ -92,6 +92,9 @@ def main():
     )  # type: Gio.DBusProxy
 
     def locale_change_handler(_proxy, changed, removed):
+        logger.info('XXX: calling locale_change_handler()')
+        logger.info(f"XXX: changed={changed}")
+        logger.info(f"XXX: removed={removed}")
         old_locale = os.environ['LANG']
         if 'Locale' in removed:
             os.environ['LANG'] = 'en_US.UTF-8'
@@ -103,6 +106,7 @@ def main():
                     break
         except KeyError:
             pass
+        logger.info(f"XXX: LANG={os.environ['LANG']}")
         if old_locale != os.environ['LANG']:
             logger.info(f"Changed locale: {old_locale} → {os.environ['LANG']}")
 
