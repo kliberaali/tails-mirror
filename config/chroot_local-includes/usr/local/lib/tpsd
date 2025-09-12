@@ -91,13 +91,11 @@ def main():
         cancellable=None
     )  # type: Gio.DBusProxy
 
-    def locale_change_handler(_proxy, changed, removed):
+    def locale_change_handler(_proxy, changed, _removed):
         logger.info('XXX: calling locale_change_handler()')
         logger.info(f"XXX: changed={changed}")
-        logger.info(f"XXX: removed={removed}")
+        logger.info(f"XXX: removed={_removed}")
         old_locale = os.environ['LANG']
-        if 'Locale' in removed:
-            os.environ['LANG'] = 'en_US.UTF-8'
         try:
             for setting in changed['Locale']:
                 if setting.startswith('LANG='):
