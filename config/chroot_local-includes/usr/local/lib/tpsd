@@ -99,8 +99,8 @@ def main():
         try:
             for setting in changed['Locale']:
                 if setting.startswith('LANG='):
-                    key, val = setting.split('=', 1)
-                    os.environ[key] = val
+                    _, val = setting.split('=', 1)
+                    os.environ['LANG'] = val
                     break
         except KeyError:
             pass
