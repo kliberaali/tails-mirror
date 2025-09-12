@@ -130,7 +130,7 @@ if [ -z "${TAILS_LOCALE_NAME}" ]; then
 fi
 
 # Set the system locale and formats
-update-locale \
+localectl set-locale \
     "LANG=${TAILS_LOCALE_NAME}.UTF-8" \
     "LC_TIME=${TAILS_FORMATS}.UTF-8" \
     "LC_NUMERIC=${TAILS_FORMATS}.UTF-8" \
