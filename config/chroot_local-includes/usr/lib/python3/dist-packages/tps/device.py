@@ -70,7 +70,7 @@ class InvalidBootDeviceError(Exception):
 
 class InvalidPartitionTableTypeError(InvalidBootDeviceError):
     def __init__(self, partition_table_type: str):
-        super().__init__(_("Unlocking the encryption..."))
+        super().__init__(f"Partition table type: {partition_table_type}")
 
 
 class InvalidCleartextDeviceError(Exception):
@@ -83,7 +83,6 @@ class InvalidStatError(Exception):
 
 class BootDevice:
     def __init__(self, udisks_object: UDisks.Object):
-        raise InvalidPartitionTableTypeError('foo')
         self.udisks_object = udisks_object
         self.partition_table = udisks_object.get_partition_table()  # type: UDisks.PartitionTable
         if not self.partition_table:
