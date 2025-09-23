@@ -309,6 +309,8 @@ class DecryptFailureError(Exception):
     pass
 
 
+# XXX: Forky: move from {20,32} to {32}. We used to have variable-width whiserpback IDs,
+# but that's not the case since a while.
 WHISPERBACKID_RE = re.compile(r"""Bug report: ([a-z0-9]{20,32})\b""")
 
 
