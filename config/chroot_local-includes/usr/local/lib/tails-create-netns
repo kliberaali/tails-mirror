@@ -3,6 +3,7 @@
 
 #ns=tbbNs
 guestVeth="veth0"
+bypass_vpn_mark=7
 
 set -ue
 
@@ -147,6 +148,10 @@ then
     create_netns tca "${netBase}.9"
     create_netns onionshare "${netBase}.13"
     create_netns clearnet "${netBase}.17"
+
+    # Clearnet doesn't route through VPN
+    ip rule add from 10.200.1.17/30 lookup main priority 100
+    ip rule add fwmark "$bypass_vpn_mark" lookup main priority 100
 
     # Exposing specific services to applications confined in netns
     expose tbb 9050 9050
