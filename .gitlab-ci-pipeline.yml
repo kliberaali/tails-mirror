@@ -420,3 +420,18 @@ Ensure MR from stable into devel:
           --source stable \
           --target devel \
           --pipeline-timeout 120
+
+check-openpgp-keys:
+  script:
+    - apt-get -qy install gpg
+    - |
+      status=0
+      for key in wiki/src/*.key; do
+        expire=$(gpg --show-keys --with-colons $key | awk -F: '/^pub:/ {print $7}');
+        if test $expire -le $(date +%s); then
+          status=1
+          echo "Error: OpenPGP key in $key is expired!"
+          gpg --show-keys $key
+        fi
+      done
+      exit $status
