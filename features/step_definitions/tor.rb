@@ -367,12 +367,14 @@ end
 # language-agnostic. Unfortunately this means interaction based on
 # images is not suitable, so we try more general approaches.
 
-When /^the Tor Connection Assistant (?:autostarts|is running)$/ do
+When /^the Tor Connection Assistant (autostarts|is running)$/ do |mode|
   try_for(60) do
     tor_connection_assistant
   end
 rescue Timeout::Error
-  raise TorBootstrapFailure, 'TCA did not start'
+  message = 'TCA did not start'
+  message = "Issue #20583: #{message}" if mode == 'autostarts'
+  raise TorBootstrapFailure, message
 end
 
 def tor_connection_assistant
