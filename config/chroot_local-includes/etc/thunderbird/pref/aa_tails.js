@@ -211,6 +211,14 @@ pref("security.cert_pinning.enforcement_level", 2);
 Mail
 */
 
+// Display a message as plain text, even if there is a HTML version.
+pref("mailnews.display.prefer_plaintext", true);
+// Don't display HTML, inline images and some other uncommon content.
+// From: http://www.bucksch.org/1/projects/mozilla/108153/
+pref("mailnews.display.disallow_mime_handlers", 3);
+// Convert HTML to text and then back again.
+pref("mailnews.display.html_as", 1);
+
 // Prevent hostname leaks.
 pref("mail.smtpserver.default.hello_argument", "[127.0.0.1]");
 // Compose messages in plain text (by default).
