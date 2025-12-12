@@ -373,8 +373,9 @@ When /^the Tor Connection Assistant (autostarts|is running)$/ do |mode|
   end
 rescue Timeout::Error
   message = 'TCA did not start'
-  message = "Issue #20583: #{message}" if mode == 'autostarts'
-  raise TorBootstrapFailure, message
+  raise TorBootstrapFailure, message unless mode == 'autostarts'
+
+  test_suite_bug("Issue #20583: #{message}")
 end
 
 def tor_connection_assistant

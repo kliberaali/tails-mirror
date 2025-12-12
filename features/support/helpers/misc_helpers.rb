@@ -557,3 +557,11 @@ def debug_log(message, **options)
   end
   $debug_log_fns.each { |fn| fn.call(message, **options) }
 end
+
+def test_suite_bug(message)
+  info_log('')
+  info_log(message)
+  info_log('Skipping scenario...')
+  info_log('')
+  skip_this_scenario
+end

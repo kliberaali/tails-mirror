@@ -393,7 +393,7 @@ def wait_for_ponytail(user: LIVE_USER, timeout: 60)
     ).success?
   end
 rescue Timeout::Error
-  raise 'Issue #21211: timed out while waiting for the GNOME Introspect API'
+  test_suite_bug('Issue #21211: timed out while waiting for the GNOME Introspect API')
 end
 
 Given /^the computer (?:re)?boots Tails$/ do
@@ -442,7 +442,7 @@ Given /^the computer (?:re)?boots Tails$/ do
       ['TailsGreeter.png', 'PlymouthGraphicsCardFailureMessage.png'], 60
     )
     if found == 'PlymouthGraphicsCardFailureMessage.png'
-      raise 'Issue #20282: Error starting GDM with your graphics card'
+      test_suite_bug('Issue #20282: Error starting GDM with your graphics card')
     end
 
     # Enable GNOME introspection for Dogtail and Ponytail
