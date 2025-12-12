@@ -63,7 +63,8 @@ def find_our_caller_binding(bindings, log_skipped: false)
             method != :cmd_helper && \
             method != :retry_action && \
             method != :retry_tor && \
-            method != :try_for
+            method != :try_for && \
+            method != :test_suite_bug
           when "#{GIT_DIR}/features/support/helpers/screen.rb"
             false
           when "#{GIT_DIR}/features/support/helpers/vm_helper.rb"

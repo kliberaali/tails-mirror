@@ -564,4 +564,7 @@ def test_suite_bug(message)
   info_log('Skipping scenario...')
   info_log('')
   skip_this_scenario
+rescue Cucumber::Core::Test::Result::Skipped => e
+  @skipped_cucumber_exception = e
+  raise
 end

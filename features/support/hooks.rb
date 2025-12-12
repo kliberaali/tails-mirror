@@ -468,7 +468,12 @@ After('@product') do |scenario|
       info_log_artifact_location(desc, artifact_path)
     end
     if config_bool('INTERACTIVE_DEBUGGING')
-      pause('Interactive debugging', exception: scenario.exception)
+      exception = if scenario.status == :skipped
+                    @skipped_cucumber_exception
+                  else
+                    scenario.exception
+                  end
+      pause('Interactive debugging', exception:)
     end
   elsif @video_path && File.exist?(@video_path) && !config_bool('CAPTURE_ALL')
     FileUtils.rm(@video_path)
