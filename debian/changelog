@@ -4,7 +4,13 @@ tails (7.8) UNRELEASED; urgency=medium
 
  -- anonym <anonym@riseup.net>  Thu, 11 Dec 2025 12:35:00 +0100
 
-tails (7.4) UNRELEASED; urgency=medium
+tails (7.5) UNRELEASED; urgency=medium
+
+  * Dummy entry for next release.
+
+ -- anonym <anonym@riseup.net>  Thu, 15 Jan 2026 11:52:45 +0100
+
+tails (7.4) unstable; urgency=medium
 
   * Upgrade to Linux 6.12.63
 
@@ -482,7 +488,7 @@ tails (7.4) UNRELEASED; urgency=medium
       - Revert "draft changes for #5501"
       - draft changes for #5501
 
- -- Tails developers <tails@boum.org>  Wed, 14 Jan 2026 09:14:07 +0000
+ -- Tails developers <tails@boum.org>  Wed, 14 Jan 2026 12:26:45 +0100
 
 tails (7.3.1) unstable; urgency=medium
 
