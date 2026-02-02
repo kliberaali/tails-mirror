@@ -307,3 +307,8 @@ have prepared the very topic branch we need to do that, so:
 This section assumes we have decided to upgrade to a major new version
 of Linux.
 
+Have a look at [what the LInux kernel self-protection project
+recommends](https://kspp.github.io/Recommended_Settings): we can't do much about CONFIGs, but we can apply
+kernel command line options and sysctls.
+Read and apply using your best judgement.
+
