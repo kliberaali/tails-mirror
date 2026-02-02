@@ -307,8 +307,19 @@ have prepared the very topic branch we need to do that, so:
 This section assumes we have decided to upgrade to a major new version
 of Linux.
 
+## Learn from reputable sources
+
 Have a look at [what the LInux kernel self-protection project
 recommends](https://kspp.github.io/Recommended_Settings): we can't do much about CONFIGs, but we can apply
 kernel command line options and sysctls.
-Read and apply using your best judgement.
+
+## Look at our bugtracker
+
+[Search in our
+bugtracker](https://gitlab.tails.boum.org/tails/tails/-/issues?sort=updated_desc&state=opened&search=kernel&label_name%5B%5D=T%3AWait&first_page_size=100)
+for issues mentioning `kernel` which are in `T:Wait` state.
+
+Scan them to see if any of them was waiting for a kernel upgrade to happen. If the kernel you are upgrading to
+is greater or equal then the one the issue mentions, remove the `T:Wait` label, and either assign that issue
+to you, or bring it to the attention of your team.
 
