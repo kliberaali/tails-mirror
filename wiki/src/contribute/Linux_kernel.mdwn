@@ -307,28 +307,3 @@ have prepared the very topic branch we need to do that, so:
 This section assumes we have decided to upgrade to a major new version
 of Linux.
 
-Major new kernel versions often bring new security features.
-After each major kernel release, Kees Cook publishes on
-[his blog](https://outflux.net/blog/) an article titled
-"security things in Linux $VERSION" about these improvements.
-
-What you need to do depends on what it takes to benefit from each such
-improvement:
-
- - Enabled by default: nothing to do, profit :)
-
- - Guarded by local configuration such as a sysctl or a kernel command
-   line option: file a GitLab issue about it, with the
-   `Tails Team` label.
-   Optionally, do the work yourself:
-   once you've got CI results about your topic branch with this new
-   option disabled, add a commit that enables it and compare the
-   results (including test suite total run time, to spot important
-   performance regressions).
-
- - Needs to be enabled at kernel configuration time: check if it's
-   been enabled in the Debian kernel; if it's not been enabled there
-   yet and enabling it would make sense in a general-purpose distro
-   kernel where UX breakage and performance regressions can be serious
-   problems, file a wishlist bug against the `linux` source package.
-   Point to Kees' post and explain why you think it's worth it.
