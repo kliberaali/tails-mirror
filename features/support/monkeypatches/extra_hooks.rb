@@ -60,6 +60,11 @@ unless defined? SCENARIO_INDENT
         @io.puts
         @io.puts "Debug log:           #{ARTIFACTS_DIR}/debug.log"
         @io.puts
+        @io.puts format_string("Skipped Scenarios (due to known issues):", :skipped)
+        $known_failures.each do |scenario|
+          @io.puts format_string("cucumber #{scenario.location} # Scenario: #{scenario.name}", :skipped)
+        end
+        @io.puts
         old_print_stats(...) if self.class.method_defined?(:old_print_stats)
       end
 

@@ -559,6 +559,8 @@ def debug_log(message, **options)
 end
 
 def test_suite_bug(message)
+  $known_failures ||= []
+  $known_failures << @scenario
   info_log('')
   info_log(message)
   info_log('Skipping scenario...')
