@@ -165,7 +165,7 @@ class InvalidBridgeTypeException(InvalidBridgeException):
     pass
 
 
-VALID_BRIDGE_TYPES = {"bridge", "obfs4", "webtunnel"}
+VALID_BRIDGE_TYPES = {"bridge", "obfs4", "snowflake", "webtunnel"}
 
 
 class TorConnectionConfig:
