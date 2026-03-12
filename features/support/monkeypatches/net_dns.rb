@@ -4,6 +4,7 @@
 # Trixie is too old and lacks support for DNS queries with type HTTPS,
 # which can be emitted by the Unsafe Browser leading to parse failures
 # in the firewall leak detector.
+require 'net/dns'
 
 if Net::DNS::RR::Types::TYPES['HTTPS'].nil?
   class Net::DNS::RR::Types
@@ -22,6 +23,7 @@ else
        "DNS queries; please file an issue about removing #{__FILE__}"
 end
 
+require "./features/support/helpers/misc_helpers.rb"
 assert_equal(65, Net::DNS::RR::Types::TYPES['HTTPS'])
 
 # rubocop:enable Style/Documentation
