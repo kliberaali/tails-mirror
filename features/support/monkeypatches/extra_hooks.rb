@@ -9,9 +9,10 @@ unless defined? SCENARIO_INDENT
   SUBSTEP_INDENT = (' ' * 8).freeze
 
   begin
-    unless Cucumber::Core::Ast::Feature.instance_methods.include?(:accept_hook?)
+    require 'cucumber/core/gherkin/writer'
+    unless Cucumber::Core::Gherkin::Writer::Feature.instance_methods.include?(:accept_hook?)
       require 'cucumber/core/gherkin/tag_expression'
-      class Cucumber::Core::Ast::Feature
+      class Cucumber::Core::Gherkin::Writer::Feature
         # Code inspired by Cucumber::Core::Test::Case.match_tags?() in
         # cucumber-ruby-core 1.1.3, lib/cucumber/core/test/case.rb:~59.
         def accept_hook?(hook)
