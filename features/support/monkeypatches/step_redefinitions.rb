@@ -18,7 +18,7 @@ module Cucumber
   # cucumber will use the old definitions since it already has
   # matched each step read from the .feature files to these old
   # instances.
-  class RbSupport::RbStepDefinition
+  class Glue::StepDefinition
     attr_reader :regexp
     attr_accessor :proc
     alias old_initialize initialize
