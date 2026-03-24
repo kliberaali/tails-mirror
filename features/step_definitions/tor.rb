@@ -1022,7 +1022,7 @@ end
 
 def allowed_hosts_snowflake
   ices = $vm.execute_successfully('echo ${SNOWFLAKE_ICE}',
-                                  libs: 'tor').stdout.split(',').map do |ice|
+                                  libs: 'tor').stdout.strip.split(',').map do |ice|
     ice.strip.delete_prefix('stun:')
   end
 
