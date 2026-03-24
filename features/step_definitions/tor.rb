@@ -992,6 +992,9 @@ def bridge_line_to_ipports(line)
     port = m[2].empty? ? '443' : m.captures[1]
     resolver = Resolv::DNS.new
     addresses = resolver.getaddresses(domain).map { |ip| "#{ip}:#{port}" }
+  when 'snowflake'
+    # snowflake can't be mapped to specific IPs, so we ignore it
+    addresses = []
   else
     raise "Unsupported bridge type '#{line.split.first}'"
   end
