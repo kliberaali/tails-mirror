@@ -1335,7 +1335,7 @@ Then /^OnionCircuits only show snowflake bridges$/ do
   assert_not_empty(circuits)
 
   assert(circuits.all? do |c|
-    /^flakey\d+$/.match?(c.first)
+    /^(flakey|crusty)\d+$/.match?(c.first)
   end)
 end
 
