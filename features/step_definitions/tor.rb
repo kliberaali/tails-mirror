@@ -1043,7 +1043,12 @@ def allowed_hosts_snowflake
 end
 
 def whois_orgname(ipaddr)
-  `whois #{ipaddr} | grep --perl-regexp --only-matching '^OrgName:\\s*\\K.*$'`.strip
+  cmd_helper(
+    '(set -e; set -o pipefail; ' \
+    "whois #{ipaddr} | " \
+    'grep --perl-regexp --only-matching ' \
+    "'^OrgName:\\s*\\K.*$' )"
+  ).strip
 end
 
 Then /^all Internet traffic has only flowed through (Tor|the \w+ bridges|snowflake)( or (?:fake )?connectivity check service|)$/ do |flow_target, connectivity_check|
