@@ -599,13 +599,9 @@ end
 
 def setup_qrcode_bridges_on_webcam(bridges)
   $vm.execute_successfully('modprobe v4l2loopback')
-  # rubocop:disable Style/StringConcatenation
   qrcode_image = save_qrcode(
-    '[' +
-    bridges.map { |bridge| "'#{bridge[:line]}'" }.join(', ') +
-    ']'
+    bridges.join("\n")
   )
-  # rubocop:enable Style/StringConcatenation
   $vm.file_copy_local(qrcode_image, '/tmp/qrcode.jpg')
   $vm.execute_successfully("chmod a+r '/tmp/qrcode.jpg'")
   feed_qr_code_video_to_virtual_webcam('/tmp/qrcode.jpg')
@@ -680,8 +676,9 @@ When /^I configure (?:some|the) (persistent )?(\w+) bridges (from a QR code )?in
                   [chutney_bridges(bridge_type).first]
                 end
       if qr_code
+        qr_bridges = bridges.map { |b| b[:line] }
         # We currently support only 1 bridge
-        setup_qrcode_bridges_on_webcam(bridges)
+        setup_qrcode_bridges_on_webcam([qr_bridges[0]])
         tor_connection_assistant.child('_Ask for a bridge by email',
                                        roleName: 'radio button')
                                 .click
@@ -982,7 +979,7 @@ end
 
 def bridge_line_to_ipports(line)
   case line.split.first
-  when 'obfs4', 'bridge'
+  when 'obfs4', 'bridge', 'snowflake'
     addresses = [/\s[a-f0-9.:\[\]]+:\d+\b/.match(line)[0]]
   when 'webtunnel'
     m = Regexp.new('\burl=https://([^/]+)(:\d+|)[/]').match(line)
@@ -992,9 +989,6 @@ def bridge_line_to_ipports(line)
     port = m[2].empty? ? '443' : m.captures[1]
     resolver = Resolv::DNS.new
     addresses = resolver.getaddresses(domain).map { |ip| "#{ip}:#{port}" }
-  when 'snowflake'
-    # snowflake can't be mapped to specific IPs, so we ignore it
-    addresses = []
   else
     raise "Unsupported bridge type '#{line.split.first}'"
   end

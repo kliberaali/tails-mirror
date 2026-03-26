@@ -30,15 +30,9 @@ Feature: Using Pluggable Transports to connect to Tor (real Tor testing)
     # So let's not
     Then I can click the "Connect to Tor" button
 
-  Scenario: Snowflake
-    # TODO: Once we can actually choose to use Snowflake in the UI,
-    # replace the first 2 non-comment lines of this scenario with:
-    #
-    # When I choose to use Snowflake in the Tor Connection Assistant in easy mode
-    Given Snowflake is the only default bridge
-    When I configure the default bridges in the Tor Connection Assistant
+  Scenario: Configuring Snowflake with QR code
+    When I configure some snowflake bridges from a QR code in the Tor Connection Assistant in hide mode
     Then I wait until Tor is ready
-    And tca.conf includes the configured bridges
     And available upgrades have been checked
     And OnionCircuits only show snowflake bridges
     # Ideally, we'd check that all traffic was routed through snowflake,
