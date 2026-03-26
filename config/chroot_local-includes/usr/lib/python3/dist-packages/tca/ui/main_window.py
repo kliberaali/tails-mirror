@@ -768,7 +768,7 @@ class StepConnectProgressMixin:
                 )
 
         def do_tor_connect_config():
-            if not self.state["hide"]["bridge"]:
+            if not self.state["hide"]["bridge"] and not self.state["bridge"]:
                 self.app.configurator.tor_connection_config.disable_bridges()
                 self.builder.get_object("step_progress_label_status").set_text(
                     _("Connecting to Tor without bridges…")
@@ -871,12 +871,11 @@ class StepConnectProgressMixin:
                     and not self.state["hide"]["bridge"]
                     and not self.app.configurator.tor_connection_config.bridges
                 ):
-                    log.info("Retrying with default bridges")
+                    log.info("Retrying with bridges suitable for your region")
                     self.builder.get_object("step_progress_box_tor_direct_fail").show()
                     self.connection_progress.set_fraction(0.0, allow_going_back=True)
-                    idle_add_chain(
-                        [do_tor_connect_default_bridges, do_tor_connect_apply]
-                    )
+                    self.state["bridge"]["kind"] = "moat"
+                    self.fetch_bridge_settings()
                 else:
                     if self.state["bridge"].get("kind", []) == "moat":
                         self.state["progress"]["error"] = "moat_settings_failed"
