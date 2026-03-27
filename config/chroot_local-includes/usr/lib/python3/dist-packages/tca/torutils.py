@@ -415,7 +415,7 @@ class TorConnectionConfig:
                 config.proxy = TorConnectionProxy.noproxy()
         return config
 
-    def to_dict(self, include_default_bridges: bool = True) -> dict:
+    def to_dict(self, include_default_bridges: bool = True, include_bridges: bool = True) -> dict:
         data = {
             "bridges": self.bridges,
             "proxy": self.proxy.to_dict() if self.proxy is not None else None,
@@ -423,6 +423,8 @@ class TorConnectionConfig:
         if not include_default_bridges and set(data.get("bridges", [])) == set(
             self.get_default_bridges()
         ):
+            data["bridges"] = []
+        if not include_bridges:
             data["bridges"] = []
         return data
 
@@ -502,7 +504,7 @@ class TorLauncherUtils:
 
         self.read_config_fn(on_done_reading_conf_from_file_cb)
 
-    def save_conf(self):
+    def save_conf(self, include_bridges: bool = True):
         """Save configuration.
 
         Save Tor configuration to torrc and, asynchronously, to our
@@ -521,7 +523,8 @@ class TorLauncherUtils:
         data = {
             "tor": self.tor_connection_config.to_dict(
                 # We only want to persist custom bridges, not the default ones
-                include_default_bridges=False
+                include_default_bridges=False,
+                include_bridges=include_bridges
             )
         }
 

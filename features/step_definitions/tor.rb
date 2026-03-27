@@ -1172,9 +1172,7 @@ Then /^tca.conf is empty$/ do
 end
 
 def tca_conf(conf_file = '/var/lib/tca/tca.conf')
-  content = $vm.file_content(conf_file)
-  return {'tor' => {'bridges' => [], 'proxy' => nil}} if content.empty?
-  JSON.parse(content)
+  JSON.parse($vm.file_content(conf_file))
 end
 
 Then /^tca.conf includes no bridge$/ do
