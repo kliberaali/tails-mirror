@@ -869,7 +869,7 @@ class StepConnectProgressMixin:
             if d["count"] <= 0:
                 self.connection_progress.set_fraction(0)
 
-                if self.state["bridge"].get("kind", []) == "moat" and self.state[
+                if self.state["bridge"].get("kind", "") == "moat" and self.state[
                     "bridge"
                 ].get("moat_settings", []):
                     self.connection_progress.set_fraction(0.0, allow_going_back=True)
