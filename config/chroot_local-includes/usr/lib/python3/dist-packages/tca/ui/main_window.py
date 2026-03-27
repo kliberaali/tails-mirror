@@ -990,7 +990,7 @@ class StepErrorMixin:
             self.get_object(f"header_{box_id}_box").show()
 
         error_code = self.state["progress"].get("error", None)
-        if not time_synced:
+        if not time_synced or self.state["bridge"].get("fallback", False):
             set_header("generic")
         elif error_code == "tor":
             bridges = self.app.configurator.tor_connection_config.bridges
