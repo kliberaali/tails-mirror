@@ -658,6 +658,10 @@ class StepConnectProgressMixin:
 
     def cb_bridge_settings_fetched(self, gjsonrpcclient, res, error, errordata):
         def set_error(code, data=None):
+            if self.state["bridge"]["fallback"]:
+                self.state["bridge"]["kind"] = "default"
+                self.spawn_tor_connect()
+                return
             log.debug("Circumvention Settings API failed: %s", code)
             self.state["progress"]["error"] = code
             self.state["progress"]["error_data"] = data
@@ -774,8 +778,12 @@ class StepConnectProgressMixin:
                     _("Connecting to Tor without bridges…")
                 )
             elif self.state["bridge"].get("kind", "") == "default":
+                if self.state["bridge"].get("default_method", []):
+                    valid_types = [self.state["bridge"]["default_method"]]
+                else:
+                    valid_types = self.app.supported_bridge_types
                 self.app.configurator.tor_connection_config.enable_default_bridges(
-                    valid_types=[self.state["bridge"]["default_method"]]
+                    valid_types=valid_types
                 )
                 self.builder.get_object("step_progress_label_status").set_text(
                     _("Connecting to Tor with default bridges…")
@@ -875,7 +883,21 @@ class StepConnectProgressMixin:
                     self.builder.get_object("step_progress_box_tor_direct_fail").show()
                     self.connection_progress.set_fraction(0.0, allow_going_back=True)
                     self.state["bridge"]["kind"] = "moat"
+                    self.state["bridge"]["fallback"] = True
                     self.fetch_bridge_settings()
+                elif (
+                    not self.state["hide"]["hide"]
+                    and not self.state["hide"]["bridge"]
+                    and self.state["bridge"].get("kind", "") == "moat"
+                    and self.state["bridge"].get("fallback", False)
+                ):
+                    log.info("Retrying with default bridges")
+                    self.builder.get_object("step_progress_box_tor_direct_fail").show()
+                    self.connection_progress.set_fraction(0.0, allow_going_back=True)
+                    self.state["bridge"]["kind"] = "default"
+                    idle_add_chain(
+                        [do_tor_connect_default_bridges, do_tor_connect_apply]
+                    )
                 else:
                     if self.state["bridge"].get("kind", []) == "moat":
                         self.state["progress"]["error"] = "moat_settings_failed"
