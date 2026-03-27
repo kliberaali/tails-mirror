@@ -1370,7 +1370,13 @@ class TCAMainWindow(
             save_only = ["hide", "bridge", "time"]
             data = {"ui": {field: self.state[field] for field in save_only}}
         self.app.configurator.save_tca_state(data)
-        if successful_connect:
+        if (
+                successful_connect
+                and (
+                    not self.state["bridge"]
+                    or self.state["bridge"].get("kind", "") == "manual"
+                )
+        ):
             self.app.configurator.save_conf()
 
     def get_screen_size(self) -> tuple[int, int]:

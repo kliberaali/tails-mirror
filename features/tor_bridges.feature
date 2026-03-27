@@ -41,8 +41,18 @@ Feature: Using Tor bridges and pluggable transports
     And Tor is configured to use the default bridges
     And all Internet traffic has only flowed through the default bridges or connectivity check service
 
+  Scenario: Fall back to moat if failing to connect directly to the Tor network
+    Given the Tor network is blocked
+    And the Moat distributor responds with non-default bridges
+    When I configure a direct connection in the Tor Connection Assistant
+    Then I wait until Tor is ready
+    And tca.conf includes no bridge
+    And available upgrades have been checked
+    And all Internet traffic has only flowed through the configured bridges or connectivity check service
+
   Scenario: Fall back to default bridges if failing to connect directly to the Tor network
     Given the Tor network is blocked
+    And the Moat distributor responds with an API error
     When I configure a direct connection in the Tor Connection Assistant
     Then I wait until Tor is ready
     And tca.conf includes no bridge

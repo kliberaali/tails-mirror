@@ -801,6 +801,27 @@ Given /^the Moat distributor responds with the default bridges$/ do
   mock_moat_response(response)
 end
 
+Given /^the Moat distributor responds with non-default bridges$/ do
+  bridges = chutney_bridges('obfs4', chutney_tag: 'obfs4')
+  bridge_strings = bridges.map { |bridge| bridge[:line] }
+  @bridge_hosts = bridges.map do |bridge|
+    { address: bridge[:address], port: bridge[:port] }
+  end
+  response = {
+    "settings": [
+      {
+        "bridges": {
+          "type":           'obfs4',
+          "source":         'bridgedb',
+          "bridge_strings": bridge_strings,
+        },
+      },
+    ],
+    "country":  'foo',
+  }
+  mock_moat_response(response)
+end
+
 Given /^the Moat distributor responds with an API error$/ do
   @mocked_moat_api_error = {
     'errors' => [
@@ -1151,7 +1172,9 @@ Then /^tca.conf is empty$/ do
 end
 
 def tca_conf(conf_file = '/var/lib/tca/tca.conf')
-  JSON.parse($vm.file_content(conf_file))
+  content = $vm.file_content(conf_file)
+  return {'tor' => {'bridges' => [], 'proxy' => nil}} if content.empty?
+  JSON.parse(content)
 end
 
 Then /^tca.conf includes no bridge$/ do
