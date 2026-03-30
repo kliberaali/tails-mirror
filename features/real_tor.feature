@@ -30,6 +30,11 @@ Feature: Using Pluggable Transports to connect to Tor (real Tor testing)
     # So let's not
     Then I can click the "Connect to Tor" button
 
+  Scenario: Typing Snowflake pluggable transports directly
+    When I configure some snowflake bridges in the Tor Connection Assistant in hide mode without connecting
+    And I click "Connect to Tor"
+    Then some real world bridges are eventually configured in torrc
+
   Scenario: Configuring Snowflake with QR code
     When I configure some snowflake bridges from a QR code in the Tor Connection Assistant in hide mode
     Then I wait until Tor is ready
