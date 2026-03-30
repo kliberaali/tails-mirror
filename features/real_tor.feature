@@ -22,6 +22,9 @@ Feature: Using Pluggable Transports to connect to Tor (real Tor testing)
     Then I wait until Tor is ready
     And available upgrades have been checked
 
+  # It may look that this Scenario is in the wrong place, since it doesn't really use the real Tor network.
+  # However, it actually depends on "I set Tails to run with real Tor network", because retrieving the list of
+  # WebTunnel bridges needs @real_tor==true.
   Scenario: Typing WebTunnel pluggable transports directly
     When I configure some webtunnel bridges in the Tor Connection Assistant in hide mode without connecting
     # We could actually click to Connect to Tor, which would exercise a slightly different code path, but:
@@ -30,6 +33,8 @@ Feature: Using Pluggable Transports to connect to Tor (real Tor testing)
     # So let's not
     Then I can click the "Connect to Tor" button
 
+  # Just like the previous Scenario, this doesn't actually rely on the real Tor network being functional,
+  # but depends on "I set Tails to run with real Tor network"
   Scenario: Typing Snowflake pluggable transports directly
     When I configure some snowflake bridges in the Tor Connection Assistant in hide mode without connecting
     And I click "Connect to Tor"
