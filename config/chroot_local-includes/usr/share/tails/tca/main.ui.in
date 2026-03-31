@@ -183,6 +183,7 @@ You can use &lt;i&gt;obfs4&lt;/i&gt; and &lt;i&gt;WebTunnel&lt;/i&gt; bridges in
                     <items>
                       <item id="obfs4" translatable="yes">obfs4 (recommended)</item>
                       <item id="webtunnel" translatable="yes">WebTunnel</item>
+                      <item id="snowflake" translatable="yes">Snowflake</item>
                     </items>
                     <accessibility>
                       <relation type="labelled-by" target="step_bridge_default_label"/>
