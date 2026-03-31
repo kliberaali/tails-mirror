@@ -203,7 +203,7 @@ When /^I unlock and mount this VeraCrypt (volume|file container) with GNOME Disk
          .find { |row| /^#{size} Drive/.match(row.name) }
          .grabFocus
   when 'file container'
-    disks.child('', description: 'Application Menu').click
+    disks.child(description: 'Application Menu').click
     # We can't use the click action here because this button causes a
     # modal dialog to be run via gtk_dialog_run() which causes the
     # application to hang when triggered via a ATSPI action. See
@@ -252,7 +252,7 @@ When /^I unlock and mount this VeraCrypt (volume|file container) with GNOME Disk
     description: 'Unlock selected encrypted partition'
   ).click
   unlock_dialog = disks.dialog('Set options to unlock')
-  unlock_dialog.child('', roleName: 'password text').text =
+  unlock_dialog.child(roleName: 'password text').text =
     @veracrypt_is_hidden ? $veracrypt_hidden_passphrase : $veracrypt_passphrase
   if @veracrypt_needs_pim
     unlock_dialog.childLabelled('PIM').text = $veracrypt_pim
@@ -288,7 +288,6 @@ When /^I unlock and mount this VeraCrypt (volume|file container) with GNOME Disk
            .focused?
     end
     disks.child(
-      '',
       description: 'Mount selected partition',
       roleName:    'button'
     ).click

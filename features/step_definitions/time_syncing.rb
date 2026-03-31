@@ -97,8 +97,8 @@ end
 
 def displayed_time_str
   Dogtail::Application.new('gnome-shell')
-                      .child('\w+\s+\w+\s+\d+\s+\d+:\d+.*',
-                             roleName: 'label')
+                      .children(roleName: 'label')
+                      .find { |n| /\w+\s+\w+\s+\d+\s+\d+:\d+.*/.match(n.name) }
                       .name
 end
 

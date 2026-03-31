@@ -41,7 +41,7 @@ def browser_save_page_as(*args, **opts)
     roleName:    'button'
   ).press
   browser.child(
-    name:     'Save page as\u2026',
+    name:     'Save page as…',
     roleName: 'button'
   ).press
   desktop_portal_save_as(*args, **opts)
@@ -92,9 +92,7 @@ def set_browser_url(url)
   # but we can't use it yet due to
   # https://bugzilla.mozilla.org/show_bug.cgi?id=1861026
   retry_action(10) do
-    @screen.press('ctrl', 'a')
-    _, selection_length = browser_url_entry.get_text_selection_range
-    assert_equal(get_current_browser_url(as_displayed: true).length, selection_length)
+    browser_url_entry.set_selection(0, -1)
     @screen.press('backspace')
     assert_true(get_current_browser_url.empty?)
     @screen.paste(url)
@@ -351,9 +349,13 @@ When /^I download some file in the Tor Browser to the (.*) directory$/ do |targe
   @torbrowser
     .button('Downloads')
     .press
-  @torbrowser
-    .child('Downloads', roleName: 'panel')
-    .child("#{@some_file} Completed .*", roleName: 'list item')
+  try_for(30) do
+    @torbrowser
+      .child('Downloads', roleName: 'panel')
+      .children(roleName: 'list item').find do |n|
+      /#{@some_file} Completed .*/.match(n.name)
+    end
+  end
 end
 
 Then /^the file is saved to the (.*) directory$/ do |target_dir|

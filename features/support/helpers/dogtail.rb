@@ -57,6 +57,8 @@ module Dogtail
       end
 
       init += [
+        'import dogtail.logging',
+        'dogtail.logging.logging.disable()',
         'import dogtail.tree',
         'import dogtail.predicate',
         'import dogtail.config',
@@ -133,7 +135,7 @@ module Dogtail
         # occurrences inside.
         # We also prefix the string with 'r' to make it a raw string,
         # which means we don't have to escape backslashes.
-        "r'#{s.gsub("'", "\\\\'")}'"
+        "r'#{s.gsub("'", "'+\"'\"+'")}'"
       elsif [Integer, Float].include?(value.class)
         value.to_s
       else
@@ -171,7 +173,7 @@ module Dogtail
       predicate_opts = self.class.args_to_s(*args, **kwargs)
       nodes_var = "nodes#{@@node_counter += 1}"
       find_script_lines = [
-        "#{nodes_var} = #{@var}.findChildren(" \
+        "#{nodes_var} = #{@var}.find_children(" \
         'dogtail.predicate.GenericPredicate(' \
         "#{predicate_opts})#{findChildren_opts})",
         "print(len(#{nodes_var}))",
@@ -185,13 +187,7 @@ module Dogtail
     def focused_child
       node_var = "node#{@@node_counter += 1}"
       find_script_lines = [
-        'class IsFocused(dogtail.predicate.Predicate):',
-        '    def __init__(self):',
-        '        self.satisfiedByNode = lambda node: node.focused',
-        '    def describeSearchResult(self):',
-        "        return 'focused'",
-        '',
-        "#{node_var} = #{@var}.findChild(IsFocused(), recursive=True)",
+        "#{node_var} = #{@var}.find_child(lambda x: x.focused, showing_only=False, recursive=True)",
       ]
       run(find_script_lines)
       Node.new(node_var.to_s, **@opts)
@@ -258,10 +254,14 @@ module Dogtail
     end
 
     def call_tree_api_method(method, *args, **kwargs)
-      orig_arg = args[0]
-      args[0] = translate(args[0], **@opts) if args[0].instance_of?(String)
-      if args[0] != orig_arg
-        debug_log("Translated '#{orig_arg}' to '#{args[0]}'")
+      if args[0].instance_of?(String)
+        orig_arg = args[0]
+        args[0] = translate(args[0], **@opts)
+        if args[0] != orig_arg
+          debug_log("Translated '#{orig_arg}' to '#{args[0]}'")
+        end
+        # Dogtail 2+ does not include markup like <b>...</b>
+        args[0] = drop_markup(args[0])
       end
       args_str = self.class.args_to_s(*args, **kwargs)
       method_call = "#{method}(#{args_str})"
@@ -318,13 +318,6 @@ module Dogtail
 
     def parent
       Node.new("#{@var}.parent", **@opts)
-    end
-
-    def get_text_selection_range(**_kwargs)
-      # Assumes there is only one text selection
-      run("#{@var}.queryText().getSelection(0)")
-        .stdout.chomp
-        .match(/\((\d+), (\d+)\)/).captures.map(&:to_i)
     end
   end
 
@@ -396,6 +389,10 @@ module Dogtail
 
     def position
       get_field('position')[1...-1].split(', ').map(&:to_i)
+    end
+
+    def set_selection(start, finish)
+      call_tree_node_method('set_selection', 0, start, finish)
     end
 
     def print_parents

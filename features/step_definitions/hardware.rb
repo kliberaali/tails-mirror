@@ -73,7 +73,7 @@ end
 
 Then /^the Greeter recommends reinstalling Tails due to partitioning errors$/ do
   greeter.child(
-    'Errors were detected in the partitioning of your Tails USB stick.\n\n' \
+    "Errors were detected in the partitioning of your Tails USB stick.\n\n" \
     'Try reinstalling Tails. If the error persists, reinstall on a new USB stick.',
     roleName: 'label'
   )

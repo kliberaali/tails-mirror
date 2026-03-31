@@ -128,7 +128,7 @@ end
 
 def tails_installer_selected_device
   @installer.child('Target USB stick:', roleName: 'label').parent
-            .child('', roleName: 'combo box', recursive: false).name
+            .child(roleName: 'combo box', recursive: false).name
 end
 
 def tails_installer_is_device_selected?(name)
@@ -137,7 +137,7 @@ def tails_installer_is_device_selected?(name)
 end
 
 def tails_installer_match_status(pattern)
-  @installer.child('', roleName: 'text').text[pattern]
+  @installer.child(roleName: 'text').text[pattern]
 end
 
 When /^I start Tails Installer$/ do
@@ -194,10 +194,15 @@ When /^I (install|reinstall|upgrade) Tails( with Persistent Storage)? (?:to|on) 
   # "Clone the current Persistent Storage (requires reinstall)".
   begin
     clone_persistence_button = @installer
-                               .child('Clone the current Persistent Storage.*',
-                                      roleName: 'check box',
-                                      retry:    false)
-    sensitive = clone_persistence_button.sensitive?
+                                 .children(roleName: 'check box')
+                                 .find do |n|
+      /Clone the current Persistent Storage.*/.match(n.name)
+    end
+    sensitive = if clone_persistence_button.nil?
+                  false
+                else
+                  clone_persistence_button.sensitive?
+                end
   rescue Dogtail::Failure
     sensitive = false
   end

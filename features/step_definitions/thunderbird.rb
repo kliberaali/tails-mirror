@@ -13,11 +13,11 @@ end
 def thunderbird_inbox
   folder_view = thunderbird_main.child($config['Thunderbird']['address'],
                                        roleName: 'tree item')
-  # Dogtail mangles the regexps we pass it, which we have to workaround,
-  # hence the suboptimal regexp below (the simpler /^Inbox( .*)?$/ would
-  # not work). For details, see
-  # https://gitlab.tails.boum.org/tails/tails/-/issues/19928#note_215864
-  folder_view.child(/^Inbox|Inbox (.*)$/, roleName: 'tree item')
+  try_for(30) do
+    folder_view.children(roleName: 'tree item').find do |n|
+      /^Inbox( .*)?$/.match(n.name)
+    end
+  end
 end
 
 When /^I start Thunderbird$/ do

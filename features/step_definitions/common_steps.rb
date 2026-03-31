@@ -386,6 +386,10 @@ def add_early_boot_hook(&block)
 end
 
 def wait_for_ponytail(user: LIVE_USER, timeout: 60)
+  # TODO: set a unique dogtail.config.config.debug_file per user
+  # instead of this permission-based workaround.
+  $vm.execute_successfully('touch /tmp/dogtail_debug.log')
+  $vm.execute_successfully('chmod 666 /tmp/dogtail_debug.log')
   try_for(timeout) do
     $vm.execute(
       'dbus-send --session --print-reply ' \
@@ -814,7 +818,7 @@ def deal_with_polkit_prompt(password, **opts)
   opts[:expect_success] = true if opts[:expect_success].nil?
   opts[:title] = 'Authentication Required' if opts[:title].nil?
   dialog = gnome_shell_unlock_dialog(opts[:title])
-  dialog.child('', roleName: 'password text').text = password
+  dialog.child(roleName: 'password text').text = password
   @screen.press('Return')
   if opts[:expect_success]
     try_for(20) { !gnome_shell_unlock_dialog?(opts[:title]) }

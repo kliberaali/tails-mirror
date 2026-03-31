@@ -500,6 +500,7 @@ end
 
 # Drop valid markup (i.e. with balanced tags) like "<b>text</b>" → "text"
 def drop_markup(str)
+  return str if str.nil?
   done, first_tag, rest = str.partition(%r{<([^/>]+)>})
   return str if first_tag.empty?
 
