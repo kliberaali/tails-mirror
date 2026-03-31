@@ -141,18 +141,18 @@ You can use &lt;i&gt;obfs4&lt;/i&gt; and &lt;i&gt;WebTunnel&lt;/i&gt; bridges in
         <property name="margin-top">18</property>
         <property name="orientation">vertical</property>
         <child>
-          <object class="GtkRadioButton" id="step_bridge_radio_default">
+          <object class="GtkBox" id="step_bridge_box_default">
             <property name="visible">True</property>
-            <property name="can-focus">True</property>
-            <property name="receives-default">False</property>
-            <property name="margin-bottom">12</property>
-            <property name="draw-indicator">True</property>
-            <property name="group">step_bridge_radio_none</property>
-            <signal name="toggled" handler="cb_step_bridge_radio_changed" swapped="no"/>
+            <property name="can-focus">False</property>
             <child>
-              <object class="GtkBox">
+              <object class="GtkRadioButton" id="step_bridge_radio_default">
                 <property name="visible">True</property>
-                <property name="can-focus">False</property>
+                <property name="can-focus">True</property>
+                <property name="receives-default">False</property>
+                <property name="margin-bottom">12</property>
+                <property name="draw-indicator">True</property>
+                <property name="group">step_bridge_radio_none</property>
+                <signal name="toggled" handler="cb_step_bridge_radio_changed" swapped="no"/>
                 <child>
                   <object class="GtkLabel" id="step_bridge_default_label">
                     <property name="visible">True</property>
@@ -160,42 +160,36 @@ You can use &lt;i&gt;obfs4&lt;/i&gt; and &lt;i&gt;WebTunnel&lt;/i&gt; bridges in
                     <property name="halign">start</property>
                     <property name="label" translatable="yes">Use a _default bridge</property>
                     <property name="use-underline">True</property>
-                    <accessibility>
-                      <relation type="label-for" target="step_bridge_combo"/>
-                    </accessibility>
                   </object>
-                  <packing>
-                    <property name="expand">False</property>
-                    <property name="fill">True</property>
-                    <property name="position">0</property>
-                  </packing>
-                </child>
-                <child>
-                  <object class="GtkComboBoxText" id="step_bridge_combo">
-                    <property name="visible">True</property>
-                    <property name="sensitive">False</property>
-                    <property name="can-focus">False</property>
-                    <property name="halign">center</property>
-                    <property name="valign">start</property>
-                    <property name="margin-start">12</property>
-                    <property name="active">0</property>
-                    <property name="button-sensitivity">on</property>
-                    <items>
-                      <item id="obfs4" translatable="yes">obfs4 (recommended)</item>
-                      <item id="webtunnel" translatable="yes">WebTunnel</item>
-                      <item id="snowflake" translatable="yes">Snowflake</item>
-                    </items>
-                    <accessibility>
-                      <relation type="labelled-by" target="step_bridge_default_label"/>
-                    </accessibility>
-                  </object>
-                  <packing>
-                    <property name="expand">True</property>
-                    <property name="fill">True</property>
-                    <property name="position">1</property>
-                  </packing>
                 </child>
               </object>
+              <packing>
+                <property name="expand">False</property>
+                <property name="fill">True</property>
+                <property name="position">0</property>
+              </packing>
+            </child>
+            <child>
+              <object class="GtkComboBoxText" id="step_bridge_combo">
+                <property name="visible">True</property>
+                <property name="sensitive">False</property>
+                <property name="can-focus">False</property>
+                <property name="halign">center</property>
+                <property name="valign">start</property>
+                <property name="margin-start">12</property>
+                <property name="active">0</property>
+                <property name="button-sensitivity">on</property>
+                <items>
+                  <item id="obfs4" translatable="yes">obfs4 (recommended)</item>
+                  <item id="webtunnel" translatable="yes">WebTunnel</item>
+                  <item id="snowflake" translatable="yes">Snowflake</item>
+                </items>
+              </object>
+              <packing>
+                <property name="expand">True</property>
+                <property name="fill">True</property>
+                <property name="position">2</property>
+              </packing>
             </child>
           </object>
           <packing>
@@ -224,7 +218,6 @@ You can use &lt;i&gt;obfs4&lt;/i&gt; and &lt;i&gt;WebTunnel&lt;/i&gt; bridges in
             <property name="visible">True</property>
             <property name="can-focus">False</property>
             <property name="halign">start</property>
-            <property name="orientation">horizontal</property>
             <child>
               <object class="GtkRadioButton" id="step_bridge_radio_moat">
                 <property name="visible">True</property>
