@@ -1,0 +1,28 @@
+#!/bin/sh
+
+set -e
+set -u
+set -x
+
+echo "Installing Dogtail"
+
+WORKDIR=$(mktemp -d)
+(
+    cd "${WORKDIR}"
+
+    # By default DNS is set up to use Tor, which we aren't running at
+    # build time. So let's use OpenDNS temporarily.
+    mv /etc/resolv.conf /etc/resolv.conf.orig
+    echo 'nameserver 208.67.220.220' > /etc/resolv.conf
+
+    /usr/bin/git clone 'https://gitlab.com/dogtail/dogtail.git'
+
+    # Restore DNS
+    mv /etc/resolv.conf.orig /etc/resolv.conf
+
+    cd dogtail
+    git checkout v2.0.2
+    cp -r dogtail /usr/lib/python3/dist-packages/
+    chmod -R a+rX /usr/lib/python3/dist-packages/dogtail
+)
+rm -r "${WORKDIR}"

@@ -351,9 +351,11 @@ spice-vdagent
 wireless-regdb
 
 ### Automated test suite
-python3-dogtail
+gnome-ponytail-daemon
+python3-pyatspi
 python3-serial
 python3-systemd
+python3-xlib
 xdotool
 
 # Enable Electrum's Ledger hardware wallet support
