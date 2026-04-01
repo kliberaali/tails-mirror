@@ -778,7 +778,7 @@ class StepConnectProgressMixin:
                     valid_types=[self.state["bridge"]["default_method"]]
                 )
                 self.builder.get_object("step_progress_label_status").set_text(
-                    _("Connecting to Tor with default bridges…")
+                    _("Connecting to Tor with built-in bridges…")
                 )
             elif self.state["bridge"].get("kind", "") == "moat":
                 settings = self.state["bridge"]["moat_settings"].pop(0)
@@ -810,7 +810,7 @@ class StepConnectProgressMixin:
                 valid_types=self.app.supported_bridge_types
             )
             self.builder.get_object("step_progress_label_status").set_text(
-                _("Connecting to Tor with default bridges…")
+                _("Connecting to Tor with built-in bridges…")
             )
             _apply_proxy()
             self.connection_progress.set_fraction(

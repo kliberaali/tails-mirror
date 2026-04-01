@@ -105,7 +105,7 @@
         <property name="halign">start</property>
         <property name="label" translatable="yes">Bridges are secret Tor relays. Use a bridge as your first Tor relay if accessing Tor is blocked from where you are.
 
-You can use &lt;i&gt;obfs4&lt;/i&gt; and &lt;i&gt;WebTunnel&lt;/i&gt; bridges in Tails.
+You can use &lt;i&gt;obfs4&lt;/i&gt;, &lt;i&gt;WebTunnel&lt;/i&gt;, and &lt;i&gt;Snowflake&lt;/i&gt; bridges in Tails.
 </property>
         <property name="use-markup">True</property>
         <property name="wrap">True</property>
@@ -158,7 +158,7 @@ You can use &lt;i&gt;obfs4&lt;/i&gt; and &lt;i&gt;WebTunnel&lt;/i&gt; bridges in
                     <property name="visible">True</property>
                     <property name="can-focus">False</property>
                     <property name="halign">start</property>
-                    <property name="label" translatable="yes">Use a _default bridge</property>
+                    <property name="label" translatable="yes">Use a built-in bri_dge</property>
                     <property name="use-underline">True</property>
                   </object>
                 </child>
@@ -875,7 +875,7 @@ You can use &lt;i&gt;obfs4&lt;/i&gt; and &lt;i&gt;WebTunnel&lt;/i&gt; bridges in
                 <property name="visible">True</property>
                 <property name="can-focus">False</property>
                 <property name="halign">start</property>
-                <property name="label" translatable="yes">Error connecting to Tor with default bridges</property>
+                <property name="label" translatable="yes">Error connecting to Tor with built-in bridges</property>
                 <style>
                   <class name="step-title"/>
                 </style>
@@ -891,7 +891,7 @@ You can use &lt;i&gt;obfs4&lt;/i&gt; and &lt;i&gt;WebTunnel&lt;/i&gt; bridges in
                 <property name="visible">True</property>
                 <property name="can-focus">False</property>
                 <property name="halign">start</property>
-                <property name="label" translatable="yes">Your network is blocking access to Tor and the default bridges.</property>
+                <property name="label" translatable="yes">Your network is blocking access to Tor and the built-in bridges.</property>
                 <style>
                   <class name="step-error-header-text"/>
                 </style>
@@ -907,7 +907,7 @@ You can use &lt;i&gt;obfs4&lt;/i&gt; and &lt;i&gt;WebTunnel&lt;/i&gt; bridges in
                 <property name="visible">True</property>
                 <property name="can-focus">False</property>
                 <property name="halign">start</property>
-                <property name="label" translatable="yes">Bridge: &lt;b&gt;default bridges&lt;/b&gt;</property>
+                <property name="label" translatable="yes">Bridge: &lt;b&gt;built-in bridges&lt;/b&gt;</property>
                 <property name="use-markup">True</property>
               </object>
               <packing>
