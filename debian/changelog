@@ -4,7 +4,13 @@ tails (7.8) UNRELEASED; urgency=medium
 
  -- boyska <boyska@riseup.net>  Thu, 26 Feb 2026 12:46:59 +0100
 
-tails (7.6.1) UNRELEASED; urgency=medium
+tails (7.7) UNRELEASED; urgency=medium
+
+  * Dummy entry for next release.
+
+ -- anonym <anonym@riseup.net>  Wed, 08 Apr 2026 12:14:37 +0200
+
+tails (7.6.1) unstable; urgency=medium
 
   * Upgrade Thunderbird to 1:140.9.0esr-1~deb13u1
 
@@ -123,7 +129,7 @@ tails (7.6.1) UNRELEASED; urgency=medium
       - Builds can be disabled on Jenkins
       - CI can be configured from yaml files
 
- -- Tails developers <tails@boum.org>  Tue, 07 Apr 2026 10:48:56 +0000
+ -- Tails developers <tails@boum.org>  Tue, 07 Apr 2026 14:02:39 +0200
 
 tails (7.6) unstable; urgency=medium
 
