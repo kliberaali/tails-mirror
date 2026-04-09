@@ -7,9 +7,9 @@
                 {
                     "target-files": [
                         {
-                            "sha256": "c805de0c57b7b8bdec67d41e3432aca5a12ebae44a51cc320a7dc602a83005d0",
-                            "size": 2041577472,
-                            "url": "https://download.tails.net/tails/stable/tails-amd64-7.5/tails-amd64-7.5.img"
+                            "sha256": "9ac07e7fbd5f43ea274a0fd1bb1b73d3885c918e2754bd75d7b778cf2662b907",
+                            "size": 2033188864,
+                            "url": "https://download.tails.net/tails/stable/tails-amd64-7.6.1/tails-amd64-7.6.1.img"
                         }
                     ],
                     "type": "img"
@@ -17,15 +17,15 @@
                 {
                     "target-files": [
                         {
-                            "sha256": "3aa15d0cd26a812270ae2904abcdb18960ee5d7edbfd933116db946068f7c085",
-                            "size": 2031644672,
-                            "url": "https://download.tails.net/tails/stable/tails-amd64-7.5/tails-amd64-7.5.iso"
+                            "sha256": "126895580af9ce9bcc5ba2d9c66133907c7f99917ee4847729e1ad980de0782e",
+                            "size": 2023419904,
+                            "url": "https://download.tails.net/tails/stable/tails-amd64-7.6.1/tails-amd64-7.6.1.iso"
                         }
                     ],
                     "type": "iso"
                 }
             ],
-            "version": "7.5"
+            "version": "7.6.1"
         }
     ],
     "product-name": "Tails"

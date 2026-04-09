@@ -7,9 +7,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-12-10 00:33+0000\n"
-"PO-Revision-Date: 2026-03-01 11:37+0000\n"
-"Last-Translator: conan <conan@riseup.net>\n"
+"POT-Creation-Date: 2026-03-27 10:22+0000\n"
+"PO-Revision-Date: 2026-04-03 19:05+0000\n"
+"Last-Translator: Chre <tor@renaudineau.org>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
@@ -57,8 +57,8 @@ msgid ""
 "The Activities button [[!img lib/activities.png class=\"symbolic\" "
 "link=\"no\" alt=\"\"]]"
 msgstr ""
-"Le bouton Activités "
-"[[!img lib/activities.png class=\"symbolic\" link=\"no\" alt=\"\"]]"
+"Le bouton Activités [[!img lib/activities.png class=\"symbolic\" link=\"no\" "
+"alt=\"\"]]"
 
 #. type: Bullet: '- '
 msgid "The Apps menu"
@@ -87,16 +87,14 @@ msgid "[[!img lib/workspaces.png class=\"symbolic\" link=\"no\" alt=\"\"]]\n"
 msgstr "[[!img lib/workspaces.png class=\"symbolic\" link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
-#, fuzzy
 msgid "To open the Activities Overview, you can either:"
-msgstr "Pour ouvrir le navigateur de *Fichiers*, vous pouvez au choix :"
+msgstr "Pour ouvrir la vue d'ensemble des Activités, vous pouvez au choix :"
 
 #. type: Bullet: '- '
 msgid "Click on the Activities button."
 msgstr "Cliquer sur le bouton Activités."
 
 #. type: Bullet: '- '
-#, fuzzy
 msgid "Throw your mouse pointer to the upper-left corner of the screen."
 msgstr "Envoyer votre souris dans le coin en haut à gauche de votre écran."
 
@@ -105,8 +103,9 @@ msgid ""
 "Press the [[!img lib/start.png class=\"symbolic\" link=\"no\" "
 "alt=\"Super\"]] key on your keyboard."
 msgstr ""
-"Appuyer sur la touche [[!img lib/start.png class=\"symbolic\" link=\"no\" "
-"alt=\"Super\"]] de votre clavier."
+"Appuyer sur la touche "
+"[[!img lib/start.png class=\"symbolic\" link=\"no\" alt=\"Super\"]] de votre "
+"clavier."
 
 #. type: Plain text
 msgid ""
@@ -123,13 +122,12 @@ msgid "<h2 id=\"applications\">Apps menu</h2>\n"
 msgstr "<h2 id=\"applications\">Menu Applications</h2>\n"
 
 #. type: Plain text
-#, fuzzy
 msgid ""
 "The **Apps** menu provides launchers for the [[included software|about/"
 "features]] and GNOME utilities."
 msgstr ""
-"Le menu **Applications** rassemble des raccourcis vers les [[logiciels "
-"inclus dans Tails|about/features]] et vers les utilitaires GNOME."
+"Le menu **Applications** rassemble des raccourcis vers les "
+"[[logiciels inclus dans Tails|about/features]] et vers les utilitaires GNOME."
 
 #. type: Plain text
 #, no-wrap
@@ -413,26 +411,28 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
-msgstr "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
+msgid "  [[!img lib/apps/secrets.png link=\"no\" alt=\"\"]]\n"
+msgstr "  [[!img lib/apps/secrets.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"  <p><b><i>KeePassXC</i></b> allows you to store and manage secure\n"
+"  <p>The <b><i>Secrets</i></b> password manager allows you to store and manage secure\n"
 "  passwords.</p>\n"
 msgstr ""
-"  <p><b><i>KeePassXC</i></b> vous permet de stocker et de gérer des mots de passe\n"
+"  <p>Le gestionnaire de mots de passe <b><i>Secrets</i></b> vous permet de "
+"stocker et de gérer des mots de passe\n"
 "  sûrs.</p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"  <p>See [[managing passwords with\n"
-"  <i>KeePassXC</i>|encryption_and_privacy/manage_passwords]].</p>\n"
+"  <p>See [[managing passwords using the\n"
+"  <i>Secrets</i>|encryption_and_privacy/manage_passwords]] password manager.</p>\n"
 msgstr ""
-"  <p>Voir [[gérer des mots de passe avec\n"
-"  <i>KeePassXC</i>|encryption_and_privacy/manage_passwords]].</p>\n"
+"  <p>Voir [[gérer des mots de passe avec le\n"
+"  gestionnaire de mots de passe <i>Secrets</i>|encryption_and_privacy/"
+"manage_passwords]].</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -446,6 +446,10 @@ msgid ""
 "  files, create folders, and [[connect to SSH or SFTP\n"
 "  servers|desktop#files]].</p>\n"
 msgstr ""
+"  <p>Le navigateur de <b><i>Fichiers</i></b> vous permet de parcourir et "
+"d'organiser vos\n"
+"  fichiers, de créer des dossiers et de vous [[connecter à des serveurs\n"
+"  SSH ou SFTP|desktop#files]].</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -476,13 +480,13 @@ msgid ""
 "[[See our documentation on *Onion Circuits*.|anonymous_internet/tor/"
 "circuits]]"
 msgstr ""
-"[[Voir notre documentation traitant de *Circuits oignon*.|anonymous_internet/"
+"[[Voir notre documentation traitant de *Circuits onion*.|anonymous_internet/"
 "tor/circuits]]"
 
 #. type: Plain text
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "<h2 id=\"accessibility\">Accessibility menu</h2>\n"
-msgstr "<h2 id=\"accessibility\">Accessibilité</h2>\n"
+msgstr "<h2 id=\"accessibility\">Menu Accessibilité</h2>\n"
 
 #. type: Plain text
 msgid ""
@@ -493,9 +497,9 @@ msgstr ""
 "visuel, l'affichage de grand texte et d'autres technologies d'assistance."
 
 #. type: Plain text
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "[[!img accessibility.png class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img accessibility.png link=\"no\" alt=\"\"]]\n"
+msgstr "[[!img accessibility.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 msgid "[[See our documentation on accessibility.|accessibility]]"
@@ -515,9 +519,9 @@ msgstr ""
 "clavier et la méthode de saisie pour l'écriture non-latine."
 
 #. type: Plain text
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "[[!img keyboard.png class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img keyboard.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img keyboard.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -535,9 +539,9 @@ msgstr ""
 "votre ordinateur."
 
 #. type: Plain text
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "[[!img system-with-wired.png class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img system-with-wired.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img system-with-wired.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -564,11 +568,10 @@ msgid "<h3 id=\"screen-locker\">Screen locker</h3>\n"
 msgstr "<h3 id=\"screen-locker\">Verrouiller l'écran</h3>\n"
 
 #. type: Plain text
-#, fuzzy
 msgid "Select the **Lock Screen** button to lock your screen with a password."
 msgstr ""
-"Cliquer sur **Verrouiller l'écran** pour verrouiller votre écran avec un mot "
-"de passe."
+"Cliquez sur le bouton **Verrouiller l’écran** pour verrouiller votre écran "
+"avec un mot de passe."
 
 #. type: Bullet: '- '
 msgid ""
@@ -592,8 +595,10 @@ msgid ""
 "  administration password. To disable this behavior, execute the following\n"
 "  command in a console.</p>\n"
 msgstr ""
-"  <p>Votre écran devrait se verrouiller automatiquement après un certain temps si vous avez défini un\n"
-"  mot de passe d'administration. Pour désactiver ce comportement, exécutez la commande\n"
+"  <p>Votre écran devrait se verrouiller automatiquement après un certain "
+"temps si vous avez défini un\n"
+"  mot de passe d'administration. Pour désactiver ce comportement, exécutez "
+"la commande\n"
 "  suivante dans une console.</p>\n"
 
 #. type: Plain text
@@ -610,9 +615,9 @@ msgstr ""
 "déverrouiller votre écran lorsque vous le verrouillez pour la première fois."
 
 #. type: Plain text
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "  [[!img screen_locker.png class=\"screenshot\" alt=\"\"]]\n"
-msgstr "  [[!img screen_locker.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img screen_locker.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -688,18 +693,18 @@ msgstr ""
 "luminosité"
 
 #. type: Plain text
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "  [[!img light.png class=\"screenshot\" alt=\"\"]]\n"
-msgstr "  [[!img light.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img light.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '- '
 msgid "A *dark* mode"
 msgstr "Le mode *sombre*"
 
 #. type: Plain text
-#, fuzzy, no-wrap
+#, no-wrap
 msgid "  [[!img dark.png class=\"screenshot\" alt=\"\"]]\n"
-msgstr "  [[!img dark.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img dark.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '- '
 msgid "A *night light* mode with warmer colors and less brightness"
@@ -730,6 +735,9 @@ msgid ""
 "<p>Night Light is unavailable when running Tails in a [[virtual\n"
 "machine|doc/advanced_topics/virtualization]].</p>\n"
 msgstr ""
+"<p>Le Mode nuit n'est pas disponible lorsque Tails fonctionne dans une [["
+"machine\n"
+"virtuelle|doc/advanced_topics/virtualization]].</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -742,10 +750,10 @@ msgid ""
 "keyboard shortcuts](https://help.gnome.org/gnome-help/shell-keyboard-"
 "shortcuts.html)  or use the *Settings* utility in Tails:"
 msgstr ""
-"Pour en savoir plus sur les raccourcis clavier dans GNOME, consultez "
-"[GNOME Help : Les raccourcis clavier utiles](https://help.gnome.org/"
-"gnome-help/shell-keyboard-shortcuts.html) (en anglais) ou utilisez "
-"*Paramètres* dans Tails :"
+"Pour en savoir plus sur les raccourcis clavier dans GNOME, consultez [GNOME "
+"Help : Les raccourcis clavier utiles](https://help.gnome.org/gnome-help/"
+"shell-keyboard-shortcuts.html) (en anglais) ou utilisez *Paramètres* dans "
+"Tails :"
 
 #. type: Bullet: '1. '
 msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Settings**."
@@ -783,20 +791,17 @@ msgstr ""
 "protocole de transfert de fichiers SSH) :"
 
 #. type: Bullet: '1. '
-#, fuzzy
 msgid "Choose **Network** in the sidebar of the *Files* browser."
 msgstr ""
-"Choisissez **Autres emplacements** dans la partie latérale du navigateur de "
-"*Fichiers*."
+"Choisissez **Réseau** dans la barre latérale du navigateur de *Fichiers*."
 
 #. type: Bullet: '1. '
-#, fuzzy
 msgid ""
 "Specify an SSH or SFTP server in the **Server address** field at the bottom "
 "of the right pane. For example:"
 msgstr ""
-"Indiquez un serveur SFTP dans <span class=\"guilabel\">Connexion à un "
-"serveur</span> en bas de la partie droite. Par exemple :"
+"Spécifiez un serveur SSH ou SFTP dans le champ **Adresse du serveur** en bas "
+"du panneau de droite. Par exemple :"
 
 #. type: Plain text
 #, no-wrap
@@ -806,6 +811,10 @@ msgstr "       ssh://user@example.com/\n"
 #. type: Bullet: '1. '
 msgid "Click **Connect**."
 msgstr "Cliquez sur **Se connecter**."
+
+#, no-wrap
+#~ msgid "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
+#~ msgstr "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
 
 #~ msgid "The <b>Activities</b> button"
 #~ msgstr "Le bouton <b>Activités</b>"
