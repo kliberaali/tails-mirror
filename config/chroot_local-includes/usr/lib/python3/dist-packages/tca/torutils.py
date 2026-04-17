@@ -415,7 +415,9 @@ class TorConnectionConfig:
                 config.proxy = TorConnectionProxy.noproxy()
         return config
 
-    def to_dict(self, include_default_bridges: bool = True, include_bridges: bool = True) -> dict:
+    def to_dict(
+        self, include_default_bridges: bool = True, include_bridges: bool = True
+    ) -> dict:
         data = {
             "bridges": self.bridges,
             "proxy": self.proxy.to_dict() if self.proxy is not None else None,
@@ -524,7 +526,7 @@ class TorLauncherUtils:
             "tor": self.tor_connection_config.to_dict(
                 # We only want to persist custom bridges, not the default ones
                 include_default_bridges=False,
-                include_bridges=include_bridges
+                include_bridges=include_bridges,
             )
         }
 
