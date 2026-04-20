@@ -20,6 +20,16 @@ OUTPUT="${INPUT}.lz4"
 /usr/local/bin/jsonlz4 -c < "${INPUT}" > "${OUTPUT}"
 
 # Create an AppArmor profile for the Unsafe Browser
+#
+# Explanations:
+#
+#  - Remove abstractions/dbus-session* includes, to block D-Bus
+#    session access: access to the D-Bus session is a complete sandbox
+#    escape, and our analysis on tails/tails#21439 concluded that
+#    *without* this sandbox escape, our "AppArmor profile works fine,
+#    is not wide open, adds some plausibly meaningful security, and
+#    does not make UX too bad. So it looks like it's worth salvaging".
+#
 cp -a "${TBB_INSTALL}/firefox.real" "${TBB_INSTALL}/firefox.unsafe-browser"
 sed \
   --regexp-extended \
@@ -30,4 +40,5 @@ sed \
   -e 's@deny /etc/hosts r,@/etc/hosts r,@' \
   -e 's@deny /etc/nsswitch.conf r,@/etc/nsswitch.conf r,@' \
   -e 's@^}$@\n  /usr/share/tails/chroot-browsers/unsafe-browser/extensions/* r,\n}@' \
+  -e '/abstractions[/]dbus-session/d' \
   /etc/apparmor.d/torbrowser.Browser.firefox > /etc/apparmor.d/unsafe-browser
