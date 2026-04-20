@@ -1,7 +1,12 @@
 #include <tunables/global>
 
 /usr/bin/onionshare {
-  #include <abstractions/dbus-session-strict>
+  # Do *not* add full access to the D-Bus session (e.g. on Debian 13,
+  # via abstractions/dbus-session or its equivalent there
+  # abstractions/dbus-session-strict; or via abstractions/dbus-session
+  # on Debian 14+): OnionShare does not really need access to the
+  # D-Bus session, and full access to it is a complete sandbox escape.
+
   #include <abstractions/gnome>
   #include <abstractions/ibus>
   #include <abstractions/onionshare>
@@ -30,6 +35,9 @@
   # Accessibility support
   owner /{,var/}run/user/*/at-spi2-*/ rw,
   owner /{,var/}run/user/*/at-spi2-*/** rw,
+
+  # Required because we deny access to the D-Bus user session
+  /etc/machine-id r,
 
   #include <local/usr.bin.onionshare>
 }
