@@ -1,18 +1,9 @@
 tails (7.10) UNRELEASED; urgency=medium
 
-  [ anonym ]
-  * Dummy entry for next release.
-
   [ boyska ]
   * Dummy entry for next release.
 
  -- boyska <boyska@riseup.net>  Thu, 30 Apr 2026 13:32:00 +0200
-
-tails (7.8) UNRELEASED; urgency=medium
-
-  * Dummy entry for next release.
-
- -- intrigeri <intrigeri@debian.org>  Mon, 11 May 2026 15:21:23 +0000
 
 tails (7.7.3) unstable; urgency=medium
 
