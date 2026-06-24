@@ -6,16 +6,16 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-06-03 00:30+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"POT-Creation-Date: 2025-12-09 23:58+0000\n"
+"PO-Revision-Date: 2026-01-23 15:29+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -129,13 +129,21 @@ msgid "<h1 id=\"upgrade\">Doing a manual upgrade</h1>\n"
 msgstr "<h1 id=\"upgrade\">Fer una actualització manual</h1>\n"
 
 #. type: Plain text
+#, no-wrap
+msgid "<!-- Indented to deduplicate with same sentence earlier. -->\n"
+msgstr "<!-- Indented to deduplicate with same sentence earlier. -->\n"
+
+#. type: Plain text
+#, fuzzy, no-wrap
+#| msgid ""
+#| "   Doing a manual upgrade of your broken Tails might allow you to start your\n"
+#| "   USB stick again and use your Persistent Storage like before.\n"
 msgid ""
-"Doing a manual upgrade of your broken Tails might allow you to start your "
-"USB stick again and use your Persistent Storage like before."
+"   Doing a manual upgrade of your broken Tails might allow you to start your USB\n"
+"   stick again and use your Persistent Storage like before.\n"
 msgstr ""
-"Fer una actualització manual del vostre Tails trencat, us pot permetre "
-"tornar a iniciar el vostre llapis USB i utilitzar el vostre Emmagatzematge "
-"Persistent com abans."
+"   Fer una actualització manual del vostre Tails trencat, us pot permetre iniciar el vostre\n"
+"   llapis USB de nou i utilitzar el vostre Emmagatzematge Persistent com abans.\n"
 
 #. type: Plain text
 msgid "Refer to our instructions on how to do a manual upgrade, either:"
@@ -172,16 +180,6 @@ msgstr ""
 #, no-wrap
 msgid "<h1 id=\"rsync\">Unlocking from another Tails and copying using <span class=\"code\">rsync</span></h1>\n"
 msgstr "<h1 id=\"rsync\">Desbloqueig des d'un altre Tails i còpia mitjançant <span class=\"code\">rsync</span></h1>\n"
-
-#. type: Plain text
-msgid ""
-"If doing a manual upgrade doesn't work, you might be able to unlock your "
-"Persistent Storage from another Tails USB stick and copy its content using "
-"`rsync` on the command line."
-msgstr ""
-"Si fer una actualització manual no funciona, és possible que pugueu "
-"desbloquejar el vostre Emmagatzematge Persistent des d'un altre llapis USB "
-"de Tails i copiar-ne el contingut mitjançant `rsync` a la línia d'ordres."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -246,9 +244,12 @@ msgid "   </div>\n"
 msgstr "   </div>\n"
 
 #. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "Choose **Applications**&nbsp;▸ **Accessories**&nbsp;▸ **Files** to open "
+#| "the *Files* browser."
 msgid ""
-"Choose **Applications**&nbsp;▸ **Accessories**&nbsp;▸ **Files** to open the "
-"*Files* browser."
+"Choose **Apps&nbsp;▸ Accessories&nbsp;▸ Files** to open the *Files* browser."
 msgstr ""
 "Trieu **Aplicacions**&nbsp;▸ **Accessoris**&nbsp;▸ **Fitxers** per obrir el "
 "navegador de *Fitxers*."
@@ -293,22 +294,23 @@ msgstr ""
 "   <p>Si no apareix cap volum encriptat, proveu de [[recuperar una imatge de partició\n"
 "   utilitzant eines forenses|recover#image]].</p>\n"
 
-#. type: Plain text
-#, no-wrap
-msgid ""
-"1. Choose\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Root Terminal</span>\n"
-"   </span>\n"
-"   to open a terminal with administration rights.\n"
+#. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "1. Choose\n"
+#| "   <span class=\"menuchoice\">\n"
+#| "     **Applications**&nbsp;▸\n"
+#| "     **System Tools**&nbsp;▸\n"
+#| "     **Root Terminal**\n"
+#| "   </span>\n"
+#| "   to open a terminal with administration rights.\n"
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Console**."
 msgstr ""
 "1. Trieu\n"
 "   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Aplicacions</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Eines del sistema</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Terminal d'administrador</span>\n"
+"     **Aplicacions**&nbsp;▸\n"
+"     **Eines del sistema**&nbsp;▸\n"
+"     **Terminal d'administrador**\n"
 "   </span>\n"
 "   per obrir un terminal amb drets d'administració.\n"
 
@@ -322,8 +324,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
-msgstr "   <p class=\"command-root\">rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
+msgid "   <p class=\"command\">sudo rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
+msgstr "   <p class=\"command\">sudo rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -345,19 +347,24 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   You can now eject the <span class=\"guilabel\">TailsData</span> volume in the\n"
-"   <span class=\"application\">Files</span> browser and unplug the USB stick that\n"
+"   You can now eject the **TailsData** volume in the\n"
+"   *Files* browser and unplug the USB stick that\n"
 "   has your broken Tails on it.\n"
 msgstr ""
-"   Ara podeu expulsar el volum <span class=\"guilabel\">TailsData</span> del\n"
-"   navegador de <span class=\"application\">Fitxers</span> i desconnectar el llapis USB que\n"
+"   Ara podeu expulsar el volum **TailsData** del\n"
+"   navegador de *Fitxers* i desconnectar el llapis USB que\n"
 "   conté el vostre Tails trencat.\n"
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "You can also explore the content of the Persistent Storage on your broken "
+#| "Tails from the *Files* browser. To do so, execute the following command "
+#| "from the *Root Terminal*:"
 msgid ""
 "You can also explore the content of the Persistent Storage on your broken "
 "Tails from the *Files* browser. To do so, execute the following command from "
-"the *Root Terminal*:"
+"the *Console*."
 msgstr ""
 "També podeu explorar el contingut de l'Emmagatzematge Persistent al vostre "
 "Tails trencat des del navegador de *Fitxers*. Per fer-ho, executeu l'ordre "
@@ -365,24 +372,13 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">nautilus</p>\n"
-msgstr "   <p class=\"command-root\">nautilus</p>\n"
+msgid "   <p class=\"command\">nautilus admin:/media/amnesia/TailsData/</p>\n"
+msgstr "   <p class=\"command\">nautilus admin:/media/amnesia/TailsData/</p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"image\">Recovering from a partition image using forensics tools</h1>\n"
 msgstr "<h1 id=\"image\">Recuperació d'una imatge de partició mitjançant eines forenses</h1>\n"
-
-#. type: Plain text
-msgid ""
-"If unlocking your Persistent Storage from another Tails USB stick fails, you "
-"might be able to recover some or most of your data from a partition image "
-"using advanced forensics tools."
-msgstr ""
-"Si falla el desbloqueig del vostre Emmagatzematge Persistent d'un altre "
-"llapis USB de Tails, és possible que pugueu recuperar part o la majoria de "
-"les vostres dades d'una imatge de partició mitjançant eines forenses "
-"avançades."
 
 #. type: Plain text
 msgid ""
@@ -427,6 +423,34 @@ msgstr ""
 "   Proveu la tècnica per [[copiar la imatge de la partició a un nou llapis\n"
 "   USB|fsck#copy]] primer, després la tècnica utilitzant\n"
 "   l'[[*Autopsy*|fsck#autopsia]].\n"
+
+#~ msgid ""
+#~ "If doing a manual upgrade doesn't work, you might be able to unlock your "
+#~ "Persistent Storage from another Tails USB stick and copy its content "
+#~ "using `rsync` on the command line."
+#~ msgstr ""
+#~ "Si fer una actualització manual no funciona, és possible que pugueu "
+#~ "desbloquejar el vostre Emmagatzematge Persistent des d'un altre llapis "
+#~ "USB de Tails i copiar-ne el contingut mitjançant `rsync` a la línia "
+#~ "d'ordres."
+
+#~ msgid ""
+#~ "If unlocking your Persistent Storage from another Tails USB stick fails, "
+#~ "you might be able to recover some or most of your data from a partition "
+#~ "image using advanced forensics tools."
+#~ msgstr ""
+#~ "Si falla el desbloqueig del vostre Emmagatzematge Persistent d'un altre "
+#~ "llapis USB de Tails, és possible que pugueu recuperar part o la majoria "
+#~ "de les vostres dades d'una imatge de partició mitjançant eines forenses "
+#~ "avançades."
+
+#~ msgid ""
+#~ "Doing a manual upgrade of your broken Tails might allow you to start your "
+#~ "USB stick again and use your Persistent Storage like before."
+#~ msgstr ""
+#~ "Fer una actualització manual del vostre Tails trencat, us pot permetre "
+#~ "tornar a iniciar el vostre llapis USB i utilitzar el vostre "
+#~ "Emmagatzematge Persistent com abans."
 
 #, no-wrap
 #~ msgid "<!-- XXX: These instructions should be kept in sync with backup.mdwn -->\n"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails Translation\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
+"POT-Creation-Date: 2026-03-18 09:16+0000\n"
 "PO-Revision-Date: 2024-10-10 15:09+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: Tails Translation <tails-l10n@boum.org>\n"
@@ -40,6 +40,12 @@ msgstr ""
 msgid ""
 "However, Tails, like Debian, includes closed source binary firmware in order "
 "to work on as much hardware as possible."
+msgstr ""
+
+#. type: Plain text
+msgid ""
+"Tails is a registered trademark of The Tor Project, Inc. See our [Trademark "
+"and Brand policy](https://www.torproject.org/about/trademark/)."
 msgstr ""
 
 #. type: Title =
@@ -84,9 +90,133 @@ msgid ""
 "user/14030863/)"
 msgstr ""
 
+#. type: Bullet: '- '
+msgid "Icons copied from [[!debpts gnome-icon-theme]]:"
+msgstr ""
+
+#. type: Bullet: '  - '
+msgid ""
+"[[!tails_gitweb config/chroot_local-includes/usr/share/tails/persistent-"
+"storage/icons/tps-NetworkConnections.png]]"
+msgstr ""
+
+#. type: Bullet: '  - '
+msgid ""
+"[[!tails_gitweb config/chroot_local-includes/usr/share/tails/persistent-"
+"storage/icons/tps-WelcomeScreen.png]]"
+msgstr ""
+
+#. type: Bullet: '  - '
+msgid "license: GPL-2+"
+msgstr ""
+
+#. type: Bullet: '  - '
+msgid "Copyright:"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Andreas Nilsson <nisses.mail@home.se>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Hylke Bons <h.bons@student.rug.nl>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Jakub Steiner <jimmac@novell.com>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Josef Vybíral <cornelius@vybiral.info>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Lapo Calamandrei <calamandrei@gmail.com>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Luca Ferretti <elle.uca@libero.it>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Ricardo González <rick@jinlabs.com>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Riccardo Buzzotta <raozuzu@yahoo.it>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Rodney Dawes <dobey@novell.com>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Tuomas Kuosmanen <tigert@gimp.org>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Ulisse Perusin <uli.peru@gmail.com>"
+msgstr ""
+
+#. type: Bullet: '- '
+msgid "Forge JS library"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  - license: <details><summary>New BSD License (3-clause)</summary><pre>\n"
+"        New BSD License (3-clause)\n"
+"        Copyright (c) 2010, Digital Bazaar, Inc.\n"
+"        All rights reserved.\n"
+"        Redistribution and use in source and binary forms, with or without\n"
+"        modification, are permitted provided that the following conditions are met:\n"
+"            * Redistributions of source code must retain the above copyright\n"
+"              notice, this list of conditions and the following disclaimer.\n"
+"            * Redistributions in binary form must reproduce the above copyright\n"
+"              notice, this list of conditions and the following disclaimer in the\n"
+"              documentation and/or other materials provided with the distribution.\n"
+"            * Neither the name of Digital Bazaar, Inc. nor the\n"
+"              names of its contributors may be used to endorse or promote products\n"
+"              derived from this software without specific prior written permission.\n"
+"        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\n"
+"        ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\n"
+"        WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n"
+"        DISCLAIMED. IN NO EVENT SHALL DIGITAL BAZAAR BE LIABLE FOR ANY\n"
+"        DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\n"
+"        (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;\n"
+"        LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND\n"
+"        ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n"
+"        (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS\n"
+"        SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+"    </pre></details>\n"
+"  - Copyright:\n"
+"    - 2010 - present: Digital Bazaar, Inc.\n"
+msgstr ""
+
 #. type: Title =
 #, no-wrap
 msgid "Website"
+msgstr ""
+
+#. type: Plain text
+msgid "This website uses the following fonts:"
+msgstr ""
+
+#. type: Bullet: '- '
+msgid ""
+"[Source Sans 3](https://fonts.google.com/specimen/Source+Sans+3/license), "
+"copyright 2010&ndash;2020 [Adobe Systems Incorporated](http://"
+"www.adobe.com/), licensed under the [SIL Open Font License, Version 1.1]"
+"(https://openfontlicense.org/open-font-license-official-text/)."
+msgstr ""
+
+#. type: Bullet: '- '
+msgid ""
+"[Source Code Pro](https://fonts.google.com/specimen/Source+Code+Pro/"
+"license)  copyright 2010&ndash;2020 [Adobe Systems Incorporated](http://"
+"www.adobe.com/), licensed under the [SIL Open Font License, Version 1.1]"
+"(https://openfontlicense.org/open-font-license-official-text/)."
 msgstr ""
 
 #. type: Plain text
@@ -103,19 +233,6 @@ msgstr ""
 
 #. type: Bullet: '- '
 msgid "Debian logo: Copyright (c) 1999 Software in the Public Interest."
-msgstr ""
-
-#. type: Bullet: '- '
-msgid ""
-"Onion logo: registered trademark of The Tor Project, Inc.; the Tails project "
-"is authorized to use it under certain conditions; licensed under Creative "
-"Commons Attribution 3.0 United States License."
-msgstr ""
-
-#. type: Bullet: '- '
-msgid ""
-"[Forge](https://github.com/digitalbazaar/forge/), copyright Digital Bazaar, "
-"Inc."
 msgstr ""
 
 #. type: Bullet: '- '
@@ -140,8 +257,8 @@ msgid ""
 "under the [Creative Commons Attribution-ShareAlike 4.0 International License]"
 "(https://creativecommons.org/licenses/by-sa/4.0/), copyright [Odile "
 "Carabantes](https://studiomoare.com/) and Enso Studio ([source](https://"
-"gitlab.tails.boum.org/tails/ux/-/raw/master/boot%20menu%20key/animation."
-"rar)  for Adobe Illustrator and Adobe Premiere)."
+"gitlab.tails.boum.org/tails/ux/-/raw/master/boot%20menu%20key/"
+"animation.rar)  for Adobe Illustrator and Adobe Premiere)."
 msgstr ""
 
 #. type: Bullet: '- '

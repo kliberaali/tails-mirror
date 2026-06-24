@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-06-03 00:30+0000\n"
+"POT-Creation-Date: 2026-03-18 09:17+0000\n"
+"PO-Revision-Date: 2026-04-06 12:18+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -50,8 +50,8 @@ msgstr "[[!meta script=\"install/inc/js/download\"]]\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!meta script=\"install/inc/js/forge.sha256.min\"]]\n"
-msgstr "[[!meta script=\"install/inc/js/forge.sha256.min\"]]\n"
+msgid "[[!meta script=\"install/inc/js/forge.min\"]]\n"
+msgstr "[[!meta script=\"install/inc/js/forge.min\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -89,39 +89,27 @@ msgstr ""
 "Per obtenir instruccions detallades, consulteu la documentació d'Ubuntu:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Burning from Windows](https://help.ubuntu.com/community/"
-#| "BurningIsoHowto#Burning_from_Windows)"
 msgid ""
 "[Burning from Windows](https://help.ubuntu.com/community/"
 "BurningIsoHowto#Burning_from_Windows)"
 msgstr ""
-"- [Enregistrar des de Windows](https://help.ubuntu.com/community/"
+"[Enregistrar des de Windows](https://help.ubuntu.com/community/"
 "BurningIsoHowto#Burning_from_Windows) (en anglès)"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Burning from Ubuntu](https://help.ubuntu.com/community/"
-#| "BurningIsoHowto#Burning_from_Ubuntu)"
 msgid ""
 "[Burning from Ubuntu](https://help.ubuntu.com/community/"
 "BurningIsoHowto#Burning_from_Ubuntu)"
 msgstr ""
-"- [Enregistrar des d'Ubuntu](https://help.ubuntu.com/community/"
+"[Enregistrar des d'Ubuntu](https://help.ubuntu.com/community/"
 "BurningIsoHowto#Burning_from_Ubuntu) (en anglès)"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Burning from macOS](https://help.ubuntu.com/community/"
-#| "BurningIsoHowto#Burning_from_Mac_OS_X)"
 msgid ""
 "[Burning from macOS](https://help.ubuntu.com/community/"
 "BurningIsoHowto#Burning_from_Mac_OS_X)"
 msgstr ""
-"- [Enregistrar des de macOS](https://help.ubuntu.com/community/"
+"[Enregistrar des de macOS](https://help.ubuntu.com/community/"
 "BurningIsoHowto#Burning_from_Mac_OS_X) (en anglès)"
 
 #. type: Plain text

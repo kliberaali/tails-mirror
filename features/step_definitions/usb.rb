@@ -14,6 +14,8 @@ def get_tps_bindings(skip_links: false)
   script = [
     'from tps.configuration import features',
     'for feature in features.get_classes():',
+    '    if feature.is_masked:',
+    '        continue',
     '    for binding in feature.Bindings:',
     '        print(binding)',
   ]
@@ -53,7 +55,7 @@ end
 
 def tps_features
   c = $vm.execute_successfully('/usr/local/lib/tpscli get-features')
-  JSON.parse(c.stdout.chomp)
+  JSON.parse(c.stdout.chomp).reject { |f| tps_feature_is_masked(f) }
 end
 
 def tps_feature_is_enabled(feature, reload: true)
@@ -65,6 +67,12 @@ end
 def tps_feature_is_active(feature, reload: true)
   tps_reload if reload
   c = $vm.execute("/usr/local/lib/tpscli is-active #{feature}")
+  c.success?
+end
+
+def tps_feature_is_masked(feature, reload: true)
+  tps_reload if reload
+  c = $vm.execute("/usr/local/lib/tpscli is-masked #{feature}")
   c.success?
 end
 
@@ -144,12 +152,12 @@ When /^I start Tails Installer$/ do
   @installer_log_path = '/tmp/tails-installer.log'
   command = '/usr/local/bin/tails-installer --verbose  2>&1 ' \
             "| tee #{@installer_log_path} | logger -t tails-installer"
-  step "I run \"#{command}\" in GNOME Terminal"
+  step "I run \"#{command}\" in Console"
   @installer = Dogtail::Application.new('tails-installer')
   @installer.child('Tails Cloner', roleName: 'frame')
   # Sometimes Dogtail will find the Installer and click its window
   # before it is shown (searchShowingOnly is not perfect) which
-  # generally means clicking somewhere on the Terminal => the click is
+  # generally means clicking somewhere in Console => the click is
   # lost *and* the installer does not go to the foreground. So let's
   # wait a bit extra.
   sleep 3
@@ -324,6 +332,20 @@ Given(/^I enable persistence creation in Tails Greeter$/) do
          .toggle
 end
 
+def pretend_migration_has_succeeded(migration_id)
+  migration_dir = "#{MIGRATIONS_DIR}/#{migration_id}"
+  $vm.execute_successfully(
+    'install --directory --owner root --group amnesia --mode 0750 ' \
+    "#{MIGRATIONS_DIR} #{migration_dir}"
+  )
+  $vm.execute_successfully(
+    "install --owner root --group root /dev/null #{migration_dir}/success"
+  )
+  $vm.execute_successfully(
+    "python3 /usr/lib/python3/dist-packages/tailslib/migration.py #{migration_id}"
+  )
+end
+
 Given /^I create a persistent partition( with the default settings)?( for Additional Software)?( using the wizard that was already open)?$/ do |default_settings, asp, dontrun|
   # When creating a persistent partition for Additional Software, we
   # want to use the default settings.
@@ -340,6 +362,12 @@ Given /^I create a persistent partition( with the default settings)?( for Additi
   end
 
   enable_all_tps_features unless default_settings
+
+  # Avoid having to deal with the installation of Thunderbird racing
+  # vs. the test suite checking that all expected services have
+  # started. We've tried making these checks smarter to cope with
+  # this, and gave up.
+  pretend_migration_has_succeeded('21375-thunderbird-iteration-1')
 end
 
 Given /^I try to create a persistent partition( for Additional Software)?( using the wizard that was already open)?$/ do |asp, dontrun|
@@ -413,14 +441,13 @@ end
 
 Given /^I close the Persistent Storage app$/ do
   # Close any alerts
-  alert = persistent_storage_frontend.child(roleName: 'alert', retry: false)
-  while alert
-    alert.button('Close').click
-    begin
-      alert = persistent_storage_frontend.child(roleName: 'alert', retry: false)
-    rescue StandardError
-      alert = nil
-    end
+  loop do
+    persistent_storage_frontend.child(roleName: 'alert',
+                                      retry:    false)
+                               .button('Close')
+                               .click
+  rescue StandardError
+    break
   end
 
   # Close the main window
@@ -669,14 +696,13 @@ end
 
 Given /^I try to enable persistence( with the changed passphrase)?$/ do |with_changed_passphrase|
   passphrase_entry = greeter.child(roleName: 'password text')
-  passphrase_entry.grabFocus
   password = if with_changed_passphrase
                @changed_persistence_password
              else
                @persistence_password
              end
   passphrase_entry.text = password
-  @screen.press('Return')
+  greeter.child('Unlock Encryption', roleName: 'button').click
 end
 
 Then /^persistence is successfully enabled$/ do
@@ -718,17 +744,31 @@ Given /^I enable persistence but something goes wrong during the LUKS header upg
 end
 
 def greeter_language
-  english_label = 'English - United States'
-  german_label = 'Deutsch - Deutschland (German - Germany)'
-  try_for(30) do
-    greeter.child(english_label, roleName: 'label', retry: false)
+  settings = nil
+  values = [
     # We have to set the language to '' for English, setting it to
     # 'English' doesn't work.
-    return '', 'en'
-  rescue Dogtail::Failure
-    greeter.child(german_label, roleName: 'label', retry: false)
-    return 'German', 'de'
+    ['English - United States', ['', 'en']],
+    ['Deutsch - Deutschland (German - Germany)', ['German', 'de']],
+    ['Italiano - Italia (Italian - Italy)', ['Italian', 'it']],
+    ['Français - France (French - France)', ['French', 'fr']],
+  ]
+  try_for(30) do
+    success = false
+    values.each do |label, language_settings|
+      begin
+        greeter.child(label, roleName: 'label', retry: false)
+      rescue Dogtail::Failure
+        next
+      end
+      settings = language_settings
+      success = true
+      break
+    end
+    success
   end
+
+  settings
 end
 
 def tails_persistence_unlocked?
@@ -904,14 +944,13 @@ Then /^Tails is running from (.*) drive "([^"]+)"$/ do |bus, name|
   expected_bus = bus == 'sata' ? 'ata' : bus
   assert_equal(expected_bus, boot_device_type)
   actual_dev = boot_device
-  # The boot partition differs between an using Tails installer and
-  # isohybrids. There's also a strange case isohybrids are thought to
-  # be booting from the "raw" device, and not a partition of it
-  # (#10504).
-  expected_devs = ['', '1', '4'].map { |e| $vm.disk_dev(name) + e }
-  assert(expected_devs.include?(actual_dev),
-         "We are running from device #{actual_dev}, but for #{bus} drive " \
-         "'#{name}' we expected to run from one of #{expected_devs}")
+  expected_dev = "#{$vm.disk_dev(name)}1"
+  assert_equal(
+    expected_dev,
+    actual_dev,
+    "We are running from device #{actual_dev}, but for #{bus} drive " \
+    "'#{name}' we expected to run from  #{expected_dev}"
+  )
 end
 
 Then /^the boot device has safe access rights$/ do
@@ -1041,7 +1080,7 @@ Then /^all persistent directories(| from the old Tails version) have safe access
 end
 
 When /^I write some files expected to persist$/ do
-  tps_bind_mounts.each do |_, dir|
+  tps_bind_mounts.each_value do |dir|
     owner = $vm.execute("stat -c %U #{dir}").stdout.chomp
     assert_vmcommand_success(
       $vm.execute("touch #{dir}/XXX_persist", user: owner),
@@ -1061,7 +1100,7 @@ When /^I write some dotfile expected to persist$/ do
 end
 
 When /^I remove some files expected to persist$/ do
-  tps_bind_mounts.each do |_, dir|
+  tps_bind_mounts.each_value do |dir|
     owner = $vm.execute("stat -c %U #{dir}").stdout.chomp
     assert_vmcommand_success(
       $vm.execute("rm #{dir}/XXX_persist", user: owner),
@@ -1071,7 +1110,7 @@ When /^I remove some files expected to persist$/ do
 end
 
 When /^I write some files not expected to persist$/ do
-  tps_bind_mounts.each do |_, dir|
+  tps_bind_mounts.each_value do |dir|
     owner = $vm.execute("stat -c %U #{dir}").stdout.chomp
     assert_vmcommand_success(
       $vm.execute("touch #{dir}/XXX_gone", user: owner),
@@ -1093,7 +1132,7 @@ Then /^the expected persistent files(| created with the old Tails version) are p
     assert_not_nil($remembered_tps_bind_mounts)
     expected_mounts = $remembered_tps_bind_mounts
   end
-  expected_mounts.each do |_, dir|
+  expected_mounts.each_value do |dir|
     assert_vmcommand_success(
       $vm.execute("test -e #{dir}/XXX_persist"),
       "Could not find expected file in persistent directory #{dir}"
@@ -1143,7 +1182,7 @@ Then /^only the expected files are present on the persistence partition on USB d
     mount_point = '/'
     g.mount(luks_dev, mount_point)
     assert_not_nil($remembered_tps_bind_mounts)
-    $remembered_tps_bind_mounts.each do |dir, _|
+    $remembered_tps_bind_mounts.each_key do |dir|
       # Guestfs::exists may have a bug; if the file exists, 1 is
       # returned, but if it doesn't exist false is returned. It seems
       # the translation of C types into Ruby types is glitchy.
@@ -1384,10 +1423,9 @@ Then /^the Upgrader considers the system as up-to-date$/ do
       'systemctl --user status tails-upgrade-frontend.service',
       user: LIVE_USER
     )
-    up_to_date_regexp = 'tails-upgrade-frontend-wrapper\[[0-9]+\]: ' \
-                        'The system is up-to-date'
-    $vm.execute_successfully(
-      "journalctl | grep -q -E '#{up_to_date_regexp}'"
+    systemd_journal_includes?(
+      'The system is up-to-date',
+      matches: ['SYSLOG_IDENTIFIER=tails-upgrade-frontend-wrapper']
     )
   end
 end
@@ -1533,7 +1571,7 @@ Given /^I install a Tails USB image to the (\d+) MiB disk with GNOME Disks$/ do 
        .grabFocus
   disks.child(description: 'Drive Options', roleName: 'toggle button')
        .click
-  disks.child('Restore Disk Image…', roleName: 'push button').click
+  disks.child('Restore Disk Image…', roleName: 'button').click
   restore_dialog = disks.child('Restore Disk Image', roleName: 'dialog')
   # Open the file chooser
   @screen.press('Enter')
@@ -1556,16 +1594,40 @@ Given /^I install a Tails USB image to the (\d+) MiB disk with GNOME Disks$/ do 
   # modal dialog to be run via gtk_dialog_run() which causes the
   # application to hang when triggered via a ATSPI action. See
   # https://gitlab.gnome.org/GNOME/gtk/-/issues/1281
-  restore_dialog.child('Start Restoring…', roleName: 'push button').grabFocus
+  restore_dialog.child('Start Restoring…', roleName: 'button').grabFocus
   @screen.press('Return')
   disks.child('Information', roleName: 'alert')
-       .child('Restore', roleName: 'push button')
+       .child('Restore', roleName: 'button')
        .grabFocus
   @screen.press('Return')
   # Wait until the restoration job is finished
   job = disks.child('Job', roleName: 'label')
   try_for(180) do
     !job.showing?
+  end
+end
+
+When(/^I manually store legacy localization settings in Persistent Storage$/) do
+  base = '/live/persistence/TailsData_unlocked/greeter-settings/'
+  $vm.execute_successfully("mkdir -p #{base}")
+  settings = { 'language' => [
+                 'TAILS_LOCALE_NAME=de_DE',
+                 'IS_DEFAULT=false',
+               ],
+               'formats'  => [
+                 'TAILS_FORMATS=fr_FR',
+                 'IS_DEFAULT=false',
+               ],
+               'keyboard' => [
+                 'TAILS_XKBLAYOUT=de',
+                 'TAILS_XKBMODEL=pc105',
+                 'TAILS_XKBVARIANT=',
+                 'IS_DEFAULT=false',
+               ], }
+  settings.each do |section, contents|
+    fpath = "#{base}tails.#{section}"
+    $vm.file_overwrite(fpath, contents)
+    $vm.execute_successfully("chown Debian-gdm: #{fpath}")
   end
 end
 
@@ -1593,21 +1655,17 @@ Given /^I set all Greeter options to non-default values$/ do
   # workaround to the problem.
 end
 
-Then /^all Greeter options are set to (non-)?default values$/ do |non_default|
+Then /^all Persistent Greeter options are set to (non-)?default values$/ do |non_default|
   settings = $vm.execute_successfully(
     'grep -h "^TAILS_" /var/lib/gdm3/settings/persistent/tails.* | ' \
     'grep -v "^TAILS_.*PASSWORD" | LC_ALL=C sort'
   ).stdout
   if non_default
     expected = <<~EXPECTED
-      TAILS_FORMATS=de_DE
-      TAILS_LOCALE_NAME=de_DE
+      TAILS_FORMATS=de_BE
       TAILS_MACSPOOF_ENABLED=false
       TAILS_NETWORK=false
       TAILS_UNSAFE_BROWSER_ENABLED=false
-      TAILS_XKBLAYOUT=de
-      TAILS_XKBMODEL=pc105
-      TAILS_XKBVARIANT=
     EXPECTED
     $vm.execute_successfully(
       'grep "^TAILS_USER_PASSWORD=\'.\+\'$" ' \
@@ -1634,7 +1692,6 @@ Then /^all Greeter options are set to (non-)?default values$/ do |non_default|
 end
 
 Then /^(no )?persistent Greeter options were restored$/ do |no|
-  $language, $lang_code = greeter_language
   # Our Dogtail wrapper code automatically translates strings to $language
   settings_restored = greeter
                       .child?('Settings were loaded from the Persistent Storage.',
@@ -1693,7 +1750,7 @@ When /^I delete the data of the Persistent Folder feature$/ do
   def persistent_folder_delete_button(**opts)
     persistent_storage_main_frame.child(
       'Delete Persistent Folder data',
-      roleName: 'push button', **opts
+      roleName: 'button', **opts
     )
   end
 
@@ -1731,7 +1788,7 @@ end
 Then(/^the Welcome Screen tells me that filesystem errors were found on the Persistent Storage$/) do
   try_for(60) do
     greeter.child?('File System Errors', roleName: 'label') && \
-      greeter.child?('Repair File System', roleName: 'push button')
+      greeter.child?('Repair File System', roleName: 'button')
   end
 end
 
@@ -1795,6 +1852,12 @@ Given(/^I corrupt the Persistent Storage filesystem on USB drive "([^"]*)"( in a
 
   # Lock the Persistent Storage
   $vm.execute_successfully('cryptsetup luksClose TailsData_unlocked')
+
+  # The above operations may confuse udisks and in turn cause tpsd to
+  # get into a non-functioning state, fixed by restarting udisks (and
+  # in turn tpsd which cannot handle udisks restarting).
+  $vm.execute_successfully('systemctl restart udisks2.service')
+  $vm.execute_successfully('systemctl restart tails-persistent-storage.service')
 end
 
 Given(/^the Persistent Storage filesystem is corrupted beyond what e2fsck can repair$/) do
@@ -1807,14 +1870,15 @@ Given(/^the Persistent Storage filesystem is corrupted beyond what e2fsck can re
 end
 
 Then(/^the filesystem of the Persistent Storage was repaired$/) do
-  $vm.execute_successfully(
-    'journalctl -u tails-persistent-storage.service | ' \
-      'grep -q "e2fsck corrected file system errors"'
+  systemd_journal_includes?(
+    'e2fsck corrected file system errors',
+    regexp:  true,
+    options: ['--unit=tails-persistent-storage.service']
   )
 end
 
 When(/^I repair the filesystem of the Persistent Storage$/) do
-  greeter.child('Repair File System', roleName: 'push button').click
+  greeter.child('Repair File System', roleName: 'button').click
 end
 
 Then(/^the Welcome Screen tells me that the filesystem was repaired successfully$/) do
@@ -1824,7 +1888,7 @@ Then(/^the Welcome Screen tells me that the filesystem was repaired successfully
 end
 
 When(/^I close the filesystem repair dialog$/) do
-  greeter.child('Close', roleName: 'push button').click
+  greeter.child('Close', roleName: 'button').click
 end
 
 Then(/^the Persistent Storage is successfully unlocked$/) do

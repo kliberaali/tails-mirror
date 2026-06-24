@@ -14,14 +14,14 @@ To Do
 
 - [ ] Set milestone to the upcoming release
   - We can fine-tune this later once we have assessed severity.
-- [ ] Fill the *Summary*, *Impact*, "and *Availability* sections, so that:
+- [ ] Fill the *Summary*, *Impact*, and *Availability* sections, so that:
   - We can assess the severity of this issue.
   - Our technical writers have the information they need to write release notes.
 - [ ] Assess the severity of this issue according to our [Security issue response policy](https://tails.net/contribute/security_policy/)
 - [ ] Have the severity assessment confirmed by another Tails Team member
 - [ ] Track the next steps, according to our [Security issue response policy](https://tails.net/contribute/security_policy/)
   - The next steps depend on the severity of this issue.
-  - For example: track when this issue can be disclosed, in a way that will survive this issue being closed and the corresponding MR being merged.
+  - Disclosing this issue is already covered by the release process.
 - [ ] [Decide](https://tails.net/contribute/working_together/roles/release_manager/#emergency-release) whether we will do an emergency release or document mitigation measures
 
 Impact
@@ -52,4 +52,4 @@ Related documentation
 /confidential
 /label ~"Tails Team"
 /label ~"To Do"
-/label ~"Elevated"
+/label ~"P:Elevated"

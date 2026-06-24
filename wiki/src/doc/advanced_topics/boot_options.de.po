@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-01-16 21:24+0000\n"
-"PO-Revision-Date: 2025-04-04 19:03+0000\n"
+"POT-Creation-Date: 2025-11-12 12:16+0100\n"
+"PO-Revision-Date: 2026-03-26 15:22+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -81,9 +81,12 @@ msgid "This is what *SYSLINUX* looks like:"
 msgstr "So sieht *SYSLINUX* aus:"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "[[!img install/inc/screenshots/syslinux.png link=\"no\" class=\"screenshot\" alt=\"Black screen ('SYSLINUX') with Tails\n"
+#| "logo and 2 options: 'Tails' and 'Tails (Troubleshooting Mode)'.\"]]\n"
 msgid ""
-"[[!img install/inc/screenshots/syslinux.png link=\"no\" class=\"screenshot\" alt=\"Black screen ('SYSLINUX') with Tails\n"
+"[[!img install/inc/screenshots/syslinux.png class=\"screenshot\" alt=\"Black screen ('SYSLINUX') with Tails\n"
 "logo and 2 options: 'Tails' and 'Tails (Troubleshooting Mode)'.\"]]\n"
 msgstr "[[!img install/inc/screenshots/syslinux.png link=“no” class=“screenshot” alt=“Schwarzer Bildschirm (‘SYSLINUX’) mit Tails-Logo und 2 Optionen: ‘Tails’ und ‘Tails (Fehlerbehebungsmodus)’.”]]\n"
 
@@ -127,9 +130,12 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "   [[!img syslinux-with-options.png link=\"no\" class=\"screenshot\" alt=\"SYSLINUX with\n"
+#| "   a list of options starting with '/live/vmlinuz' at the bottom\"]]\n"
 msgid ""
-"   [[!img syslinux-with-options.png link=\"no\" class=\"screenshot\" alt=\"SYSLINUX with\n"
+"   [[!img syslinux-with-options.png class=\"screenshot\" alt=\"SYSLINUX with\n"
 "   a list of options starting with '/live/vmlinuz' at the bottom\"]]\n"
 msgstr ""
 "   [[!img syslinux-with-options.png link=\"no\" class=\"screenshot\" alt=\"SYSLINUX mit\n"
@@ -142,24 +148,24 @@ msgstr "Ändern Sie die Boot-Optionen nach Bedarf."
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   To add a boot option, press <span class=\"keycap\">Space</span> and type the boot option that you\n"
+"   To add a boot option, press **Space** and type the boot option that you\n"
 "   want to add.\n"
 msgstr ""
-"   Um eine Boot-Option hinzuzufügen, drücken Sie <span class=\"keycap\">Space</span> und geben Sie die Boot-Option ein,\n"
+"   Um eine Boot-Option hinzuzufügen, drücken Sie **Space** und geben Sie die Boot-Option ein,\n"
 "   die Sie hinzufügen möchten.\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
 "   If you want to add more than one boot option, type them one after the\n"
-"   other and separate them with a <span class=\"keycap\">Space</span>.\n"
+"   other and separate them with a **Space**.\n"
 msgstr ""
 "   Wenn Sie mehr als eine Boot-Option hinzufügen möchten,\n"
-"   geben Sie sie nacheinander ein und trennen Sie sie mit einem <span class=\"keycap\">Space</span>.\n"
+"   geben Sie sie nacheinander ein und trennen Sie sie mit einem **Space**.\n"
 
 #. type: Bullet: '1. '
-msgid "Press <span class=\"keycap\">Enter</span> to start Tails."
-msgstr "Drücken Sie <span class=\"keycap\">Enter</span>, um Tails zu starten."
+msgid "Press **Enter** to start Tails."
+msgstr "Drücken Sie **Enter**, um Tails zu starten."
 
 #. type: Plain text
 #, no-wrap
@@ -257,7 +263,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Open a *Terminal*."
+msgid "Open a *Console*."
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -268,10 +274,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command\">sudo mount -o remount,rw /lib/live/mount/medium/</p>\n"
-msgstr ""
-"   <p class=\"command\">sudo mount -o remount,rw /lib/live/mount/medium/</p>"
-"\n"
+msgid "   <p class=\"command\">sudo mount -o remount,rw /usr/lib/live/mount/medium/</p>\n"
+msgstr "   <p class=\"command\">sudo mount -o remount,rw /usr/lib/live/mount/medium/</p>\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -284,9 +288,9 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "     <p class=\"command\">gnome-text-editor admin:///lib/live/mount/medium/syslinux/live64.cfg</p>\n"
+msgid "     <p class=\"command\">gnome-text-editor admin:/usr/lib/live/mount/medium/syslinux/live64.cfg</p>\n"
 msgstr ""
-"     <p class=\"command\">gnome-text-editor admin:///lib/live/mount/medium/"
+"     <p class=\"command\">gnome-text-editor admin:/usr/lib/live/mount/medium/"
 "syslinux/live64.cfg</p>\n"
 
 #. type: Plain text
@@ -305,9 +309,9 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "     <p class=\"command\">gnome-text-editor admin:///lib/live/mount/medium/EFI/debian/grub.cfg</p>\n"
+msgid "     <p class=\"command\">gnome-text-editor admin:/usr/lib/live/mount/medium/EFI/debian/grub.cfg</p>\n"
 msgstr ""
-"     <p class=\"command\">gnome-text-editor admin:///lib/live/mount/medium/"
+"     <p class=\"command\">gnome-text-editor admin:/usr/lib/live/mount/medium/"
 "EFI/debian/grub.cfg</p>\n"
 
 #. type: Plain text

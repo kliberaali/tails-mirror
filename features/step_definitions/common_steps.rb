@@ -12,42 +12,12 @@ def post_vm_start_hook
   @screen.click(@screen.w - 1, @screen.h / 2)
 end
 
-# See tails/tails#20054 for details
-def work_around_issue20054(confirm: false)
-  return if $vm.execute('systemctl is-active spice-vdagentd.socket').success?
-
-  debug_log('Issue #20054: spice-vdagentd.socket is inactive')
-  error = 'udscs_connect: Could not connect: No such file or directory'
-  regex = "spice-vdagent\[[0-9]+\]: #{error}"
-  if $vm.execute("journalctl | grep --quiet --extended-regexp '#{regex}'").success?
-    debug_log('Issue #20054: the journal contains the suspicious error message: ' \
-              "#{error}")
-  end
-  if confirm
-    begin
-      greeter.child('Start Tails', roleName: 'push button').grabFocus
-    rescue StandardError => e
-      debug_log('Issue #20054: Dogtail failed to focus the Greeter ⇒ bug confirmed ' \
-                "(got exception #{e.class}: #{e.message})")
-    else
-      debug_log('Issue #20054: Dogtail successfully focused the Greeter, which is ' \
-                'unexpected')
-      return
-    end
-  end
-  debug_log('Issue #20054: Applying workaround ...')
-  $vm.execute_successfully('systemctl restart spice-vdagentd.socket')
-  if confirm # rubocop:disable Style/GuardClause
-    begin
-      greeter.child('Start Tails', roleName: 'push button').grabFocus
-    rescue StandardError => e
-      debug_log('Issue #20054: Dogtail failed to focus the Greeter after recovering ' \
-                'spice-vdagentd ⇒ our proposed fix is not enough ' \
-                "(got exception #{e.class}: #{e.message}")
-    else
-      debug_log('Issue #20054: Dogtail successfully focused the Greeter, our fix ' \
-                'was enough')
-    end
+def gnome_activities_overview_image
+  case $language
+  when 'Arabic', 'Persian'
+    'GnomeApplicationsMenuRTL.png'
+  else
+    'GnomeApplicationsMenu.png'
   end
 end
 
@@ -59,17 +29,11 @@ def post_snapshot_restore_hook(snapshot_name, num_try)
 
   $vm.wait_until_remote_shell_is_up
 
-  if snapshot_name.end_with?('tails-greeter')
-    pattern = 'TailsGreeter.png'
-    work_around_issue20054(confirm: true)
-  else
-    pattern = "GnomeApplicationsMenu#{$language}.png"
-    # We skip attempting to confirm issue #20054 in this general case
-    # since we don't know what (suitable) application to test Dogtail
-    # with, and we might use a non-English locale which would make it
-    # more complicated to use Dogtail.
-    work_around_issue20054(confirm: false)
-  end
+  pattern = if snapshot_name.end_with?('tails-greeter')
+              'TailsGreeter.png'
+            else
+              gnome_activities_overview_image
+            end
 
   begin
     try_for(10, delay: 0) do
@@ -132,7 +96,7 @@ def post_snapshot_restore_hook(snapshot_name, num_try)
     end
     $vm.host_to_guest_time_sync
     already_synced_time_host_to_guest = true
-    wait_until_chutney_is_working unless config_bool('DISABLE_CHUTNEY')
+    wait_until_chutney_is_working unless @real_tor
     $vm.execute('systemctl start tor@default.service') if tor_active
     $vm.execute('systemctl start arti.service') if arti_active
     wait_until_tor_is_working
@@ -152,6 +116,9 @@ Given /^the computer is set to boot from the Tails DVD$/ do
 end
 
 Given /^the computer is set to boot from (.+?) drive "(.+?)"$/ do |type, name|
+  # Let's not risk issues with picking boot device by keeping the
+  # Tails DVD present.
+  $vm.remove_cdrom_image
   $vm.set_disk_boot(name, type.downcase)
 end
 
@@ -182,7 +149,7 @@ Then /^drive "([^"]+)" is detected by Tails$/ do |name|
 end
 
 Given /^the network is plugged$/ do
-  unless config_bool('DISABLE_CHUTNEY')
+  unless @real_tor
     wait_until_chutney_is_working
     begin
       finalize_simulated_Tor_network_configuration
@@ -199,34 +166,17 @@ Given /^the network is unplugged$/ do
   $vm.unplug_network
 end
 
-def activate_gnome_shell_menu_entry(label)
-  gnome_shell = Dogtail::Application.new('gnome-shell')
-  menu_entry = gnome_shell.child(label, roleName: 'label')
-  menu_entry.grabFocus
-  @screen.press('Return')
-end
-
-def expand_gnome_shell_menu_section(label)
-  expand_button = Dogtail::Application.new('gnome-shell')
-                                      .child(label, roleName: 'label')
-                                      .parent
-                                      .button('')
-  expand_button.grabFocus
-  @screen.press('Return')
-end
-
-Given /^I (dis)?connect the network through GNOME$/ do |disconnect|
-  open_gnome_system_menu
-
-  # Expand the menu entry for the wired connection
-  expand_gnome_shell_menu_section('Wired')
-
-  # Activate the Connect/Disconnect entry
-  if disconnect
-    activate_gnome_shell_menu_entry('Disconnect Wired')
-  else
-    activate_gnome_shell_menu_entry('Connect to Wired')
-  end
+Given /^I (connect|disconnect) the network through GNOME$/ do |action|
+  toggle_gnome_system_menu
+  Dogtail::Application.new('gnome-shell')
+                      .child('Wired', roleName: 'label')
+                      .parent.parent.parent.parent
+                      .child('Open menu', roleName: 'button')
+                      .click
+  Dogtail::Application.new('gnome-shell')
+                      .child(action.capitalize, roleName: 'label')
+                      .click
+  toggle_gnome_system_menu
 end
 
 Given /^the network connection is ready(?: within (\d+) seconds)?$/ do |timeout|
@@ -257,6 +207,10 @@ end
 
 Given /^I set Tails to boot with options "([^"]*)"$/ do |options|
   @boot_options = options
+end
+
+Given /^I set Tails to run with real Tor network$/ do
+  @real_tor = true
 end
 
 When /^I start the computer$/ do
@@ -302,9 +256,12 @@ Given /^I start Tails from (.+?) drive "(.+?)"( with network unplugged)?( and I 
     step 'I enable persistence' if persistence_on
     step 'I enable persistence with the changed passphrase' \
       if persistence_with_changed_passphrase
+    @additional_software_expected_to_start =
+      $vm.file_exist?(ASP_CONF) && !$vm.file_empty?(ASP_CONF)
     step 'I set an administration password' if admin_password
     step 'I log in to a new session'
-    step 'the Additional Software installation service has started'
+    step 'the Additional Software installation service has started' \
+      if @additional_software_expected_to_start
     if network_unplugged
       step 'all notifications have disappeared'
     else
@@ -341,12 +298,7 @@ end
 def boot_menu_cmdline_images
   case @os_loader
   when 'UEFI'
-    # XXX: Once we require Bookworm or newer to run the test suite,
-    # drop TailsBootMenuKernelCmdlineUEFI_Bullseye.png.
-    [
-      'TailsBootMenuKernelCmdlineUEFI_Bullseye.png',
-      'TailsBootMenuKernelCmdlineUEFI_Bookworm.png',
-    ]
+    ['TailsBootMenuKernelCmdlineUEFI_Bookworm.png']
   else
     ['TailsBootMenuKernelCmdline.png', 'TailsBootMenuKernelCmdline_alt.png']
   end
@@ -355,9 +307,7 @@ end
 def boot_menu_images
   case @os_loader
   when 'UEFI'
-    # XXX: Once we require Bookworm or newer to run the test suite,
-    # drop TailsBootMenuGRUB_Bullseye.png.
-    ['TailsBootMenuGRUB_Bullseye.png', 'TailsBootMenuGRUB_Bookworm.png']
+    ['TailsBootMenuGRUB_Bookworm.png']
   else
     ['TailsBootMenuSyslinux.png', 'TailsBootMenuSyslinux_alt.png']
   end
@@ -449,29 +399,97 @@ def add_early_boot_hook(&block)
   @early_boot_hooks << block
 end
 
+def wait_for_ponytail(user: LIVE_USER, timeout: 60)
+  try_for(timeout) do
+    $vm.execute(
+      'dbus-send --session --print-reply ' \
+      '--dest=org.gnome.Shell.Introspect ' \
+      '/org/gnome/Shell/Introspect ' \
+      'org.gnome.Shell.Introspect.GetWindows',
+      user:
+    ).success?
+  end
+rescue Timeout::Error
+  raise 'Known issue #21211: timed out while waiting for the GNOME Shell Introspect API'
+end
+
 Given /^the computer (?:re)?boots Tails$/ do
   enter_boot_menu_cmdline
   boot_key = @os_loader == 'UEFI' ? 'F10' : 'Return'
-  early_patch = config_bool('EARLY_PATCH') ? ' early_patch=umount' : ''
-  extra_boot_options = $config['EXTRA_BOOT_OPTIONS'] || ''
-  @screen.type(' autotest_never_use_this_option ' \
-               ' blacklist=psmouse' \
-               " #{early_patch} #{@boot_options} #{extra_boot_options}",
-               [boot_key])
+  cmdline = ' autotest_never_use_this_option blacklist=psmouse'
+  cmdline += ' early_patch=umount' if config_bool('EARLY_PATCH')
+  cmdline += " #{@boot_options}" if @boot_options
+  cmdline += " #{$config['EXTRA_BOOT_OPTIONS']}" if $config['EXTRA_BOOT_OPTIONS']
+  @screen.type(cmdline, [boot_key])
   $vm.wait_until_remote_shell_is_up(5 * 60)
 
   post_vm_start_hook
-  configure_simulated_Tor_network unless config_bool('DISABLE_CHUTNEY')
+  configure_simulated_Tor_network unless @real_tor
+
+  # Disable GTK4 shadows, required for Dogtail to accurately locate
+  # positions of elements in GTK4 applications.
+  [
+    [LIVE_USER, "/home/#{LIVE_USER}"],
+    ['Debian-gdm', '/var/lib/gdm3'],
+  ].each do |user, home_dir|
+    $vm.execute_successfully("mkdir -p '#{home_dir}/.config/gtk-4.0'")
+    $vm.file_overwrite(
+      "#{home_dir}/.config/gtk-4.0/gtk.css",
+      'window, .popover, .tooltip { box-shadow: none; }'
+    )
+    $vm.execute_successfully(
+      "chown #{user}:#{user} '#{home_dir}/.config'"
+    )
+    $vm.execute_successfully(
+      "chown -R #{user}:#{user} '#{home_dir}/.config/gtk-4.0'"
+    )
+  end
 
   @early_boot_hooks&.each(&:call)
   RemoteShell::SignalReady.new($vm)
 
   unless @scenario.match_tags?('@broken_welcome_screen')
-    try_for(60) do
-      !greeter.nil?
+    # There is a window of time while the Welcome Screen is
+    # initializing when attempting to use Dogtail breaks it for the
+    # rest of the session. That window is closed once the Welcome
+    # Screen appears, so we wait for that to happen using image
+    # matching.
+    found = @screen.wait_any(
+      ['TailsGreeter.png', 'PlymouthGraphicsCardFailureMessage.png'], 60
+    )
+    if found.image == 'PlymouthGraphicsCardFailureMessage.png'
+      raise 'Known issue #20282: Error starting GDM with your graphics card'
     end
-    work_around_issue20054(confirm: true)
+
+    # Enable GNOME introspection for Dogtail and Ponytail
+    $vm.execute_successfully('gnome-extensions enable automated-testing@tails.net',
+                             user: 'Debian-gdm')
+    wait_for_ponytail(user: 'Debian-gdm')
+    # Close the notification which otherwise obscures parts of the
+    # Welcome Screen window.
+    close_notification('System was put in unsafe mode')
   end
+end
+
+def close_notification(msg)
+  Dogtail::Application.new('gnome-shell', user: 'Debian-gdm')
+                      .child(roleName: 'notification')
+                      .child(msg, roleName: 'label')
+                      .click
+end
+
+Given /^I set the formats to "(.*)"$/ do |region|
+  try_for(30) do
+    greeter.child(description: 'Configure Formats').grabFocus
+    @screen.press('Return')
+    # Give Gtk some time to open the popover
+    sleep(1)
+    # Check if the popover is open
+    greeter.child?('Search', roleName: 'text', retry: false)
+  end
+  greeter.child('Search', roleName: 'text').text = region
+  sleep(2) # Gtk needs some time to filter the results
+  greeter.child('Search', roleName: 'text').activate
 end
 
 Given /^I set the language to (.*) \((.*)\)$/ do |lang, lang_code|
@@ -493,19 +511,23 @@ Given /^I set the language to (.*) \((.*)\)$/ do |lang, lang_code|
   greeter.child('Search', roleName: 'text').activate
 end
 
+When /^I save the language and keyboard options in cleartext storage$/ do
+  greeter
+    .child('Save', roleName: 'label')
+    .parent
+    .child(roleName: 'toggle button')
+    .toggle
+
+  greeter
+    .child('Question', roleName: 'alert')
+    .child('Save Unencrypted', roleName: 'button')
+    .click
+end
+
 Given /^I log in to a new session(?: in ([^ ]*) \(([^ ]*)\))?( without activating the Persistent Storage)?( after having activated the Persistent Storage| expecting no warning about the Persistent Storage not being activated)?$/ do |lang, lang_code, expect_warning, expect_no_warning|
-  # We'll record the location of the login button before changing
-  # language so we only need one (English) image for the button while
-  # still being able to click it in any language.
-  login_button = if RTL_LANGUAGES.include?(lang)
-                   # If we select a RTL language below, the
-                   # login and shutdown buttons will
-                   # swap place.
-                   ['TailsGreeterShutdownButton.png']
-                 else
-                   ['TailsGreeterLoginButton.png', 'TailsGreeterLoginButtonGerman.png']
-                 end
-  login_button_region = @screen.wait_any(login_button, 15)
+  # We find the login button before localizing it since it's easier to
+  # find then.
+  login_button = greeter.child('_Start Tails', roleName: 'button')
   if lang && lang != 'English'
     step "I set the language to #{lang} (#{lang_code})"
     # After selecting options (language, administration password,
@@ -514,7 +536,7 @@ Given /^I log in to a new session(?: in ([^ ]*) \(([^ ]*)\))?( without activatin
     # button is honored.
     sleep(10)
   end
-  login_button_region.click
+  login_button.click
 
   begin
     @screen.wait('PersistentStorageNotUnlocked.png', 4)
@@ -534,8 +556,11 @@ Given /^I log in to a new session(?: in ([^ ]*) \(([^ ]*)\))?( without activatin
 end
 
 def open_greeter_additional_settings
-  greeter.child('Add an additional setting', roleName: 'push button').grabFocus
-  @screen.press('Return')
+  # For some reason, using the action 'click' makes the whole Welcome
+  # Screen become invisible to Dogtail, so we call the tree click
+  # method directly, which doesn't have this problem.
+  greeter.child('Add an additional setting', roleName: 'button')
+         .click(force_tree_api: true)
 
   greeter.child('Additional Settings', roleName: 'dialog')
 end
@@ -544,37 +569,49 @@ Given /^I open Tails Greeter additional settings dialog$/ do
   open_greeter_additional_settings
 end
 
+def wait_for_welcome_screen_settings_to_vanish
+  try_for(10) do
+    assert_raise(Dogtail::Failure) do
+      greeter.child('Additional Settings', roleName: 'dialog', retry: false)
+    end
+    true
+  end
+end
+
 Given /^I disable networking in Tails Greeter$/ do
   dialog = open_greeter_additional_settings
-  dialog.child(description: 'Configure Offline Mode').grabFocus
-  @screen.press('Return')
-
-  dialog.child('Disable all networking').parent.parent.grabFocus
-  @screen.press('Return')
+  dialog.child('Offline Mode', roleName: 'label').click
+  dialog.child('Disable all networking').click
+  dialog.child('Add', roleName: 'button').click
+  wait_for_welcome_screen_settings_to_vanish
 end
 
 Given /^I set an administration password$/ do
-  open_greeter_additional_settings
-  @screen.wait('TailsGreeterAdminPassword.png', 20).click
-  @screen.wait('TailsGreeterAdminPasswordDialog.png', 10)
-  greeter.childLabelled('Administration Password').text = @sudo_password
-  greeter.childLabelled('Confirm').text = @sudo_password
-  greeter.child('Add', roleName: 'push button').click
-  # Wait for the Administration Password dialog to be closed,
-  # otherwise the next step can fail.
-  @screen.wait('TailsGreeterLoginButton.png', 10)
+  dialog = open_greeter_additional_settings
+  dialog.child('Administration Password', roleName: 'label').click
+  dialog.childLabelled('Administration Password').text = @sudo_password
+  dialog.childLabelled('Confirm').text = @sudo_password
+  dialog.child('Add', roleName: 'button').click
+  wait_for_welcome_screen_settings_to_vanish
 end
 
 Given /^I disable the Unsafe Browser$/ do
-  open_greeter_additional_settings
-  @screen.wait('TailsGreeterUnsafeBrowser.png', 20).click
-  @screen.wait('TailsGreeterUnsafeBrowserDisable.png', 20).click
-  @screen.wait('TailsGreeterAdditionalSettingsAdd.png', 10).click
+  dialog = open_greeter_additional_settings
+  dialog.child('Unsafe Browser', roleName: 'label').click
+  dialog.child('Disable the Unsafe Browser').click
+  dialog.child('Add', roleName: 'button').click
+  wait_for_welcome_screen_settings_to_vanish
 end
 
 Given /^the Tails desktop is ready$/ do
-  desktop_started_picture = "GnomeApplicationsMenu#{$language}.png"
-  @screen.wait(desktop_started_picture, 180)
+  # GNOME normally starts with the Activities Overview open, but we
+  # enable the no-overview@fthx extension to exit to the normal
+  # desktop. Since Trixie the extension sometimes fails to exit the
+  # Activities Overview, and we detect that here by increasing the
+  # sensitivity so it only matches the Activities Overview button when
+  # it is unpressed and not showing the Activities Overview (with the
+  # default sensitivity it matches both states).
+  @screen.wait(gnome_activities_overview_image, 180, sensitivity: 0.95)
   # Disable screen blanking since we sometimes need to wait long
   # enough for it to activate, which can cause problems when we are
   # waiting for an image for a very long time.
@@ -599,10 +636,21 @@ Given /^the Tails desktop is ready$/ do
     '/usr/lib/systemd/user/tails-upgrade-frontend.service'
   )
   $vm.execute_successfully('systemctl --user daemon-reload', user: LIVE_USER)
+  wait_for_ponytail
 end
 
-When /^I see the "(.+)" notification(?: after at most (\d+) seconds)?$/ do |title, timeout|
-  timeout = timeout ? timeout.to_i : nil
+When /^I (don't )?see the "(.+)" notification(?: after at most (\d+) seconds)?$/ do |negate, title, timeout|
+  if negate
+    assert_raise(Timeout::Error) do
+      wait_notification(title, timeout)
+    end
+  else
+    wait_notification(title, timeout)
+  end
+end
+
+def wait_notification(title, timeout)
+  timeout = timeout&.to_i
   gnome_shell = Dogtail::Application.new('gnome-shell')
   notification_list = gnome_shell.child(
     'No Notifications', roleName: 'label', showingOnly: false
@@ -667,9 +715,10 @@ Given /^I successfully configure Tor$/ do
   step 'I wait until Tor is ready'
 end
 
-Then /^I wait until Tor is ready$/ do
-  # Here we actually check that Tor is ready
-  step 'Tor has built a circuit'
+Then /^I wait( for a long time)? until Tor is ready$/ do |long_wait|
+  wait_opts = {}
+  wait_opts[:timeout] = 60 * 10 if long_wait
+  wait_until_tor_is_working(**wait_opts)
   step 'the time has synced'
   debug_log('user_wants_pluggable_transports = ' \
            "#{@user_wants_pluggable_transports} " \
@@ -695,7 +744,8 @@ Then /^I wait until Tor is ready$/ do
   # When we test for ASP upgrade failure the following tests would fail,
   # so let's skip them in this case.
   unless $vm.file_exist?('/run/live-additional-software/doomed_to_fail')
-    step 'the Additional Software upgrade service has started'
+    step 'the Additional Software upgrade service has started' \
+      if @additional_software_expected_to_start
     begin
       try_for(30) { $vm.execute('systemctl is-system-running').success? }
     rescue Timeout::Error
@@ -704,10 +754,6 @@ Then /^I wait until Tor is ready$/ do
       raise "The system is not fully running yet:\n#{jobs}\n#{units_status}"
     end
   end
-end
-
-Given /^Tor has built a circuit$/ do
-  wait_until_tor_is_working
 end
 
 class TimeSyncingError < StandardError
@@ -741,8 +787,7 @@ Given /^all notifications have disappeared$/ do
       roleName: 'label', retry: false
     )
     unless no_notifications
-      gnome_shell.child('Clear', roleName: 'push button').grabFocus
-      @screen.press('Return')
+      gnome_shell.child('Clear all notifications', roleName: 'button').click
       gnome_shell.child?('No Notifications', roleName: 'label')
     end
   end
@@ -862,7 +907,7 @@ Then /^Tails eventually (shuts down|restarts)$/ do |mode|
       # shutdown. To avoid the test failing in that case, we also check
       # here if we see the greeter and in that case force a shutdown of
       # the VM.
-      @screen.wait('TailsGreeter.png', 1)
+      @screen.find('TailsGreeter.png')
       $vm.power_off
     end
     true
@@ -877,43 +922,45 @@ end
 def open_gnome_menu(name)
   Dogtail::Application.new('gnome-shell')
                       .child(name, roleName: 'menu')
-                      .grabFocus
-  @screen.press('Return')
+                      .click
 end
 
-def open_gnome_places_menu
-  if $language == 'German'
-    open_gnome_menu('Orte')
-  else
-    open_gnome_menu('Places')
-  end
-end
-
-def open_gnome_system_menu
+def toggle_gnome_system_menu
   open_gnome_menu('System')
 end
 
 When /^I request a (shutdown|reboot) using the system menu$/ do |action|
   gnome_shell = Dogtail::Application.new('gnome-shell')
-  open_gnome_system_menu
+  toggle_gnome_system_menu
   menu_item_name = if action == 'shutdown'
                      'Power Off'
                    else
                      'Restart'
                    end
-  gnome_shell.child(menu_item_name, roleName: 'label').grabFocus
-  @screen.press('Return')
+  # If we .click() using Dogtail we risk losing the connection with
+  # the remote shell before it sends the response, leading to a
+  # time-consuming RemoteShell::Timeout.
+  @screen.click(*gnome_shell.child(menu_item_name, roleName: 'label').position)
 end
 
 When /^I warm reboot the computer$/ do
   $vm.spawn('reboot')
 end
 
-Given /^the package "([^"]+)" is( not)? installed( after Additional Software has been started)?$/ do |package, absent, asp|
+Given /^the package "([^"]+)" is( not)? installed( after Additional Software has been (installed|upgraded))?$/ do |package, absent, asp, operation|
   if absent
     wait_for_package_removal(package)
   else
-    step 'the Additional Software installation service has started' if asp
+    if asp
+      case operation
+      when 'installed'
+        step 'the Additional Software installation service has started'
+      when 'upgraded'
+        step 'the Additional Software upgrade service has started'
+      else
+        raise "Unsupported operation: #{operation}"
+      end
+    end
     wait_for_package_installation(package)
   end
 end
@@ -942,28 +989,27 @@ Given /^I switch to the "([^"]+)" NetworkManager connection$/ do |con_name|
   end
 end
 
-When /^I run "([^"]+)" in GNOME Terminal$/ do |command|
-  app = if $vm.process_running?('gnome-terminal-server')
-          Dogtail::Application.new('gnome-terminal-server')
+When /^I run "([^"]+)" in Console$/ do |command|
+  app = if $vm.process_running?('kgx')
+          Dogtail::Application.new('kgx')
         else
-          launch_gnome_terminal
+          launch_console
         end
   terminal = app.child('Terminal', roleName: 'terminal')
-  terminal.text['amnesia@amnesia:']
-  terminal.grabFocus
+  try_for(5) { !terminal.text.strip.split("\n").last['amnesia@amnesia:'].nil? }
   try_for(20) do
-    @screen.paste(command, app: :terminal)
-    if terminal.text[command]
+    @screen.paste(command, app: :console)
+    if terminal.text.strip.split("\n").last[command]
       # The command was pasted successfully
       true
     else
       debug_log('Error while pasting; trying again...')
       # The command was not pasted successfully. Close the terminal and
       # open a new one.
-      app.child('Close', roleName: 'push button').click
-      app = launch_gnome_terminal
+      app.child('Close', roleName: 'button').click
+      app = launch_console
       terminal = app.child('Terminal', roleName: 'terminal')
-      terminal.text['amnesia@amnesia:']
+      try_for(5) { !terminal.text.strip.split("\n").last['amnesia@amnesia:'].nil? }
       false
     end
   end
@@ -1036,28 +1082,35 @@ def switch_input_source
   sleep 1
 end
 
-def launch_app(desktop_file_name, app_name, **options)
-  options[:user] ||= LIVE_USER
-  options[:timeout] ||= 30
-  options[:check_started] = true unless options.key?(:check_started)
+def launch_app(desktop_file_name, app_name, user: LIVE_USER, timeout: 30,
+               check_started: true, launch_args: [],
+               applications_dir: '/usr/share/applications')
   # We use systemd-run to launch the app, because we want the app to run
   # in the active systemd login session, so that polkit rules for active
   # sessions apply to it.
   cmd = ['systemd-run', '--user',
          '--remain-after-exit',
          '/usr/local/bin/gtk-abspath-launch',
-         "/usr/share/applications/#{desktop_file_name}",].join(' ')
-  $vm.execute(cmd, **options)
-
-  unless options[:check_started]
-    return
-  end
+         *launch_args,
+         "#{applications_dir}/#{desktop_file_name}",].join(' ')
+  $vm.execute(cmd, user:)
+  return unless check_started
 
   app = nil
-  try_for(options[:timeout]) do
+  try_for(timeout) do
     app = Dogtail::Application.new(app_name)
   end
   app
+end
+
+def launch_user_flatpak_app(app_id, **opts)
+  opts[:user] ||= LIVE_USER
+  launch_app(
+    "#{app_id}.desktop", app_id,
+    applications_dir: "/home/#{opts[:user]}/.local/share/flatpak/" \
+                      'exports/share/applications',
+    **opts
+  )
 end
 
 def launch_gnome_disks(**opts)
@@ -1068,10 +1121,19 @@ def launch_gnome_disks(**opts)
   )
 end
 
-def launch_gnome_terminal(**opts)
+def launch_gnome_software(**opts)
+  opts[:launch_args] ||= '--no-dbus-ping'
   launch_app(
-    'org.gnome.Terminal.desktop',
-    'gnome-terminal-server',
+    'org.gnome.Software.desktop',
+    'gnome-software',
+    **opts
+  )
+end
+
+def launch_console(**opts)
+  launch_app(
+    'org.gnome.Console.desktop',
+    'kgx',
     **opts
   )
 end
@@ -1112,6 +1174,7 @@ def launch_tor_browser(**opts)
   launch_app(
     'org.boum.tails.TorBrowser.desktop',
     'Firefox',
+    timeout: 60,
     **opts
   )
 end
@@ -1134,22 +1197,17 @@ def launch_unsafe_browser(**opts)
 end
 
 Given /^I start "([^"]+)" via GNOME Activities Overview$/ do |app_name|
-  # Search disambiguations: below we assume that there is only one
+  # Search disambiguation: below we assume that there is only one
   # result, since multiple results introduces a race that leads to a
   # non-deterministic choice (at least under load). To make the life
   # easier for users of this step, let's collect workarounds here.
   case app_name
-  when 'GNOME Terminal'
-    # "GNOME Terminal" and "Terminal" shows both the (non-Root)
-    # "Terminal" and "Root Terminal" search results, so let's use a
-    # keyword only found in the former's .desktop file.
-    app_name = 'commandline'
   when 'Persistent Storage'
     # "Persistent Storage" also matches "Back Up Persistent Storage"
     # (tails-backup.desktop).
-    app_name = 'Configure which files'
+    app_name = 'tails-persistent-storage'
   end
-  @screen.wait("GnomeApplicationsMenu#{$language}.png", 10)
+  @screen.wait(gnome_activities_overview_image, 10)
   @screen.press('super')
   pic = if RTL_LANGUAGES.include?($language)
           'GnomeActivitiesOverviewSearchRTL.png'
@@ -1182,23 +1240,21 @@ When /^I close the "([^"]+)" window$/ do |app_name|
     app = Dogtail::Application.new(app_name)
   end
 
-  close_button = app.child(
-    'Close',
-    roleName:    'push button',
-    # For some reason, the 'showing' attribute of the close button is
-    # false in some apps (e.g. Nautilus), even though it's visible.
-    showingOnly: false
-  )
+  close_button = case app_name
+                 when 'zenity'
+                   app.children(roleName: 'button')
+                      .find { |n| ['cancel', 'close', 'ok'].include?(n.name.downcase) }
+                 else
+                   app.child(
+                     'Close',
+                     roleName:    'button',
+                     # For some reason, the 'showing' attribute of the close button is
+                     # false in some apps (e.g. Nautilus), even though it's visible.
+                     showingOnly: false
+                   )
+                 end
 
-  # Some close buttons have a "click" action, some have a "press"
-  # action (for example Thunderbird).
-  if close_button.actions.include?('click')
-    close_button.click
-  elsif close_button.actions.include?('press')
-    close_button.press
-  else
-    raise 'Close button has no click or press action'
-  end
+  close_button.click
 
   # Wait for the app to terminate (some apps take a while to actually
   # terminate after the window is closed, for example GNOME Files).
@@ -1221,6 +1277,24 @@ When /^I close the "([^"]+)" window via Alt\+F4$/ do |app_name|
   end
 end
 
+When /^I close Console$/ do
+  console = Dogtail::Application.new('kgx')
+  console.button('Close').click
+  # Console asks for confirmation if a command is still
+  # running. Sometimes it thinks a command that just exited is still
+  # running, so it shows the confirmation dialog unexpectedly, so we
+  # always have to anticipate it.
+  try_for(10) do
+    Dogtail::Application.new('kgx', retry: false)
+  rescue Dogtail::Failure
+    true
+  else
+    console.child('Close Window?', roleName: 'alert',
+                                   retry:    false).button('Close').click
+    false
+  end
+end
+
 When /^I press the "([^"]+)" key$/ do |key|
   @screen.press(key)
 end
@@ -1230,9 +1304,15 @@ Then /^the live user's (.*) directory (exists|does not exist)$/ do |directory, m
 end
 
 Then /^there is a GNOME bookmark for the (.*) directory$/ do |bookmark|
-  open_gnome_places_menu
-  Dogtail::Application.new('gnome-shell').child(bookmark, roleName: 'label')
-  @screen.press('Escape')
+  launch_nautilus
+  # We cannot pass translation_domain to the Dogtail::Application
+  # because then it would also translate the bookmark, but we don't do
+  # that for XDG user dirs (tails#20868).
+  Dogtail::Application.new('org.gnome.Nautilus')
+                      .child(translate('Sidebar', translation_domain: 'nautilus'),
+                             roleName: 'list')
+                      .child(bookmark, roleName: 'label')
+  step 'I close the "org.gnome.Nautilus" window via Alt+F4'
 end
 
 def pipewire_input_ports
@@ -1356,13 +1436,13 @@ When /^AppArmor has (not )?denied "([^"]+)" from opening "([^"]+)"$/ do |anti_te
   )
   begin
     try_for(10, delay: 1) do
-      audit_log = $vm.execute(
-        'journalctl --full --no-pager ' \
-        "--since='#{@apparmor_profile_monitoring_start[profile]}' " \
-        "SYSLOG_IDENTIFIER=kernel | grep -w '#{audit_line_regex}'"
-      ).stdout.chomp
-      assert(audit_log.empty? == (anti_test ? true : false))
-      true
+      audit_log = systemd_journal(
+        audit_line_regex,
+        regexp:  true,
+        options: ["--since='#{@apparmor_profile_monitoring_start[profile]}'"],
+        matches: ['SYSLOG_IDENTIFIER=kernel']
+      )
+      audit_log.empty? == (anti_test ? true : false)
     end
   rescue Timeout::Error, Test::Unit::AssertionFailedError => e
     raise e, "AppArmor has #{anti_test ? '' : 'not '}denied the operation"
@@ -1539,7 +1619,7 @@ def reload_code(path_glob)
   # identical pattern. So we enable cucumber's --guess option which
   # we have monkeypatched to use the last (loaded) definition.
   $cucumber_options[:guess] = true
-  # This will enable the monkeypatch handling step redifinitions
+  # This will enable the monkeypatch handling step redefinitions
   $cucumber_options[:redefine_steps] = true
   # Some tests (e.g. those tagged @source) change the current working
   # directory so the glob below finds nothing unless we restore it to
@@ -1657,12 +1737,32 @@ Then(/^the layout of the screen keyboard is set to "([^"]+)"$/) do |layout|
   @screen.find("ScreenKeyboardLayout#{layout.upcase}.png")
 end
 
+Then /^tpsd is localized to the selected locale$/ do
+  locale = $vm.execute_successfully('echo $LANG').stdout.chomp
+  tpsd_locale_changes = systemd_journal(
+    'Changed locale: .*',
+    regexp:  true,
+    options: ['--unit=tails-persistent-storage.service'],
+    matches: ['SYSLOG_IDENTIFIER=tpsd']
+  )
+  # If we never change from the default locale nothing will be logged
+  next if locale == 'en_US.UTF-8' && tpsd_locale_changes.empty?
+
+  assert_not_nil(
+    tpsd_locale_changes.split("\n").last[/Changed locale: .* → #{locale}/]
+  )
+end
+
 Given /^I create a directory "(\S+)"$/ do |path|
   $vm.execute_successfully("mkdir '#{path}'")
 end
 
 Given /^I write a file "(\S+)" with contents "([^"]*)"$/ do |path, content|
   $vm.file_overwrite(path, content)
+end
+
+Given /^I change ownership of file "(\S+)" to "([^"]*)"$/ do |path, owner|
+  $vm.execute_successfully("chown #{owner} #{path}")
 end
 
 Given /^I create a symlink "(\S+)" to "(\S+)"$/ do |link, target|
@@ -1748,10 +1848,30 @@ Then /^running "([^"]+)" as user "([^"]+)" fails$/ do |command, user|
   )
 end
 
-Then /^the system journal includes message "([^"]+)"$/ do |message|
-  lines = $vm.execute('journalctl -b -o cat').stdout.split("\n")
+# In many cases this is superior to a naive "journalctl | grep", which
+# will find itself because tails-autotest-remote-shell logs the
+# commands its executes.
+def systemd_journal(message, options: [], matches: [], regexp: false)
+  # Below we'll quote this string with apostrophes when passed to the
+  # shell, so let's escape: ' → \'
+  message.gsub!("'", "\\\\'")
+  # We avoid modifying the caller's data
+  final_options = options.clone
+  final_matches = matches.clone
+  if regexp
+    final_options.append("--grep='#{message}'")
+  else
+    final_matches.append("MESSAGE='#{message}'")
+  end
+  $vm.execute(
+    'journalctl --boot --output=cat ' \
+    "#{final_options.join(' ')} " \
+    "#{final_matches.join(' ')}"
+  ).stdout
+end
 
-  assert(lines.any? { |l| l.include?(message) })
+def systemd_journal_includes?(*args, **opts)
+  !systemd_journal(*args, **opts).empty?
 end
 
 Then /^WhisperBack is prefilled for (.*) with summary: "(.*)"$/ do |app, summary|
@@ -1763,4 +1883,85 @@ Then /^WhisperBack is prefilled for (.*) with summary: "(.*)"$/ do |app, summary
                                                    showingOnly: false).text
   assert_equal("Bug-specific app: #{app}\nBug-specific summary: #{summary}\n",
                prefilled_text)
+end
+
+Then /^the language and keyboard have not been saved in cleartext storage$/ do
+  # Give it some time, otherwise the subsequent tests could pass just because
+  # the file hasn't been created *yet*
+  sleep 2
+  assert_false($vm.file_exist?('/usr/lib/live/mount/medium/storage/language'))
+  assert_false($vm.file_exist?('/usr/lib/live/mount/medium/storage/keyboard'))
+end
+
+Then /^the "(\w\w)" language and keyboard have been saved in cleartext storage$/ do |lang|
+  expected_keyboard = lang
+  expected_locale = { 'it' => 'it_IT', 'fr' => 'fr_FR' }[lang]
+  try_for(10) do
+    $vm.file_exist?('/usr/lib/live/mount/medium/storage/language') && \
+      $vm.file_exist?('/usr/lib/live/mount/medium/storage/keyboard')
+  end
+  try_for(10) do
+    language = JSON.parse(
+      $vm.file_content('/usr/lib/live/mount/medium/storage/language')
+    )
+    expected_locale == language['TAILS_LOCALE_NAME']
+  end
+  try_for(10) do
+    keyboard = JSON.parse(
+      $vm.file_content('/usr/lib/live/mount/medium/storage/keyboard')
+    )
+    expected_keyboard == keyboard['TAILS_XKBLAYOUT']
+  end
+end
+
+Then(/^the Welcome Screen's language is set to (.*)$/) do |lang|
+  language_row = greeter.children(roleName: 'list item')
+                        .first
+                        .children(roleName: 'label')
+                        .find { |node| node.name.include?("#{lang} - ") }
+  assert_not_nil(language_row)
+  # That's a good moment to refresh this information, so the next steps don't fail
+  $language, $lang_code = greeter_language
+end
+
+Then(/^the Welcome Screen's formats is set to (.*)$/) do |lang|
+  formats_row = greeter.children(roleName: 'list item')[2]
+                       .children(roleName: 'label')
+                       .find { |node| node.name.include?("#{lang} - ") }
+  assert_not_nil(formats_row)
+end
+
+Then(/^the language is set to (.*)$/) do |language|
+  lang = { 'French' => 'fr_FR.UTF-8' }[language]
+  assert_equal(lang, $vm.execute_successfully('echo $LANG').stdout.chomp)
+end
+
+def zenity_dialog_click_button(title, button_label)
+  button = Dogtail::Application.new('zenity').dialog(title).button(button_label)
+  # Sometimes this click is lost. Maybe the dialog is not fully setup yet?
+  sleep 2
+  button.click
+end
+
+When(/^I click "([^"]+)" in the "([^"]+)" zenity dialog$/) do |button_label, title|
+  zenity_dialog_click_button(title, button_label)
+end
+
+When(/^I open "(.*[.].*)" in Files$/) do |filename|
+  nautilus = Dogtail::Application.new('org.gnome.Nautilus')
+  nautilus.child(filename, roleName: 'table cell').click
+  @screen.press('Return')
+end
+
+When(/^I wait until (?:(\w+)'s )(.*[.]service) has completed$/) do |user, unit|
+  cmd = if user
+          "systemctl --user is-active #{unit}"
+        else
+          "systemctl is-active #{unit}"
+        end
+  user = 'root' if user.empty?
+  try_for(60) do
+    output = $vm.execute_successfully(cmd, user:).stdout.strip
+    output == 'active'
+  end
 end

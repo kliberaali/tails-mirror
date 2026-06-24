@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-04-22 16:50-0600\n"
-"PO-Revision-Date: 2025-02-11 16:54+0000\n"
-"Last-Translator: Chre <tor@renaudineau.org>\n"
+"POT-Creation-Date: 2025-09-03 08:20+0000\n"
+"PO-Revision-Date: 2025-12-09 13:29+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Content of: <div><h5>
 msgid "Tails"
@@ -71,10 +71,8 @@ msgid "[[Accessibility|doc/first_steps/accessibility]]"
 msgstr "[[Accessibilité|doc/first_steps/accessibility]]"
 
 #. type: Content of: <div><ul><li>
-#, fuzzy
-#| msgid "[[Upgrade|upgrade]]"
 msgid "[[Upgrade|doc/upgrade]]"
-msgstr "[[Mise à jour|upgrade]]"
+msgstr "[[Mise à jour|doc/upgrade]]"
 
 #. type: Content of: <div><h5>
 msgid "Contribute"
@@ -109,10 +107,8 @@ msgid "About us"
 msgstr "À propos"
 
 #. type: Content of: <div><ul><li>
-#, fuzzy
-#| msgid "[[Contact|about/contact]]"
 msgid "[[Contact|doc/about/contact]]"
-msgstr "[[Contact|about/contact]]"
+msgstr "[[Contact|doc/about/contact]]"
 
 #. type: Content of: <div><ul><li>
 msgid "[[Mission and values|contribute/mission]]"
@@ -120,23 +116,22 @@ msgstr "[[Mission et valeurs|contribute/mission]]"
 
 #. type: Content of: <div><ul><li>
 msgid ""
-"<a href=\"https://community.torproject.org/policies/social_contract/"
-"\">Social contract</a>"
+"[[Social contract|https://community.torproject.org/policies/"
+"social_contract/]]"
 msgstr ""
-"<a href=\"https://community.torproject.org/policies/social_contract/"
-"\">Contrat social</a>"
+"[[Contrat social|https://community.torproject.org/policies/social_contract/]]"
 
 #. type: Content of: <div><ul><li>
-msgid "[[Sponsors|sponsors]]"
-msgstr "[[Sponsors|sponsors]]"
+msgid "[[Supporters|https://www.torproject.org/about/supporters/]]"
+msgstr "[[Sponsors|https://www.torproject.org/fr/about/supporters/]]"
 
 #. type: Content of: <div><ul><li>
 msgid ""
-"<a href=\"https://community.torproject.org/policies/code_of_conduct/\">Code "
-"of conduct</a>"
+"[[Code of conduct|https://community.torproject.org/policies/"
+"code_of_conduct/]]"
 msgstr ""
-"<a href=\"https://community.torproject.org/policies/code_of_conduct/\">Code "
-"de conduite</a>"
+"[[Code de conduite|https://community.torproject.org/policies/code_of_conduct/"
+"]]"
 
 #. type: Content of: <div><ul><li>
 msgid "[[License|doc/about/license]]"
@@ -243,6 +238,9 @@ msgid ""
 "Tails is made by the <a href=\"https://torproject.org/\">Tor Project</a>."
 msgstr ""
 "Tails est fait par le <a href=\"https://torproject.org/fr/\">Projet Tor</a>."
+
+#~ msgid "[[Sponsors|sponsors]]"
+#~ msgstr "[[Sponsors|sponsors]]"
 
 #~ msgid "[[Social contract|doc/about/social_contract]]"
 #~ msgstr "[[Contrat social|doc/about/social_contract]]"

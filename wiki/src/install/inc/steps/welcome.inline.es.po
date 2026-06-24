@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-03-06 10:19+0100\n"
-"PO-Revision-Date: 2025-04-04 18:59+0000\n"
+"POT-Creation-Date: 2025-09-17 11:40+0200\n"
+"PO-Revision-Date: 2026-05-01 15:18+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -95,8 +95,8 @@ msgstr "Abre el menú del sistema en la esquina superior derecha:"
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img doc/first_steps/desktop/system-with-wifi-only.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "   [[!img doc/first_steps/desktop/system-with-wifi-only.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img doc/first_steps/desktop/system-with-wifi-only.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img doc/first_steps/desktop/system-with-wifi-only.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -117,14 +117,11 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img doc/anonymous_internet/tor/tor-connection.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr ""
-"   [[!img doc/anonymous_internet/tor/tor-connection.png link=\"no\" class="
-"\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img doc/anonymous_internet/tor/tor-connection.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img doc/anonymous_internet/tor/tor-connection.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, fuzzy, no-wrap
-#| msgid "<div class=\"attack\">\n"
 msgid "   <div class=\"next\">\n"
 msgstr "<div class=\"attack\">\n"
 
@@ -136,10 +133,9 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "  </div>\n"
+#, no-wrap
 msgid "   </div>\n"
-msgstr "  </div>\n"
+msgstr "   </div>\n"
 
 #. type: Title -
 #, no-wrap
@@ -152,11 +148,11 @@ msgid "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline\" raw=\"yes\" sor
 msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\" sort=\"age\"]]\n"
 
 #~ msgid ""
-#~ "Choose <span class=\"guilabel\">Wi-Fi Not Connected</span> and then <span "
-#~ "class=\"guilabel\">Select Network</span>."
+#~ "Choose **Wi-Fi Not Connected** and then <span class=\"guilabel\">Select "
+#~ "Network</span>."
 #~ msgstr ""
-#~ "Elige <span class=\"guilabel\">Wi-Fi No Conectado</span> y luego <span "
-#~ "class=\"guilabel\">Seleccionar red</span>."
+#~ "Elige **Wi-Fi No Conectado** y luego <span class=\"guilabel\">Seleccionar "
+#~ "red</span>."
 
 #, no-wrap
 #~ msgid "<h2 id=\"wi-fi\">Test your Wi-Fi</h2>\n"
@@ -217,10 +213,6 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ msgstr "Esta cifrado usando una contraseña de tu elección."
 
 #, fuzzy, no-wrap
-#~| msgid ""
-#~| "<p>The encrypted persistent storage is not hidden. An attacker in possession of\n"
-#~| "the USB stick can know whether it has an encrypted persistent storage. Take into consideration\n"
-#~| "that you can be forced or tricked to give out its passphrase.</p>\n"
 #~ msgid ""
 #~ "<p>The Persistent Storage is not hidden. An attacker in possession of\n"
 #~ "your USB stick can know that there is a Persistent Storage on it. Take into consideration\n"
@@ -235,10 +227,6 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ msgstr "<div class=\"caution\">\n"
 
 #, fuzzy, no-wrap
-#~| msgid ""
-#~| "<p>It is possible to\n"
-#~| "open the encrypted persistent storage from other operating systems. But, doing\n"
-#~| "so might compromise the security provided by Tails.</p>\n"
 #~ msgid ""
 #~ "<p>It is possible to\n"
 #~ "unlock the Persistent Storage from other operating systems. But, doing\n"
@@ -267,46 +255,34 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ "de información sensible o sin dejar rastros.</p>\n"
 
 #, fuzzy, no-wrap
-#~| msgid "Create the persistent storage\n"
 #~ msgid "Create the Persistent Storage"
 #~ msgstr "Crea el almacenamiento persistente\n"
 
 #, fuzzy, no-wrap
-#~| msgid ""
-#~| "1. Choose\n"
-#~| "   <span class=\"menuchoice\">\n"
-#~| "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~| "     <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~| "     <span class=\"guimenuitem\">Configure persistent volume</span></span>.\n"
 #~ msgid ""
 #~ "1. Choose\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Configure persistent volume</span></span>.\n"
+#~ "     **Applications**&nbsp;▸\n"
+#~ "     **Tails**&nbsp;▸\n"
+#~ "     **Configure persistent volume**</span>.\n"
 #~ msgstr ""
 #~ "1. Selecciona\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Aplicaciones</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Configurar volumen persistente</span></span>.\n"
+#~ "     **Aplicaciones**&nbsp;▸\n"
+#~ "     **Tails**&nbsp;▸\n"
+#~ "     **Configurar volumen persistente**</span>.\n"
 
 #, no-wrap
 #~ msgid ""
 #~ "1. Specify a passphrase of your choice in both the\n"
-#~ "<span class=\"guilabel\">Passphrase</span> and <span class=\"guilabel\">Verify\n"
+#~ "**Passphrase** and <span class=\"guilabel\">Verify\n"
 #~ "Passphrase</span> text boxes.\n"
 #~ msgstr ""
 #~ "1. Especifica una contraseña de tu elección\n"
-#~ "en las cajas de texto <span class=\"guilabel\">Contraseña</span>\n"
-#~ "y en <span class=\"guilabel\">Verificar Contraseña</span>.\n"
+#~ "en las cajas de texto **Contraseña**\n"
+#~ "y en **Verificar Contraseña**.\n"
 
 #, fuzzy, no-wrap
-#~| msgid ""
-#~| "   <div class=\"tip\">\n"
-#~| "   <p>We recommend choosing a long passphrase made of five to seven random words.\n"
-#~| "   <a href=\"https://theintercept.com/2015/03/26/passphrases-can-memorize-attackers-cant-guess/\">Learn more.</a></p>\n"
-#~| "   </div>\n"
 #~ msgid ""
 #~ "   <div class=\"tip\">\n"
 #~ "   <p>We recommend choosing a long passphrase made of five to seven random words.\n"
@@ -318,17 +294,13 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ "   <a href=\"https://theintercept.com/2015/03/26/passphrases-can-memorize-attackers-cant-guess/\">Aprende más.</a></p>\n"
 #~ "   </div>\n"
 
-#~ msgid "Click on the <span class=\"guilabel\">Create</span> button."
-#~ msgstr "Haz click en el botón <span class=\"guilabel\">Crear</span>."
+#~ msgid "Click on the **Create** button."
+#~ msgstr "Haz click en el botón **Crear**."
 
 #~ msgid "Wait for the creation to finish."
 #~ msgstr "Espera a que finalice la creación."
 
 #, fuzzy
-#~| msgid ""
-#~| "The assistant shows a list of the possible persistence features. Each "
-#~| "feature corresponds to a set of files or settings to be saved in the "
-#~| "encrypted persistent storage."
 #~ msgid ""
 #~ "The list of features of the Persistent Storage appears. Each feature "
 #~ "corresponds to a set of files or settings that can be saved in the "
@@ -339,10 +311,6 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ "o ajustes que se guardaran en el almacenamiento persistente cifrado."
 
 #, fuzzy, no-wrap
-#~| msgid ""
-#~| "   We recommend you to only activate the <span class=\"guilabel\">Personal\n"
-#~| "   Data</span> persistence feature for the time being. You\n"
-#~| "   can activate more features later on according to your needs.\n"
 #~ msgid ""
 #~ "   We recommend you to only turn on the Personal\n"
 #~ "   Data feature for the time being. You\n"
@@ -352,11 +320,10 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ "   Datos Personales</span> solo por el momento. Puedes \n"
 #~ "   activar más funciones luego de acuerdo a tus necesidades.\n"
 
-#~ msgid "Click <span class=\"bold\">Save</span>."
-#~ msgstr "Haz click <span class=\"bold\">Guardar</span>."
+#~ msgid "Click **Save**."
+#~ msgstr "Haz click **Guardar**."
 
 #, fuzzy, no-wrap
-#~| msgid "Restart and activate the persistent storage\n"
 #~ msgid "Restart and unlock the Persistent Storage"
 #~ msgstr "Reinicia y activa el almacenamiento persistente\n"
 
@@ -381,11 +348,6 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ "class=\"guilabel\">Language & Region</span>."
 
 #, fuzzy
-#~| msgid ""
-#~| "In the <span class=\"guilabel\">Encrypted Persistent Storage</span> "
-#~| "section, enter your passphrase and click <span class=\"bold\">Unlock</"
-#~| "span> to activate the encrypted persistent storage for the current "
-#~| "working session."
 #~ msgid ""
 #~ "In the **Encrypted Persistent Storage** section, enter your passphrase "
 #~ "and click **Unlock** to unlock the Persistent Storage for the current "
@@ -396,51 +358,33 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ "class=\"bold\">Unlock</span> para activar el almacenamiento persistente "
 #~ "cifrado para la sesión actual."
 
-#~ msgid "Click <span class=\"bold\">Start Tails</span>."
-#~ msgstr "Haz click en <span class=\"bold\">Start Tails</span>."
+#~ msgid "Click **Start Tails**."
+#~ msgstr "Haz click en **Start Tails**."
 
 #~ msgid "After 15&ndash;30 seconds, the Tails desktop appears."
 #~ msgstr "Luego de 15&ndash;30 segundos, el escritorio de Tails aparecerá."
 
 #, fuzzy, no-wrap
-#~| msgid ""
-#~| "1. You can now save your personal files and working documents in the\n"
-#~| "<span class=\"guilabel\">Persistent</span> folder. To open the\n"
-#~| "<span class=\"guilabel\">Persistent</span> folder choose\n"
-#~| "<span class=\"menuchoice\">\n"
-#~| "  <span class=\"guimenu\">Places</span>&nbsp;▸\n"
-#~| "  <span class=\"guimenuitem\">Persistent</span></span>.\n"
 #~ msgid ""
 #~ "1. You can now save your personal files and working documents in the\n"
-#~ "<span class=\"guilabel\">Persistent</span> folder. To open the\n"
-#~ "<span class=\"guilabel\">Persistent</span> folder choose\n"
+#~ "**Persistent** folder. To open the\n"
+#~ "**Persistent** folder choose\n"
 #~ "<span class=\"menuchoice\">\n"
-#~ "  <span class=\"guimenu\">Places</span>&nbsp;▸\n"
-#~ "  <span class=\"guimenuitem\">Persistent</span></span>.\n"
+#~ "  **Places**&nbsp;▸\n"
+#~ "  **Persistent**</span>.\n"
 #~ msgstr ""
 #~ "1. Ahora puedes guardar tus archivos personales y documentos de trabajo en la\n"
-#~ "carpeta <span class=\"guilabel\">Persistente</span>. Para abrir la \n"
-#~ "carpeta <span class=\"guilabel\">Persistente</span> elige\n"
+#~ "carpeta **Persistente**. Para abrir la \n"
+#~ "carpeta **Persistente** elige\n"
 #~ "<span class=\"menuchoice\">\n"
-#~ "  <span class=\"guimenu\">Lugares</span>&nbsp;▸\n"
-#~ "  <span class=\"guimenuitem\">Persistent</span></span>.\n"
+#~ "  **Lugares**&nbsp;▸\n"
+#~ "  **Persistent**</span>.\n"
 
 #, no-wrap
 #~ msgid "<div class=\"trophy\">\n"
 #~ msgstr "<div class=\"trophy\">\n"
 
 #, fuzzy, no-wrap
-#~| msgid ""
-#~| "<p>If you want to save some of your documents\n"
-#~| "and configuration in an encrypted storage on your <span class=\"clone\">new</span> Tails USB stick, follow\n"
-#~| "our instructions until the end. Otherwise, have a look at our\n"
-#~| "<span class=\"install-clone\">[[final recommendations|clone#recommendations]].</span>\n"
-#~| "<span class=\"expert\">[[final recommendations|expert/usb#recommendations]].</span>\n"
-#~| "<span class=\"windows\">[[final recommendations|win/usb#recommendations]].</span>\n"
-#~| "<span class=\"mac\">[[final recommendations|mac/usb#recommendations]].</span>\n"
-#~| "<span class=\"mac-clone\">[[final recommendations|mac/clone#recommendations]].</span>\n"
-#~| "<span class=\"linux\">[[final recommendations|linux/usb#recommendations]].</span>\n"
-#~| "</p>\n"
 #~ msgid ""
 #~ "<p>If you want to save some of your documents\n"
 #~ "and configuration in an encrypted storage on your <span class=\"clone\">new</span> Tails USB stick, follow\n"
@@ -485,14 +429,10 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ msgstr "<p>Esperamos que disfrutes usando Tails :)</p>\n"
 
 #, fuzzy, no-wrap
-#~| msgid "<div class=\"caution\">\n"
 #~ msgid "<div class=\"warning\">\n"
 #~ msgstr "<div class=\"caution\">\n"
 
 #, fuzzy, no-wrap
-#~| msgid ""
-#~| "    <p>Tails does not protect you from everything! Have a look at our\n"
-#~| "    [[warnings|doc/about/warning]].</p>\n"
 #~ msgid ""
 #~ "<p>Tails does not protect you from everything! Have a look at our\n"
 #~ "[[warnings|doc/about/warnings]].</p>\n"
@@ -598,10 +538,9 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ msgstr "Reinicia y activa el almacenamiento persistente\n"
 
 #~ msgid ""
-#~ "In the <span class=\"guilabel\">Encrypted Persistent Storage</span> "
-#~ "section, enter your passphrase and click <span class=\"bold\">Unlock</"
-#~ "span> to activate the encrypted persistent storage for the current "
-#~ "working session."
+#~ "In the **Encrypted Persistent Storage** section, enter your passphrase "
+#~ "and click <span class=\"bold\">Unlock</span> to activate the encrypted "
+#~ "persistent storage for the current working session."
 #~ msgstr ""
 #~ "En la sección <span class=\"guilabel\">Encrypted Persistent Storage</"
 #~ "span>, escribe tu frase contraseña y haz click en <span "
@@ -617,8 +556,8 @@ msgstr "[[!inline pages=\"doc/anonymous_internet/no-wifi.inline.es\" raw=\"yes\"
 #~ "persistence.png link=\"no\" alt=\"Memoria USB de Tails con almacenamiento "
 #~ "persistente\"]]</div>\n"
 
-#~ msgid "In <span class=\"application\">Tails Greeter</span>:"
-#~ msgstr "En el <span class=\"application\">Tails Greeter</span>:"
+#~ msgid "In *Tails Greeter*:"
+#~ msgstr "En el *Tails Greeter*:"
 
 #~ msgid "Test your Wi-Fi\n"
 #~ msgstr "Prueba tu Wi-Fi\n"

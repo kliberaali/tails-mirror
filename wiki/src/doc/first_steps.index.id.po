@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
+"POT-Creation-Date: 2026-04-01 02:00+0000\n"
 "PO-Revision-Date: 2020-08-14 10:57+0000\n"
 "Last-Translator: emmapeel <emma.peel@riseup.net>\n"
 "Language-Team: \n"
@@ -19,17 +19,18 @@ msgstr ""
 "X-Generator: Weblate 3.5.1\n"
 
 #. type: Bullet: '- '
-msgid "Starting Tails"
-msgstr ""
-
-#. type: Bullet: '  * '
 #, fuzzy
-msgid "[[On PC|first_steps/start/pc]]"
+msgid "[[Starting Tails|first_steps/start]]"
 msgstr "[[!traillink Tails_starten|first_steps/start]]"
 
 #. type: Bullet: '  * '
 #, fuzzy
-msgid "[[On Mac|first_steps/start/mac]]"
+msgid "[[Starting Tails on PC|first_steps/start/pc]]"
+msgstr "[[!traillink Tails_starten|first_steps/start]]"
+
+#. type: Bullet: '  * '
+#, fuzzy
+msgid "[[Starting Tails on Mac|first_steps/start/mac]]"
 msgstr "[[!traillink Tails_starten|first_steps/start]]"
 
 #. type: Bullet: '- '
@@ -72,6 +73,32 @@ msgstr "[[!traillink Tails_starten|first_steps/start]]"
 msgid "[[Shutting down Tails|first_steps/shutdown]]"
 msgstr "[[!traillink Tails_starten|first_steps/start]]"
 
+#. type: Bullet: '- '
+#, fuzzy
+msgid "[[Uninstalling Tails|doc/first_steps/uninstall]]"
+msgstr "[[!traillink Tails_starten|first_steps/start]]"
+
+#. type: Bullet: '  - '
+#, fuzzy
+msgid "[[Uninstalling Tails using Windows|doc/first_steps/uninstall/windows]]"
+msgstr "[[!traillink Tails_starten|first_steps/start]]"
+
+#. type: Bullet: '  - '
+#, fuzzy
+msgid "[[Uninstalling Tails using macOS|doc/first_steps/uninstall/mac]]"
+msgstr "[[!traillink Tails_starten|first_steps/start]]"
+
+#. type: Bullet: '  - '
+#, fuzzy
+msgid "[[Uninstalling Tails using Linux|doc/first_steps/uninstall/linux]]"
+msgstr "[[!traillink Tails_starten|first_steps/start]]"
+
+#. type: Bullet: '  - '
+#, fuzzy
+msgid ""
+"[[Uninstalling Tails using Tails itself|doc/first_steps/uninstall/tails]]"
+msgstr "[[!traillink Tails_starten|first_steps/start]]"
+
 #, fuzzy
 #~ msgid "[[!traillink Persistent_Storage|first_steps/persistence]]"
 #~ msgstr "[[!traillink Tails_starten|first_steps/start]]"
@@ -110,6 +137,6 @@ msgstr "[[!traillink Tails_starten|first_steps/start]]"
 #~ "Choosing_between_burning_a_DVD_and_installing_onto_a_USB_stick_or_SD_card|"
 #~ "first_steps/media]]"
 #~ msgstr ""
-#~ "[[!traillink Zwischen_dem_Brennen_einer_DVD,"
-#~ "_oder_der_Installation_auf_einem_USB-Stick_oder_einer_SD-Karte_wählen|"
-#~ "first_steps/media]]"
+#~ "[[!traillink "
+#~ "Zwischen_dem_Brennen_einer_DVD,_oder_der_Installation_auf_einem_USB-"
+#~ "Stick_oder_einer_SD-Karte_wählen|first_steps/media]]"

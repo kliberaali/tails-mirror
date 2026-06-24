@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-01-09 10:26+0000\n"
-"PO-Revision-Date: 2025-06-03 00:29+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"POT-Creation-Date: 2025-10-02 09:34+0000\n"
+"PO-Revision-Date: 2026-01-23 15:29+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -46,11 +46,11 @@ msgstr ""
 
 #. type: Bullet: '- '
 msgid ""
-"Electrum does not download the blockchain, so there is no waiting time when "
-"starting."
+"*Electrum* does not download the blockchain, so there is no waiting time "
+"when opening."
 msgstr ""
-"Electrum no baixa la cadena de blocs, de manera que no hi ha temps d'espera "
-"a l'inici."
+"L'*Electrum* no baixa la cadena de blocs, de manera que no hi ha temps "
+"d'espera a l'inici."
 
 #. type: Bullet: '- '
 msgid ""
@@ -61,21 +61,16 @@ msgstr ""
 "obtenir més seguretat."
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy
+#| msgid ""
+#| "To start *Electrum* choose **Applications&nbsp;▸ Internet&nbsp;▸ Electrum "
+#| "Bitcoin Wallet**."
 msgid ""
-"To start <span class=\"application\">Electrum</span> choose\n"
-"<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"  <span class=\"guisubmenu\">Internet</span>&nbsp;▸\n"
-"  <span class=\"guimenuitem\">Electrum Bitcoin Wallet</span>\n"
-"</span>.\n"
+"To open *Electrum*, choose **Apps&nbsp;▸ Internet&nbsp;▸ Electrum Bitcoin "
+"Wallet**."
 msgstr ""
-"Per iniciar <span class=\"application\">Electrum</span> trieu\n"
-"<span class=\"menuchoice\">\n"
-"   <span class=\"guimenu\">Aplicacions</span>&nbsp;▸\n"
-"   <span class=\"guisubmenu\">Internet</span>&nbsp;▸\n"
-"   <span class=\"guimenuitem\">Cartera Electrum Bitcoin</span>\n"
-"</span>.\n"
+"Per iniciar *Electrum* trieu **Aplicacions&nbsp;▸ Internet&nbsp;▸ Cartera "
+"Electrum Bitcoin**."
 
 #. type: Plain text
 msgid ""
@@ -92,8 +87,8 @@ msgid ""
 "blog/ultimate-guide-bitcoin/)."
 msgstr ""
 "Per obtenir una explicació de com funciona Bitcoin en termes senzills, "
-"llegiu [La guia detallada de Bitcoin que no us deixarà frustrat](https://www."
-"vpnmentor.com/blog/ultimate-guide-bitcoin/) (en anglès)."
+"llegiu [La guia detallada de Bitcoin que no us deixarà frustrat](https://"
+"www.vpnmentor.com/blog/ultimate-guide-bitcoin/) (en anglès)."
 
 #. type: Plain text
 #, no-wrap
@@ -114,12 +109,12 @@ msgstr ""
 msgid ""
 "<p>To make it harder to relate your different transactions, you should use\n"
 "a different receiving address for each transaction.\n"
-"<span class=\"application\">Electrum</span> automatically generates new\n"
+"<i>Electrum</i> automatically generates new\n"
 "addresses for you to use.</p>\n"
 msgstr ""
 "<p>Per fer més difícil relacionar les vostres diferents transaccions, hauríeu d'utilitzar\n"
 "una adreça de recepció diferent per a cada transacció.\n"
-"<span class=\"application\">Electrum</span> genera automàticament adreces\n"
+"*Electrum* genera automàticament adreces\n"
 "noves que podeu utilitzar.</p>\n"
 
 #. type: Plain text
@@ -135,25 +130,21 @@ msgstr "<div class=\"tip\">\n"
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<p><span class=\"application\">Electrum</span> uses <em>mBTC</em> as the\n"
+"<p><i>Electrum</i> uses <i>mBTC</i> as the\n"
 "default base unit. 1 mBTC = 0.001 BTC. To change the base unit, choose\n"
-"<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Tools</span>&nbsp;▸\n"
-"  <span class=\"guimenuitem\">Preferences</span></span>.</p>\n"
+"<b>Tools&nbsp;▸ Preferences</b>.</p>\n"
 msgstr ""
-"<p><span class=\"application\">Electrum</span> utilitza <em>mBTC</em> com a\n"
+"<p><i>Electrum</i> utilitza <i>mBTC</i> com a\n"
 "unitat base predeterminada. 1 mBTC = 0,001 BTC. Per canviar la unitat base, seleccioneu\n"
-"<span class=\"menuchoice\">\n"
-"   <span class=\"guimenu\">Tools</span>&nbsp;▸\n"
-"   <span class=\"guimenuitem\">Preferences</span></span>.</p>\n"
+"<b>Tools&nbsp;▸ Preferences</b>.</p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<p>Do not blindly trust the bitcoin balance that <span class=\"application\">Electrum</span>\n"
+"<p>Do not blindly trust the bitcoin balance that <i>Electrum</i>\n"
 "displays as <em>unconfirmed</em>. Wait for transactions to be confirmed.</p>\n"
 msgstr ""
-"<p>No confieu cegament en el saldo de bitcoins que <span class=\"application\">Electrum</span>\n"
+"<p>No confieu cegament en el saldo de bitcoins que *Electrum*\n"
 "mostra com a <em>no confirmat</em>. Espereu que es confirmin les transaccions.</p>\n"
 
 #. type: Title =
@@ -170,12 +161,12 @@ msgstr "Còpia de seguretat de la vostra llavor"
 #, no-wrap
 msgid ""
 "Your wallet can be recovered entirely from its <em>seed</em>: the\n"
-"chain of words generated by <span class=\"application\">Electrum</span>\n"
+"chain of words generated by *Electrum*\n"
 "when creating the wallet. But if you lose your seed, you\n"
 "lose your entire wallet.\n"
 msgstr ""
 "La vostra cartera es pot recuperar completament de la seva <em>llavor</em>: la\n"
-"cadena de paraules generada per <span class=\"application\">Electrum</span>\n"
+"cadena de paraules generada per *Electrum*\n"
 "en crear la cartera. Però si perdeu la vostra llavor, llavors\n"
 "perdreu tota la cartera.\n"
 
@@ -213,33 +204,40 @@ msgid "Fixing a corrupted wallet"
 msgstr "Arreglar una cartera malmesa"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy
+#| msgid ""
+#| "If *Electrum* fails to start or stays minimized, maybe your *Electrum* "
+#| "folder is corrupted."
 msgid ""
-"If <span class=\"application\">Electrum</span> fails to start or stays\n"
-"minimized, maybe your <span class=\"application\">Electrum</span> folder\n"
-"is corrupted.\n"
+"If *Electrum* fails to open or stays minimized, maybe your *Electrum* folder "
+"is corrupted."
 msgstr ""
-"Si <span class=\"application\">Electrum</span> no s'inicia o es manté\n"
-"minimitzat, potser la vostra carpeta d'<span class=\"application\">Electrum</span>\n"
-"està malmesa.\n"
+"Si *Electrum* no s'inicia o es manté minimitzat, potser la vostra carpeta "
+"d'*Electrum* està malmesa."
 
 #. type: Plain text
 msgid "To recover your wallet from its seed:"
 msgstr "Per recuperar la cartera de la seva llavor:"
 
 #. type: Bullet: '1. '
-msgid "Make sure that <span class=\"application\">Electrum</span> is closed."
-msgstr ""
-"Assegureu-vos que <span class=\"application\">Electrum</span> estigui tancat."
+msgid "Make sure that *Electrum* is closed."
+msgstr "Assegureu-vos que *Electrum* estigui tancat."
 
 #. type: Bullet: '1. '
-msgid "Open your <span class=\"filename\">Home</span> folder."
-msgstr "Obriu la vostra carpeta <span class=\"filename\">Home</span>."
+#, fuzzy
+#| msgid "Open your *Home* folder."
+msgid "Open your *Home* folder in the *Files* browser."
+msgstr "Obriu la vostra carpeta *Home*."
 
 #. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "Click the [[!img lib/open-menu.png alt=\"Main Menu\" class=\"symbolic\" "
+#| "link=\"no\"]] button in the title bar and turn on the option **Show "
+#| "Hidden Files**."
 msgid ""
-"Click the [[!img lib/open-menu.png alt=\"Main Menu\" class=\"symbolic\" "
-"link=\"no\"]] button in the title bar and turn on the option **Show Hidden "
+"Select the [[!img lib/go-down.png alt=\"View Options\" class=\"symbolic\" "
+"link=\"no\"]] button in the title bar and select the option **Show Hidden "
 "Files**."
 msgstr ""
 "Feu clic al botó [[!img lib/open-menu.png alt=\"Menú principal\" "
@@ -247,21 +245,23 @@ msgstr ""
 "**Mostra els fitxers ocults**."
 
 #. type: Bullet: '1. '
-msgid "Open the <span class=\"filename\">.electrum</span> folder."
-msgstr "Obriu la carpeta <span class=\"filename\">.electrum</span>."
+msgid "Open the *.electrum* folder."
+msgstr "Obriu la carpeta *.electrum*."
 
 #. type: Bullet: '1. '
-msgid "Delete the <span class=\"filename\">wallets</span> folder."
-msgstr "Suprimiu la carpeta <span class=\"filename\">wallets</span>."
+msgid "Delete the *wallets* folder."
+msgstr "Suprimiu la carpeta *wallets*."
 
 #. type: Bullet: '1. '
-msgid "Start <span class=\"application\">Electrum</span>."
-msgstr "Inicieu <span class=\"application\">Electrum</span>."
+#, fuzzy
+#| msgid "Start *Electrum*."
+msgid "Open *Electrum*."
+msgstr "Inicieu *Electrum*."
 
 #. type: Bullet: '1. '
 msgid ""
-"When creating a new wallet choose <span class=\"guilabel\">I already have a "
-"seed</span> and specify the seed of your wallet."
+"When creating a new wallet choose **I already have a seed** and specify the "
+"seed of your wallet."
 msgstr ""
 "Quan creeu una cartera nova, trieu <span class=\"guilabel\">I already have a "
 "seed</span> i especifiqueu la llavor de la vostra cartera."
@@ -269,14 +269,17 @@ msgstr ""
 #. type: Title =
 #, no-wrap
 msgid "Hardware wallets"
+msgstr "Carteres de maquinari"
+
+#. type: Plain text
+msgid "You can use hardware wallets that work with Debian 13 (Trixie)."
 msgstr ""
 
 #. type: Plain text
 msgid ""
-"You can use hardware wallets that work with the packages included in the "
-"version of Debian that Tails is based on. Which wallets work can vary from "
-"one Debian release to the next. For example, Trezor hardware wallets stopped "
-"working in Debian Bookworm, so they don't work in Tails 6.0 or later."
+"In the past, different wallets have worked with different versions of "
+"Debian.  For example, Trezor hardware wallets stopped working in Debian 12 "
+"(Bookworm), so they don't work in Tails 6.0 or later."
 msgstr ""
 
 #~ msgid "[[!meta title=\"Exchange bitcoins using Electrum\"]]\n"
@@ -300,7 +303,7 @@ msgstr ""
 #~ "gesamten Wallets zur Folge.</p>\n"
 
 #~ msgid ""
-#~ "<p><span class=\"application\">Electrum</span> relies on\n"
+#~ "<p>*Electrum* relies on\n"
 #~ "<a href=\"https://bitcoin.org/en/developer-guide#simplified-payment-"
 #~ "verification-spv\">Simplified\n"
 #~ "Payment Verification</a> (SPV) to avoid downloading the full block\n"
@@ -311,7 +314,7 @@ msgstr ""
 #~ "weaknesses\">weaknesses\n"
 #~ "of SPV</a> in the Bitcoin Developer Guide.</p>\n"
 #~ msgstr ""
-#~ "<p><span class=\"application\">Electrum</span> baut auf\n"
+#~ "<p>*Electrum* baut auf\n"
 #~ "<a href=\"https://bitcoin.org/en/developer-guide#simplified-payment-"
 #~ "verification-spv\">Simplified\n"
 #~ "Payment Verification</a> (SPV) auf, um das Herunterladen der gesamten "

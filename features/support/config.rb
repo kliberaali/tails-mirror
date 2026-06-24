@@ -97,6 +97,7 @@ OPENCV_IMAGE_PATH = "#{Dir.pwd}/features/images/".freeze
 OPENCV_MIN_SIMILARITY = 0.9
 
 # Constants that are statically initialized.
+LAN_SUBNETS = ['10.0.0.0/8', '172.16.0.0/12', '192.168.0.0/16'].freeze
 LIBVIRT_DOMAIN_NAME = 'TailsToaster'.freeze
 LIBVIRT_DOMAIN_UUID = '203552d5-819c-41f3-800e-2c8ef2545404'.freeze
 LIBVIRT_NETWORK_NAME = 'TailsToasterNet'.freeze
@@ -196,5 +197,33 @@ EXPECTED_JOURNAL_ENTRIES = [
     'SYSLOG_IDENTIFIER' => 'spice-vdagentd',
     'MESSAGE'           => 'AIIEEE lost spice client connection, reconnecting (err: )',
   },
+  {
+    'SYSLOG_IDENTIFIER' => 'spice-vdagentd',
+    'MESSAGE'           => 'Error receiving data: Connection reset by peer',
+  },
+  # Fixed in alsa-utils upstream.
+  # https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1093057
+  # https://github.com/alsa-project/alsa-utils/issues/280
+  {
+    'SYSLOG_IDENTIFIER' => 'systemd-udevd',
+    'MESSAGE'           => %r{/usr/lib/udev/rules.d/90-alsa-restore.rules:[0-9]+ GOTO="alsa_restore_std" has no matching label, ignoring.},
+  },
+  # The two following entries about shpchp are ACPI-related failures
+  # that started appearing when upgrading TailsToaster to the
+  # pc-q35-10.0 machine.
+  {
+    'SYSLOG_IDENTIFIER' => 'kernel',
+    'MESSAGE'           => 'shpchp 0000:01:00.0: pci_hp_register failed with error -16',
+  },
+  {
+    'SYSLOG_IDENTIFIER' => 'kernel',
+    'MESSAGE'           => 'shpchp 0000:01:00.0: Slot initialization failed',
+  },
 ].freeze
 # rubocop:enable Layout/LineLength
+
+ASP_STATE_DIR = '/run/live-additional-software'.freeze
+ASP_CONF = '/live/persistence/TailsData_unlocked/live-additional-software.conf'
+           .freeze
+
+MIGRATIONS_DIR = '/live/persistence/TailsData_unlocked/.tails/migrations'.freeze

@@ -27,7 +27,7 @@ and for the following reasons:
 
 - We release a new version every 4 weeks which fixes numerous security
   issues. We also sometimes release unscheduled emergency upgrades to fix
-  critical security vulnerabilites.
+  critical security vulnerabilities.
 
   A derivative with custom USB images would have to follow the same
   release schedule to provide USB images that fix these issues as well.
@@ -81,7 +81,7 @@ For example, derivatives could:
 
 ### Legal considerations
 
-- Tails is an unregistered trademark. The creators of derivatives who would
+- Tails is a [[registered trademark|https://www.torproject.org/about/trademark/]] of The Tor Project, Inc. The creators of derivatives who would
   want to distribute modified USB images beyond their personal use would have
   to use a different name and branding.
 

@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-05-17 00:53+0000\n"
+"POT-Creation-Date: 2026-03-18 09:16+0000\n"
+"PO-Revision-Date: 2026-04-06 12:18+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -24,8 +24,8 @@ msgstr "[[!meta title=\"Baixar i verificar (imatge ISO)\"]]\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!meta robots=\"noindex\"]] <!-- Don't index ISO download to prevent user mistakes. -->\n"
-msgstr "[[!meta robots=\"noindex\"]] <!-- Don't index ISO download to prevent user mistakes. -->\n"
+msgid "[[!meta robots=\"noindex\"]]\n"
+msgstr "[[!meta robots=\"noindex\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -54,8 +54,8 @@ msgstr "[[!meta script=\"install/inc/js/download\"]]\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!meta script=\"install/inc/js/forge.sha256.min\"]]\n"
-msgstr "[[!meta script=\"install/inc/js/forge.sha256.min\"]]\n"
+msgid "[[!meta script=\"install/inc/js/forge.min\"]]\n"
+msgstr "[[!meta script=\"install/inc/js/forge.min\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -77,19 +77,13 @@ msgid "With this ISO image, you can either:"
 msgstr "Amb aquesta imatge ISO, podeu:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [[Burn a Tails DVD|dvd]]"
 msgid "[[Burn a Tails DVD|dvd]]"
-msgstr "- [[Enregistrar un DVD de Tails|dvd]]"
+msgstr "[[Enregistrar un DVD de Tails|dvd]]"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [[Run Tails in a virtual machine|doc/advanced_topics/virtualization]]"
 msgid "[[Run Tails in a virtual machine|doc/advanced_topics/virtualization]]"
 msgstr ""
-"- [[Utilitzar Tails en una màquina virtual|doc/advanced_topics/"
-"virtualization]]"
+"[[Utilitzar Tails en una màquina virtual|doc/advanced_topics/virtualization]]"
 
 #. type: Plain text
 msgid ""
@@ -105,8 +99,8 @@ msgid "[[!inline pages=\"install/inc/steps/warnings.inline\" raw=\"yes\" sort=\"
 msgstr "[[!inline pages=\"install/inc/steps/warnings.inline.ca\" raw=\"yes\" sort=\"age\"]]\n"
 
 #, no-wrap
-#~ msgid "[[!meta robots=\"noindex\"]]\n"
-#~ msgstr "[[!meta robots=\"noindex\"]]\n"
+#~ msgid "[[!meta robots=\"noindex\"]] <!-- Don't index ISO download to prevent user mistakes. -->\n"
+#~ msgstr "[[!meta robots=\"noindex\"]] <!-- Don't index ISO download to prevent user mistakes. -->\n"
 
 #~ msgid ""
 #~ "[[!meta link=\"https://chrome.google.com/webstore/detail/"

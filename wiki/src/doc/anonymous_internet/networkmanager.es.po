@@ -6,9 +6,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-03-06 10:19+0100\n"
-"PO-Revision-Date: 2024-11-16 21:35+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"POT-Creation-Date: 2025-09-17 11:40+0200\n"
+"PO-Revision-Date: 2026-01-12 22:29+0000\n"
+"Last-Translator: Cleverson Candido <optimuspraimu@gmail.com>\n"
 "Language-Team: Spanish <https://translate.tails.net/projects/tails/"
 "first_stepsindex/es/>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -47,8 +47,10 @@ msgstr "Abre el menú del sistema en la esquina superior derecha."
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img doc/first_steps/desktop/system-with-wired.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "   [[!img doc/first_steps/desktop/system-with-wired.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img doc/first_steps/desktop/system-with-wired.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr ""
+"   [[!img doc/first_steps/desktop/system-with-wired.png class=\"screenshot\" "
+"alt=\"\"]]\n"
 
 #. type: Bullet: '   - '
 msgid ""
@@ -63,11 +65,16 @@ msgid ""
 "To connect to a Wi-Fi network, click [[!img lib/go-next.png link=\"no\" "
 "class=\"symbolic\" alt=\"\"]] on the right of the **Wi-Fi** button."
 msgstr ""
+"Para conectarse a una red Wi-Fi, haga clic en "
+"[[!img lib/go-next.png link=\"no\" class=\"symbolic\" alt=\"\"]] a la "
+"derecha del botón **Wi-Fi**."
 
 #. type: Plain text
 #, no-wrap
 msgid "     A list of available Wi-Fi networks appears below the **Wi-Fi** button.\n"
 msgstr ""
+"     Debajo del botón **Wi-Fi** aparece una lista de redes Wi-Fi disponibles."
+"\n"
 
 #. type: Plain text
 #, no-wrap
@@ -88,9 +95,7 @@ msgid "     </div>\n"
 msgstr "     </div>\n"
 
 #. type: Bullet: '   - '
-msgid ""
-"To connect to a mobile data network, choose <span class=\"guilabel\">Mobile "
-"Broadband</span>."
+msgid "To connect to a mobile data network, choose **Mobile Broadband**."
 msgstr ""
 "Para conectarte a una red móvil, escoge <span class=\"guilabel\">Mobile "
 "Broadband</span>."
@@ -122,8 +127,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img tor/tor-connection.png link=\"no\"]]\n"
-msgstr "   [[!img tor/tor-connection.png link=\"no\"]]\n"
+msgid "   [[!img tor/tor-connection.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img tor/tor-connection.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Title =
 #, no-wrap
@@ -163,18 +168,18 @@ msgstr "Modificar tus configuraciones de red"
 #| "to automatically connect to a Wi-Fi network, do the following:"
 msgid ""
 "To modify your network settings, for example, to configure whether or not to "
-"automatically connect to a Wi-Fi network, choose **Applications&nbsp;▸ "
-"System Tools&nbsp;▸ Settings&nbsp;▸ Network**."
+"automatically connect to a Wi-Fi network, choose **Apps&nbsp;▸ System "
+"Tools&nbsp;▸ Settings&nbsp;▸ Network**."
 msgstr ""
 "Para modificar tu configuración de red, por ejemplo para decidir si te "
 "conectas automáticamente o no a una red, haz lo siguiente:"
 
 #~ msgid ""
 #~ "To connect to a Wi-Fi network, choose <span class=\"guilabel\">Wi-Fi Not "
-#~ "Connected</span> and then <span class=\"guilabel\">Select Network</span>."
+#~ "Connected</span> and then **Select Network**."
 #~ msgstr ""
 #~ "Para conectarse a una red Wi-Fi, escoge <span class=\"guilabel\">Wi-Fi No "
-#~ "Conectada</span> y luego <span class=\"guilabel\">Seleccionar Red</span>."
+#~ "Conectada</span> y luego **Seleccionar Red**."
 
 #, no-wrap
 #~ msgid ""
@@ -199,12 +204,12 @@ msgstr ""
 #, no-wrap
 #~ msgid ""
 #~ "For more information, open\n"
-#~ "<span class=\"application\">[[GNOME Help|first_steps/desktop#help]]</span>\n"
-#~ "and choose <span class=\"guilabel\">Networking, web & email</span>.\n"
+#~ "*[[GNOME Help|first_steps/desktop#help]]*\n"
+#~ "and choose **Networking, web & email**.\n"
 #~ msgstr ""
 #~ "Para más información abre la\n"
-#~ "<span class=\"application\">[[ayuda de GNOME|first_steps/desktop#help]]</span>\n"
-#~ "y elige <span class=\"guilabel\">Red, web y correo electrónico</span>.\n"
+#~ "*[[ayuda de GNOME|first_steps/desktop#help]]*\n"
+#~ "y elige **Red, web y correo electrónico**.\n"
 
 #~ msgid ""
 #~ "Click on the [[!img lib/preferences-system.png alt=\"System\" "
@@ -213,8 +218,8 @@ msgstr ""
 #~ "Haz click en el botón [[!img lib/preferences-system.png alt=\"System\" "
 #~ "class=\"symbolic\" link=\"no\"]] para abrir la configuración del sistema."
 
-#~ msgid "Choose <span class=\"guilabel\">Network</span>."
-#~ msgstr "Elige <span class=\"guilabel\">Red</span>."
+#~ msgid "Choose **Network**."
+#~ msgstr "Elige **Red**."
 
 #~ msgid "After establishing a connection to a network:"
 #~ msgstr "Luego de establecer una conexión a la red:"
@@ -267,8 +272,8 @@ msgstr ""
 #~ "[[!inline pages=\"doc/anonymous_internet/networkmanager/no-wifi.inline\" "
 #~ "raw=\"yes\" sort=\"age\"]]\n"
 #~ msgstr ""
-#~ "[[!inline pages=\"doc/anonymous_internet/networkmanager/no-wifi.inline."
-#~ "es\" raw=\"yes\" sort=\"age\"]]\n"
+#~ "[[!inline pages=\"doc/anonymous_internet/networkmanager/no-"
+#~ "wifi.inline.es\" raw=\"yes\" sort=\"age\"]]\n"
 
 #~ msgid ""
 #~ "Check in our list of [[known Wi-Fi issues|support/known_issues#wi-fi-"

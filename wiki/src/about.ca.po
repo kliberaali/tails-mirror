@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-04-22 16:50-0600\n"
-"PO-Revision-Date: 2025-04-09 20:57+0000\n"
+"POT-Creation-Date: 2026-03-27 10:22+0000\n"
+"PO-Revision-Date: 2026-01-01 15:29+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Content of: <div>
 msgid "[[!meta title=\"How Tails works\"]]"
@@ -254,7 +254,9 @@ msgid "<i>Thunderbird</i>, for encrypted emails"
 msgstr "<i>Thunderbird</i>, per a correus electrònics encriptats"
 
 #. type: Content of: <section><div><ul><li>
-msgid "<i>KeePassXC</i>, to create and store strong passwords"
+#, fuzzy
+#| msgid "<i>KeePassXC</i>, to create and store strong passwords"
+msgid "<i>GNOME Secrets</i>, to create and store strong passwords"
 msgstr "<i>KeePassXC</i>, per crear i emmagatzemar contrasenyes segures"
 
 #. type: Content of: <section><div><ul><li>
@@ -454,19 +456,26 @@ msgstr ""
 "a un altre."
 
 #. type: Content of: <section><div><p>
+#, fuzzy
+#| msgid ""
+#| "You can publish a blog or manage an email account entirely from Tails. If "
+#| "you only access it from Tails, it cannot be related to you. You can store "
+#| "documents and images related to this different identity in your "
+#| "Persistent Storage, keep your passwords in <i>KeePassXC</i>, have a "
+#| "dedicated email account in <i>Thunderbird</i>, etc."
 msgid ""
-"You can publish a blog or manage a social media account entirely from Tails. "
-"If you only access it from Tails, it cannot be related to you. You can store "
+"You can publish a blog or manage an email account entirely from Tails. If "
+"you only access it from Tails, it cannot be related to you. You can store "
 "documents and images related to this different identity in your Persistent "
-"Storage, keep your passwords in <i>KeePassXC</i>, have a dedicated email "
-"account in <i>Thunderbird</i>, etc."
+"Storage, keep your passwords in the <i>Secrets</i> password manager, have a "
+"dedicated email account in <i>Thunderbird</i>, etc."
 msgstr ""
 "Podeu publicar un blog o gestionar un compte de xarxes socials completament "
 "des de Tails. Si només hi accediu des de Tails, no es podrà relacionar amb "
 "vós. Podeu emmagatzemar documents i imatges relacionades amb aquesta "
-"identitat diferent al vostre Emmagatzematge Persistent, mantenir les vostres "
-"contrasenyes a <i>KeePassXC</i>, tenir un compte de correu electrònic "
-"dedicat a <i>Thunderbird</i>, etc."
+"identitat diferent del vostre Emmagatzematge Persistent, mantenir les "
+"vostres contrasenyes a <i>KeePassXC</i>, tenir un compte de correu "
+"electrònic dedicat a <i>Thunderbird</i>, etc."
 
 #. type: Content of: <h1>
 msgid "Software for freedom"
@@ -500,7 +509,7 @@ msgstr "[[Llicència i distribució del codi font|doc/about/license]]"
 
 #. type: Content of: <section><div><div><ul><li>
 msgid "[[Design documents|contribute/design]]"
-msgstr "[[Documents de disseny|contribute/design]]"
+msgstr "[[Design documents|contribute/design]]"
 
 #
 #
@@ -515,20 +524,20 @@ msgstr "Màxima seguretat gratuïta"
 #. type: Content of: <section><div><p>
 msgid ""
 "Nobody should have to pay to be safe while using a computer.  That is why we "
-"are giving out Tails for free and try to make it easy to use by anybody."
+"are giving out Tails for free and want to make it easy to use by anybody."
 msgstr ""
 "Ningú hauria de pagar per mantenir-se fora de perill mentre utilitza un "
-"ordinador. És per això que oferim Tails gratuïtament i intentem que sigui "
-"fàcil d'utilitzar per qualsevol persona."
+"ordinador. És per això que oferim Tails gratuïtament i volem que sigui fàcil "
+"de fer servir per qualsevol persona."
 
 #. type: Content of: <section><div><p>
 msgid ""
 "Tails is made by the <a href=\"https://torproject.org/\">Tor Project</a>, a "
 "global nonprofit developing tools for online privacy and anonymity."
 msgstr ""
-"Tails està creat pel <a href=\"https://torproject.org/\">Projecte Tor</a>, "
-"una organització global sense ànim de lucre que desenvolupa eines per a la "
-"privadesa i l'anonimat en línia."
+"Tails està creat pel <a href=\"https://torproject.org/ca/\">Projecte Tor</"
+"a>, una organització global sense ànim de lucre que desenvolupa eines per a "
+"la privadesa i l'anonimat en línia."
 
 #. type: Content of: <section><div><p>
 msgid ""
@@ -545,16 +554,16 @@ msgid "[[Donate|donate]]"
 msgstr "[[Feu una donació|donate]]"
 
 #. type: Content of: <section><div><div><ul><li>
-msgid "[[Sponsors|sponsors]]"
-msgstr "[[Patrocinadors|sponsors]]"
+msgid "[[Supporters|https://www.torproject.org/about/supporters/]]"
+msgstr "[[Patrocinadors|https://www.torproject.org/about/supporters/]]"
 
 #. type: Content of: <section><div><div><ul><li>
 msgid ""
-"<a href=\"https://community.torproject.org/policies/social_contract/"
-"\">Social contract</a>"
+"[[Social contract|https://community.torproject.org/policies/"
+"social_contract/]]"
 msgstr ""
-"<a href=\"https://community.torproject.org/policies/social_contract/"
-"\">Contracte social</a>"
+"[[Contracte social|https://community.torproject.org/policies/"
+"social_contract/]]"
 
 #
 #
@@ -584,15 +593,11 @@ msgstr ""
 
 #. type: Content of: <section><div><div><ul><li>
 msgid "[[Relationship with upstream|contribute/relationship_with_upstream]]"
-msgstr "[[Relació amb upstream|contribute/relationship_with_upstream]]"
-
-#. type: Content of: <section><div><div><ul><li>
-msgid "[[Contribute|contribute]]"
-msgstr "[[Contribuir|contribute]]"
+msgstr "[[Relationship with upstream|contribute/relationship_with_upstream]]"
 
 #. type: Content of: <section><div><div><ul><li>
 msgid "<a href=\"https://www.torproject.org/\">The Tor Project</a>"
-msgstr "<a href=\"https://www.torproject.org/\">El Projecte Tor</a>"
+msgstr "<a href=\"https://www.torproject.org/ca/\">El Projecte Tor</a>"
 
 #. type: Content of: <section><div><div><ul><li>
 msgid "<a href=\"https://debian.org/\">Debian GNU/Linux</a>"
@@ -603,14 +608,18 @@ msgid "<a href=\"https://www.gnome.org/\">GNOME</a>"
 msgstr "<a href=\"https://www.gnome.org/\">GNOME</a>"
 
 #. type: Content of: <section><div><div><ul><li>
-#, fuzzy
-#| msgid "[[Contact|about/contact]]"
 msgid "[[Contact|doc/about/contact]]"
-msgstr "[[Contacte|about/contact]]"
+msgstr "[[Contacte|doc/about/contact]]"
 
 #. type: Content of: <div>
 msgid "[[Install Tails|install]]"
 msgstr "[[Instal·lar Tails|install]]"
+
+#~ msgid "[[Contribute|contribute]]"
+#~ msgstr "[[Contribuir|contribute]]"
+
+#~ msgid "[[Sponsors|sponsors]]"
+#~ msgstr "[[Patrocinadors|sponsors]]"
 
 #~ msgid "We are a nonprofit and an open community."
 #~ msgstr "Som una comunitat oberta i sense ànim de lucre."

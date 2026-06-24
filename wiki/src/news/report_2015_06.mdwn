@@ -59,7 +59,7 @@ Infrastructure
 Funding
 =======
 
-* If you want to help us develop and maintain Tails, please [[donate|donate]] :)
+* If you want to help us develop and maintain Tails, please donate :)
 
 * We sent our final report for the Access Innovation Prize received in
   March 2014.
@@ -70,7 +70,7 @@ Funding
 Outreach
 ========
 
-* [A workshop about Tails](http://www.lacantine-brest.net/event/atelier-datalove-tails-x-tor/)
+* A workshop about Tails
   took place on June 18th in Brest, France.
 
 * Tchou and Fiodor Tonti gave a talk about Tails and UX
@@ -113,7 +113,7 @@ Press and testimonials
   ecosystem.
 
 * We provided some data to Patrick Howell O'Neill from The Daily Dot for
-  his article about [The state of encryption tools, 2 years after Snowden leaks](https://www.dailydot.com/politics/encryption-since-snowden-trending-up/).
+  his article about The state of encryption tools, 2 years after Snowden leaks.
 
 Translation
 ===========

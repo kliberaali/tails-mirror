@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-02-26 12:26+0100\n"
-"PO-Revision-Date: 2024-11-22 18:46+0000\n"
+"POT-Creation-Date: 2025-11-12 12:16+0100\n"
+"PO-Revision-Date: 2026-04-06 12:18+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: Spanish <http://translate.tails.net/projects/tails/"
 "first_steps_persistence_copy/es/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -26,8 +26,7 @@ msgstr "[[!meta title=\"Hacer una copia de respaldo de tu Almacenamiento Persist
 #. type: Plain text
 #, no-wrap
 msgid "<!-- XXX: These instructions should be kept in sync with recover.mdwn -->\n"
-msgstr ""
-"<!-- XXX: These instructions should be kept in sync with recover.mdwn -->\n"
+msgstr "<!-- XXX: These instructions should be kept in sync with recover.mdwn -->\n"
 
 #. type: Plain text
 #, no-wrap
@@ -96,8 +95,8 @@ msgstr ""
 "información."
 
 #. type: Bullet: '1. '
-msgid "Choose **Applications**&nbsp;▸ **Tails Cloner**."
-msgstr ""
+msgid "Choose **Apps&nbsp;▸ Tails&nbsp;▸ Tails Cloner**."
+msgstr "Elige **Aplicaciones&nbsp;▸ Tails&nbsp;▸ Tails Cloner**."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -107,8 +106,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img clone.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "   [[!img clone.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img clone.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img clone.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
 #, fuzzy
@@ -127,6 +126,10 @@ msgid "To start the cloning, click on the **Install** button."
 msgstr ""
 
 #. type: Bullet: '1. '
+msgid "Read the warning message in the confirmation dialog."
+msgstr "Lee el mensaje de advertencia en el diálogo de confirmación."
+
+#. type: Bullet: '1. '
 msgid ""
 "Enter a passphrase for the Persistent Storage on the new USB stick in the "
 "**Passphrase** text box."
@@ -139,10 +142,6 @@ msgstr ""
 #. type: Bullet: '1. '
 msgid "Click **Continue**."
 msgstr ""
-
-#. type: Bullet: '1. '
-msgid "Read the warning message in the confirmation dialog."
-msgstr "Lee el mensaje de advertencia en el diálogo de confirmación."
 
 #. type: Bullet: '1. '
 msgid "Click **Delete All Data and Install** to confirm."
@@ -186,28 +185,11 @@ msgstr "Apaga la computadora y desconecta tu memoria USB de Tails actual."
 msgid "Plug in your backup Tails USB stick."
 msgstr "Inserta tu memoria USB Tails de respaldo."
 
-#. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "1. Choose\n"
-#| "   <span class=\"menuchoice\">\n"
-#| "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#| "     <span class=\"guisubmenu\">Accessories</span>&nbsp;▸\n"
-#| "     <span class=\"guimenuitem\">Files</span></span>\n"
-#| "   to open the <span class=\"application\">Files</span> browser.\n"
-msgid ""
-"1. Choose\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Back Up Persistent Storage</span></span>.\n"
+#. type: Bullet: '1. '
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Back Up Persistent Storage**."
 msgstr ""
-"1. Elige\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Aplicaciones</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Accesorios</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Archivos</span></span>\n"
-"   para abrir el navegador de <span class=\"application\">Archivos</span>.\n"
+"Elige **Aplicaciones&nbsp;▸ Herramientas del sistema&nbsp;▸ Crea una copia "
+"de seguridad del Almacenamiento Persistente**."
 
 #. type: Plain text
 #, no-wrap
@@ -227,30 +209,28 @@ msgstr ""
 #, fuzzy
 #| msgid ""
 #| "If your backup Tails is outdated, you should upgrade it by cloning your "
-#| "current Tails using <span class=\"application\">Tails Installer</span>.  "
-#| "For detailed instructions, see how to [[manually upgrade from another "
-#| "Tails|upgrade/clone#upgrade]]."
+#| "current Tails using *Tails Installer*.  For detailed instructions, see "
+#| "how to [[manually upgrade from another Tails|upgrade/clone#upgrade]]."
 msgid ""
 "If your backup Tails has an outdated version of Tails, we recommend you "
-"upgrade it by cloning your current Tails using <span "
-"class=\"application\">Tails Cloner</span>.  For detailed instructions, see "
-"how to [[manually upgrade from another Tails|upgrade/clone#upgrade]]."
+"upgrade it by cloning your current Tails using *Tails Cloner*.  For detailed "
+"instructions, see how to [[manually upgrade from another Tails|upgrade/"
+"clone#upgrade]]."
 msgstr ""
 "Si tu Tails de respaldo está desactualizado, deberías actualizarlo  clonando "
-"tu Tails actual usando <span class=\"application\">Tails Installer</span>. "
-"Para instrucciones más detalladas, lee cómo [[actualizar manualmente desde "
-"otro Tails|upgrade/clone#upgrade]]."
+"tu Tails actual usando *Tails Installer*. Para instrucciones más detalladas, "
+"lee cómo [[actualizar manualmente desde otro Tails|upgrade/clone#upgrade]]."
 
 #. type: Plain text
 #, fuzzy, no-wrap
 #| msgid "Plug in your backup Tails USB stick."
-msgid "<h1 id=\"terminal\">Updating your backup Tails from a terminal</h1>\n"
+msgid "<h1 id=\"console\">Updating your backup Tails from a <i>Console</i></h1>\n"
 msgstr "Inserta tu memoria USB Tails de respaldo."
 
 #. type: Plain text
 #, fuzzy
 #| msgid "Plug in your backup Tails USB stick."
-msgid "If you prefer updating your backup Tails from a terminal:"
+msgid "If you prefer updating your backup Tails from a *Console*:"
 msgstr "Inserta tu memoria USB Tails de respaldo."
 
 #. type: Bullet: '1. '
@@ -269,31 +249,34 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid ""
-"Choose **Applications**&nbsp;▸ **Accessories**&nbsp;▸ **Files** to open the "
-"*Files* browser."
+"Choose **Apps&nbsp;▸ Accessories&nbsp;▸ Files** to open the *Files* browser."
 msgstr ""
+"Elige **Aplicaciones&nbsp;▸ Accesorios&nbsp;▸ Archivos** para abrir el "
+"navegador de *Archivos*."
 
 #. type: Plain text
 #, fuzzy, no-wrap
-#| msgid "A new encrypted volume appears in the sidebar of the <span class=\"application\">Files</span> browser. Click on it and enter the passphrase of your backup Tails to unlock the volume."
+#| msgid "A new encrypted volume appears in the sidebar of the *Files* browser. Click on it and enter the passphrase of your backup Tails to unlock the volume."
 msgid ""
 "   A new encrypted volume appears in the sidebar of the\n"
 "   *Files* browser. Click on it and enter the\n"
 "   passphrase of your backup Tails to unlock the volume.\n"
-msgstr "Un nuevo volumen cifrado aparece en la barra lateral del navegador de <span class=\"application\">Archivos</span>. Haz click en este volumen y escribe la frase contraseña de tu Tails de respaldo para desbloquear el volumen."
+msgstr "Un nuevo volumen cifrado aparece en la barra lateral del navegador de *Archivos*. Haz click en este volumen y escribe la frase contraseña de tu Tails de respaldo para desbloquear el volumen."
 
 #. type: Bullet: '1. '
 #, fuzzy
 #| msgid "Execute the following command to backup your Persistent Storage:"
-msgid "Execute the following command in a *Root Terminal*:"
+msgid "Execute the following command in a *Console*."
 msgstr ""
 "Ejecuta el siguiente comando para hacer una copia de respaldo de tu "
 "Almacenamiento Persistente:"
 
 #. type: Plain text
 #, no-wrap
-msgid "       rsync -PaSHAXv --del /live/persistence/TailsData_unlocked/ /media/amnesia/TailsData\n"
-msgstr "       rsync -PaSHAXv --del /live/persistence/TailsData_unlocked/ /media/amnesia/TailsData\n"
+msgid "   <p class=\"command\">sudo rsync -PaSHAXv --del /live/persistence/TailsData_unlocked/ /media/amnesia/TailsData</p>\n"
+msgstr ""
+"   <p class=\"command\">sudo rsync -PaSHAXv --del /live/persistence/"
+"TailsData_unlocked/ /media/amnesia/TailsData</p>\n"
 
 #. type: Plain text
 #, fuzzy, no-wrap
@@ -419,25 +402,25 @@ msgstr ""
 
 #~ msgid ""
 #~ "   Your backup shows up as\n"
-#~ "   <span class=\"guilabel\">TailsData</span>.\n"
+#~ "   **TailsData**.\n"
 #~ msgstr ""
 #~ "   Tu copia de respaldo se ve como\n"
-#~ "   <span class=\"guilabel\">TailsData</span>.\n"
+#~ "   **TailsData**.\n"
 
 #~ msgid ""
 #~ "1. Choose\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Root Terminal</span>\n"
+#~ "     **Applications**&nbsp;▸\n"
+#~ "     **System Tools**&nbsp;▸\n"
+#~ "     **Root Terminal**\n"
 #~ "   </span>\n"
 #~ "   to open a terminal with administration rights.\n"
 #~ msgstr ""
 #~ "1. Elige\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Aplicaciones</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Herramientas del Sistema</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Terminal de Root</span>\n"
+#~ "     **Aplicaciones**&nbsp;▸\n"
+#~ "     **Herramientas del Sistema**&nbsp;▸\n"
+#~ "     **Terminal de Root**\n"
 #~ "   </span>\n"
 #~ "   para abrir una terminal con derechos de administración.\n"
 
@@ -524,19 +507,19 @@ msgstr ""
 #~ "Click on the <span class=\"guimenu\">[[!img lib/unlock.png alt=\"Unlock\" "
 #~ "class=\"symbolic\" link=\"no\"]]</span> button to unlock the old "
 #~ "persistent volume.  Enter the passphrase of the old persistent volume and "
-#~ "click <span class=\"bold\">Unlock</span>."
+#~ "click **Unlock**."
 #~ msgstr ""
 #~ "Haz click en el botón <span class=\"guimenu\">[[!img lib/unlock.png "
 #~ "alt=\"Unlock\" class=\"symbolic\" link=\"no\"]]</span> para desbloquear "
 #~ "el antiguo volumen persistente. Ingresa la contraseña del antiguo volumen "
-#~ "persistente y haz click en <span class=\"bold\">Desbloquear</span>."
+#~ "persistente y haz click en **Desbloquear**."
 
 #~ msgid ""
-#~ "Click on the <span class=\"guilabel\">TailsData</span> partition that "
-#~ "appears below the <span class=\"guilabel\">LUKS</span> partition."
+#~ "Click on the **TailsData** partition that appears below the **LUKS** "
+#~ "partition."
 #~ msgstr ""
-#~ "Haz click en la partición <span class=\"guilabel\">TailsData</span> que "
-#~ "aparece debajo de la partición <span class=\"guilabel\">LUKS</span>."
+#~ "Haz click en la partición **TailsData** que aparece debajo de la "
+#~ "partición **LUKS**."
 
 #~ msgid "Copy your old files to the new persistent volume\n"
 #~ msgstr "Copia tus archivos viejos al nuevo volumen persistente\n"
@@ -545,21 +528,18 @@ msgstr ""
 #~ msgstr "   <a id=\"feature_files\"></a>\n"
 
 #~ msgid ""
-#~ "The <span class=\"filename\">electrum</span> folder corresponds to the "
-#~ "<span class=\"guilabel\">[[Bitcoin Client|configure#bitcoin]]</span> "
-#~ "persistence feature."
+#~ "The *electrum* folder corresponds to the **[[Bitcoin Client|"
+#~ "configure#bitcoin]]** persistence feature."
 #~ msgstr ""
-#~ "El directorio <span class=\"filename\">electrum</span> corresponde a la "
-#~ "funcionalidad persistente <span class=\"guilabel\">[[Bitcoin Client|"
-#~ "configure#bitcoin]]</span>."
+#~ "El directorio *electrum* corresponde a la funcionalidad persistente <span "
+#~ "class=\"guilabel\">[[Bitcoin Client|configure#bitcoin]]</span>."
 
 #~ msgid ""
-#~ "The <span class=\"filename\">gnupg</span> folder corresponds to the <span "
-#~ "class=\"guilabel\">[[GnuPG|configure#gnupg]]</span> persistence feature."
+#~ "The *gnupg* folder corresponds to the <span class=\"guilabel\">[[GnuPG|"
+#~ "configure#gnupg]]</span> persistence feature."
 #~ msgstr ""
-#~ "El directorio <span class=\"filename\">gnupg</span> corresponde a la "
-#~ "funcionalidad persistente <span class=\"guilabel\">[[GnuPG|"
-#~ "configure#gnupg]]</span>."
+#~ "El directorio *gnupg* corresponde a la funcionalidad persistente <span "
+#~ "class=\"guilabel\">[[GnuPG|configure#gnupg]]</span>."
 
 #~ msgid "After doing the copy, close the file browser."
 #~ msgstr "Después de hacer la copia, cierra el explorador de archivos."
@@ -574,17 +554,16 @@ msgstr ""
 #~ "</style>\n"
 
 #~ msgid ""
-#~ "       find /live/persistence/TailsData_unlocked/ -uid 1000 -exec chown -"
-#~ "R 1000:1000 '{}' \\;\n"
+#~ "       find /live/persistence/TailsData_unlocked/ -uid 1000 -exec chown "
+#~ "-R 1000:1000 '{}' \\;\n"
 #~ msgstr ""
-#~ "       find /live/persistence/TailsData_unlocked/ -uid 1000 -exec chown -"
-#~ "R 1000:1000 '{}' \\;\n"
+#~ "       find /live/persistence/TailsData_unlocked/ -uid 1000 -exec chown "
+#~ "-R 1000:1000 '{}' \\;\n"
 
 #~ msgid ""
-#~ "The <span class=\"filename\">gnome-keyring</span> folder corresponds to "
-#~ "the <span class=\"guilabel\">[[GNOME Keyring|configure#gnome_keyring]]</"
-#~ "span> persistence feature."
+#~ "The *gnome-keyring* folder corresponds to the <span "
+#~ "class=\"guilabel\">[[GNOME Keyring|configure#gnome_keyring]]</span> "
+#~ "persistence feature."
 #~ msgstr ""
-#~ "El directorio <span class=\"filename\">gnome-keyring</span> corresponde a "
-#~ "la funcionalidad persistente <span class=\"guilabel\">[[GNOME Keyring|"
-#~ "configure#gnome_keyring]]</span>."
+#~ "El directorio *gnome-keyring* corresponde a la funcionalidad persistente "
+#~ "<span class=\"guilabel\">[[GNOME Keyring|configure#gnome_keyring]]</span>."

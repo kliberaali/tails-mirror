@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-01-24 17:18+0000\n"
+"POT-Creation-Date: 2025-09-17 11:40+0200\n"
+"PO-Revision-Date: 2026-03-14 15:42+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: Spanish <https://translate.tails.net/projects/tails/"
 "first_stepsindex/es/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -24,13 +24,12 @@ msgid "[[!meta title=\"Chatting with Pidgin and OTR\"]]\n"
 msgstr "[[!meta title=\"Chatear con Pidgin y OTR\"]]\n"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"For chatting and instant messaging, Tails includes the <span class=\"application\">[Pidgin Instant\n"
-"Messenger](https://pidgin.im/)</span>.\n"
+"For chatting and instant messaging, Tails includes the *[Pidgin Instant "
+"Messenger](https://pidgin.im/)*."
 msgstr ""
-"Para el chat y la mensajería instantánea, Tails incluye <span class=\"application\">[Pidgin Instant\n"
-"Messenger](https://pidgin.im/)</span>.\n"
+"Para el chat y la mensajería instantánea, Tails incluye *[Pidgin Instant "
+"Messenger](https://pidgin.im/)*."
 
 #. type: Plain text
 #, no-wrap
@@ -81,9 +80,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-msgid ""
-"To start *Pidgin* choose **Applications**&nbsp;▸ **Internet**&nbsp;▸ "
-"**Pidgin**."
+msgid "To open *Pidgin*, choose **Apps&nbsp;▸ Internet&nbsp;▸ Pidgin**."
 msgstr ""
 
 #. type: Plain text
@@ -188,10 +185,9 @@ msgstr ""
 "este mensaje es notificada con una advertencia.</p>\n"
 
 #. type: Title =
-#, fuzzy, no-wrap
-#| msgid "IRC servers blocking Tor\n"
+#, no-wrap
 msgid "IRC servers blocking Tor"
-msgstr "Servidores IRC que bloquean Tor\n"
+msgstr "Servidores IRC que bloquean Tor"
 
 #. type: Plain text
 msgid ""

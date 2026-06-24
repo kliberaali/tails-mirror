@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-01-16 21:24+0000\n"
-"PO-Revision-Date: 2024-05-16 20:41+0000\n"
-"Last-Translator: Chre <tor@renaudineau.org>\n"
+"POT-Creation-Date: 2025-11-12 12:16+0100\n"
+"PO-Revision-Date: 2026-01-23 16:29+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -74,22 +74,31 @@ msgstr ""
 "Lors du démarrage de Tails, [[définissez un mot de passe d'administration|"
 "doc/first_steps/welcome_screen/administration_password]]."
 
-#. type: Bullet: '2. '
-msgid ""
-"To find out the index of the wireless device that you want to enable, open a "
-"[[root terminal|doc/first_steps/welcome_screen/"
-"administration_password#open_root_terminal]], and execute the following "
-"command:"
-msgstr ""
-"Pour déterminer l'index du périphérique sans-fil que vous voulez activer, "
-"ouvrez un [[terminal administrateur|doc/first_steps/welcome_screen/"
-"administration_password#open_root_terminal]], et exécutez la commande "
-"suivante :"
+#. type: Bullet: '1. '
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Console**."
+msgstr "Choisissez **Applications&nbsp;▸ Outils système&nbsp;▸ Console**."
+
+#. type: Bullet: '1. '
+msgid "Execute the following command to open a root console."
+msgstr "Exécutez la commande suivante pour ouvrir une console d'administration."
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command\">rfkill list</p>\n"
-msgstr "   <p class=\"command\">rfkill list</p>\n"
+msgid "   <p class=\"command\">sudo -i</p>\n"
+msgstr "   <p class=\"command\">sudo -i</p>\n"
+
+#. type: Bullet: '1. '
+msgid ""
+"To find out the index of the wireless device that you want to enable, "
+"execute the following command:"
+msgstr ""
+"Pour déterminer l'index du périphérique sans-fil que vous voulez activer, "
+"exécutez la commande suivante :"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p class=\"command-root\">rfkill list</p>\n"
+msgstr "   <p class=\"command-root\">rfkill list</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -132,20 +141,21 @@ msgstr ""
 "   Bluetooth est 1, et celui du périphérique GPS est 2. Les vôtres sont sans doute\n"
 "   différents.\n"
 
-#. type: Bullet: '3. '
+#. type: Bullet: '1. '
 msgid ""
-"To enable the wireless device, `execute` the following command in the root "
-"terminal, replacing <span class=\"command-placeholder\">index</span> with "
-"the index found at step 2:"
+"To enable the wireless device, execute the following command. Replace <span "
+"class=\"command-placeholder\">index</span> with the index found at step 2:"
 msgstr ""
-"Pour activer le périphérique sans-fil, `exécutez` la commande suivante dans "
-"un terminal superutilisateur, en remplaçant <span class=\"command-"
-"placeholder\">index</span> par l'index trouvé à l'étape 2 :"
+"Pour activer le périphérique sans-fil, exécutez la commande suivante. "
+"Remplacez <span class=\"command-placeholder\">index</span> par l'index "
+"trouvé à l'étape 2 :"
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-template\">rfkill unblock <span class=\"command-placeholder\">index</span></p>\n"
-msgstr "   <p class=\"command-template\">rfkill unblock <span class=\"command-placeholder\">index</span></p>\n"
+msgid "   <p class=\"command-root-template\">rfkill unblock <span class=\"command-placeholder\">index</span></p>\n"
+msgstr ""
+"   <p class=\"command-root-template\">rfkill unblock <span class=\"command-"
+"placeholder\">index</span></p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -158,16 +168,16 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-template\">rfkill unblock 2</p>\n"
-msgstr "   <p class=\"command-template\">rfkill unblock 2</p>\n"
+msgid "   <p class=\"command-root-template\">rfkill unblock 2</p>\n"
+msgstr "   <p class=\"command-root-template\">rfkill unblock 2</p>\n"
 
-#. type: Bullet: '4. '
+#. type: Bullet: '1. '
 msgid ""
 "To verify that the wireless device is enabled, execute the following command "
-"in the root terminal again:"
+"again:"
 msgstr ""
 "Pour vérifier que le périphérique sans-fil est activé, exécutez la commande "
-"suivante toujours dans un terminal administrateur :"
+"suivante à nouveau :"
 
 #. type: Plain text
 #, no-wrap

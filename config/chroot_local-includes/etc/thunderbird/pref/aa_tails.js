@@ -14,7 +14,7 @@ pref("mail.chat.enabled", false);
 // Hide the "Know your rights" message
 pref("mail.rights.version", 1);
 
-// Disable system addons
+// Disable system add-ons
 pref("extensions.autoDisableScopes", 3);
 pref("extensions.enabledScopes", 4);
 
@@ -30,7 +30,7 @@ pref("toolkit.telemetry.enabled", false);
 // Actually disable telemetry altogether
 pref("toolkit.telemetry.unified", false);
 // Just to be on the safe side, we set the telemetry server to a non existent one:
-pref("toolkit.telemetry.server", "https://thereisnosuchserver.tails.net/");
+pref("toolkit.telemetry.server", "");
 
 // Only allow SSL channels when fetching from the ISP.
 pref("mailnews.auto_config.fetchFromISP.sslOnly", true);
@@ -43,6 +43,19 @@ pref("mailnews.auto_config.guess.sslOnly", true);
 // configurations without authentication.
 pref("mailnews.auto_config.fetchFromExchange.enabled", false);
 pref("mailnews.auto_config.mx.enabled", false);
+
+// Disable retrieving settings from a remote server
+pref("services.settings.server", "");
+
+// Disable Normandy, a service that allows Mozilla to instruct clients to perform a variety of actions to aid
+// the user and gather feedback
+pref("app.normandy.enabled", false);
+
+// Disable fetching the start_page from thunderbird server
+pref("mailnews.start_page.url", "");
+
+// Disable geoip services
+pref("browser.region.network.url", "");
 
 // The timeout (in seconds) for each guess
 pref("mailnews.auto_config.guess.timeout", 30);
@@ -118,8 +131,8 @@ pref("network.http.pipelining.read-timeout", 60000);
 // caution.
 pref("network.http.spdy.enabled", false);
 // We want pipelined requests and a bunch of them, as is explained in the
-// experimental-defense-website-traffic-fingerprinting blog post by Torbutton
-// author Mike Perry.
+// experimental-defense-website-traffic-fingerprinting blog post by
+// Mike Perry.
 pref("network.http.pipelining.ssl", true);
 pref("network.http.proxy.pipelining", true);
 pref("network.http.sendRefererHeader", 2);
@@ -247,6 +260,8 @@ pref("datareporting.healthreport.service.enabled", false);
 pref("datareporting.healthreport.uploadEnabled", false);
 pref("datareporting.policy.dataSubmissionEnabled", false);
 pref("datareporting.healthreport.about.reportUrl", "data:text/plain,");
+pref('datareporting.healthreport.documentServerURI', "");
+pref('datareporting.healthreport.logging.consoleEnabled', false);
 
 // https://bugs.torproject.org/16254
 pref("browser.search.countryCode", "US");

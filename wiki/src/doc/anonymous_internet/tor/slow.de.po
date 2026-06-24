@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2020-04-12 16:10+0200\n"
+"POT-Creation-Date: 2025-12-10 00:33+0000\n"
 "PO-Revision-Date: 2023-11-09 20:11+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: \n"
@@ -37,8 +37,13 @@ msgid "Tor circuits lengthen the connections"
 msgstr "Tor-Verbindungen verlängern die Routen"
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "Tor provides anonymity by building circuits with three relays. So instead "
+#| "of connecting directly to the destination server, a connection is made "
+#| "between each relay of the circuit and this takes more time."
 msgid ""
-"Tor provides anonymity by building circuits with three relays. So instead of "
+"Tor provides anonymity by building circuits with 3 relays. So, instead of "
 "connecting directly to the destination server, a connection is made between "
 "each relay of the circuit and this takes more time."
 msgstr ""
@@ -55,19 +60,32 @@ msgstr ""
 "verschiedenen Ländern befinden. Dadurch wird die Strecke länger und die "
 "Verbindung langsamer."
 
+#. type: Plain text
+#, no-wrap
+msgid "[[!img tor/tor.png link=\"no\" class=\"svg\" alt=\"A Tor connection goes through 3 relays with the last one establishing the actual connection to the final destination\"]]\n"
+msgstr ""
+
 #. type: Title =
 #, no-wrap
 msgid "Quality of the relays"
 msgstr "Qualität der Relais"
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "The Tor relays are run by volunteers in a decentralized way. So all "
+#| "relays are not of the same quality. Some are big and fast, while some "
+#| "others are smaller and slower. As a whole, the network could be faster if "
+#| "it had more capacity. To improve the capacity of the Tor network, you can "
+#| "either run a Tor relay yourself or [help existing relays](https://"
+#| "www.torservers.net/partners.html)."
 msgid ""
 "The Tor relays are run by volunteers in a decentralized way. So all relays "
 "are not of the same quality. Some are big and fast, while some others are "
 "smaller and slower. As a whole, the network could be faster if it had more "
 "capacity. To improve the capacity of the Tor network, you can either run a "
-"Tor relay yourself or [help existing relays](https://www.torservers.net/"
-"partners.html)."
+"Tor relay yourself or [help existing relays](https://torservers.net/"
+"members/)."
 msgstr ""
 "Tor-Relais Server werden von Freiwilligen in einer dezentralisierten "
 "Struktur betrieben. Aufgrund dessen haben nicht alle Server die gleiche "

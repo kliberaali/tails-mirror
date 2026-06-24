@@ -6,9 +6,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-12-04 11:44+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"POT-Creation-Date: 2026-03-09 12:03+0000\n"
+"PO-Revision-Date: 2025-07-16 17:56+0000\n"
+"Last-Translator: Cleverson Candido <optimuspraimu@gmail.com>\n"
 "Language-Team: Spanish <https://translate.tails.net/projects/tails/"
 "first_stepsindex/es/>\n"
 "Language: es\n"
@@ -20,16 +20,13 @@ msgstr ""
 
 #. type: Bullet: '- '
 #, fuzzy
-#| msgid ""
-#| "- [[System requirements and recommended hardware|about/requirements]]"
-msgid "[[System requirements and recommended hardware|about/requirements]]"
-msgstr "- [[Requisitos del sistema y hardware recomendado|about/requirements]]"
+#| msgid "[[System requirements and recommended hardware|about/requirements]]"
+msgid "[[System requirements and recommended USB sticks|about/requirements]]"
+msgstr "[[Requisitos del sistema y hardware recomendado|about/requirements]]"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [[Warnings: Tails is safe but not magic!|about/warnings]]"
 msgid "[[Warnings: Tails is safe but not magic!|about/warnings]]"
-msgstr "- [[Advertencias: ¡Tails es seguro pero no mágico!|about/warnings]]"
+msgstr "[[Advertencias: ¡Tails es seguro pero no mágico!|about/warnings]]"
 
 #. type: Bullet: '  * '
 msgid "[[Protecting your identity when using Tails|about/warnings/identity]]"
@@ -47,55 +44,43 @@ msgstr ""
 "warnings/computer]]"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [[Features and included software|about/features]]"
 msgid "[[Features and included software|about/features]]"
-msgstr "- [[Funcionalidades y software incluido|about/features]]"
+msgstr "[[Funcionalidades y software incluido|about/features]]"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Social contract](https://community.torproject.org/policies/"
-#| "social_contract/)"
-msgid ""
-"[Social contract](https://community.torproject.org/policies/social_contract/)"
-msgstr ""
-"- [Contrato social](https://community.torproject.org/policies/"
-"social_contract/)"
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [[How can I trust Tails?|about/trust]]"
 msgid "[[How can I trust Tails?|about/trust]]"
-msgstr "- [[¿Cómo puedo confiar en Tails?|about/trust]]"
+msgstr "[[¿Cómo puedo confiar en Tails?|about/trust]]"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [[License and source code distribution|about/license]]"
 msgid "[[License and source code distribution|about/license]]"
-msgstr "- [[Licencia y distribución de código fuente|about/license]]"
+msgstr "[[Licencia y distribución de código fuente|about/license]]"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [[Acknowledgments and similar projects|about/"
-#| "acknowledgments_and_similar_projects]]"
 msgid ""
 "[[Acknowledgments and similar projects|about/"
 "acknowledgments_and_similar_projects]]"
 msgstr ""
-"- [[Agradecimientos y proyectos similares|about/"
+"[[Agradecimientos y proyectos similares|about/"
 "acknowledgments_and_similar_projects]]"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [[Contact|about/contact]]"
-msgid "[[Contact|about/contact]]"
-msgstr "- [[Contacto|about/contact]]"
+msgid "[[Contact|doc/about/contact]]"
+msgstr "[[Contacto|doc/about/contact]]"
 
 #. type: Bullet: '  * '
 msgid "[[OpenPGP keys|about/openpgp_keys]]"
 msgstr "[[Llaves OpenPGP|about/openpgp_keys]]"
+
+#, fuzzy
+#~| msgid ""
+#~| "- [Social contract](https://community.torproject.org/policies/"
+#~| "social_contract/)"
+#~ msgid ""
+#~ "[Social contract](https://community.torproject.org/policies/"
+#~ "social_contract/)"
+#~ msgstr ""
+#~ "- [Contrato social](https://community.torproject.org/policies/"
+#~ "social_contract/)"
 
 #~ msgid ""
 #~ "- [Social contract](https://community.torproject.org/policies/"

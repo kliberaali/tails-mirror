@@ -41,8 +41,16 @@ rm /usr/share/tails/chroot-browsers/unsafe-browser/addonStartup.json
 # Other files used at build time only
 rm -r /usr/src
 
-# Website bits that are not useful inside Tails
-rm usr/share/doc/tails/website/torrents/rss.html
-
 # Documentation that's large and not that useful in Tails
 rm -r /usr/share/inkscape/examples
+
+# Don't include hunspell dictionaries in the bdic format
+#
+# These dictionaries are shipped *in addition to* the same
+# dictionaries in the .dic + .aff format and grow the image
+# size significantly.
+#
+# Only Chrome & friends, as well as apps that use Qt WebEngine, use
+# the bdic format, so no app we ship loses spellchecking
+# by excluding those.
+rm -f /usr/share/hunspell-bdic/*.bdic

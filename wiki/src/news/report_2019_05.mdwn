@@ -50,11 +50,10 @@ The following changes were introduced in Tails 3.14:
 
   <div class="note">
   <p>*NoScript* is removed from the set of icons displayed by default in
-  *Tor Browser*. This is how *Tor Browers* looks in Tails 3.14.</p>
+  *Tor Browser*. This is how *Tor Browser* looks in Tails 3.14.</p>
 
-  <p>To see the list of add-ons that are enabled, choose <span class="menuchoice">
-  <span class="guimenu">[[!img lib/open-menu.png alt="" class=symbolic link="no"]]</span>&nbsp;▸
-  <span class="guisubmenu">Add-ons</span>.
+  <p>To see the list of add-ons that are enabled, choose
+  <b>[[!img lib/open-menu.png alt="" class=symbolic link="no"]]&nbsp;▸ Add-ons</b>.</p>
   </div>
 
 Code
@@ -85,8 +84,8 @@ Documentation and website
 - We documented how to install additional language packs and
   dictionaries.
 
-- We replaced the PNG of the pie chart that we have on "[[How we spend
-  our money|donate#expenses]]" with pure SVG code, directly in the
+- We replaced the PNG of the pie chart that we have on "How we spend
+  our money" with pure SVG code, directly in the
   HTML.
   It makes it lighter to download, more accessible and much easier to
   update and translate.

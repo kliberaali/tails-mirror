@@ -54,10 +54,10 @@ authentication (2FA) for your GitLab account.
 
 <p>GitLab supports time-based one-time passwords (TOTPs) for two-factor
 authentication. You can
-[[use <span class="application">KeePassXC</span> in Tails|/doc/encryption_and_privacy/manage_passwords]]
+[[use <i>Secrets</i> in Tails|/doc/encryption_and_privacy/manage_passwords]]
 to generate TOTPs.</p>
 
-<p>To use <span class="application">KeePassXC</span> in Tails to generate TOTPs:</p>
+<p>To use <i>Secrets</i> in Tails to generate TOTPs:</p>
 
 <ol>
   <li>[[Create a password database|/doc/encryption_and_privacy/manage_passwords#create]]
@@ -67,15 +67,9 @@ to generate TOTPs.</p>
   </li>
   <li>Add a new password entry for the account that you want to generate TOTPs for.</li>
   <li>Choose
-    <span class="menuchoice">
-    <span class="guimenu">Entries</span>&nbsp;▸
-    <span class="guimenuitem">TOTP…</span>&nbsp;▸
-    <span class="guimenuitem">Set up TOTP</span></span>.
+    <b>Show more</b>.
   </li>
   <li>Enter your secret key for generating TOTPs. Do not include any spaces.</li>
-  <li>If you are setting up TOTPs for GitLab, choose
-    <span class="guilabel">Default RFC 6238 token settings</span>.
-  </li>
 </ol>
 
 </div>
@@ -211,9 +205,9 @@ any milestone in the first place.
 
 Every open issue must have exactly 0 or 1 of these labels:
 
- - _P:Low_: it would be good to do this, but it's unlikely
-   that current Tails contributors find time to work on it
-   any time soon
+ - _P:Low_: it would be good to do this, but the Tails Team does not think it's
+   important enough for team members to spend time on it — contributions are
+   welcome though!
  - _P:Normal_, or no such label: this is the general case
  - _P:Elevated_
  - _P:High_
@@ -371,13 +365,14 @@ See:
 
 ## Confidential merge requests
 
-When [an issue is confidential](#confidential-issues), we make the Merge Request confidential, too. Confidential Merge Request in
+When [an issue is confidential](#confidential-issues), we make the Merge Request confidential, too. Confidential Merge Requests in
 Gitlab follow a very different path:
- - they don't happen in [[!tails_gitlab tails/tails]], but in [[!tails_gitlab tails/tails-private]]. Both the
+
+ - They don't happen in [[!tails_gitlab tails/tails]], but in [[!tails_gitlab tails/tails-private]]. Both the
    source branch and the target branch must be in tails-private! Beware, if you target a branch on
-   [[!tails_gitlab tails/tails]] then your code will become public
- - when they get merged, they are only merged to tails-private. It's then up to the release manager to merge
-   from tails-private last minute before the release.
+   [[!tails_gitlab tails/tails]] then your code will become public.
+ - When they get merged, they are only merged to tails-private. It's then up to the release manager to merge
+   from tails-private during the release process.
 
 # How to request and provide input
 
@@ -478,13 +473,9 @@ bin/generate-report]].
 
 To use them:
 
-* Install a recent enough `python3-gitlab` Debian package:
+* Install the `python3-gitlab` Debian package:
 
-        if [ "$(lsb_release --short --codename)" = buster ]; then
-           sudo apt install python3-gitlab/bullseye
-        else
-           sudo apt install python3-gitlab
-        fi
+        sudo apt install python3-gitlab
 
 * Configure your `~/.python-gitlab.cfg`.
 
@@ -574,10 +565,12 @@ our GitLab.
 ## Requesting access
 
 If you need to do something in GitLab and you appear to lack the
-needed credentials, please ask the Tails
+needed credentials, please ask the [Tails Team](https://gitlab.tails.boum.org/tails/team/-/wikis/home).
+
+They will triage your request and potentially vouch for you,
+asking the Tails
 [[system administrators|https://gitlab.torproject.org/tpo/tpa/team/-/wikis/tails/role-description#contact]]
-to grant you more power. Except if you're asking "Maintainer"
-or "Developer" access, in which case please ask the [[Board|doc/about/contact#board]] first.
+to grant you more power.
 
 For example, you will need "Reporter" access on the [[!tails_gitlab
 tails/tails]] project in order to add labels or assign issues.

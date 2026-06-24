@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
+"POT-Creation-Date: 2025-11-12 12:16+0100\n"
 "PO-Revision-Date: 2024-10-17 22:09+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Tails Translation <tails-l10n@boum.org>\n"
@@ -31,14 +31,14 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<span class=\"application\">[Tor Browser](https://www.torproject.org)</span> is a web\n"
-"browser based on [Mozilla Firefox](https://www.mozilla.org/firefox/) but configured\n"
+"*[Tor Browser](https://www.torproject.org)* is a web\n"
+"browser based on [Mozilla Firefox](https://www.firefox.com/) but configured\n"
 "to protect your privacy.\n"
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img lib/apps/tor-browser.png link=no alt=\"\"]]\n"
+msgid "[[!img lib/apps/tor-browser.png link=\"no\" alt=\"\"]]\n"
 msgstr ""
 
 #. type: Plain text
@@ -66,10 +66,9 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"Some frequently asked questions about <span class=\"application\">Tor Browser</span> can be found in\n"
-"[[the FAQ|support/faq#browser]].\n"
+"Some frequently asked questions about *Tor Browser* can be found in [[the "
+"FAQ|support/faq#browser]]."
 msgstr ""
 
 #. type: Plain text
@@ -172,7 +171,7 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "<p class=\"command\">Access to the file was denied</p>\n"
+msgid "<pre>Access to the file was denied</pre>\n"
 msgstr ""
 
 #. type: Plain text
@@ -231,11 +230,10 @@ msgid "<!--\n"
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"Refer to the [[fingerprint section of our list of known issues\n"
-"|support/known_issues#fingerprint]] to know if there are differences\n"
-"between the fingerprints of <span class=\"application\">Tor Browser</span> inside and outside of Tails.\n"
+"Refer to the [[fingerprint section of our list of known issues |support/"
+"known_issues#fingerprint]] to know if there are differences between the "
+"fingerprints of *Tor Browser* inside and outside of Tails."
 msgstr ""
 
 #. type: Plain text
@@ -285,15 +283,15 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img doc/anonymous_internet/Tor_Browser/riseup.png link=no alt=\"\"]]\n"
+msgid "[[!img doc/anonymous_internet/Tor_Browser/riseup.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr ""
 
 #. type: Plain text
 msgid ""
-"Notice the padlock icon on the left of the address bar saying \"mail.riseup."
-"net\".  Notice also the address beginning with \"https://\" (instead of "
-"\"http://\"). These are the indicators that an encrypted connection using [[!"
-"wikipedia HTTPS]] is being used."
+"Notice the padlock icon on the left of the address bar saying "
+"\"mail.riseup.net\".  Notice also the address beginning with \"https://\" "
+"(instead of \"http://\"). These are the indicators that an encrypted "
+"connection using [[!wikipedia HTTPS]] is being used."
 msgstr ""
 
 #. type: Plain text
@@ -309,13 +307,16 @@ msgid "To learn more about HTTPS and how *Tor Browser* protects you, see:"
 msgstr ""
 
 #. type: Bullet: '* '
-msgid "[Tor FAQ: HTTPS](https://support.torproject.org/https/)"
+msgid ""
+"[Tor Support: How HTTPS encryption and Tor works in Tor Browser to enhance "
+"your privacy and anonymity](https://support.torproject.org/about-tor/"
+"security/https-encryption-and-tor/)"
 msgstr ""
 
 #. type: Bullet: '* '
 msgid ""
-"[Tor Browser User Manual: Secure Connections](https://tb-manual.torproject."
-"org/secure-connections/)"
+"[Tor Browser User Manual: Secure Connections](https://tb-"
+"manual.torproject.org/secure-connections/)"
 msgstr ""
 
 #. type: Plain text
@@ -330,21 +331,19 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"That is why JavaScript is enabled by default but\n"
-"<span class=\"application\">Tor Browser</span> disables all potentially\n"
-"dangerous JavaScript. We consider this as a necessary compromise between\n"
-"security and usability.\n"
+"That is why JavaScript is enabled by default but *Tor Browser* disables all "
+"potentially dangerous JavaScript. We consider this as a necessary compromise "
+"between security and usability."
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<p>To understand better the behavior of <span class=\"application\">Tor\n"
-"Browser</span>, for example, regarding JavaScript and cookies, you can\n"
+"<p>To understand better the behavior of <i>Tor Browser</i>,\n"
+"for example, regarding JavaScript and cookies, you can\n"
 "refer to the <a href=\"https://2019.www.torproject.org/projects/torbrowser/design/\">\n"
-"<span class=\"application\">Tor Browser</span> design document</a>.</p>\n"
+"<i>Tor Browser</i> design document</a>.</p>\n"
 msgstr ""
 
 #. type: Plain text
@@ -353,11 +352,10 @@ msgid "<h1 id=\"security-level\">Security level</h1>\n"
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"You can change the security level of <span class=\"application\">Tor Browser</span>\n"
-"to disable browser features as a trade-off between security and usability.\n"
-"For example, you can set the security level to *Safest* to disable JavaScript completely.\n"
+"You can change the security level of *Tor Browser* to disable browser "
+"features as a trade-off between security and usability.  For example, you "
+"can set the security level to *Safest* to disable JavaScript completely."
 msgstr ""
 
 #. type: Plain text
@@ -367,16 +365,39 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
+msgid "To change the security level:"
+msgstr ""
+
+#. type: Bullet: '1. '
 msgid ""
-"To change the security level, click on the [[!img security-level.png\n"
-"class=\"symbolic\" link=\"no\"]] icon on the right of the address bar\n"
-"and choose **Settings&hellip;**.\n"
+"Select the [[!img security-level.png link=\"no\" class=\"symbolic\"]] icon "
+"on the right of the address bar."
+msgstr ""
+
+#. type: Bullet: '1. '
+msgid "Select **Settings** in the **Security level** menu."
+msgstr ""
+
+#. type: Bullet: '1. '
+msgid "In the **Security Level** settings, select **Change**."
+msgstr ""
+
+#. type: Bullet: '1. '
+msgid "Select a new security level."
+msgstr ""
+
+#. type: Bullet: '1. '
+msgid "**Save and restart** to apply the change."
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img security-levels.png link=\"no\" alt=\"\"]]\n"
+msgid "   All windows and tabs will be closed when restarting.\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "[[!img security-levels.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr ""
 
 #. type: Plain text
@@ -384,17 +405,17 @@ msgstr ""
 msgid ""
 "<p>You can safely disregard the message, \"Your browser is being managed by\n"
 "your organization,\" which appears in the\n"
-"<span class=\"application\">Tor Browser</span> preferences.</p>\n"
+"<i>Tor Browser</i> preferences.</p>\n"
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
 msgid ""
 "<p>All this message means is that the automatic updates feature of\n"
-"<span class=\"application\">Tor Browser</span> has been disabled. This is done\n"
+"<i>Tor Browser</i> has been disabled. This is done\n"
 "intentionally in Tails to make sure that no security feature or configuration\n"
 "gets broken by automatic updates of\n"
-"<span class=\"application\">Tor Browser</span>.</p>\n"
+"<i>Tor Browser</i>.</p>\n"
 msgstr ""
 
 #. type: Plain text
@@ -404,14 +425,15 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img circuit-view.png link=no]]\n"
+msgid "[[!img circuit-view.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr ""
 
 #. type: Plain text
+#, no-wrap
 msgid ""
-"Click on the padlock in the address bar to show the Tor circuit that is used "
-"to connect to the website in the current tab, its 3 relays, their countries, "
-"and IP addresses."
+"Select the [[!img tor-circuit.png alt=\"Tor Circuit\" class=\"symbolic\"\n"
+"link=\"no\"]] button in the address bar to show the relays in the Tor circuit\n"
+"that is used to connect to the website in the current tab.\n"
 msgstr ""
 
 #. type: Plain text
@@ -422,24 +444,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"Click on the\n"
-"<span class=\"guilabel\">[[New Tor circuit for this site|Tor_Browser#circuit-view]]</span> button\n"
-"to use a different circuit.\n"
+"Click on the **[[New Tor circuit for this site|Tor_Browser#circuit-view]]** "
+"button to use a different circuit."
+msgstr ""
+
+#. type: Plain text
+msgid ""
+"You can use *[[Onion Circuits|doc/anonymous_internet/tor/circuits]]* to get "
+"more detailed information about the circuits being used."
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"You can use\n"
-"<span class=\"application\">[[Onion Circuits|doc/anonymous_internet/tor/circuits]]</span>\n"
-"to get more detailed information about the circuits being used.\n"
-msgstr ""
-
-#. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"new-identity\"><span class=\"guilabel\">New Identity</span> feature</h1>\n"
+msgid "<h1 id=\"new-identity\"><b>New Identity</b> feature</h1>\n"
 msgstr ""
 
 #. type: Plain text
@@ -477,7 +495,7 @@ msgstr ""
 #, no-wrap
 msgid ""
 "<p>This feature is not enough to strongly [[separate contextual identities|about/warnings/identity#contextual]]\n"
-"as the Tor circuits used ouside of\n"
+"as the Tor circuits used outside of\n"
 "<i>Tor Browser</i> are not changed.</p>\n"
 msgstr ""
 
@@ -500,8 +518,8 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<span class=\"application\">Tor Browser</span> includes the\n"
-"<span class=\"application\">NoScript</span> extension to:\n"
+"*Tor Browser* includes the\n"
+"*NoScript* extension to:\n"
 msgstr ""
 
 #. type: Bullet: '- '
@@ -527,23 +545,21 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img letter-boxing.png link=no alt=\"\"]]\n"
+msgid "[[!img letter-boxing.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"The letterboxing feature of <span class=\"application\">Tor Browser</span> helps\n"
-"to prevent websites from identifying your browser based on the size of its window.\n"
-"Without letterboxing, websites could use\n"
-"the size of the browser window to track visitors or weaken your anonymity.\n"
+"The letterboxing feature of *Tor Browser* helps to prevent websites from "
+"identifying your browser based on the size of its window.  Without "
+"letterboxing, websites could use the size of the browser window to track "
+"visitors or weaken your anonymity."
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"The letterboxing feature of <span class=\"application\">Tor Browser</span> works\n"
-"by adding gray margins to the browser window when the window is resized. The\n"
-"webpage remains as close as possible to the desired size without revealing the\n"
-"actual size of the window.\n"
+"The letterboxing feature of *Tor Browser* works by adding gray margins to "
+"the browser window when the window is resized. The webpage remains as close "
+"as possible to the desired size without revealing the actual size of the "
+"window."
 msgstr ""

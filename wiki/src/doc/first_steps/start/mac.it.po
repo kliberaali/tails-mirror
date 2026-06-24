@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "POT-Creation-Date: 2024-02-26 12:26+0100\n"
-"PO-Revision-Date: 2024-12-04 17:08+0000\n"
+"PO-Revision-Date: 2025-12-06 23:29+0000\n"
 "Last-Translator: la_r_go* <largo@tracciabi.li>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -84,10 +84,10 @@ msgid ""
 "[[!img install/inc/screenshots/grub.png class=\"screenshot\" alt=\"Black screen ('GNU GRUB') with Tails\n"
 "logo and 3 options: 'Tails' and 'Tails (Troubleshooting Mode)' and 'Tails (External Hard Disk)'.\"]]\n"
 msgstr ""
-"[[!img install/inc/screenshots/grub.png class=\"screenshot\" alt=\"Schermo "
+"[[!img install/inc/screenshots/grub.png class=\"screenshot \" alt=\"Schermo "
 "nero\n"
-"('GNU GRUB') con logo Tails e 3 opzioni: 'Tails' e 'Tails\n"
-"(Modalità Risoluzione dei Problemi)' e 'Tails (Hard Disk Esterno)'.\"]]\n"
+"('GNU GRUB') con logo Tails e 3 opzioni: 'Tails' e 'Tails (Modalità "
+"Risoluzione dei Problemi)' e 'Tails (Hard Disk Esterno)'.\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -142,7 +142,7 @@ msgid ""
 msgstr ""
 "Problemi simili potrebbero essere già stati segnalati per il tuo modello di "
 "Mac nel nostro [[elenco dei problemi noti relativi al mancato avvio di Tails|"
-"supporto/problemi_conosciuti#mac-not-at-all]]."
+"support/known_issues#mac-not-at-all]]."
 
 #. type: Plain text
 #, no-wrap

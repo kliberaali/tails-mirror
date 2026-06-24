@@ -40,19 +40,52 @@ Jenkins generally only runs scenarios that are _not_ tagged `@fragile`
 in Gherkin. But it runs the full test suite, including scenarios that
 are tagged `@fragile`, if the images under test were built:
 
- - from a branch whose name ends with the `-force-all-tests` suffix
+ - from a branch whose configuration (`config/ci/per_branch/`) has `force_all_tests = true` in the `[test]`
+   section
  - from a tag
  - from the `devel` branch
  - from the `testing` branch
 
 Therefore, to ask Jenkins to run the full test suite on your topic
-branch, give it a name that ends `-force-all-tests`.
+branch, create `config/ci/per_branch/$branch.toml` and set it to
+
+```
+[test]
+force_all_tests = true
+```
+
+### Configure CI per-branch
+
+It's sometimes desirable to configure CI for a specific branch. Typical usecases are:
+ - disabling CI (e.g. to avoid wasting Jenkins' CPU cycles)
+ - forcing all tests to be run, including `@fragile` ones
+
+To do so, you can create `config/ci/per_branch/${branch}.toml`.
+
+Example: disable all CI
+
+```toml
+[test]
+skip = true
+[build]
+skip = true
+```
+
+Example: force all tests
+
+```toml
+[test]
+force_all_tests = true
+```
+
+Have a look at [[!tails_gitweb bin/ci-configuration]] (specifically the classes inheriting from
+`BaseModel`) to have a list of possible options you can use.
 
 ### Run without Chutney
 
 Chutney, which creates a "virtual" Tor network, is used by default.
 
-You can disable this by adding `-real-Tor` to your branch name. This will only run scenarios which are tagged
+You can disable this by setting `real_Tor = true` in the `[test]` section of `config/ci/per_branch/$branch.toml`. This will only run scenarios which are tagged
 `@supports_real_tor` (not many!)
 
 ### Trigger a test suite run without rebuilding images
@@ -78,19 +111,22 @@ to rebuild images first. To do so:
 1. On the corresponding `test_Tail_ISO_*` job page, click _Build with
    Parameters_.
 
-2. Set the `UPSTREAMJOB_BUILD_NUMBER` parameter the ID of the `build_Tail_ISO_*`
-   job build you want to test, for example `10`.
+2. Optionally, you may also pass arbitrary arguments to:
 
-   Known issue: <https://gitlab.torproject.org/tpo/tpa/tails/sysadmin/-/issues/18133>
+   - `run_test_suite`, via the `EXTRA_SUITE_ARGS` job parameter.
 
-3. Optionally, you may also pass arbitrary arguments to Cucumber
-   via the `EXTRA_CUCUMBER_ARGS` job parameter. For example:
+     For example, you can pass `--disable-chutney` so that all tests use the
+     real Tor network.
 
-   - If you set this parameter to `features/mac_spoofing.feature`, then Cucumber
-     will run only the scenarios from the `mac_spoofing.feature` feature.
+   - Cucumber, via the `EXTRA_CUCUMBER_ARGS` job parameter.
 
-   - If you set this parameter to `--tags @automatic_upgrade`, then Cucumber
-     will run only the scenarios that are tagged `@automatic_upgrade`.
+     For example:
+
+     - If you set this parameter to `features/mac_spoofing.feature`, then Cucumber
+       will run only the scenarios from the `mac_spoofing.feature` feature.
+
+     - If you set this parameter to `--tags @automatic_upgrade`, then Cucumber
+       will run only the scenarios that are tagged `@automatic_upgrade`.
 
 ### Developer access to the Jenkins infrastructure
 
@@ -308,7 +344,7 @@ completely fresh one, with all defaults. The defaults are defined in
 * One virtual `x86_64` CPU with one core
 * A reasonable amount of RAM
 * ACPI, APIC and PAE enabled
-* UTC harware clock
+* UTC hardware clock
 * A DVD drive loaded with the Tails from the ISO
 * No other storage plugged
 * USB 2.0 controller

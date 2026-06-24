@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-02-11 13:21+0000\n"
-"Last-Translator: Chre <tor@renaudineau.org>\n"
+"POT-Creation-Date: 2026-03-12 10:28+0000\n"
+"PO-Revision-Date: 2026-03-14 05:41+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -30,10 +30,9 @@ msgstr "Chercher dans la documentation"
 
 #. type: Plain text
 msgid ""
-"Our comprehensive [[documentation|doc]] might already answer your question:"
+"Our comprehensive [[documentation|doc]] might already answer your question."
 msgstr ""
-"Notre [[documentation|doc]] complète pourrait déjà répondre à votre "
-"question :"
+"Notre [[documentation|doc]] complète pourrait déjà répondre à votre question."
 
 #. type: Plain text
 #, no-wrap
@@ -82,21 +81,15 @@ msgid "You can have a look at:"
 msgstr "Vous pouvez jeter un œil à :"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- The [[list of known issues|support/known_issues]]"
 msgid "The [[list of known issues|support/known_issues]]"
-msgstr "- La liste des [[problèmes connus|support/known_issues]]"
+msgstr "La liste des [[problèmes connus|support/known_issues]]"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- The [[list of known issues with graphics cards|support/known_issues/"
-#| "graphics]]"
 msgid ""
 "The [[list of known issues with graphics cards|support/known_issues/"
 "graphics]]"
 msgstr ""
-"- La [[liste des problèmes connus avec des cartes graphiques |support/"
+"La [[liste des problèmes connus avec des cartes graphiques |support/"
 "known_issues/graphics]]"
 
 #. type: Bullet: '- '
@@ -108,71 +101,71 @@ msgstr ""
 "corrigé ou amélioré dans la prochaine version\"]]"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- The [[!tails_ticket \"\" desc=\"rest of our open issues on GitLab\"]]"
 msgid "The [[!tails_ticket \"\" desc=\"rest of our open issues on GitLab\"]]"
 msgstr ""
-"- Le [[!tails_ticket \"\" desc=\"reste de nos problèmes non résolus sur "
+"Le [[!tails_ticket \"\" desc=\"reste de nos problèmes non résolus sur "
 "GitLab\"]]"
 
 #. type: Plain text
 #, no-wrap
-msgid "<div class=\"blocks\">\n"
-msgstr "<div class=\"blocks\">\n"
+msgid "[[!inline pages=\"support/talk\" raw=\"yes\" sort=\"age\"]]\n"
+msgstr "[[!inline pages=\"support/talk.fr\" raw=\"yes\" sort=\"age\"]]\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "<div class=\"block block-half\">\n"
-msgstr "<div class=\"block block-half\">\n"
+#~ msgid "<!--\n"
+#~ msgstr "<!--\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "  <h1>Report an error</h1>\n"
-msgstr "  <h1>Signaler une erreur</h1>\n"
+#~ msgid "<div class=\"blocks\">\n"
+#~ msgstr "<div class=\"blocks\">\n"
 
-#. type: Plain text
 #, no-wrap
-msgid ""
-"  <p>[[Report an error using\n"
-"  <i>WhisperBack</i>|doc/first_steps/whisperback]]</p>\n"
-msgstr ""
-"  <p>[[Signalez une erreur en utilisant\n"
-"  <i>WhisperBack</i>|doc/first_steps/whisperback]]</p>\n"
+#~ msgid "<div class=\"block block-half\">\n"
+#~ msgstr "<div class=\"block block-half\">\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "</div>\n"
-msgstr "</div>\n"
+#~ msgid "-->\n"
+#~ msgstr "-->\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "  <h1>Request a feature</h1>\n"
-msgstr "  <h1>Demander une fonctionnalité</h1>\n"
+#~ msgid "  <h1>Report an error</h1>\n"
+#~ msgstr "  <h1>Signaler une erreur</h1>\n"
 
-#. type: Plain text
 #, no-wrap
-msgid ""
-"  <p>Search the [[!tails_ticket \"\" desc=\"open issues in GitLab\"]] and create a\n"
-"  new issue if no existing one matches your needs.</p>\n"
-msgstr ""
-"  <p>Cherchez parmi les [[!tails_ticket \"\" desc=\"tickets ouverts sur GitLab\"]]\n"
-"  et créez un nouveau ticket si aucun ne correspond à vos besoins.</p>\n"
+#~ msgid ""
+#~ "  <p>Report an error anonymously from Tails using\n"
+#~ "  [[<i>WhisperBack</i>|doc/first_steps/whisperback]].</p>\n"
+#~ msgstr ""
+#~ "  <p>Signalez une erreur anonymement depuis Tails en utilisant\n"
+#~ "  [[<i>WhisperBack</i>|doc/first_steps/whisperback]]</p>\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "<div id=\"talk\" class=\"block block-full\">\n"
-msgstr "<div id=\"talk\" class=\"block block-full\">\n"
+#~ msgid "</div>\n"
+#~ msgstr "</div>\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "  <h1>Contact us</h1>\n"
-msgstr "  <h1>Nous contacter</h1>\n"
+#~ msgid "  <h1>Request a feature</h1>\n"
+#~ msgstr "  <h1>Demander une fonctionnalité</h1>\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "  [[!inline pages=\"support/talk\" raw=\"yes\" sort=\"age\"]]\n"
-msgstr "  [[!inline pages=\"support/talk.fr\" raw=\"yes\" sort=\"age\"]]\n"
+#~ msgid ""
+#~ "  <p>Search the [[!tails_ticket \"\" desc=\"open issues in GitLab\"]] and create a\n"
+#~ "  new issue if no existing one matches your needs.</p>\n"
+#~ msgstr ""
+#~ "  <p>Cherchez parmi les [[!tails_ticket \"\" desc=\"tickets ouverts sur GitLab\"]]\n"
+#~ "  et créez un nouveau ticket si aucun ne correspond à vos besoins.</p>\n"
+
+#, no-wrap
+#~ msgid "<div id=\"talk\" class=\"block block-full\">\n"
+#~ msgstr "<div id=\"talk\" class=\"block block-full\">\n"
+
+#, no-wrap
+#~ msgid "  <h1>Other support channels</h1>\n"
+#~ msgstr "  <h1>Autres canaux d'assistance</h1>\n"
+
+#, no-wrap
+#~ msgid "  <h1>Contact us</h1>\n"
+#~ msgstr "  <h1>Nous contacter</h1>\n"
 
 #, no-wrap
 #~ msgid "  <h1>Write to our help desk</h1>\n"
@@ -233,9 +226,6 @@ msgstr "  [[!inline pages=\"support/talk.fr\" raw=\"yes\" sort=\"age\"]]\n"
 #~ msgid "[[Visit Tails documentation|doc]]"
 #~ msgstr "[[Consultez la documentation de Tails|doc]]"
 
-#~ msgid "<!--\n"
-#~ msgstr "<!--\n"
-
 #~ msgid "Learn how to use Tails"
 #~ msgstr "Apprendre à utiliser Tails"
 
@@ -245,9 +235,6 @@ msgstr "  [[!inline pages=\"support/talk.fr\" raw=\"yes\" sort=\"age\"]]\n"
 #~ msgstr ""
 #~ "[[!inline pages=\"support/learn/intro.inline.fr\" raw=\"yes\" "
 #~ "sort=\"age\"]]\n"
-
-#~ msgid "-->\n"
-#~ msgstr "-->\n"
 
 #~ msgid ""
 #~ "The [list of things that will be in the next release](https://"

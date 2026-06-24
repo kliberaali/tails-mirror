@@ -21,13 +21,16 @@
 # phst, 2015
 # 0848eda738c5b7991c82fe32ea145d37_6f8c5b1, 2014
 # WinterFairy <winterfairy@riseup.net>, 2013-2014
+# Nick Wick <NickWick@users.noreply.hosted.weblate.org>, 2025.
+# Mona Lisa <nickwick@users.noreply.hosted.weblate.org>, 2025, 2026.
+# emma peel <emma.peel@riseup.net>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Tor Project\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-28 10:55+0200\n"
-"PO-Revision-Date: 2025-03-31 20:57+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"POT-Creation-Date: 2026-06-17 11:02+0200\n"
+"PO-Revision-Date: 2026-04-22 18:09+0000\n"
+"Last-Translator: Mona Lisa <nickwick@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/tor/tails-gui/sv/"
 ">\n"
 "Language: sv\n"
@@ -35,9 +38,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11-dev\n"
+"X-Generator: Weblate 5.17.1-dev\n"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:209
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:242
 #, python-brace-format
 msgid ""
 "{details} Please check your list of additional software or read the system "
@@ -46,7 +49,7 @@ msgstr ""
 "{details} Kontrollera din lista över ytterligare programvara eller läs "
 "systemloggen för att förstå problemet."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:216
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:249
 msgid ""
 "Please check your list of additional software or read the system log to "
 "understand the problem."
@@ -54,45 +57,55 @@ msgstr ""
 "Kontrollera din lista över ytterligare programvara eller läs systemloggen "
 "för att förstå problemet."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:222
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:255
 msgid "Show Log"
 msgstr "Visa loggen"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:222
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:255
 msgid "Configure"
 msgstr "Konfigurera"
 
-#. Translators: Don't translate {packages}, it's a placeholder and will
-#. be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:45
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:76
+#: config/chroot_local-includes/usr/local/lib/change-apps-menu-name:25
+msgid "Password Manager"
+msgstr "Lösenordshanterare"
+
+#: config/chroot_local-includes/usr/local/lib/change-apps-menu-name:26
+msgid "password"
+msgstr "lösenord"
+
+#: config/chroot_local-includes/usr/local/lib/change-apps-menu-name:26
+msgid "password-manager"
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:57
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:95
 #, python-brace-format
 msgid "Add {packages} to your additional software?"
 msgstr "Lägg {packages} till dina extra program?"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:47
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:61
 msgid ""
 "To install it automatically from your persistent storage when starting Tails."
 msgstr ""
 "För att installera det automatiskt från din bestående lagring när du Tails "
 "startas."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:49
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:64
 msgid "Install Every Time"
 msgstr "Installera varje gång"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:50
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:82
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:65
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:104
 msgid "Install Only Once"
 msgstr "Installera endast en gång"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:57
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:88
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:172
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:74
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:112
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:206
 msgid "The configuration of your additional software failed."
 msgstr "Konfigurationen av extra programvara misslyckades."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:78
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:99
 msgid ""
 "To install it automatically when starting Tails, you can create a Persistent "
 "Storage and activate the <b>Additional Software</b> feature."
@@ -100,74 +113,71 @@ msgstr ""
 "För att installera det automatiskt när du startar Tails kan du skapa en "
 "bestående lagring och aktivera funktionen <b>Ytterligare programvara</b>."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:81
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:270
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:289
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:103
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:312
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:331
 msgid "Create Persistent Storage"
 msgstr "Skapa bestående lagring"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:90
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:113
 msgid "Creating your Persistent Storage failed."
 msgstr "Skapandet av din bestående lagring misslyckades."
 
-#. Translators: Don't translate {packages}, it's a placeholder and
-#. will be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:99
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:124
 #, python-brace-format
 msgid "You could install {packages} automatically when starting Tails"
 msgstr "Du kan installera {packages} automatiskt när Tails startas"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:102
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:126
 msgid "To do so, you need to run Tails from a USB stick."
 msgstr "För att göra det måste du köra Tails från ett USB-minne."
 
-#. Translators: Don't translate {packages}, it's a placeholder and will be
-#. replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:159
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:190
 #, python-brace-format
 msgid "Remove {packages} from your additional software?"
 msgstr "Ta bort {packages} från dina extra program?"
 
 #. Translators: Don't translate {packages}, it's a placeholder
 #. and will be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:163
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:195
 #, python-brace-format
 msgid "This will stop installing {packages} automatically."
 msgstr "Detta kommer att sluta installera {packages} automatiskt."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:165
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:198
 #: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:188
 msgid "Remove"
 msgstr "Ta bort"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:166
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:199
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/add_settings_dialog.py:40
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:178
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:483
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:834
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:728
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:119
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:376
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:185
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:199
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:525
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:945
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:744
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:128
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:378
 msgid "Cancel"
 msgstr "Avbryt"
 
 #. Translators: Don't translate {beginning} or {last}, they are
 #. placeholders and will be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:186
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:219
 #, python-brace-format
 msgid "{beginning} and {last}"
 msgstr "{beginning} och {last}"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:187
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:220
 msgid ", "
 msgstr ", "
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:37
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:45
 msgid "The check for upgrades of your additional software failed"
 msgstr "Kontrollen för uppgraderingar av dina extra program misslyckades"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:39
 #: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:47
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:59
 msgid ""
 "Please check your network connection, restart Tails, or read the system log "
 "to understand the problem."
@@ -175,29 +185,29 @@ msgstr ""
 "Kontrollera din nätverksanslutning, starta om Tails, eller läs systemloggen "
 "för att förstå problemet."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:46
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:57
 msgid "The upgrade of your additional software failed"
 msgstr "Uppgraderingen av dina extra program misslyckades"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:111
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:127
 msgid "Installing your additional software from persistent storage..."
 msgstr "Installera dina extra program från bestående lagring..."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:113
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:128
 msgid "This can take several minutes."
 msgstr "Detta kan ta flera minuter."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:126
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:146
 msgid "The installation of your additional software failed"
 msgstr "Installationen av dina extra program misslyckades"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:142
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:161
 msgid "Additional software installed successfully"
 msgstr "Installation av extraprogram lyckades"
 
 #: config/chroot_local-includes/usr/share/tails/additional-software/configuration-window.ui:8
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.AdditionalSoftware.desktop.in.h:1
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:646
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:648
 msgid "Additional Software"
 msgstr "Extra program"
 
@@ -232,43 +242,51 @@ msgstr ""
 msgid "_Create persistent storage"
 msgstr "_Skapa bestående lagring"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:69
+#: config/chroot_local-includes/usr/local/bin/electrum:62
 msgid ""
 "Tails needs donations to keep everybody free and safe online.\n"
 "\n"
 "Every bit helps in our fight against surveillance and censorship!\n"
 "\n"
 msgstr ""
+"Tails behöver donationer för att hålla alla fria och säkra på nätet.\n"
+"\n"
+"Alla pengar hjälper i vår kamp mot övervakning och censur!\n"
+"\n"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:79
+#: config/chroot_local-includes/usr/local/bin/electrum:72
 msgid ""
 "Tails protects your wallet.\n"
 "\n"
 "Help us keep your bitcoins safe!\n"
 "\n"
 msgstr ""
+"Tails skyddar din plånbok.\n"
+"\n"
+"Hjälp oss att hålla dina bitcoins säkra!\n"
+"\n"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:156
+#: config/chroot_local-includes/usr/local/bin/electrum:140
 msgid "Donate Now"
 msgstr "Donera nu"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:158
+#: config/chroot_local-includes/usr/local/bin/electrum:142
 msgid "Later"
 msgstr "Senare"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:173
+#: config/chroot_local-includes/usr/local/bin/electrum:156
 msgid "Opening Electrum with our donation address..."
 msgstr "Öppnar Electrum med vår donationsadress..."
 
-#: config/chroot_local-includes/usr/local/bin/electrum:174
+#: config/chroot_local-includes/usr/local/bin/electrum:157
 msgid "Thank you for making the Internet a safer place!"
 msgstr "Tack för att du gör internet till en säkrare plats!"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:208
+#: config/chroot_local-includes/usr/local/bin/electrum:191
 msgid "Persistence is disabled for Electrum"
 msgstr "Bestående är avaktiverat för bitcoin-klienten Electrum"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:210
+#: config/chroot_local-includes/usr/local/bin/electrum:193
 msgid ""
 "When you reboot Tails, all of Electrum's data will be lost, including your "
 "Bitcoin wallet.\n"
@@ -280,15 +298,15 @@ msgstr ""
 "Det rekommenderas starkt att endast köra Electrum när dess bestående-"
 "funktion är aktiverad."
 
-#: config/chroot_local-includes/usr/local/bin/electrum:212
+#: config/chroot_local-includes/usr/local/bin/electrum:195
 msgid "Do you want to start Electrum anyway?"
 msgstr "Vill du starta Electrum ändå?"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:218
+#: config/chroot_local-includes/usr/local/bin/electrum:201
 msgid "_Launch"
 msgstr "_Starta"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:219
+#: config/chroot_local-includes/usr/local/bin/electrum:202
 msgid "_Exit"
 msgstr "_Avsluta"
 
@@ -372,30 +390,27 @@ msgstr "GB"
 msgid "bytes"
 msgstr "byte"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:296
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:295
 msgid ""
 "<b>An error occurred while updating the signing key.</b>\\n\\n<b>This "
 "prevents determining whether an upgrade is available from our website.</"
 "b>\\n\\nCheck your network connection and restart Tails.\\n\\nIf the problem "
 "persists, try doing a manual upgrade."
 msgstr ""
-"<b>Ett fel uppstod vid uppdatering av signeringsnyckeln.</b>\\n\\n<b>Detta "
-"förhindrar att avgöra om en uppgradering är tillgänglig från vår webbplats.</"
-"b>\\n\\nKontrollera din nätverksanslutning och starta om Tails för att "
-"försöka uppgradera igen.\\n\\nOm problemet kvarstår, gå till file:///usr/"
-"share/doc/tails/website/doc/upgrade/error/check.en.html"
+"<b>Ett fel uppstod när signeringsnyckeln uppdaterades.</b>\\n\\n<b>Detta "
+"förhindrar att det går att avgöra om en uppgradering är tillgänglig från vår "
+"webbplats.</b>\\n\\nKontrollera din nätverksanslutning och starta om Tails."
+"\\n\\nOm problemet kvarstår kan du försöka göra en manuell uppgradering."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:310
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:309
 msgid "Error while downloading the signing key"
 msgstr "Fel vid hämtning av signeringsnyckeln"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:343
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:342
 msgid "Error while checking for upgrades"
 msgstr "Fel vid sökning efter uppgraderingar"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:345
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:344
 msgid ""
 "<b>Could not determine whether an upgrade is available from our website.</"
 "b>\n"
@@ -404,64 +419,63 @@ msgid ""
 "\n"
 "If the problem persists, try doing a manual upgrade."
 msgstr ""
-"<b>Det gick inte att avgöra om någon uppgradering finns tillgänglig från vår "
-"webbplats.</b>\n"
+"<b>Kunde inte avgöra om en uppgradering är tillgänglig från vår webbplats.</"
+"b>\n"
 "\n"
-"Kontrollera din nätverksanslutning, och starta om Tails för att försöka "
-"uppgradera igen.\n"
+"Kontrollera din nätverksanslutning och starta om Tails.\n"
 "\n"
-"Om problemet kvarstår, se file:///usr/share/doc/tails/website/doc/upgrade/"
-"error/check.en.html"
+"Om problemet kvarstår kan du försöka göra en manuell uppgradering."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:360
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:359
 msgid "no automatic upgrade is available from our website for this version"
 msgstr ""
 "ingen automatisk uppgradering finns tillgänglig från vår webbplats för denna "
 "version"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:366
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:365
 msgid "your device was not created using a USB image or Tails Cloner"
 msgstr "din enhet skapades inte med en USB-bild eller Tails Cloner"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:371
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:370
 msgid "Tails was started from a DVD or a read-only device"
 msgstr "Tails startades från en DVD eller skrivskyddad enhet"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:376
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:375
 msgid "there is not enough free space on the Tails system partition"
 msgstr "där är inte tillräckligt med ledigt utrymme på Tails systempartition"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:381
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:380
 msgid "not enough memory is available on this system"
 msgstr "inte tillräckligt med användbart minne på systemet"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:386
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:385
 #, perl-brace-format
 msgid "No explanation available for reason '{reason}'."
 msgstr "Ingen förklaring tillgänglig för anledningen '{reason}'."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:409
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:408
 msgid "The system is up-to-date"
 msgstr "Systemet är redan senaste versionen"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:412
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:411
 msgid ""
 "You are currently running the latest version. There is no upgrade "
 "available.\n"
 msgstr ""
+"Du använder för närvarande den senaste versionen. Det finns ingen "
+"uppgradering tillgänglig.\n"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:415
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:414
 msgid "Tails is up to date"
-msgstr "Systemet är redan senaste versionen"
+msgstr "Tails är uppdaterad"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:421
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:420
 msgid "This version of Tails is outdated, and may have security issues."
 msgstr ""
 "Denna version av Tails är inte den senaste, och kan innehålla "
 "säkerhetsproblem."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:451
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:450
 #, perl-brace-format
 msgid ""
 "The available incremental upgrade requires {space_needed} of free space on "
@@ -470,7 +484,7 @@ msgstr ""
 "Den tillgängliga steguppgraderingen kräver {space_needed} ledigt utrymme på "
 "Tails-systempartition, men endast {free_space} finns tillgängligt."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:463
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:462
 #, perl-brace-format
 msgid ""
 "The available incremental upgrade requires {memory_needed} of free memory, "
@@ -479,20 +493,20 @@ msgstr ""
 "Den tillgängliga stegvisa uppgraderingen kräver {memory_needed} ledigt "
 "minne, men endast {free_memory} är tillgänglig."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:474
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:473
 msgid ""
-"An error ocurred while detecting available upgrades.\n"
+"An error occurred while detecting available upgrades.\n"
 "This should not happen. Please report a bug."
 msgstr ""
-"Ett fel uppstod när tillgängliga uppgraderingar upptäcktes.\n"
+"Ett fel uppstod när tillgängliga uppgraderingar skulle identifieras.\n"
 "Detta borde inte hända. Rapportera ett fel."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:477
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:496
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:476
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:495
 msgid "Error while detecting available upgrades"
 msgstr "Fel vid sökning efter tillgängliga uppgraderingar"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:492
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:491
 msgid ""
 "An incremental upgrade is available, but no full upgrade is.\n"
 "This should not happen. Please report a bug."
@@ -501,7 +515,7 @@ msgstr ""
 "uppgradering.\n"
 "Detta bör inte hända. Rapportera ett fel."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:505
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:504
 #, perl-brace-format
 msgid ""
 "<b>You should upgrade to {name} {version}.</b>\n"
@@ -528,19 +542,19 @@ msgstr ""
 "\n"
 "Vill du uppgradera nu?"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:518
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:517
 msgid "Upgrade available"
 msgstr "Uppgradering tillgänglig"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:519
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:518
 msgid "Upgrade now"
 msgstr "Uppgradera nu"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:520
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:519
 msgid "Upgrade later"
 msgstr "Uppgradera senare"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:528
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:527
 #, perl-brace-format
 msgid ""
 "<b>You should do a manual upgrade to the latest version of {name}.</b>\n"
@@ -563,36 +577,33 @@ msgstr ""
 "För att lära dig hur du gör en manuell uppgradering, gå till "
 "{manual_upgrade_url}"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:538
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:537
 msgid "New version available"
 msgstr "Ny version tillgänglig"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:619
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:618
 msgid "Downloading upgrade"
 msgstr "Hämtar uppgradering"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:621
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:620
 #, perl-brace-format
 msgid "Downloading the upgrade to {name} {version}..."
 msgstr "Hämtar uppgraderingen till {name} {version}..."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:712
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:711
 msgid ""
 "<b>The upgrade could not be downloaded.</b>\\n\\nCheck your network "
 "connection, and restart Tails to try upgrading again."
 msgstr ""
-"<b>Det gick inte att hämta uppgraderingen.</b>\\n\\nKontrollera din "
-"nätverksanslutning, och starta om Tails för att försöka uppgradera igen."
-"\\n\\nOm problemet kvarstår, se file:///usr/share/doc/tails/website/doc/"
-"upgrade/error/download.en.html"
+"<b>Uppgraderingen kunde inte hämtas.</b>\\n\\nKontrollera din "
+"nätverksanslutning och starta om Tails för att försöka uppgradera igen."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:715
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:730
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:714
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:729
 msgid "Error while downloading the upgrade"
 msgstr "Fel vid hämtning av uppgradering"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:725
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:724
 #, perl-brace-format
 msgid ""
 "Output file '{output_file}' does not exist, but tails-iuk-get-target-file "
@@ -601,15 +612,15 @@ msgstr ""
 "Utmatningsfilen '{output_file}' finns inte, men tails-iuk-get-target-file "
 "klagade inte. Rapportera ett fel."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:741
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:740
 msgid "Error while creating temporary downloading directory"
 msgstr "Fel vid skapande av temporär hämtningskatalog"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:744
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:743
 msgid "Failed to create temporary download directory"
 msgstr "Det gick inte att skapa temporär hämtningskatalog"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:756
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:755
 msgid ""
 "The upgrade was successfully downloaded.\n"
 "\n"
@@ -623,15 +634,15 @@ msgstr ""
 "\n"
 "Spara ditt arbete och stäng alla andra program."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:761
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:760
 msgid "Upgrade successfully downloaded"
 msgstr "Uppgradering hämtad"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:762
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:761
 msgid "Apply upgrade"
 msgstr "Tillämpa uppgradering"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:769
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:768
 msgid ""
 "<b>Your Tails device was successfully upgraded.</b>\n"
 "\n"
@@ -647,47 +658,47 @@ msgstr ""
 "\n"
 "Vill du starta om nu?"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:774
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:773
 msgid "Restart Tails"
 msgstr "Starta om Tails"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:775
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:774
 msgid "Restart now"
 msgstr "Starta om nu"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:776
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:775
 msgid "Restart later"
 msgstr "Starta om senare"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:787
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:786
 msgid "Error while restarting the system"
 msgstr "Fel vid omstart av systemet"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:788
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:787
 msgid "Failed to restart the system"
 msgstr "Det gick inte att starta om systemet"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:801
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:800
 msgid "Error while shutting down the network"
 msgstr "Fel vid avstängning av nätverket"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:802
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:801
 msgid "Failed to shutdown network"
 msgstr "Det gick inte att stänga av nätverket"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:812
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:811
 msgid "Error while cancelling the upgrade download"
 msgstr "Ett fel uppstod när hämtningen av uppgraderingen avbröts"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:813
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:812
 msgid "Failed to cancel the upgrade download"
 msgstr "Det gick inte att avbryta hämtningen av uppgraderingen"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:819
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:818
 msgid "Upgrading the system"
 msgstr "Uppgraderar systemet"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:821
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:820
 msgid ""
 "<b>Your Tails device is being upgraded...</b>\n"
 "\n"
@@ -697,22 +708,29 @@ msgstr ""
 "\n"
 "Av säkerhetsskäl är nu nätverksanslutningen inaktiverad."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:856
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:855
 msgid ""
 "<b>An error occurred while installing the upgrade.</b>\\n\\nYour Tails "
 "device needs to be repaired and might be unable to restart.\\n\\nPlease "
 "follow the instructions at file:///usr/share/doc/tails/website/doc/upgrade/"
 "error/install.en.html"
 msgstr ""
-"<b>Ett fel inträffade vid installation av uppgraderingen.</b>\\n\\nDin Tails "
-"enhet måste repareras och kanske inte kan startas längre.\\n\\nFölj "
+"<b>Ett fel uppstod när uppgraderingen installerades.</b>\\n\\nDin Tails-"
+"enhet behöver repareras och kan eventuellt inte startas om.\\n\\nFölj "
 "instruktionerna på file:///usr/share/doc/tails/website/doc/upgrade/error/"
 "install.en.html"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:861
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:860
 msgid "Error while installing the upgrade"
 msgstr "Fel vid installation av uppgraderingen"
+
+#: config/chroot_local-includes/usr/local/bin/gnome-software:13
+msgid "GNOME Software"
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/bin/gnome-software:14
+msgid "GNOME Software can only start once Tor has bootstrapped."
+msgstr ""
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/add_settings_dialog.py:32
 msgid "Additional Settings"
@@ -739,104 +757,118 @@ msgid "_Offline Mode"
 msgstr "_Frånkopplat läge"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:276
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:445
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:399
 msgid "Enable networking (default)"
 msgstr "Aktivera nätverk (standard)"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:278
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:491
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:445
 msgid "Disable all networking"
 msgstr "Inaktivera alla nätverk"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:339
-msgid "_Network Connection"
-msgstr "_Nätverksanslutning"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:347
-msgid "Obsolete"
-msgstr "Föråldrad"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:362
 msgid "_Unsafe Browser"
 msgstr "_Osäker webbläsare"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:371
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:348
 msgid "Enabled (default)"
 msgstr "Aktiverad (standard)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:373
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:350
 msgid "Disabled"
 msgstr "Inaktiverad"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:442
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:419
 msgid "On (default)"
 msgstr "På (standard)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:444
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:421
 msgid "On"
 msgstr "På"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:446
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:423
 msgid "Off"
 msgstr "Av"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:448
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:425
 msgid "Off (default)"
 msgstr "Av (standard)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:174
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:181
 msgid "Persistent Storage Still Locked"
 msgstr "Bestående lagring fortfarande låst"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:176
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:183
 msgid ""
 "Do you really want to start Tails without unlocking your Persistent Storage?"
 msgstr ""
 "Vill du verkligen starta Tails utan att låsa upp din bestående lagring?"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:179
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:186
 msgid "Start Without Persistent Storage"
 msgstr "Starta utan bestående lagring"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:247
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:193
+msgid "Language and Keyboard layout"
+msgstr "Språk och tangentbordslayout"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:195
+msgid ""
+"Your language and keyboard layout will be saved unencrypted on your Tails "
+"USB stick and applied automatically in the future.\n"
+"\n"
+"Someone who finds your Tails USB stick can see your language and keyboard "
+"layout."
+msgstr ""
+"Ditt språk och din tangentbordslayout sparas okrypterat på ditt Tails USB-"
+"minne och tillämpas automatiskt i framtiden.\n"
+"\n"
+"Någon som hittar ditt Tails USB-minne kan se ditt språk och din "
+"tangentbordslayout."
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:200
+msgid "Save Unencrypted"
+msgstr "Spara okrypterad"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:288
 msgid ""
 "Impossible to unlock the Persistent Storage because the USB stick is read-"
 "only."
 msgstr ""
 "Omöjligt att låsa upp bestående lagring eftersom USB-minnet är skrivskyddat."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:408
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:440
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:449
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:482
 msgid "Unlocking…"
 msgstr "Låser upp…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:448
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:490
 msgid "Checking the file system…"
 msgstr "Kontrollerar filsystemet…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:481
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:523
 msgid "Repairing the File System"
 msgstr "Reparerar filsystemet"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:482
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:524
 msgid "This might take a long time..."
 msgstr "Det här kan ta lång tid..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:500
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:542
 msgid "Failed to repair the file system of your Persistent Storage."
 msgstr "Misslyckades att reparera filsystemet för din bestående lagring."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:502
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:544
 msgid "Start Tails to send an error report and learn how to recover your data."
 msgstr ""
 "Starta Tails för att skicka en felrapport och lära dig hur du återställer "
 "dina data."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:516
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:559
 msgid "File System Repaired Successfully"
 msgstr "Filsystemet har reparerats"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:518
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:561
 msgid ""
 "It's possible that some data was lost during the repair. Please check the "
 "contents of your Persistent Storage and restore any lost data from a backup."
@@ -845,12 +877,12 @@ msgstr ""
 "innehållet i din bestående lagring och återställ eventuella förlorade data "
 "från en säkerhetskopia."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:522
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:565
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-partitioning-errors:32
 msgid "Close"
 msgstr "Stäng"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:537
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:580
 msgid ""
 "You aborted the repair of the file system. You can either start Tails "
 "without Persistent Storage or restart the computer to try repairing the file "
@@ -860,13 +892,13 @@ msgstr ""
 "bestående lagring eller starta om datorn för att försöka reparera "
 "filsystemet igen."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:756
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:866
 msgid "Start Tails and open the Persistent Storage settings to find out more."
 msgstr ""
 "Starta Tails och öppna inställningarna för bestående lagring för att ta reda "
 "på mer."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:785
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:896
 msgid ""
 "Your Persistent Storage is unlocked. Its content will be available until you "
 "shut down Tails."
@@ -874,11 +906,11 @@ msgstr ""
 "Din bestående lagring är upplåst. Innehållet kommer att vara tillgängligt "
 "tills du stänger av Tails."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:800
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:911
 msgid "Incorrect passphrase. Please try again."
 msgstr "Felaktig lösenordsfras. Försök igen."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:811
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:922
 msgid ""
 "Error reading data from your Persistent Storage. The hardware of your USB "
 "stick is probably failing."
@@ -886,47 +918,47 @@ msgstr ""
 "Fel vid läsning av data från din bestående lagring. Hårdvaran på ditt USB-"
 "minne är förmodligen felaktig."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:813
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:924
 msgid "Start Tails to learn how to recover your data."
 msgstr "Starta Tails för att lära dig hur du återställer dina data."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:824
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:935
 msgid "File System Errors"
 msgstr "Filsystemfel"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:826
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:937
 msgid ""
 "Errors were detected in the file system of your Persistent Storage.\n"
-"                \n"
+"\n"
 "Tails can try to fix these errors, but this might erase some of your data "
 "and take a long time.\n"
 "\n"
 "If you already have an up-to-date backup of your Persistent Storage, we "
 "recommend that you try to repair.\n"
-"                \n"
+"\n"
 "If you don't have a backup, we recommend that you create a partition image "
 "of your Persistent Storage first."
 msgstr ""
 "Fel upptäcktes i filsystemet för din bestående lagring.\n"
-"                \n"
+"\n"
 "Tails kan försöka åtgärda dessa fel, men det kan radera en del av dina data "
 "och ta lång tid.\n"
 "\n"
 "Om du redan har en uppdaterad säkerhetskopia av din bestående lagring "
 "rekommenderar vi att du försöker reparera.\n"
-"                \n"
+"\n"
 "Om du inte har en säkerhetskopia rekommenderar vi att du skapar en "
 "partitionsbild av din bestående lagring först."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:835
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:946
 msgid "Repair File System"
 msgstr "Reparera filsystem"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:836
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:947
 msgid "Create Partition Image"
 msgstr "Skapa partitionsbild"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:847
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:958
 msgid ""
 "Start Tails to learn how to create a partition image of your Persistent "
 "Storage."
@@ -934,11 +966,11 @@ msgstr ""
 "Starta Tails för att lära dig hur du skapar en partitionsbild av din "
 "bestående lagring."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:856
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:967
 msgid "Failed to unlock the Persistent Storage due to file system errors."
 msgstr "Det gick inte att låsa upp bestående lagring på grund av filsystemfel."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:865
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:976
 msgid ""
 "Failed to upgrade the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -946,7 +978,7 @@ msgstr ""
 "Det gick inte att uppgradera bestående lagring. Starta Tails och skicka en "
 "felrapport."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:872
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:983
 msgid ""
 "Failed to unlock the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -954,7 +986,7 @@ msgstr ""
 "Det gick inte att låsa upp bestående lagring. Starta Tails och skicka en "
 "felrapport."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:880
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:991
 msgid ""
 "Failed to activate the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -962,7 +994,7 @@ msgstr ""
 "Det gick inte att aktivera bestående lagring. Starta Tails och skicka en "
 "felrapport."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:891
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:1002
 msgid "Upgrading the Persistent Storage. This might take a while…"
 msgstr "Uppgradering av bestående lagring. Det här kan ta ett tag…"
 
@@ -1001,21 +1033,21 @@ msgstr "_Format"
 msgid "_Keyboard Layout"
 msgstr "_Tangentbordslayout"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:321
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:322
 #, python-format
 msgid "Unable to write on %(device)s, skipping."
 msgstr "Det går inte att skriva till %(device)s, hoppar över."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:370
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:371
 #, python-format
 msgid "Wrote to device at %(speed)d MB/s"
 msgstr "Skrev till enheten med %(speed)d MB/s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:382
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:383
 msgid "Extracting live image to the target device..."
 msgstr "Packar upp live-avbild till målenheten..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:477
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:478
 #, python-format
 msgid ""
 "There was a problem executing the following command: `%(command)s`.\n"
@@ -1024,7 +1056,7 @@ msgstr ""
 "Det gick inte att utföra följande kommando: `%(command)s`.\n"
 "En mer detaljerad fellogg har skrivits till \"%(filename)s\"."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:496
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:497
 #, python-format
 msgid ""
 "Not enough free space on device.\n"
@@ -1034,156 +1066,156 @@ msgstr ""
 "%(iso_size)dMB ISO + %(overlay_size)dMB överlägg > %(free_space)dMB ledigt "
 "utrymme"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:509
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:510
 #, python-format
 msgid "Creating %sMB persistent overlay"
 msgstr "Skapar %sMB beständig överlagring"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:575
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:576
 #, python-format
 msgid "Unable to copy %(infile)s to %(outfile)s: %(message)s"
 msgstr "Det går inte att kopiera %(infile)s till %(outfile)s: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:588
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:589
 msgid "Removing existing Tails system"
 msgstr "Ta bort befintligt Tails-system"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:599
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:600
 #, python-format
 msgid "Unable to remove file from previous Tails system: %(message)s"
 msgstr ""
 "Det gick inte att ta bort filen från tidigare Tails-system: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:609
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:610
 #, python-format
 msgid "Unable to chmod %(file)s: %(message)s"
 msgstr "Det går inte att chmod %(file)s: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:617
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:618
 #, python-format
 msgid "Unable to remove directory from previous Tails system: %(message)s"
 msgstr ""
 "Det gick inte att ta bort katalogen från tidigare Tails-system: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:668
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:669
 #, python-format
 msgid "Cannot find device %s"
 msgstr "Hittar inte enheten %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:704
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1024
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:705
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1025
 msgid "Unknown filesystem.  Your device may need to be reformatted."
 msgstr "Okänt filsystem.  Din enhet kan behöva omformateras."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:707
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1027
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:708
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1028
 #, python-format
 msgid "Unsupported filesystem: %s"
 msgstr "Stöder inte filsystemet: %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:723
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:724
 #, python-format
 msgid "Unknown GLib exception while trying to mount device: %(message)s"
 msgstr "Okänt GLib-undantag vid försök att montera enhet: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:730
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:731
 #, python-format
 msgid "Unable to mount device: %(message)s"
 msgstr "Det går inte att montera enhet: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:735
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:736
 msgid "No mount points found"
 msgstr "Hittade inga monteringspunkter"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:805
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:806
 msgid "Target device has opened files"
 msgstr "Målenheten har öppnat filer"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:833
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:834
 #, python-format
 msgid "Mount %s exists after unmounting"
 msgstr "Montering %s existerar efter avmontering"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:864
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:865
 #, python-format
 msgid "Partitioning device %(device)s"
 msgstr "Partitionerar enheten %(device)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1008
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1009
 #, python-format
 msgid "Unsupported device '%(device)s', please report a bug."
 msgstr "Enheten \"%(device)s\" stöds inte, anmäl detta som ett fel."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1011
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1012
 msgid "Trying to continue anyway."
 msgstr "Försöker fortsätta ändå."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1020
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1021
 msgid "Verifying filesystem..."
 msgstr "Verifierar filsystem…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1043
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1044
 #, python-format
 msgid "Unable to change volume label: %s"
 msgstr "Det går inte att byta etikett på volym: %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1049
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1050
 msgid "Installing bootloader..."
 msgstr "Installerar starthanteraren..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1057
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1058
 #, python-format
 msgid "Removing %(file)s"
 msgstr "Tar bort %(file)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1086
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1087
 msgid "Cloning Persistent Storage..."
 msgstr "Kloning av bestående lagring..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1169
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1170
 #, python-format
 msgid "%s already bootable"
 msgstr "%s är redan startbar"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1190
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1191
 msgid "Unable to find partition"
 msgstr "Det går inte att hitta partition"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1212
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1213
 #, python-format
 msgid "Formatting %(device)s as FAT32"
 msgstr "Formaterar %(device)s som FAT32"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1289
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1290
 #, python-format
 msgid "Reading extracted MBR from %s"
 msgstr "Läser extraherad MBR från %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1294
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1295
 #, python-format
 msgid "Could not read the extracted MBR from %(path)s"
 msgstr "Det gick inte att läsa extraheraded MBR från %(path)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1308
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1309
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1310
 #, python-format
 msgid "Resetting Master Boot Record of %s"
 msgstr "Nollställer Master Boot Record på %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1313
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1314
 #, python-format
 msgid "Writing random seed to LBA 34 of %s"
 msgstr "Skriver slumpmässigt seed till LBA 34 av %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1320
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1321
 msgid "Drive is a loopback, skipping MBR reset"
 msgstr "Enheten är en loopback, hoppar över att återställa MBR"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1324
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1325
 msgid "Synchronizing data on disk..."
 msgstr "Synkroniserar data på disk..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:148
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:157
 msgid ""
 "Unable to clone because the target USB stick is being used. Close all open "
 "files on the target USB stick, restart Tails Cloner, and try to clone again."
@@ -1191,7 +1223,7 @@ msgstr ""
 "Det går inte att klona eftersom mål-USB-minnet används. Stäng alla öppna "
 "filer på mål-USB-minnet, starta om Tails Cloner och försök att klona igen."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:180
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:189
 msgid ""
 "Error: Cannot set the label or obtain the UUID of your device.  Unable to "
 "continue."
@@ -1199,67 +1231,67 @@ msgstr ""
 "Fel: Det går inte att sätta etiketten eller hämta UUID-numret för din "
 "enhet.  Det går inte att fortsätta."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:225
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:234
 #, python-format
 msgid "Cloning complete! (%s)"
 msgstr "Kloningen är klar! (%s)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:230
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:239
 msgid "Tails installation failed!"
 msgstr "Tails installation misslyckades!"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:332
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:341
 #: ../config/chroot_local-includes/usr/share/applications/tails-installer.desktop.in.h:1
 msgid "Tails Cloner"
 msgstr "Tails Cloner"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:384
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:393
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:164
 msgid "Clone the current Tails"
 msgstr "Klona nuvarande Tails"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:392
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:401
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:200
 msgid "Use a downloaded Tails ISO image"
 msgstr "Använd en hämtad Tails-ISO-bild"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:444
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:453
 msgid "Upgrade"
 msgstr "Uppgradera"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:445
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:454
 msgid "Manual Upgrade Instructions"
 msgstr "Manuell uppgraderingsinstruktioner"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:456
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:714
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:465
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:730
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:374
 msgid "Install"
 msgstr "Installera"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:459
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:468
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:131
 msgid "Installation Instructions"
 msgstr "Installations instruktioner"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:462
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:471
 msgid "Backup Instructions"
 msgstr "Instruktioner för säkerhetskopiering"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:473
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:482
 #, python-format
 msgid "%(size)s %(vendor)s %(model)s device (%(device)s)"
 msgstr "%(size)s %(vendor)s %(model)s enhet (%(device)s)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:486
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:495
 msgid "No ISO image selected"
 msgstr "Ingen ISO-bild vald"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:486
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:495
 msgid "Please select a Tails ISO image."
 msgstr "Välj en Tails-ISO-bild."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:537
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:546
 msgid ""
 "Clone the current Persistent Storage\n"
 "Impossible to clone the Persistent Storage because it is locked."
@@ -1267,12 +1299,12 @@ msgstr ""
 "Klona den aktuella bestående lagringen\n"
 "Omöjligt att klona bestående lagring eftersom det är låst."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:541
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:550
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:180
 msgid "Clone the current Persistent Storage"
 msgstr "Klona den aktuella bestående lagringen"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:544
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:553
 msgid ""
 "Clone the current Persistent Storage\n"
 "You can only choose to reinstall when cloning the Persistent Storage."
@@ -1280,7 +1312,7 @@ msgstr ""
 "Klona den nuvarande bestående lagringen\n"
 "Du kan bara välja att installera om när du klonar bestående lagringen."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:582
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:591
 #, python-format
 msgid ""
 "The USB stick \"%(pretty_name)s\" is configured as non-removable by its "
@@ -1291,7 +1323,12 @@ msgstr ""
 "tillverkare och Tails kommer misslyckas starta från det. Försök installera "
 "på ett annat märke."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:592
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:600
+#, python-format
+msgid "The device \"%(pretty_name)s\" is read-only."
+msgstr "Enheten \"%(pretty_name)s\" är skrivskyddad."
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:608
 #, python-format
 msgid ""
 "The device \"%(pretty_name)s\" is too small to install Tails (at least "
@@ -1300,7 +1337,7 @@ msgstr ""
 "Enheten \"%(pretty_name)s\" är för liten för att installera Tails (minst "
 "%(size)s GB krävs)."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:607
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:623
 #, python-format
 msgid ""
 "To upgrade device \"%(pretty_name)s\" from this Tails, you need to use a "
@@ -1311,29 +1348,29 @@ msgstr ""
 "använda en hämtad Tails ISO-bild:\n"
 "%(dl_url)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:628
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:644
 msgid "No device suitable to install Tails could be found"
 msgstr "Ingen enhet som är lämplig för att installera Tails kunde hittas"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:631
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:647
 #, python-format
 msgid "Plug in a USB stick of at least %0.1f GB."
 msgstr "Anslut ett USB-minne på minst %0.1f GB."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:644
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:660
 msgid "An error happened while installing Tails"
 msgstr "Ett fel inträffade under installationen av Tails"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:701
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:717
 msgid "Installation complete!"
 msgstr "Installationen slutförd!"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:757
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:773
 #, python-format
 msgid "%(parent_size)s %(vendor)s %(model)s device (%(device)s)"
 msgstr "%(parent_size)s %(vendor)s %(model)s enhet (%(device)s)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:770
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:786
 msgid ""
 "\n"
 "\n"
@@ -1343,11 +1380,11 @@ msgstr ""
 "\n"
 "Den bestående lagringen på detta USB-minne kommer att gå förlorad."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:772
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:788
 msgid "Delete Persistent Storage and Reinstall"
 msgstr "Ta bort bestående lagring och installera om"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:774
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:790
 msgid ""
 "\n"
 "\n"
@@ -1357,24 +1394,24 @@ msgstr ""
 "\n"
 "Alla data på detta USB-minne kommer att gå förlorade."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:775
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:791
 msgid "Delete All Data and Install"
 msgstr "Radera alla data och installera"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:776
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:792
 #, python-format
 msgid "%(description)s%(delete_message)s"
 msgstr "%(description)s%(delete_message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:781
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:797
 msgid "Confirm the target USB stick"
 msgstr "Bekräfta mål-USB-minne"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:811
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:827
 msgid "Unable to mount device"
 msgstr "Det går inte att montera enheten"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:840
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:856
 msgid ""
 "The selected file is unreadable. Please fix its permissions or select "
 "another file."
@@ -1382,7 +1419,7 @@ msgstr ""
 "Den valda filen kan inte läsas. Rätta till dess behörigheter eller välj en "
 "annan fil."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:850
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:866
 msgid ""
 "Unable to use the selected file.  You may have better luck if you move your "
 "ISO to the root of your drive (ie: C:\\)"
@@ -1390,7 +1427,7 @@ msgstr ""
 "Det går inte att använda den valda filen.  Det kanske fungerar bättre om du "
 "flyttar din ISO till roten av din enhet (t.ex: C:\\)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:859
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:875
 #, python-format
 msgid "%(filename)s selected"
 msgstr "%(filename)s vald"
@@ -1443,34 +1480,36 @@ msgstr ""
 msgid "Could not open device for writing."
 msgstr "Det gick inte att öppna enheten för skrivning."
 
-#: config/chroot_local-includes/usr/local/bin/keepassxc:24
+#: config/chroot_local-includes/usr/local/bin/secrets:19
 #, sh-format
 msgid ""
-"<b><big>Do you want to rename your <i>KeePassXC</i> database?</big></b>\n"
-"\n"
-"You have a <i>KeePassXC</i> database in your <i>Persistent</i> folder:\n"
+"You have a <i>KeePassXC</i> or <i>Secrets</i> database in your "
+"<i>Persistent</i> folder:\n"
 "\n"
 "<i>${filename}</i>\n"
 "\n"
-"Renaming your database to <i>${default_filename}</i> would allow "
-"<i>KeePassXC</i> to open it automatically in the future."
+"Renaming your database to <i>${default_filename}</i> allows <i>Secrets</i> "
+"to open it automatically in the future."
 msgstr ""
-"<b><big>Vill du byta namn på din <i>KeePassXC3</i>-databas?</big></b>\n"
-"\n"
-"Du har en <i>KeePassXC</i>-databas i din <i>bestående</i> mapp:\n"
+"Du har en <i>KeePassXC</i>- eller <i>Secrets</i>-databas i din "
+"<i>beständiga</i>-mapp:\n"
 "\n"
 "<i>${filename}</i>\n"
 "\n"
 "Om du byter namn på din databas till <i>${default_filename}</i> kan "
-"<i>KeePassXC</i> öppna den automatiskt i framtiden."
+"<i>Secrets</i> öppna den automatiskt i framtiden."
 
-#: config/chroot_local-includes/usr/local/bin/keepassxc:33
+#: config/chroot_local-includes/usr/local/bin/secrets:25
 msgid "Rename"
 msgstr "Byt namn"
 
-#: config/chroot_local-includes/usr/local/bin/keepassxc:35
+#: config/chroot_local-includes/usr/local/bin/secrets:27
 msgid "Keep current name"
 msgstr "Behåll nuvarande namn"
+
+#: config/chroot_local-includes/usr/local/bin/secrets:29
+msgid "Rename Password Database?"
+msgstr "Byta namn på lösenordsdatabasen?"
 
 #: config/chroot_local-includes/usr/local/bin/replace-su-with-sudo:19
 msgid "su is disabled. Please use sudo instead."
@@ -1501,7 +1540,10 @@ msgid "Dismiss"
 msgstr "Avfärda"
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-ioerrors:11
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:40
+#: config/chroot_local-includes/usr/local/lib/tails-additional-software-notify:63
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:44
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:52
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:45
 msgid "Learn More"
 msgstr "Läs mer"
 
@@ -1538,13 +1580,12 @@ msgstr ""
 "installera om på ett nytt USB-minne."
 
 #: config/chroot_local-includes/usr/src/perl5lib/lib/Tails/RunningSystem.pm:207
-#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:77
+#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:79
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:79
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:37
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:314
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:460
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:593
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1096
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:375
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:521
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:654
 msgid "Error"
 msgstr "Fel"
 
@@ -1564,20 +1605,20 @@ msgstr ""
 "Disken som Tails körs från kan inte hittas. Kanske använde du alternativet "
 "\"toram\"?"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:86
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:110
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:103
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:120
 msgid "Lock Screen"
 msgstr "Lås skärmen"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:90
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:107
 msgid "Suspend"
 msgstr "Inaktivera"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:94
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:111
 msgid "Restart"
 msgstr "Starta om"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:98
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:115
 msgid "Power Off"
 msgstr "Stäng av"
 
@@ -1592,9 +1633,8 @@ msgid "About Tails"
 msgstr "Om Tails"
 
 #: config/chroot_local-includes/usr/local/bin/tails-about:34
-#, fuzzy
 msgid "Check for Upgrades"
-msgstr "Fel vid sökning efter uppgraderingar"
+msgstr "Sök efter uppgraderingar"
 
 #: config/chroot_local-includes/usr/local/bin/tails-about:57
 msgid "UNRELEASED"
@@ -1604,10 +1644,6 @@ msgstr "OSLÄPPT"
 #, python-format
 msgid "Built from %s"
 msgstr "Byggd från %s"
-
-#: config/chroot_local-includes/usr/local/lib/tails-additional-software-notify:36
-msgid "Documentation"
-msgstr "Dokumentation"
 
 #: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:114
 #, python-brace-format
@@ -1683,20 +1719,45 @@ msgstr "[beskrivning är inte tillgänglig]"
 msgid "Failed to synchronize the clock!"
 msgstr "Det gick inte att synkronisera klockan!"
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:125
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:26
+msgid "Insufficient Memory Detected"
+msgstr "Otillräckligt minne upptäckt"
+
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:28
+#, python-brace-format
+msgid ""
+"Tails requires {required_ram_gb} GB of RAM, but this computer only has "
+"{installed_ram_gb} GB. You might experience reduced performance, "
+"instability, or crashes."
+msgstr ""
+"Tails kräver {required_ram_gb} GB RAM, men den här datorn har bara "
+"{installed_ram_gb} GB. Du kan uppleva minskad prestanda, instabilitet eller "
+"krascher."
+
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:41
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:47
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:42
+msgid "Don't Show Again"
+msgstr "Visa inte igen"
+
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:132
 msgid "Screen Locker"
 msgstr "Skärmlåsare"
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:131
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:138
 msgid "Set up a password to unlock the screen."
 msgstr "Ställ in ett lösenord för att låsa upp skärmen."
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:149
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2277
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:147
+msgid "Show Password"
+msgstr "Visa lösenord"
+
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:151
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2580
 msgid "Password"
 msgstr "Lösenord"
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:150
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:152
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:109
 msgid "Confirm"
 msgstr "Bekräfta"
@@ -1705,7 +1766,7 @@ msgstr "Bekräfta"
 msgid "This version of Tails has known security issues:"
 msgstr "Det finns kända säkerhetsproblem i den här Tails versionen:"
 
-#: config/chroot_local-includes/usr/local/bin/tails-security-check:132
+#: config/chroot_local-includes/usr/local/bin/tails-security-check:131
 msgid "Known security issues"
 msgstr "Kända säkerhetsproblem"
 
@@ -1801,7 +1862,18 @@ msgstr ""
 "MAC-adressanonymisering misslyckades för ditt nätverksgränssnitt. "
 "Felåterställningen misslyckades också, så allt nätverk är inaktiverat."
 
-#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:36
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:28
+msgid "Secure Boot Update Needed"
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:30
+msgid ""
+"Tails will no longer start on this computer at some point in the future. "
+"Apply all available updates from your regular operating system to update to "
+"the latest Secure Boot certificates of Microsoft."
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:37
 #, python-brace-format
 msgid ""
 "<b>Not enough memory available to check for upgrades.</b>\n"
@@ -1825,20 +1897,20 @@ msgstr ""
 "Eller gör en manuell uppgradering.\n"
 "Se {manual_upgrade_url}"
 
-#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:76
+#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:78
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:36
 msgid "error:"
 msgstr "fel:"
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:21
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:24
 msgid "Warning: virtual machine detected!"
 msgstr "Varning: Virtuell maskin upptäcktes!"
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:23
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:26
 msgid "Warning: non-free virtual machine detected!"
 msgstr "Varning: virtuell maskin som inte är fri upptäcktes!"
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:25
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:28
 msgid ""
 "Both the host operating system and the virtualization software are able to "
 "monitor what you are doing in Tails. Only free software can be considered "
@@ -1849,21 +1921,30 @@ msgstr ""
 "Tails. Bara fri mjukvara kan räknas som pålitlig, för både värdsystemet och "
 "virtualiseringsmjukvaran."
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:38
-msgid "Don't Show Again"
-msgstr "Visa inte igen"
-
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/config.py:9
 #: config/chroot_local-includes/usr/local/bin/tca:10
 #: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:1
 msgid "Tor Connection"
 msgstr "Tor-anslutning"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:200
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:283
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:331
+msgid "Automatic"
+msgstr "Automatisk"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:284
+msgid "Frequently selected regions"
+msgstr "Ofta valda regioner"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:291
+msgid "Other regions"
+msgstr "Andra regioner"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:369
 msgid "_Use a bridge that you already know"
 msgstr "_Använd en bro som du redan känner till"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:242
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:411
 msgid ""
 "To save your bridge, <a href=\"doc/persistent_storage\">unlock your "
 "Persistent Storage</a>."
@@ -1871,7 +1952,7 @@ msgstr ""
 "För att spara din bro, <a href=\"doc/persistent_storage\">lås upp din "
 "bestående lagring</a>."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:249
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:418
 msgid ""
 "To save your bridge, <a href=\"doc/persistent_storage\">create a Persistent "
 "Storage</a> on your Tails USB stick."
@@ -1879,89 +1960,108 @@ msgstr ""
 "För att spara din bro, <a href=\"doc/persistent_storage\">skapa en bestående "
 "lagring</a> på ditt Tails USB-minne."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:269
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:792
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:438
 #, python-brace-format
 msgid "Invalid: {exception}"
 msgstr "Ogiltig: {exception}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:281
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:805
-msgid "You need to configure an obfs4 bridge to hide that you are using Tor"
-msgstr "Du måste konfigurera en obfs4-bro för att dölja att du använder Tor"
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:450
+msgid ""
+"You need to configure a WebTunnel or an obfs4 bridge to hide that you are "
+"using Tor"
+msgstr ""
+"Du behöver konfigurera en WebTunnel eller en obfs4-bro för att dölja att du "
+"använder Tor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:336
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:514
 msgid "Failed to configure your Persistent Storage"
 msgstr "Det gick inte att konfigurera din bestående lagring"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:388
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:566
 msgid "Failed to detect a webcam. Maybe your webcam is too old."
 msgstr ""
 "Det gick inte att hitta en webbkamera. Kanske är din webbkamera för gammal."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:399
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:577
 msgid "Failed to scan QR code. Try with more light or closer to the camera."
 msgstr ""
 "Det gick inte att skanna QR-koden. Försök med mer ljus eller närmare kameran."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:410
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:588
 msgid "Invalid QR code. Try sending another email and scanning again."
 msgstr ""
 "Ogiltig QR-kod. Försök att skicka ett nytt e-postmeddelande och skanna igen."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:468
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:649
 msgid "Synchronizing the system's clock…"
 msgstr "Synkroniserar systemets klocka…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:520
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:726
+msgid "Asking for a Tor bridge based on your region…"
+msgstr "Be om en Tor-bro baserat på din region…"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:774
 msgid "Connecting to Tor without bridges…"
 msgstr "Ansluter till Tor utan broar…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:527
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:551
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:781
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:813
 msgid "Connecting to Tor with default bridges…"
 msgstr "Ansluter till Tor med standardbroar…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:534
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:789
+msgid "Connecting to Tor with a bridge based on your region…"
+msgstr "Ansluter till Tor med en bro baserad på din region…"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:796
 msgid "Connecting to Tor with a custom bridge…"
 msgstr "Ansluter till Tor med en anpassad bro…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:642
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:914
 msgid "Connected to Tor successfully with bridges"
 msgstr "Ansluten till Tor med broar"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:644
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2037
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:916
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2340
 msgid "Connected to Tor successfully"
 msgstr "Ansluten till Tor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:648
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2062
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:920
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2365
 msgid "You can now browse the Internet anonymously and uncensored."
 msgstr "Du kan nu surfa på internet anonymt och ocensurerat."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:720
-msgid "This local network seems to be blocking access to Tor."
-msgstr "Det här lokala nätverket verkar blockera åtkomst till Tor."
+#. Translators: only translate "Bridge:" and adjust
+#. text-direction
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:985
+#, python-brace-format
+msgid "Bridge: <b>{bridge}</b>"
+msgstr "Bro: <b>{bridge}</b>"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:795
-msgid "Bridge address malformed"
-msgstr "Broadress missbildad"
+#. Translators: only translate "Error code:" and adjust
+#. text-direction
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:997
+#, python-brace-format
+msgid "Error code: {code}"
+msgstr "Felkod: {code}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:813
-msgid "Setting a bridge is needed if you want to hide that you are using Tor"
-msgstr "Att ställa in en bro behövs om du vill dölja att du använder Tor"
+#. Translators: only translate "Proxy:" and adjust
+#. text-direction
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1024
+#, python-brace-format
+msgid "Proxy: <b>{proxy}</b>"
+msgstr "Proxy: <b>{proxy}</b>"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1052
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1323
 #, python-brace-format
 msgid "Scanned {bridge_type} bridge: <b>{bridge_info}</b>."
 msgstr "Skannad {bridge_type}-bro: <b>{bridge_info}</b>."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1141
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1408
 msgid "Are you sure you want to lose progress?"
 msgstr "Är du säker på att du vill förlora framsteg?"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1145
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1412
 msgid ""
 "Tails will continue connecting to Tor after you close the Tor Connection "
 "assistant.\n"
@@ -1975,35 +2075,13 @@ msgstr ""
 "Om anslutningen till Tor misslyckas måste du vänta igen till slutet av "
 "förloppsindikatorn för att kunna felsöka din anslutning."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1151
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1418
 msgid "Close and Lose Progress"
 msgstr "Stäng och förlora framsteg"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1153
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1420
 msgid "Wait"
 msgstr "Vänta"
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:41
-msgid "You need to migrate your OpenPGP keys"
-msgstr "Du måste migrera dina OpenPGP-nycklar"
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:43
-msgid ""
-"<i>Thunderbird</i> 78 now replaces the <i>Enigmail</i> extension with built-"
-"in support for OpenPGP encryption. To continue using your OpenPGP keys in "
-"<i>Thunderbird</i>, follow our migration instructions."
-msgstr ""
-"<i>Thunderbird</i> 78 ersätter nu tillägget <i>Enigmail</i> med inbyggt stöd "
-"för OpenPGP-kryptering. För att fortsätta använda dina OpenPGP-nycklar i "
-"<i>Thunderbird</i>, följ våra migreringsinstruktioner."
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:45
-msgid "_Open Migration Instructions"
-msgstr "_Öppna migreringsinstruktioner"
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:46
-msgid "_Migrate Later"
-msgstr "_Migrera senare"
 
 #: config/chroot_local-includes/usr/local/lib/launch-tor-browser:38
 msgid "Tor is not ready"
@@ -2021,20 +2099,20 @@ msgstr "Starta Tor Browser frånkopplad"
 msgid "Open Tor Connection"
 msgstr "Öppna Tor-anslutning"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:37
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:38
 msgid "Tor Status"
 msgstr "Tor-status"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:46
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:47
 msgid "Open Tor Connection Assistant"
 msgstr "Öppna Tor-anslutningsassistent"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:50
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2103
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:51
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2406
 msgid "View Tor Circuits"
 msgstr "Visa Tor-kretsar"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:348
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:353
 #, python-brace-format
 msgid ""
 "Only {available_memory} KiB of memory is available, need at least "
@@ -2047,34 +2125,34 @@ msgstr ""
 "\n"
 "Försök igen efter att ha stängt några program eller startat om."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:362
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:367
 msgid "Creating a partition for the Persistent Storage..."
 msgstr "Skapar en partition för bestående lagring..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:384
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:389
 msgid ""
 "Initializing the LUKS encryption... The computer might stop responding for a "
 "few seconds."
 msgstr ""
 "Initierar LUKS-krypteringen... Datorn kan sluta svara under några sekunder."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:413
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:420
 msgid "Unlocking the encryption..."
 msgstr "Låser upp krypteringen..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:421
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:428
 msgid "Formatting the file system..."
 msgstr "Formaterar filsystemet..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:439
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:446
 msgid "Activating the Persistent Storage..."
 msgstr "Aktiverar bestående lagring..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:444
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:451
 msgid "Finishing setting up the Persistent Storage..."
 msgstr "Slutför konfigurationen av bestående lagring..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:697
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:704
 msgid ""
 "Can't unmount Persistent Storage, some process is still using it. Please "
 "close all applications that could be accessing it and try again. If that "
@@ -2086,7 +2164,7 @@ msgstr ""
 "inte fungerar, starta om Tails och prova att ta bort bestående lagring utan "
 "att låsa upp den."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:730
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:737
 msgid ""
 "Not enough memory to change the passphrase of the Persistent Storage. Try "
 "again after closing some applications or rebooting."
@@ -2106,7 +2184,7 @@ msgstr ""
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:30
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:49
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:1
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:25
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:24
 msgid "Persistent Storage"
 msgstr "Bestående lagring"
 
@@ -2118,61 +2196,61 @@ msgstr "Det gick inte att starta tjänsten bestående lagring"
 msgid "Could not find the WhisperBack application"
 msgstr "Det gick inte att hitta applikationen WhisperBack"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:94
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:96
 msgid "Delete Data…"
 msgstr "Radera data…"
 
 #. Translators: Don't translate {feature}, it's a placeholder
 #. and will be replaced.
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:100
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:102
 #, python-brace-format
 msgid "Delete {feature} data"
 msgstr "Ta bort {feature}-data"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:122
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:124
 msgid "Activation failed"
 msgstr "Aktiveringen misslyckades"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:178
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:180
 msgid "Activation failed. Try again or delete data."
 msgstr "Aktiveringen misslyckades. Försök igen eller ta bort data."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:180
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:182
 msgid "Activation failed. Try again."
 msgstr "Aktiveringen misslyckades. Försök igen."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:182
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:184
 msgid "The data of this feature is still saved."
 msgstr "Data för denna funktion sparas fortfarande."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:289
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:296
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:291
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:298
 msgid "Error activating feature {}"
 msgstr "Fel vid aktivering av funktionen {}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:297
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:299
 msgid "An error occurred while activating the feature."
 msgstr "Ett fel uppstod när funktionen aktiverades."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:298
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:347
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:411
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:300
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:349
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:413
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/change_passphrase_dialog.py:115
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:270
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:298
 msgid "Details"
 msgstr "Detaljer"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:338
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:345
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:340
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:347
 msgid "Error deactivating feature {}"
 msgstr "Fel vid inaktivering av funktionen {}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:346
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:348
 msgid "An error occurred while deactivating the feature."
 msgstr "Ett fel uppstod när funktionen inaktiverades."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:366
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:368
 msgid ""
 "Delete all the data of the {} feature that is saved in the Persistent "
 "Storage?\n"
@@ -2185,45 +2263,45 @@ msgstr ""
 "Om du avbryter kommer data att återställas när du slår på den här funktionen "
 "igen."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:377
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:379
 msgid "_Delete Data"
 msgstr "_Ta bort data"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:407
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:409
 msgid "Error deleting data of feature {}"
 msgstr "Fel vid borttagning av data för funktion {}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:408
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:410
 msgid "An error occurred while deleting the data of feature {}."
 msgstr "Ett fel uppstod när data för funktion {} skulle tas bort."
 
 #. Translators: Don't translate {applications}, it's a placeholder
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:515
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:517
 #, python-brace-format
 msgid "Close {applications} to continue"
 msgstr "Stäng {applications} för att fortsätta"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:516
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:518
 msgid " and "
 msgstr " och "
 
 #. Translators: Don't translate {app} and {pid}, they
 #. are placeholders.
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:527
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:529
 #, python-brace-format
 msgid "{app} (PID: {pid})"
 msgstr "{app} (PID: {pid})"
 
 #. Translators: Don't translate {app} and {pids}, they
 #. are placeholders.
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:532
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:534
 #, python-brace-format
 msgid "{app} (PIDs: {pids})"
 msgstr "{app} (PIDs: {pids})"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/change_passphrase_dialog.py:37
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:8
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:56
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:15
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:55
 msgid "Change Passphrase"
 msgstr "Ändra lösenordsfras"
 
@@ -2299,7 +2377,7 @@ msgstr "Omöjligt att ta bort bestående lagring"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:183
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:218
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:36
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:35
 msgid "Delete Persistent Storage"
 msgstr "Ta bort bestående lagring"
 
@@ -2313,8 +2391,8 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:191
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:56
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:304
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:121
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:301
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:124
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:219
 msgid "_Cancel"
 msgstr "_Avbryt"
@@ -2589,7 +2667,7 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:85
 #: ../config/chroot_local-includes/usr/share/applications/unsafe-browser.desktop.in.h:1
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:544
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:498
 msgid "Unsafe Browser"
 msgstr "Osäker webbläsare"
 
@@ -2639,27 +2717,27 @@ msgstr "Skickar e-post"
 msgid "This could take a while..."
 msgstr "Det här kan ta en stund..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:197
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:199
 msgid "The contact email address doesn't seem valid."
 msgstr "Kontaktens e-postadress verkar inte giltig."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:218
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:220
 msgid "Unable to send the mail: SMTP error."
 msgstr "Det går inte att skicka e-post: SMTP-fel."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:220
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:222
 msgid "Unable to connect to the server."
 msgstr "Det går inte att ansluta till servern."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:222
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:224
 msgid "Tor is not ready yet"
 msgstr "Tor är inte redo ännu"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:224
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:226
 msgid "Unable to create or to send the mail."
 msgstr "Det går inte att skapa eller skicka e-post."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:229
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:231
 msgid ""
 "\n"
 "\n"
@@ -2669,16 +2747,15 @@ msgstr ""
 "\n"
 "Se till att du är ansluten till Tor och klicka på skicka igen."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:239
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:241
 msgid "Your message has been sent."
 msgstr "Ditt meddelande har skickats."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:248
-#, fuzzy
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:250
 msgid "An error occurred during encryption."
-msgstr "Ett fel inträffade under kryptering."
+msgstr "Ett fel uppstod under krypteringen."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:317
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:319
 msgid "This doesn't seem to be a valid URL or OpenPGP key."
 msgstr "Detta verkar inte vara en korrekt URL eller OpenPGP-nyckel."
 
@@ -2706,6 +2783,24 @@ msgstr ""
 "Det är omöjligt att ansluta till Tor i frånkopplat läge.\n"
 "För att ansluta till Tor och Internet, starta om Tails utan frånkopplat läge."
 
+#: config/chroot_local-includes/usr/local/lib/polkit-policy-change-message:65
+msgid ""
+"Authentication is required to run the Synaptic Package Manager. Enter the "
+"administration password that you set up in the Welcome Screen."
+msgstr ""
+"Autentisering krävs för att köra Synaptic-pakethanteraren. Ange "
+"administratörslösenordet som du ställde in på välkomstskärmen."
+
+#: config/chroot_local-includes/usr/local/lib/polkit-policy-change-message:71
+msgid ""
+"For better security, no administration password is set up in Tails by "
+"default. To run the Synaptic Package Manager, restart Tails and set up an "
+"administration password in the Welcome Screen."
+msgstr ""
+"För bättre säkerhet, inget administratörslösenord är konfigurerat i Tails "
+"som standard. För att köra Synaptic-pakethanteraren, starta om Tails och "
+"konfigurera ett administratörslösenord på välkomstskärmen."
+
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:2
 msgid ""
 "Configure which files and application configuration are saved between "
@@ -2714,14 +2809,9 @@ msgstr ""
 "Konfigurera vilka filer och programkonfiguration som sparas mellan "
 "arbetssessioner"
 
-#: ../config/chroot_local-includes/usr/share/applications/root-terminal.desktop.in.h:1
-msgid "Root Terminal"
-msgstr "Root-terminal"
-
-#: ../config/chroot_local-includes/usr/share/applications/root-terminal.desktop.in.h:2
-msgid "Opens a terminal as the root user, using gksu to ask for the password"
-msgstr ""
-"Öppnar en terminal som root-användare med gksu för att be om lösenordet"
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:3
+msgid "configuration;saved"
+msgstr "konfiguration;sparad"
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-documentation.desktop.in.h:1
 msgid "Tails Documentation"
@@ -2730,6 +2820,10 @@ msgstr "Tails-dokumentation"
 #: ../config/chroot_local-includes/usr/share/applications/tails-documentation.desktop.in.h:2
 msgid "Learn how to use Tails"
 msgstr "Lär dig hur du använder Tails"
+
+#: ../config/chroot_local-includes/usr/share/applications/tails-documentation.desktop.in.h:3
+msgid "learn"
+msgstr "läs mer"
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-about.desktop.in.h:2
 msgid "Learn more about Tails"
@@ -2746,13 +2840,25 @@ msgstr ""
 "Gör en säkerhetskopia av Tails bestående lagring till ett annat Tails USB-"
 "minne"
 
+#: ../config/chroot_local-includes/usr/share/applications/tails-backup.desktop.in.h:3
+msgid "backup"
+msgstr "säkerhetskopiering"
+
 #: ../config/chroot_local-includes/usr/share/applications/tails-installer.desktop.in.h:2
 msgid "Install, clone, upgrade Tails"
 msgstr "Installera, klona, uppgradera Tails"
 
+#: ../config/chroot_local-includes/usr/share/applications/tails-installer.desktop.in.h:3
+msgid "install;clone;upgrade;manual"
+msgstr "installera;klona;uppgradera;manual"
+
 #: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:2
 msgid "Connect Tails to the Tor network"
 msgstr "Anslut Tails till Tor-nätverket"
+
+#: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:3
+msgid "connect;tor;network"
+msgstr "anslut;tor;nätverk"
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:1
 msgid "Tor Browser"
@@ -2762,6 +2868,10 @@ msgstr "Tor Browser"
 msgid "Anonymous Web Browser"
 msgstr "Anonym webbläsare"
 
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:3
+msgid "web;tor;browser"
+msgstr "webb;tor;browser"
+
 #: ../config/chroot_local-includes/usr/share/applications/unsafe-browser.desktop.in.h:2
 msgid "Browse the World Wide Web without anonymity"
 msgstr "Surfa på nätet utan anonymitet"
@@ -2770,9 +2880,17 @@ msgstr "Surfa på nätet utan anonymitet"
 msgid "Unsafe Web Browser"
 msgstr "Osäker webbläsare"
 
+#: ../config/chroot_local-includes/usr/share/applications/unsafe-browser.desktop.in.h:4
+msgid "web;captive;portal"
+msgstr ""
+
 #: ../config/chroot_local-includes/usr/share/applications/unlock-veracrypt-volumes.desktop.in.h:2
 msgid "Mount VeraCrypt encrypted file containers and devices"
 msgstr "Montera VeraCrypt krypterade filbehållare och enheter"
+
+#: ../config/chroot_local-includes/usr/share/applications/unlock-veracrypt-volumes.desktop.in.h:3
+msgid "mount;encrypted;container;truecrypt"
+msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.AdditionalSoftware.desktop.in.h:2
 msgid ""
@@ -2781,6 +2899,10 @@ msgid ""
 msgstr ""
 "Konfigurera den ytterligare programvaran som är installerad från din "
 "bestående lagring när du startar Tails"
+
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.AdditionalSoftware.desktop.in.h:3
+msgid "persistent;storage;package;install"
+msgstr "beständig;lagring;paket;installera"
 
 #: ../config/chroot_local-includes/usr/share/applications/whisperback.desktop.in.h:1
 msgid "WhisperBack Error Reporting"
@@ -2798,10 +2920,6 @@ msgstr "feedback;bugg;rapport;tails;fel;"
 msgid "Tails specific tools"
 msgstr "Tails-specifika verktyg"
 
-#: ../config/chroot_local-includes/usr/share/polkit-1/actions/org.boum.tails.root-terminal.policy.in.h:1
-msgid "To start a Root Terminal, you need to authenticate."
-msgstr "För att starta en root-terminalen måste du verifiera."
-
 #: ../config/chroot_local-includes/usr/share/polkit-1/actions/org.boum.tails.AdditionalSoftware.policy.in.h:1
 msgid "Remove an additional software package"
 msgstr "Ta bort ett extra programpaket"
@@ -2816,7 +2934,7 @@ msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:18
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:56
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:827
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:869
 msgid "Administration Password"
 msgstr "Administrationslösenord"
 
@@ -2843,7 +2961,7 @@ msgid "Disable"
 msgstr "Inaktivera"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:186
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:831
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:873
 msgid "MAC Address Anonymization"
 msgstr "MAC-adressanonymisering"
 
@@ -2868,35 +2986,10 @@ msgid "Don't anonymize MAC addresses"
 msgstr "Anonymisera inte MAC-adresser"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:343
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:835
-msgid "Network Configuration"
-msgstr "Nätverkskonfiguration"
-
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:359
-msgid ""
-"We replaced this additional setting in Tails 4.19 (June 2021) with a Tor "
-"Connection assistant integrated in the desktop.\n"
-"\n"
-"You will be asked whether you want to use Tor bridges when connecting to Tor "
-"after starting Tails.\n"
-"\n"
-"If you want to work offline, enable the Offline Mode in the additional "
-"settings."
-msgstr ""
-"Vi ersatte denna ytterligare inställning i Tails 4.19 (juni 2021) med en Tor-"
-"anslutningshjälp integrerad på skrivbordet.\n"
-"\n"
-"Du kommer att bli tillfrågad om du vill använda Tor-broar när du ansluter "
-"till Tor efter att du startat Tails.\n"
-"\n"
-"Om du vill arbeta frånkopplad, aktivera frånkopplat läge i de ytterligare "
-"inställningarna."
-
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:389
 msgid "Offline Mode"
 msgstr "Frånkopplat läge"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:405
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:359
 msgid ""
 "If you want to work completely offline, you can disable all networking for "
 "increased security."
@@ -2904,7 +2997,7 @@ msgstr ""
 "Om du vill arbeta helt frånkopplat kan du inaktivera alla nätverk för ökad "
 "säkerhet."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:560
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:514
 msgid ""
 "The Unsafe Browser allows you to sign in to a network using a captive "
 "portal.\n"
@@ -2914,11 +3007,7 @@ msgid ""
 "enter information such as an email address.\n"
 "\n"
 "The Unsafe Browser is not anonymous and can deanonymize you. Use it only to "
-"sign in to networks.\n"
-"\n"
-"The Unsafe Browser is enabled by default again since Tails 5.8 (December "
-"2022), after we fixed the security vulnerabilities that made us disable it "
-"by default in Tails 4.8 (June 2020)."
+"sign in to networks."
 msgstr ""
 "Osäkra webbläsare låter dig logga in på ett nätverk med hjälp av en infångad "
 "portal.\n"
@@ -2928,17 +3017,13 @@ msgstr ""
 "anger information som en e-postadress.\n"
 "\n"
 "Den osäkra webbläsaren är inte anonym och kan avanonymisera dig. Använd den "
-"endast för att logga in på nätverk.\n"
-"\n"
-"Den osäkra webbläsaren är aktiverad som standard igen sedan Tails 5.8 "
-"(december 2022), efter att vi åtgärdat säkerhetsbristerna som fick oss att "
-"inaktivera den som standard i Tails 4.8 (juni 2020)."
+"endast för att logga in på nätverk."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:608
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:560
 msgid "Enable the Unsafe Browser (default)"
 msgstr "Aktivera den osäkra webbläsaren (standard)"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:654
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:606
 msgid "Disable the Unsafe Browser"
 msgstr "Inaktivera den osäkra webbläsaren"
 
@@ -2958,12 +3043,17 @@ msgstr "Språk och format"
 msgid "Default Settings"
 msgstr "Standardinställningar"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:225
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:337
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:217
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:238
+msgid "Save"
+msgstr "Spara"
+
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:267
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:379
 msgid "_Persistent Storage"
 msgstr "_Bestående lagring"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:245
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:287
 msgid ""
 "You can save some of your files and configuration in an encrypted Persistent "
 "Storage on your Tails USB stick: your documents, browser bookmarks, Wi-Fi "
@@ -2973,31 +3063,31 @@ msgstr ""
 "bestående lagring på ditt Tails USB-minne: dina dokument, "
 "webbläsarbokmärken, Wi-Fi-lösenord och så vidare."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:272
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:314
 msgid "Create and configure a Persistent Storage after starting Tails"
 msgstr "Skapa och konfigurera en bestående lagring efter att ha startat Tails"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:364
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:406
 msgid "Show Passphrase"
 msgstr "Visa lösenfras"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:421
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:463
 msgid "Enter your passphrase"
 msgstr "Ange din lösenordsfras"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:436
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:478
 msgid "Unlock Encryption"
 msgstr "Lås upp kryptering"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:503
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:545
 msgid "Impossible to unlock the Persistent Storage."
 msgstr "Omöjligt att låsa upp bestående lagring."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:563
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:605
 msgid "Partitioning Errors"
 msgstr "Partitioneringsfel"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:599
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:641
 msgid ""
 "Errors were detected in the partitioning of your Tails USB stick.\n"
 "\n"
@@ -3008,23 +3098,23 @@ msgstr ""
 "Testa att installera om Tails. Om felet kvarstår, installera om på ett nytt "
 "USB-minne."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:631
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:673
 msgid "_Additional Settings"
 msgstr "_Ytterligare inställningar"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:714
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:756
 msgid "Add an additional setting"
 msgstr "Lägg till ytterligare inställning"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:761
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:803
 msgid "Shutdown"
 msgstr "Stäng av"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:770
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:812
 msgid "_Start Tails"
 msgstr "_Starta Tails"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:799
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:841
 msgid ""
 "The default settings are safe in most situations. To add a custom setting, "
 "press the \"+\" button below."
@@ -3032,7 +3122,11 @@ msgstr ""
 "Standardinställningarna är säkra i de flesta situationerna. För att lägga "
 "till en anpassad inställning, tryck på \"+\"-knappen nedan."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:95
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:877
+msgid "Network Configuration"
+msgstr "Nätverkskonfiguration"
+
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:94
 msgid "Current _Passphrase"
 msgstr "Aktuell _lösenordsfras"
 
@@ -3044,29 +3138,29 @@ msgstr "_Visa lösenordsfras"
 msgid "_Confirm New Passphrase"
 msgstr "_Bekräfta ny lösenordsfras"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:215
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:219
 msgid "_Show Passphrases"
 msgstr "_Visa lösenordsfraser"
 
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:253
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:301
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:289
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:161
 msgid "The passphrases do not match"
 msgstr "Lösenordsfraserna matchar inte"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:317
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:315
 msgid "Ch_ange"
 msgstr "Ändr_a"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:21
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:20
 msgid "The Persistent Storage was successfully deleted."
 msgstr "Den bestående lagringen har tagits bort."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:32
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:36
 msgid "_Close"
 msgstr "_Stäng"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:30
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:31
 msgid "Oh no! Something has gone wrong."
 msgstr "Åh nej! Något har gått fel."
 
@@ -3082,11 +3176,11 @@ msgstr ""
 "Du kan skicka en felrapport eller kontrollera resultatet av följande "
 "kommandon för att undersöka:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:74
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:78
 msgid "Send Error Report"
 msgstr "Skicka felrapport"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:61
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:63
 msgid ""
 "Your Persistent Storage is unlocked.\n"
 "\n"
@@ -3102,7 +3196,7 @@ msgstr ""
 "<a href=\"doc/persistent_storage/backup\">Läs om hur du gör en "
 "säkerhetskopia av din bestående lagring.</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:89
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:91
 msgid ""
 "Turn on the features of the Persistent Storage for the data that you want to "
 "save to your Tails USB stick."
@@ -3110,159 +3204,168 @@ msgstr ""
 "Slå på funktionerna i bestående lagring för data som du vill spara på ditt "
 "Tails USB-minne."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:106
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:108
 msgid "Personal Documents"
 msgstr "Personliga dokument"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:134
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:136
 msgid "Persistent Folder"
 msgstr "Bestående mapp"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:135
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:137
 msgid "A folder where you can save your documents."
 msgstr "En mapp där du kan spara dina dokument."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:160
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:162
 msgid "Open Persistent Folder"
 msgstr "Öppna bestående lagring"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:173
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:175
 msgid "Activate Persistent Folder"
 msgstr "Aktivera bestående lagring"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:200
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:202
 msgid "System Settings"
 msgstr "Systeminställningar"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:228
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:230
 msgid "Welcome Screen"
 msgstr "Välkomstskärm"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:244
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:246
 msgid "Activate Welcome Screen"
 msgstr "Aktivera välkomstskärm"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:257
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:259
 msgid "Printers"
 msgstr "Skrivare"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:273
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:275
 msgid "Activate Printers"
 msgstr "Aktivera skrivare"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:300
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:302
 msgid "Network"
 msgstr "Nätverk"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:328
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:330
 msgid "Network Connections"
 msgstr "Nätverksanslutningar"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:329
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:331
 msgid "Save Wi-Fi passwords and mobile broadband configuration."
 msgstr "Spara Wi-Fi-lösenord och mobilt bredbandskonfiguration."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:345
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:347
 msgid "Activate Network Connections"
 msgstr "Aktivera nätverksanslutningar"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:358
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:360
 msgid "Tor Bridge"
 msgstr "Tor-bro"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:374
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:376
 msgid "Activate Tor Bridge"
 msgstr "Aktivera Tor-bro"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:401
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:403
 msgid "Applications"
 msgstr "Program"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:429
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:431
 msgid "Tor Browser Bookmarks"
 msgstr "Tor Browser-bokmärken"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:445
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:447
 msgid "Activate Tor Browser Bookmarks"
 msgstr "Aktivera Tor Browser-bokmärken"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:458
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:460
 msgid "Electrum Bitcoin Wallet"
 msgstr "Electrum Bitcoin-plånbok"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:474
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:476
 msgid "Activate Electrum Bitcoin Wallet"
 msgstr "Aktivera Electrum Bitcoin-plånbok"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:487
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:489
 msgid "Thunderbird Email Client"
 msgstr "Thunderbird e-postklient"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:503
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:505
 msgid "Activate Thunderbird Email Client"
 msgstr "Aktivera Thunderbird e-postklient"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:516
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:518
 msgid "GnuPG"
 msgstr "GnuPG"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:517
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:519
 msgid "OpenPGP keys outside of Thunderbird, including in Kleopatra."
 msgstr "OpenPGP-nycklar utanför Thunderbird, inklusive i Kleopatra."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:533
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:535
 msgid "Activate GnuPG"
 msgstr "Aktivera GnuPG"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:546
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:548
 msgid "Pidgin Internet Messenger"
-msgstr "Pidgin Internet Messenger"
+msgstr "Pidgin-internetmeddelandetjänst"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:562
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:564
 msgid "Activate Pidgin Internet Messenger"
 msgstr "Aktivera Pidgin Internet Messenger"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:575
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:577
 msgid "SSH Client"
 msgstr "SSH-klient"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:591
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:593
 msgid "Activate SSH Client"
 msgstr "Aktivera SSH-klient"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:618
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:620
 msgid "Advanced Settings"
 msgstr "Avancerade inställningar"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:647
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:649
 msgid "Install additional software automatically when starting Tails."
 msgstr "Installera ytterligare programvara automatiskt när du startar Tails."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:672
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:674
 msgid "Configure Additional Software"
 msgstr "Konfigurera ytterligare programvara"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:685
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:687
 msgid "Activate Additional Software"
 msgstr "Aktivera ytterligare programvara"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:698
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:700
+msgid "Flatpak"
+msgstr ""
+
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:716
+#, fuzzy
+msgid "Activate Flatpak"
+msgstr "Aktivera SSH-klient"
+
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:729
 msgid "Dotfiles"
 msgstr "Punktfiler"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:699
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:730
 msgid "Symlink every file in the Dotfiles folder into the Home folder."
 msgstr "Symlink varje fil i Dotfiles-mappen till hemmappen."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:732
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:763
 msgid "Activate Dotfiles"
 msgstr "Aktivera Dotfiles"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:764
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:795
 msgid "Custom"
 msgstr "Anpassad"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:783
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:814
 msgid ""
 "To add or remove custom features, modify /live/persistence/"
 "TailsData_unlocked/persistence.conf."
@@ -3270,13 +3373,13 @@ msgstr ""
 "För att lägga till eller ta bort anpassade funktioner, ändra /live/"
 "persistence/TailsData_unlocked/persistence.conf."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:825
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:856
 msgid ""
 "<a href=\"doc/persistent_storage\">Learn more about the Persistent Storage.</"
 "a>"
 msgstr "<a href=\"doc/persistent_storage\">Läs mer om bestående lagring.</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/locked_view.ui.in:52
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/locked_view.ui.in:53
 msgid ""
 "<b>Your Persistent Storage is locked.</b>\n"
 "\n"
@@ -3294,7 +3397,7 @@ msgstr ""
 "För att ta bort din bestående lagring, klicka på <b>Ta bort</b> till höger "
 "om namnlisten."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:62
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:60
 msgid ""
 "Choose the passphrase that you will use to unlock the encryption of your "
 "Persistent Storage and all its data."
@@ -3302,34 +3405,34 @@ msgstr ""
 "Välj den lösenordsfras som du ska använda för att låsa upp krypteringen av "
 "din bestående lagring och alla dess data."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:82
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:80
 msgid "We recommend a long passphrase of 5 to 7 random words."
 msgstr "Vi rekommenderar en lång lösenordsfras på 5 till 7 slumpmässiga ord."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:94
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:92
 msgid " For example:"
 msgstr " Till exempel:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:186
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:175
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:46
 msgid "Passphrase:"
 msgstr "Lösenord:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:205
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:194
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:65
 msgid "Confirm:"
 msgstr "Bekräfta:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:325
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:317
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:185
 msgid "_Show Passphrase"
 msgstr "_Visa lösenordsfras"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:375
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:361
 msgid "_Back"
 msgstr "_Tillbaka"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:391
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:378
 msgid "_Create Persistent Storage"
 msgstr "_Skapa bestående lagring"
 
@@ -3361,7 +3464,7 @@ msgstr ""
 "<a href=\"doc/persistent_storage\">Learn more about the Persistent Storage.</"
 "a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:92
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:93
 msgid ""
 "Sorry, it is impossible to create a Persistent Storage on this device.\n"
 "\n"
@@ -3374,7 +3477,7 @@ msgstr ""
 "instruktioner om <a href=\"install\">installation av Tails på ett USB-minne</"
 "a>."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:137
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:141
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:232
 msgid "Co_ntinue"
 msgstr "Fo_rtsätt"
@@ -3517,6 +3620,7 @@ msgid "Description"
 msgstr "Beskrivning"
 
 #: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:537
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:694
 msgid "Technical Details"
 msgstr "Tekniska detaljer"
 
@@ -3531,10 +3635,6 @@ msgstr "information om felet som rapporteras"
 #: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:669
 msgid "Debugging Information"
 msgstr "Felsökningsinformation"
-
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:694
-msgid "Technical details to include"
-msgstr "Tekniska detaljer att lägga till"
 
 #: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:730
 msgid "_Send"
@@ -3551,37 +3651,45 @@ msgstr "Konfigurera en Tor-bro"
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:106
 msgid ""
 "Bridges are secret Tor relays. Use a bridge as your first Tor relay if "
-"accessing Tor is blocked from where you are."
+"accessing Tor is blocked from where you are.\n"
+"\n"
+"You can use <i>obfs4</i> and <i>WebTunnel</i> bridges in Tails.\n"
 msgstr ""
-"Broar är hemliga Tor-reläer. Använd en bro som din första Tor-relä om "
-"åtkomst till Tor är blockerad där du är."
+"Broar är hemliga Tor-reläer. Använd en bro som ditt första Tor-relä om "
+"åtkomst till Tor är blockerad från där du befinner dig.\n"
+"\n"
+"Du kan använda <i>obfs4</i>- och <i>WebTunnel</i>-broar i Tails.\n"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:122
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:126
 msgid "<a href=\"doc/anonymous_internet/tor\">Learn more about Tor bridges</a>"
 msgstr "<a href=\"doc/anonymous_internet/tor\">Läs mer om Tor-broar</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:157
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:161
 msgid "Use a _default bridge"
 msgstr "Använd en _standardbro"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:180
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:184
 msgid "obfs4 (recommended)"
 msgstr "obfs4 (rekommenderas)"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:181
-msgid "meek"
-msgstr "meek"
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:185
+msgid "WebTunnel"
+msgstr "WebTunnel"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:204
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1518
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:208
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1821
 msgid "None"
 msgstr "Ingen"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:240
-msgid "_Ask for a Tor bridge by email"
-msgstr "_Be om en Tor-bro via e-post"
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:242
+msgid "Ask for a bridge based on your _region"
+msgstr "Be om en Tor-bro baserat på din _region"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:259
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:301
+msgid "_Ask for a bridge by email"
+msgstr "_Be om en bro via e-post"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:320
 msgid ""
 "Send an empty email to <tt>bridges@torproject.org</tt> from a Gmail or "
 "Riseup email address with your phone and scan the QR code that is attached "
@@ -3591,59 +3699,122 @@ msgstr ""
 "en Gmail- eller Riseup-e-postadress med din telefon och skanna QR-koden som "
 "bifogas det automatiska svaret."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:272
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:333
 msgid "Scan _QR code"
 msgstr "Skanna _QR-kod"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:373
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:434
 msgid "_Enter a bridge that you already know"
 msgstr "_Ange en bro som du redan känner till"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:399
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1040
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:460
 msgid "Bridge"
 msgstr "Bro"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:412
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1053
-msgid "obfs4 ..."
-msgstr "obfs4 ..."
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:473
+msgid "obfs4 or webtunnel…"
+msgstr "obfs4 eller webtunnel…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:485
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:546
 msgid "Save bridge to _Persistent Storage"
 msgstr "Spara bro till _bestående lagring"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:510
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:571
 msgid "Save bridge to Persistent Storage"
 msgstr "Spara bro till bestående lagring"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:650
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1158
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1556
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:711
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1462
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1859
 msgid "_Connect to Tor"
 msgstr "_Anslut till Tor"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:692
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:763
 msgid "Error connecting to Tor"
 msgstr "Anslutning till Tor misslyckades"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:736
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:783
+msgid "This local network seems to be blocking access to Tor."
+msgstr "Det här lokala nätverket verkar blockera åtkomst till Tor."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:811
+msgid "Error connecting to Tor with this bridge"
+msgstr "Fel vid anslutning till Tor med den här bron"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:827
+msgid ""
+"Either this Tor bridge is not working or your network is blocking access to "
+"it."
+msgstr ""
+"Antingen fungerar inte den här Tor-bron eller så blockerar ditt nätverk "
+"åtkomst till den."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:856
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:930
+msgid "Try configuring another bridge."
+msgstr "Försök att konfigurera en annan bro."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:884
+msgid "Error connecting to Tor with default bridges"
+msgstr "Fel vid anslutning till Tor med standardbroar"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:900
+msgid "Your network is blocking access to Tor and the default bridges."
+msgstr "Ditt nätverk blockerar åtkomst till Tor och standardbroarna."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:916
+msgid "Bridge: <b>default bridges</b>"
+msgstr "Bro: <b>standardbroar</b>"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:958
+msgid "Error connecting to Tor with bridges"
+msgstr "Fel vid anslutning till Tor med broar"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:974
+msgid "None of the bridges recommended for this region worked."
+msgstr "Ingen av de broar som rekommenderades för den här regionen fungerade."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:990
+msgid "Try another region or getting a bridge by mail."
+msgstr "Försök med en annan region eller få en bro via post."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1018
+msgid "Error asking for a bridge"
+msgstr "Fel vid begäran om en bro"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1034
+msgid "Tails failed to ask for a bridge based on your region."
+msgstr "Tails misslyckades med att fråga efter en bro baserat på din region."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1050
+msgid ""
+"Please, <a href=\"support/talk\">report this error</a> and try asking for a "
+"bridge by email."
+msgstr ""
+"<a href=\"support/talk\">Rapportera detta fel</a> och försök att be om en "
+"bro via e-post."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1087
+msgid "Open _details"
+msgstr "Öppna _detaljer"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1142
 msgid "• Wrong clock"
 msgstr "• Fel klocka"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:756
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1162
 msgid "Your clock and time zone need to be correct to connect to Tor."
 msgstr "Din klocka och tidszon måste vara korrekta för att ansluta till Tor."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:769
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1175
 msgid "Fix _Clock"
 msgstr "Rätta _klocka"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:807
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1213
 msgid "• Public network"
 msgstr "• Offentligt nätverk"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:827
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1233
 msgid ""
 "If you are in a shop, hotel, or airport, you might need to sign in to the "
 "local network using the Unsafe Browser."
@@ -3651,15 +3822,15 @@ msgstr ""
 "Om du befinner dig i en butik, ett hotell eller en flygplats kan du behöva "
 "logga in på det lokala nätverket med den osäkra webbläsaren."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:840
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1246
 msgid "Try _Signing in to the Network"
 msgstr "Försök att _logga in på nätverket"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:879
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1285
 msgid "• Local proxy"
 msgstr "• Lokal proxy"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:899
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1305
 msgid ""
 "If you are on a corporate or university network, you might need to configure "
 "a local proxy."
@@ -3667,39 +3838,29 @@ msgstr ""
 "Om du är på ett företags- eller universitetsnätverk kan du behöva "
 "konfigurera en lokal proxy."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:912
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1335
 msgid "Configure a Local _Proxy"
 msgstr "Konfigurera en lokal _proxy"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:951
-msgid "• Tor bridge by email"
-msgstr "• Tor-bro via e-post"
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1374
+msgid "• Tor bridge"
+msgstr "• Tor-bro"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:971
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1394
 msgid ""
 "Tor bridges are secret Tor relays. Use a bridge as your first Tor relay if "
 "connections to Tor are blocked, for example in some countries, by some "
 "public networks, or by some parental controls."
 msgstr ""
-"Tor-broar är hemliga Tor-reläer. Använd en brygga som ditt första Tor-relä "
-"om anslutningar till Tor blockeras, till exempel i vissa länder, av vissa "
+"Tor-broar är hemliga Tor-reläer. Använd en bro som ditt första Tor-relä om "
+"anslutningar till Tor blockeras, till exempel i vissa länder, av vissa "
 "offentliga nätverk eller av vissa föräldrakontroller."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:991
-msgid ""
-"To get a bridge, send an empty email to <tt>bridges@torproject.org</tt> from "
-"a Gmail or Riseup email address with your phone and scan the QR code that is "
-"attached to the automatic reply."
-msgstr ""
-"För att få en bro, skicka ett tomt e-postmeddelande till "
-"<tt>bridges@torproject.org</tt> från en Gmail- eller Riseup-e-postadress med "
-"din telefon och skanna QR-koden som bifogas det automatiska svaret."
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1410
+msgid "Configure a Tor _Bridge"
+msgstr "Konfigurera en Tor-_bro"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1014
-msgid "Scan QR Code"
-msgstr "Skanna QR-kod"
-
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1145
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1449
 msgid ""
 "<a href=\"doc/anonymous_internet/tor/troubleshoot\">Troubleshooting "
 "connecting to Tor</a>"
@@ -3707,14 +3868,14 @@ msgstr ""
 "<a href=\"doc/anonymous_internet/tor/troubleshoot\">Felsökning av anslutning "
 "till Tor</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1191
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1599
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1494
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1902
 msgid ""
 "Everything you do on the Internet from Tails goes through the Tor network."
 msgstr "Allt du gör på internet från Tails går via Tor-nätverket."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1205
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1614
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1508
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1917
 msgid ""
 "Tor encrypts and anonymizes your connection by passing it through 3 relays.\n"
 "Tor relays are servers operated by different organizations and volunteers "
@@ -3725,11 +3886,11 @@ msgstr ""
 "Tor-reläer är servrar som drivs av olika organisationer och volontärer runt "
 "om i världen."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1241
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1544
 msgid "<b>Connect to Tor _automatically</b>"
 msgstr "<b>Anslut till Tor _automatiskt</b>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1291
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1594
 msgid ""
 "We recommend connecting to Tor automatically if you are on a public Wi-Fi "
 "network or if many people in your country use Tor to circumvent censorship."
@@ -3738,7 +3899,7 @@ msgstr ""
 "offentligt Wi-Fi-nätverk eller om många människor i ditt land använder Tor "
 "för att kringgå censur."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1309
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1612
 msgid ""
 "Tails will try different ways of connecting to Tor until it succeeds.\n"
 "\n"
@@ -3750,11 +3911,11 @@ msgstr ""
 "Någon som övervakar din internetanslutning kan identifiera att dessa försök "
 "kommer från en Tails-användare."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1343
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1646
 msgid "Configure a Tor _bridge"
 msgstr "Konfigurera en Tor-_bro"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1389
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1692
 msgid ""
 "Tor bridges are secret Tor relays. Use a bridge as your first Tor relay if "
 "connections to Tor are blocked, for example in some countries, by some "
@@ -3772,11 +3933,11 @@ msgstr ""
 "kommer Tails automatiskt att upptäcka om du behöver en bro för att ansluta "
 "till Tor från ditt lokala nätverk."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1431
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1734
 msgid "<b>_Hide to my local network that I'm connecting to Tor</b>"
 msgstr "<b>_Dölj för mitt lokala nätverk att jag ansluter till Tor</b>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1481
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1784
 msgid ""
 "You might need to go unnoticed if using Tor could look suspicious to someone "
 "who monitors your Internet connection."
@@ -3784,7 +3945,7 @@ msgstr ""
 "Du kan behöva gå obemärkt om användningen av Tor kan se misstänkt ut för "
 "någon som övervakar din internetanslutning."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1499
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1802
 msgid ""
 "Tails will only connect to Tor after you configured a Tor bridge. Bridges "
 "are secret Tor relays that hide that you are connecting to Tor.\n"
@@ -3806,7 +3967,7 @@ msgstr ""
 "ännu, om du ansluter från ett publikt Wi-Fi-nätverk eller om du befinner dig "
 "på det östra halvklotet."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1544
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1847
 msgid ""
 "<a href=\"doc/anonymous_internet/tor\">Learn more about how Tails connects "
 "to Tor</a>"
@@ -3814,11 +3975,11 @@ msgstr ""
 "<a href=\"doc/anonymous_internet/tor\">Läs mer om hur Tails ansluter till "
 "Tor</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1634
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1937
 msgid "No Wi-Fi hardware detected"
-msgstr ""
+msgstr "Ingen Wi-Fi-hårdvara upptäcktes"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1652
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1955
 msgid ""
 "Tails couldn't find any Wi-Fi interface on your computer. If your computer "
 "has a Wi-Fi interface, it might not work on Tails.\n"
@@ -3832,9 +3993,19 @@ msgid ""
 " • Buy a USB Wi-Fi adapter that works in Tails.\n"
 "                "
 msgstr ""
+"Tails kunde inte hitta något Wi-Fi-gränssnitt på din dator. Om din dator har "
+"ett Wi-Fi-gränssnitt kanske det inte fungerar på Tails.\n"
+"\n"
+"För att ansluta till internet kan du prova att:\n"
+"\n"
+"• Använda en Ethernet-kabel istället för Wi-Fi. Trådbundna gränssnitt "
+"fungerar mycket mer tillförlitligt än Wi-Fi i Tails.\n"
+"• Använda USB-delning för att dela Wi-Fi- eller mobildataanslutningen på din "
+"telefon med en kabel.\n"
+"• Köpa en USB Wi-Fi-adapter som fungerar i Tails.\n"
+"                "
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1676
-#, fuzzy
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1979
 msgid ""
 "\n"
 "<a href=\"doc/anonymous_internet/no-wifi\">\n"
@@ -3842,100 +4013,102 @@ msgid ""
 "</a>\n"
 "                "
 msgstr ""
-"<a href=\"doc/anonymous_internet/tor\">Läs mer om hur Tails ansluter till "
-"Tor</a>"
+"\n"
+"<a href=\"doc/anonymous_internet/no-wifi\">\n"
+"Läs mer om felsökning av Wi-Fi som inte fungerar.\n"
+"</a>\n"
+"                "
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1704
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2007
 msgid "Connect to a local network"
 msgstr "Anslut till ett lokalt nätverk"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1721
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2024
 msgid ""
 "You are not connected to a local network yet. To be able to connect to the "
-"Tor network, you first need to connect to a Wi-Fi, wire, or mobile network."
+"Tor network, you first need to connect to a Wi-Fi, wired, or mobile network."
 msgstr ""
 "Du är inte ansluten till ett lokalt nätverk ännu. För att kunna ansluta till "
-"Tor-nätverket måste du först ansluta till ett Wi-Fi-, trådbundet- eller "
-"mobilnätverk."
+"Tor-nätverket måste du först ansluta till ett Wi-Fi-, trådbundet eller "
+"mobilt nätverk."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1735
-#, fuzzy
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2038
 msgid "Open Wi-Fi Settings"
 msgstr "Öppna Wi-Fi-inställningar"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1784
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2087
 msgid "Testing Internet access…"
 msgstr "Testar internetåtkomst…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1824
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2127
 msgid "You have access to the Internet"
 msgstr "Du har tillgång till internet"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1858
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2161
 msgid "Testing access to Tor…"
 msgstr "Testar åtkomst till Tor…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1901
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2204
 msgid "You can connect to Tor"
 msgstr "Du kan ansluta till Tor"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1931
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2234
 msgid "Failed to connect to Tor without bridges."
 msgstr "Det gick inte att ansluta till Tor utan broar."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1947
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2250
 msgid "This local network is blocking access to Tor."
 msgstr "Detta lokala nätverk blockerar åtkomst till Tor."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1979
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2282
 msgid "Connecting to Tor…"
 msgstr "Ansluter till Tor…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2084
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2387
 msgid "Start Tor Browser"
 msgstr "Starta Tor Browser"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2143
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2446
 msgid "Configure a Local Proxy"
 msgstr "Konfigurera en lokal proxy"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2169
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2472
 msgid "Proxy Type"
 msgstr "Proxytyp"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2186
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2489
 msgid "No proxy"
 msgstr "Ingen proxy"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2187
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2490
 msgid "SOCKS 4"
 msgstr "SOCKS 4"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2188
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2491
 msgid "SOCKS 5"
 msgstr "SOCKS 5"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2189
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2492
 msgid "HTTP / HTTPS"
 msgstr "HTTP / HTTPS"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2208
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2511
 msgid "Address"
 msgstr "Adress"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2225
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2528
 msgid "Username"
 msgstr "Användarnamn"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2242
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2545
 msgid "IP address or hostname"
 msgstr "IP-adress eller värdnamn"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2260
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2563
 msgid "Port"
 msgstr "Port"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2384
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2687
 msgid "_Save Proxy Settings"
 msgstr "_Spara proxyinställningar"
 
@@ -4020,6 +4193,111 @@ msgstr "December"
 #: ../config/chroot_local-includes/usr/share/tails/tca/time-dialog.ui.in:368
 msgid "Clock"
 msgstr "Klocka"
+
+#~ msgid "Bridge address malformed"
+#~ msgstr "Broadress missbildad"
+
+#~ msgid ""
+#~ "Setting a bridge is needed if you want to hide that you are using Tor"
+#~ msgstr "Att ställa in en bro behövs om du vill dölja att du använder Tor"
+
+#~ msgid ""
+#~ "To get a bridge, send an empty email to <tt>bridges@torproject.org</tt> "
+#~ "from a Gmail or Riseup email address with your phone and scan the QR code "
+#~ "that is attached to the automatic reply."
+#~ msgstr ""
+#~ "För att få en bro, skicka ett tomt e-postmeddelande till "
+#~ "<tt>bridges@torproject.org</tt> från en Gmail- eller Riseup-e-postadress "
+#~ "med din telefon och skanna QR-koden som bifogas det automatiska svaret."
+
+#~ msgid "Scan QR Code"
+#~ msgstr "Skanna QR-kod"
+
+#~ msgid "Documentation"
+#~ msgstr "Dokumentation"
+
+#~ msgid ""
+#~ "Authentication is required to start a Root Console. Enter the "
+#~ "administration password that you set up in the Welcome Screen."
+#~ msgstr ""
+#~ "Autentisering krävs för att starta en rotkonsol. Ange "
+#~ "administratörslösenordet som du ställde in på välkomstskärmen."
+
+#~ msgid ""
+#~ "For better security, no administration password is set up in Tails by "
+#~ "default. To start a Root Console, restart Tails and set up an "
+#~ "administration password in the Welcome Screen."
+#~ msgstr ""
+#~ "För bättre säkerhet, inget administratörslösenord är konfigurerat i Tails "
+#~ "som standard. För att starta en rotkonsol, starta om Tails och "
+#~ "konfigurera ett administratörslösenord på välkomstskärmen."
+
+#~ msgid "Root Console"
+#~ msgstr "Root-konsol"
+
+#~ msgid "Opens a console as the root user"
+#~ msgstr "Öppnar en konsol som root-användare"
+
+#~ msgid "admin"
+#~ msgstr "administratör"
+
+#~ msgid "To start a Root Console, you need to authenticate."
+#~ msgstr "För att starta en root-konsol behöver du autentisera."
+
+#~ msgid "_Network Connection"
+#~ msgstr "_Nätverksanslutning"
+
+#~ msgid "Obsolete"
+#~ msgstr "Föråldrad"
+
+#~ msgid "You need to migrate your OpenPGP keys"
+#~ msgstr "Du måste migrera dina OpenPGP-nycklar"
+
+#~ msgid ""
+#~ "<i>Thunderbird</i> 78 now replaces the <i>Enigmail</i> extension with "
+#~ "built-in support for OpenPGP encryption. To continue using your OpenPGP "
+#~ "keys in <i>Thunderbird</i>, follow our migration instructions."
+#~ msgstr ""
+#~ "<i>Thunderbird</i> 78 ersätter nu tillägget <i>Enigmail</i> med inbyggt "
+#~ "stöd för OpenPGP-kryptering. För att fortsätta använda dina OpenPGP-"
+#~ "nycklar i <i>Thunderbird</i>, följ våra migreringsinstruktioner."
+
+#~ msgid "_Open Migration Instructions"
+#~ msgstr "_Öppna migreringsinstruktioner"
+
+#~ msgid "_Migrate Later"
+#~ msgstr "_Migrera senare"
+
+#~ msgid ""
+#~ "We replaced this additional setting in Tails 4.19 (June 2021) with a Tor "
+#~ "Connection assistant integrated in the desktop.\n"
+#~ "\n"
+#~ "You will be asked whether you want to use Tor bridges when connecting to "
+#~ "Tor after starting Tails.\n"
+#~ "\n"
+#~ "If you want to work offline, enable the Offline Mode in the additional "
+#~ "settings."
+#~ msgstr ""
+#~ "Vi ersatte denna ytterligare inställning i Tails 4.19 (juni 2021) med en "
+#~ "Tor-anslutningshjälp integrerad på skrivbordet.\n"
+#~ "\n"
+#~ "Du kommer att bli tillfrågad om du vill använda Tor-broar när du ansluter "
+#~ "till Tor efter att du startat Tails.\n"
+#~ "\n"
+#~ "Om du vill arbeta frånkopplad, aktivera frånkopplat läge i de ytterligare "
+#~ "inställningarna."
+
+#~ msgid "Technical details to include"
+#~ msgstr "Tekniska detaljer att lägga till"
+
+#~ msgid "Root Terminal"
+#~ msgstr "Root-terminal"
+
+#~ msgid "meek"
+#~ msgstr "meek"
+
+#~ msgid "obfs4 ..."
+#~ msgstr "obfs4 ..."
 
 #~ msgid "Open Network Monitor"
 #~ msgstr "Öppna nätverksmonitor"
@@ -4424,9 +4702,6 @@ msgstr "Klocka"
 #~ "De valda filerna lagras i den krypterade partitionen {partition} ({size}) "
 #~ "på enheten<b>{vendor} {model}</b>."
 
-#~ msgid "Save"
-#~ msgstr "Spara"
-
 #~ msgid "Saving..."
 #~ msgstr "Sparar..."
 
@@ -4467,9 +4742,6 @@ msgstr "Klocka"
 
 #~ msgid "Software installed when starting Tails"
 #~ msgstr "Programvara installerad när du startar Tails"
-
-#~ msgid "Printers configuration"
-#~ msgstr "Konfiguration av skrivare"
 
 #~ msgid "Thunderbird emails, feeds, and OpenPGP keys"
 #~ msgstr "Thunderbird-e-post, flöden och OpenPGP-nycklar"

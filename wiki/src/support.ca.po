@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-06-03 00:29+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"POT-Creation-Date: 2026-03-12 10:28+0000\n"
+"PO-Revision-Date: 2026-03-14 05:42+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -30,10 +30,10 @@ msgstr "Cerqueu a la documentació"
 
 #. type: Plain text
 msgid ""
-"Our comprehensive [[documentation|doc]] might already answer your question:"
+"Our comprehensive [[documentation|doc]] might already answer your question."
 msgstr ""
 "La nostra exhaustiva [[documentació|doc]] potser ja respon la vostra "
-"pregunta:"
+"pregunta."
 
 #. type: Plain text
 #, no-wrap
@@ -118,62 +118,68 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "<div class=\"blocks\">\n"
-msgstr "<div class=\"blocks\">\n"
+msgid "[[!inline pages=\"support/talk\" raw=\"yes\" sort=\"age\"]]\n"
+msgstr "[[!inline pages=\"support/talk.ca\" raw=\"yes\" sort=\"age\"]]\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "<div class=\"block block-half\">\n"
-msgstr "<div class=\"block block-half\">\n"
+#~ msgid "<!--\n"
+#~ msgstr "<!--\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "  <h1>Report an error</h1>\n"
-msgstr "  <h1>Informeu d'un error</h1>\n"
+#~ msgid "<div class=\"blocks\">\n"
+#~ msgstr "<div class=\"blocks\">\n"
 
-#. type: Plain text
 #, no-wrap
-msgid ""
-"  <p>[[Report an error using\n"
-"  <i>WhisperBack</i>|doc/first_steps/whisperback]]</p>\n"
-msgstr ""
-"  <p>[[Informar d'un error utilitzant\n"
-"  <i>WhisperBack</i>|doc/first_steps/whisperback]]</p>\n"
+#~ msgid "<div class=\"block block-half\">\n"
+#~ msgstr "<div class=\"block block-half\">\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "</div>\n"
-msgstr "</div>\n"
+#~ msgid "-->\n"
+#~ msgstr "-->\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "  <h1>Request a feature</h1>\n"
-msgstr "  <h1>Demanar una funcionalitat</h1>\n"
+#~ msgid "  <h1>Report an error</h1>\n"
+#~ msgstr "  <h1>Informeu d'un error</h1>\n"
 
-#. type: Plain text
-#, no-wrap
-msgid ""
-"  <p>Search the [[!tails_ticket \"\" desc=\"open issues in GitLab\"]] and create a\n"
-"  new issue if no existing one matches your needs.</p>\n"
-msgstr ""
-"  <p>Cerqueu els [[!tails_ticket \"\" desc=\"problemes oberts a GitLab\"]] i creeu un\n"
-"  nou problema si no n'hi ha cap que s'ajusti a les vostres necessitats.</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<div id=\"talk\" class=\"block block-full\">\n"
-msgstr "<div id=\"talk\" class=\"block block-full\">\n"
-
-#. type: Plain text
 #, fuzzy, no-wrap
-#| msgid "  <h1>Report an error</h1>\n"
-msgid "  <h1>Contact us</h1>\n"
-msgstr "  <h1>Informeu d'un error</h1>\n"
+#~| msgid ""
+#~| "  <p>[[Report an error using\n"
+#~| "  <i>WhisperBack</i>|doc/first_steps/whisperback]]</p>\n"
+#~ msgid ""
+#~ "  <p>Report an error anonymously from Tails using\n"
+#~ "  [[<i>WhisperBack</i>|doc/first_steps/whisperback]].</p>\n"
+#~ msgstr ""
+#~ "  <p>[[Informar d'un error utilitzant\n"
+#~ "  <i>WhisperBack</i>|doc/first_steps/whisperback]]</p>\n"
 
-#. type: Plain text
 #, no-wrap
-msgid "  [[!inline pages=\"support/talk\" raw=\"yes\" sort=\"age\"]]\n"
-msgstr "  [[!inline pages=\"support/talk.ca\" raw=\"yes\" sort=\"age\"]]\n"
+#~ msgid "</div>\n"
+#~ msgstr "</div>\n"
+
+#, no-wrap
+#~ msgid "  <h1>Request a feature</h1>\n"
+#~ msgstr "  <h1>Demanar una funcionalitat</h1>\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "  <p>Search the [[!tails_ticket \"\" desc=\"open issues in GitLab\"]] and create a\n"
+#~ "  new issue if no existing one matches your needs.</p>\n"
+#~ msgstr ""
+#~ "  <p>Cerqueu els [[!tails_ticket \"\" desc=\"problemes oberts a GitLab\"]] i creeu un\n"
+#~ "  nou problema si no n'hi ha cap que s'ajusti a les vostres necessitats.</p>\n"
+
+#, no-wrap
+#~ msgid "<div id=\"talk\" class=\"block block-full\">\n"
+#~ msgstr "<div id=\"talk\" class=\"block block-full\">\n"
+
+#, fuzzy, no-wrap
+#~| msgid "  <h1>Report an error</h1>\n"
+#~ msgid "  <h1>Other support channels</h1>\n"
+#~ msgstr "  <h1>Informeu d'un error</h1>\n"
+
+#, no-wrap
+#~ msgid "  <h1>Contact us</h1>\n"
+#~ msgstr "  <h1>Contacteu-nos</h1>\n"
 
 #, no-wrap
 #~ msgid "  <h1>Write to our help desk</h1>\n"
@@ -211,14 +217,8 @@ msgstr "  [[!inline pages=\"support/talk.ca\" raw=\"yes\" sort=\"age\"]]\n"
 #~ msgid "[[!meta stylesheet=\"hide-breadcrumbs\" rel=\"stylesheet\" title=\"\"]]\n"
 #~ msgstr "[[!meta stylesheet=\"hide-breadcrumbs\" rel=\"stylesheet\" title=\"\"]]\n"
 
-#~ msgid "<!--\n"
-#~ msgstr "<!--\n"
-
 #~ msgid "Learn how to use Tails"
 #~ msgstr "Lernen Sie, Tails zu benutzen"
-
-#~ msgid "-->\n"
-#~ msgstr "-->\n"
 
 #~ msgid ""
 #~ "[[!inline pages=\"support/learn/intro.inline\" raw=\"yes\" "

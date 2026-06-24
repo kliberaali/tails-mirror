@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-01-14 17:57+0000\n"
+"POT-Creation-Date: 2025-12-09 23:58+0000\n"
+"PO-Revision-Date: 2026-05-01 15:18+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: de\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -133,13 +133,21 @@ msgid "<h1 id=\"upgrade\">Doing a manual upgrade</h1>\n"
 msgstr "<h1 id=\"upgrade\">Durchführen eines manuellen Upgrades</h1>\n"
 
 #. type: Plain text
+#, no-wrap
+msgid "<!-- Indented to deduplicate with same sentence earlier. -->\n"
+msgstr "<!-- Indented to deduplicate with same sentence earlier. -->\n"
+
+#. type: Plain text
+#, fuzzy, no-wrap
+#| msgid ""
+#| "   Doing a manual upgrade of your broken Tails might allow you to start your\n"
+#| "   USB stick again and use your Persistent Storage like before.\n"
 msgid ""
-"Doing a manual upgrade of your broken Tails might allow you to start your "
-"USB stick again and use your Persistent Storage like before."
+"   Doing a manual upgrade of your broken Tails might allow you to start your USB\n"
+"   stick again and use your Persistent Storage like before.\n"
 msgstr ""
-"Ein manuelles Upgrade Ihres defekten Tails könnte es Ihnen ermöglichen, "
-"Ihren USB-Stick wieder zu starten und den beständigen Datenspeicher wie "
-"zuvor zu nutzen."
+"   Ein manuelles Upgrade Ihres defekten Tails könnte es Ihnen ermöglichen, \n"
+"      Ihren USB-Stick erneut zu starten und Ihren beständigen Datenspeicher wie zuvor zu verwenden.\n"
 
 #. type: Plain text
 msgid "Refer to our instructions on how to do a manual upgrade, either:"
@@ -173,16 +181,6 @@ msgstr "- [[Upgrade durch Klonen von einem anderen Tails|doc/upgrade/#clone]]"
 #, no-wrap
 msgid "<h1 id=\"rsync\">Unlocking from another Tails and copying using <span class=\"code\">rsync</span></h1>\n"
 msgstr "<h1 id=\"rsync\">Entsperren von einem anderen Tails und Kopieren mit <span class=\"code\">rsync</span></h1>\n"
-
-#. type: Plain text
-msgid ""
-"If doing a manual upgrade doesn't work, you might be able to unlock your "
-"Persistent Storage from another Tails USB stick and copy its content using "
-"`rsync` on the command line."
-msgstr ""
-"Wenn ein manuelles Upgrade nicht funktioniert, können Sie möglicherweise "
-"Ihren beständigen Datenspeicher von einem anderen Tails-USB-Stick entsperren "
-"und dessen Inhalt mithilfe von `rsync` über die Befehlszeile kopieren."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -245,10 +243,25 @@ msgid "   </div>\n"
 msgstr "   </div>\n"
 
 #. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "1. Choose\n"
+#| "   <span class=\"menuchoice\">\n"
+#| "     **Applications**&nbsp;▸\n"
+#| "     **System Tools**&nbsp;▸\n"
+#| "     **Root Terminal**\n"
+#| "   </span>\n"
+#| "   to open a terminal with administration rights.\n"
 msgid ""
-"Choose **Applications**&nbsp;▸ **Accessories**&nbsp;▸ **Files** to open the "
-"*Files* browser."
+"Choose **Apps&nbsp;▸ Accessories&nbsp;▸ Files** to open the *Files* browser."
 msgstr ""
+"1. Wählen Sie\n"
+"   <span class=\"menuchoice\">\n"
+"     **Anwendungen**&nbsp;▸\n"
+"     **Systemwerkzeuge**&nbsp;▸\n"
+"     **Root Terminal**\n"
+"   </span>\n"
+"   aus, um ein Terminal mit Administrationsrechten zu öffnen.\n"
 
 #. type: Bullet: '1. '
 msgid "Plug in the USB stick that has your broken Tails on it."
@@ -282,30 +295,23 @@ msgid ""
 "   using forensics tools|recover#image]].</p>\n"
 msgstr ""
 
-#. type: Plain text
-#, fuzzy, no-wrap
+#. type: Bullet: '1. '
+#, fuzzy
 #| msgid ""
 #| "1. Choose\n"
 #| "   <span class=\"menuchoice\">\n"
-#| "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#| "     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-#| "     <span class=\"guimenuitem\">Root Terminal</span>\n"
+#| "     **Applications**&nbsp;▸\n"
+#| "     **System Tools**&nbsp;▸\n"
+#| "     **Root Terminal**\n"
 #| "   </span>\n"
 #| "   to open a terminal with administration rights.\n"
-msgid ""
-"1. Choose\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Root Terminal</span>\n"
-"   </span>\n"
-"   to open a terminal with administration rights.\n"
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Console**."
 msgstr ""
 "1. Wählen Sie\n"
 "   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Anwendungen</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Systemwerkzeuge</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Root Terminal</span>\n"
+"     **Anwendungen**&nbsp;▸\n"
+"     **Systemwerkzeuge**&nbsp;▸\n"
+"     **Root Terminal**\n"
 "   </span>\n"
 "   aus, um ein Terminal mit Administrationsrechten zu öffnen.\n"
 
@@ -319,8 +325,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
-msgstr "   <p class=\"command-root\">rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
+msgid "   <p class=\"command\">sudo rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
+msgstr "   <p class=\"command\">sudo rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -342,16 +348,21 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   You can now eject the <span class=\"guilabel\">TailsData</span> volume in the\n"
-"   <span class=\"application\">Files</span> browser and unplug the USB stick that\n"
+"   You can now eject the **TailsData** volume in the\n"
+"   *Files* browser and unplug the USB stick that\n"
 "   has your broken Tails on it.\n"
 msgstr ""
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "You can also explore the content of the Persistent Storage on your broken "
+#| "Tails from the *Files* browser. To do so, execute the following command "
+#| "from the *Root Terminal*:"
 msgid ""
 "You can also explore the content of the Persistent Storage on your broken "
 "Tails from the *Files* browser. To do so, execute the following command from "
-"the *Root Terminal*:"
+"the *Console*."
 msgstr ""
 "Sie können auch den Inhalt des beständigen Datenspeichers auf Ihrem defekten "
 "Tails über den *Dateien*-Browser erkunden. Führen Sie dazu den folgenden "
@@ -359,20 +370,13 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">nautilus</p>\n"
-msgstr "   <p class=\"command-root\">nautilus</p>\n"
+msgid "   <p class=\"command\">nautilus admin:/media/amnesia/TailsData/</p>\n"
+msgstr "   <p class=\"command\">nautilus admin:/media/amnesia/TailsData/</p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"image\">Recovering from a partition image using forensics tools</h1>\n"
 msgstr "<h1 id=\"image\">Wiederherstellung von einer Partition-Abbild mithilfe von Forensik-Tools</h1>\n"
-
-#. type: Plain text
-msgid ""
-"If unlocking your Persistent Storage from another Tails USB stick fails, you "
-"might be able to recover some or most of your data from a partition image "
-"using advanced forensics tools."
-msgstr ""
 
 #. type: Plain text
 msgid ""
@@ -408,31 +412,24 @@ msgid ""
 "   [[*Autopsy*|fsck#autopsy]].\n"
 msgstr "   Versuchen Sie zuerst die Technik, um [[das Partition-Abbild auf einen neuen USB-Stick zu kopieren|fsck#copy]], und verwenden Sie dann die Technik mit [[*Autopsy*|fsck#autopsy]].\n"
 
+#~ msgid ""
+#~ "If doing a manual upgrade doesn't work, you might be able to unlock your "
+#~ "Persistent Storage from another Tails USB stick and copy its content "
+#~ "using `rsync` on the command line."
+#~ msgstr ""
+#~ "Wenn ein manuelles Upgrade nicht funktioniert, können Sie möglicherweise "
+#~ "Ihren beständigen Datenspeicher von einem anderen Tails-USB-Stick "
+#~ "entsperren und dessen Inhalt mithilfe von `rsync` über die Befehlszeile "
+#~ "kopieren."
+
+#~ msgid ""
+#~ "Doing a manual upgrade of your broken Tails might allow you to start your "
+#~ "USB stick again and use your Persistent Storage like before."
+#~ msgstr ""
+#~ "Ein manuelles Upgrade Ihres defekten Tails könnte es Ihnen ermöglichen, "
+#~ "Ihren USB-Stick wieder zu starten und den beständigen Datenspeicher wie "
+#~ "zuvor zu nutzen."
+
 #, no-wrap
 #~ msgid "<!-- XXX: These instructions should be kept in sync with backup.mdwn -->\n"
 #~ msgstr "<!-- XXX: Diese Anweisungen sollten mit backup.mdwn synchronisiert werden -->\n"
-
-#, fuzzy, no-wrap
-#~| msgid ""
-#~| "1. Choose\n"
-#~| "   <span class=\"menuchoice\">\n"
-#~| "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~| "     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-#~| "     <span class=\"guimenuitem\">Root Terminal</span>\n"
-#~| "   </span>\n"
-#~| "   to open a terminal with administration rights.\n"
-#~ msgid ""
-#~ "1. Choose\n"
-#~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Accessories</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Files</span></span>\n"
-#~ "   to open the <span class=\"application\">Files</span> browser.\n"
-#~ msgstr ""
-#~ "1. Wählen Sie\n"
-#~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Anwendungen</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Systemwerkzeuge</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Root Terminal</span>\n"
-#~ "   </span>\n"
-#~ "   aus, um ein Terminal mit Administrationsrechten zu öffnen.\n"

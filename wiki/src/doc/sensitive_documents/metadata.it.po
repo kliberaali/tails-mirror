@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-12-04 17:07+0000\n"
-"Last-Translator: _ignifugo <ignifugo@insicuri.net>\n"
+"POT-Creation-Date: 2026-01-19 18:24+0000\n"
+"PO-Revision-Date: 2025-12-06 23:29+0000\n"
+"Last-Translator: la_r_go* <largo@tracciabi.li>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -92,9 +92,9 @@ msgstr ""
 
 #. type: Plain text
 msgid ""
-"Tails includes [*Metadata Cleaner*](https://gitlab.com/rmnvgr/metadata-"
-"cleaner)  so you can remove metadata from files before you publish or share "
-"them."
+"Tails includes [*Metadata Cleaner*](https://gitlab.com/metadatacleaner/"
+"metadatacleaner)  so you can remove metadata from files before you publish "
+"or share them."
 msgstr ""
 
 #. type: Plain text
@@ -123,15 +123,15 @@ msgstr ""
 
 #. type: Bullet: '- '
 msgid "Images, such as .jpg, .gif, .svg, .tiff, and .png"
-msgstr ""
+msgstr "Immagini come .jpg, .gif, .svg, .tiff, and .png"
 
 #. type: Bullet: '- '
 msgid "*Microsoft Office* documents, such as .docx, .xlsx, and .pptx"
-msgstr ""
+msgstr "Documenti *Microsoft Office*, come .docx, .xlsx e .pptx"
 
 #. type: Bullet: '- '
 msgid "*LibreOffice* documents, such as .odt and .ods"
-msgstr ""
+msgstr "Documenti *LibreOffice*, come .odt and .ods"
 
 #. type: Bullet: '- '
 msgid "Audio files, such as .mp3, .flac, and .ogg"
@@ -147,12 +147,12 @@ msgstr ""
 
 #. type: Bullet: '- '
 msgid "PDFs"
-msgstr ""
+msgstr "PDF"
 
 #. type: Plain text
 msgid ""
-"To open *Metadata Cleaner* choose **Applications**&nbsp;▸ **Accessories** "
-"&nbsp;▸ **Metadata Cleaner**."
+"To open *Metadata Cleaner*, choose **Apps&nbsp;▸ Accessories&nbsp;▸ Metadata "
+"Cleaner**."
 msgstr ""
 
 #. type: Plain text
@@ -201,18 +201,13 @@ msgid "You can also use *mat2* directly on the command line:"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Open a *Terminal*."
-msgstr ""
+msgid "Open a *Console*."
+msgstr "Apri una *Console*."
 
 #. type: Bullet: '1. '
-msgid "Execute the following command."
-msgstr "Esegui il comando seguente."
-
-#. type: Plain text
-#, no-wrap
 msgid ""
-"   Replace <span class=\"command-placeholder\">file.ext</span> with a path to the\n"
-"   file that you want to clean.\n"
+"Execute the following command. Replace <span class=\"command-"
+"placeholder\">file.ext</span> with a path to the file that you want to clean."
 msgstr ""
 
 #. type: Plain text
@@ -226,5 +221,8 @@ msgid ""
 "<span class=\"command-placeholder\">file.cleaned.ext</span>."
 msgstr ""
 
-#~ msgid "Open the <span class=\"application\">Files</span> browser."
-#~ msgstr "Apri il navigatore di <span class=\"application\">File</span>."
+#~ msgid "Execute the following command."
+#~ msgstr "Esegui il comando seguente."
+
+#~ msgid "Open the *Files* browser."
+#~ msgstr "Apri il navigatore di *File*."

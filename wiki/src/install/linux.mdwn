@@ -7,7 +7,7 @@
 [[!meta stylesheet="inc/stylesheets/linux" rel="stylesheet" title=""]]
 
 [[!meta script="install/inc/js/download"]]
-[[!meta script="install/inc/js/forge.sha256.min"]]
+[[!meta script="install/inc/js/forge.min"]]
 
 [[!inline pages="install/inc/overview" raw="yes" sort="age"]]
 
@@ -21,10 +21,10 @@
 
 <div class="step-image">[[!img inc/infography/install-tails.png link="no" alt=""]]</div>
 
-1. Install <span class="application">GNOME Disks</span>.
+1. Install *GNOME Disks*.
 
    - If you are using the GNOME desktop environment,
-     <span class="application">GNOME Disks</span> should be installed by
+     *GNOME Disks* should be installed by
      default.
 
    - Otherwise, install the `gnome-disk-utility`

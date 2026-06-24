@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-05-16 22:53+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"POT-Creation-Date: 2026-01-06 19:05+0000\n"
+"PO-Revision-Date: 2026-04-01 22:22+0000\n"
+"Last-Translator: Chre <tor@renaudineau.org>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -46,11 +46,6 @@ msgstr ""
 "[*Brasero*](https://wiki.gnome.org/Apps/Brasero), une application pour "
 "graver, copier et effacer des CD et DVD."
 
-#. type: Plain text
-#, no-wrap
-msgid "    See the [official documentation](https://help.gnome.org/users/brasero/stable/).\n"
-msgstr "    Voir la [documentation officielle](https://help.gnome.org/users/brasero/stable/).\n"
-
 #. type: Bullet: '  - '
 msgid ""
 "[*Sound Juicer*](https://wiki.gnome.org/Apps/SoundJuicer), a CD ripper "
@@ -73,17 +68,12 @@ msgstr ""
 "[*Vidéos*](https://apps.gnome.org/fr/Totem/), un lecteur audio et vidéo."
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"These applications can be started from the\n"
-"<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"  <span class=\"guisubmenu\">Sound & Video</span></span> menu.\n"
+"These applications are available in the **Apps&nbsp;▸ Sound & Video** "
+"submenu."
 msgstr ""
-"Ces applications peuvent être lancées depuis le menu\n"
-"<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"  <span class=\"guisubmenu\">Son et vidéo</span></span>.\n"
+"Ces applications sont disponibles dans le sous-menu **Applications&nbsp;▸ "
+"Son et vidéo**."
 
 #. type: Plain text
 msgid ""
@@ -95,10 +85,10 @@ msgstr ""
 
 #. type: Bullet: '- '
 msgid ""
-"**[*VLC*](https://www.videolan.org/vlc/)**, a multimedia player with "
-"advanced features."
+"[*VLC*](https://www.videolan.org/vlc/), a multimedia player with advanced "
+"features."
 msgstr ""
-"**[*VLC*](https://www.videolan.org/vlc/)**, un lecteur multimédia avec des "
+"[*VLC*](https://www.videolan.org/vlc/), un lecteur multimédia avec des "
 "fonctionnalités avancées."
 
 #. type: Plain text
@@ -117,18 +107,18 @@ msgid "  </div>\n"
 msgstr "  </div>\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **[*Pitivi*](https://www.pitivi.org/)**, a video editor."
-msgid "**[*Pitivi*](https://www.pitivi.org/)**, a video editor."
-msgstr "- **[*Pitivi*](https://www.pitivi.org/)**, un éditeur vidéo."
+msgid "[*Pitivi*](https://www.pitivi.org/), a video editor."
+msgstr "[*Pitivi*](https://www.pitivi.org/), un éditeur vidéo."
 
 #. type: Bullet: '- '
 msgid ""
-"**[*Cheese*](https://wiki.gnome.org/Apps/Cheese)**, an application to take "
-"pictures and videos from your webcam."
+"[*GNOME Camera*](https://apps.gnome.org/Snapshot/), from the `gnome-"
+"snapshot` package, an application to take pictures and videos from your "
+"webcam."
 msgstr ""
-"**[*Cheese*](https://wiki.gnome.org/Apps/Cheese)**, une application pour "
-"prendre des photos et des vidéos depuis votre webcam."
+"[*GNOME Caméra*](https://apps.gnome.org/fr/Snapshot/), du paquet `gnome-"
+"snapshot`, une application pour prendre des photos et des vidéos depuis "
+"votre webcam."
 
 #. type: Plain text
 #, no-wrap
@@ -139,6 +129,10 @@ msgstr "[[!inline pages=\"doc/sensitive_documents/persistence.fr\" raw=\"yes\" s
 #, no-wrap
 msgid "[[!inline pages=\"doc/sensitive_documents/metadata.inline\" raw=\"yes\" sort=\"age\"]]\n"
 msgstr "[[!inline pages=\"doc/sensitive_documents/metadata.inline.fr\" raw=\"yes\" sort=\"age\"]]\n"
+
+#, no-wrap
+#~ msgid "    See the [official documentation](https://help.gnome.org/users/brasero/stable/).\n"
+#~ msgstr "    Voir la [documentation officielle](https://help.gnome.org/users/brasero/stable/).\n"
 
 #, no-wrap
 #~ msgid ""
@@ -173,39 +167,31 @@ msgstr "[[!inline pages=\"doc/sensitive_documents/metadata.inline.fr\" raw=\"yes
 #~ "index.html.fr)."
 
 #~ msgid ""
-#~ "**<span class=\"application\">Sound Recorder</span>** is a simple "
-#~ "application to record sound. Sound clips recorded using <span "
-#~ "class=\"application\">Sound Recorder</span> are saved to the <span "
-#~ "class=\"filename\">Recordings</span> folder."
+#~ "***Sound Recorder*** is a simple application to record sound. Sound clips "
+#~ "recorded using <span class=\"application\">Sound Recorder</span> are "
+#~ "saved to the <span class=\"filename\">Recordings</span> folder."
 #~ msgstr ""
-#~ "**<span class=\"application\">Enregistreur de son</span>** est une "
-#~ "application simple pour enregistrer du son. Les séquences audio "
-#~ "enregistrées avec l'<span class=\"application\">Enregistreur de son</"
-#~ "span> sont sauvegardées dans le dossier <span "
-#~ "class=\"filename\">Enregistrements</span>."
+#~ "***Enregistreur de son*** est une application simple pour enregistrer du "
+#~ "son. Les séquences audio enregistrées avec l'<span "
+#~ "class=\"application\">Enregistreur de son</span> sont sauvegardées dans "
+#~ "le dossier <span class=\"filename\">Enregistrements</span>."
 
-#~ msgid ""
-#~ "**<span class=\"application\">Videos</span>** is an audio and video "
-#~ "player."
-#~ msgstr ""
-#~ "**<span class=\"application\">Vidéos</span>** est un lecteur audio et "
-#~ "vidéo."
+#~ msgid "***Videos*** is an audio and video player."
+#~ msgstr "***Vidéos*** est un lecteur audio et vidéo."
 
 #, no-wrap
 #~ msgid ""
 #~ "    For more advanced features, you can install the\n"
-#~ "    [<span class=\"application\">VLC</span> media player](https://www.videolan.org/vlc/)\n"
+#~ "    [*VLC* media player](https://www.videolan.org/vlc/)\n"
 #~ "    using the [[Additional Software|doc/first_steps/additional_software]] feature.\n"
 #~ msgstr ""
 #~ "    Pour des fonctionnalités plus avancées, vous pouvez installer le\n"
-#~ "    [lecteur multimédia <span class=\"application\">VLC</span>](https://www.videolan.org/vlc/index.fr.html)\n"
+#~ "    [lecteur multimédia *VLC*](https://www.videolan.org/vlc/index.fr.html)\n"
 #~ "    en utilisant la fonctionnalité [[Logiciels additionnels|doc/first_steps/additional_software]].\n"
 
 #~ msgid ""
-#~ "**<span class=\"application\">[Pitivi](http://pitivi.org/)</span>** is a "
-#~ "video editor.  See the [official documentation](http://pitivi.org/"
-#~ "manual/)."
+#~ "***[Pitivi](http://pitivi.org/)*** is a video editor.  See the [official "
+#~ "documentation](http://pitivi.org/manual/)."
 #~ msgstr ""
-#~ "**<span class=\"application\">[Pitivi](http://pitivi.org/)</span>** est "
-#~ "un logiciel de montage vidéo. Voir la [documentation officielle](http://"
-#~ "pitivi.org/manual/) (en anglais)."
+#~ "***[Pitivi](http://pitivi.org/)*** est un logiciel de montage vidéo. Voir "
+#~ "la [documentation officielle](http://pitivi.org/manual/) (en anglais)."

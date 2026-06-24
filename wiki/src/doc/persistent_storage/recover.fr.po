@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-02-08 13:24+0000\n"
+"POT-Creation-Date: 2025-12-09 23:58+0000\n"
+"PO-Revision-Date: 2026-04-01 22:22+0000\n"
 "Last-Translator: Chre <tor@renaudineau.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: fr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -27,8 +27,8 @@ msgid ""
 "If your Tails becomes broken, for example, if it no longer starts, follow "
 "these instructions to recover data from your Persistent Storage."
 msgstr ""
-"Si votre Tails devient endommagé, par exemple si il ne démarre plus, suivez "
-"ces instructions pour récupérer les données de votre stockage persistant."
+"Si votre Tails est endommagé, par exemple si il ne démarre plus, suivez ces "
+"instructions pour récupérer les données de votre stockage persistant."
 
 #. type: Plain text
 #, no-wrap
@@ -88,11 +88,16 @@ msgid ""
 "   Doing a manual upgrade of your broken Tails might allow you to start your\n"
 "   USB stick again and use your Persistent Storage like before.\n"
 msgstr ""
+"   Faire une mise à jour manuelle de votre Tails endommagé pourrait vous "
+"permettre de démarrer à nouveau\n"
+"   votre clé USB et d'utiliser votre stockage persistant comme avant.\n"
 
 #. type: Bullet: '1. '
 msgid ""
 "[[Unlocking from another Tails and copying using `rsync`|recover#rsync]]"
 msgstr ""
+"[[Déverrouiller depuis un autre Tails et copier les données avec `rsync`|"
+"recover#rsync]]"
 
 #. type: Plain text
 #, no-wrap
@@ -101,11 +106,16 @@ msgid ""
 "   Persistent Storage from another Tails USB stick and copy its content using\n"
 "   `rsync` on the command line.\n"
 msgstr ""
+"   Si faire une mise à jour manuelle ne fonctionne pas, vous pourriez être en mesure de déverrouiller votre\n"
+"   stockage persistant depuis une autre clé USB Tails et de copier son contenu en utilisant\n"
+"   `rsync` depuis la ligne de commande.\n"
 
 #. type: Bullet: '1. '
 msgid ""
 "[[Recovering from a partition image using forensics tools|recover#image]]"
 msgstr ""
+"[[Récupération depuis une image de partition en utilisant des outils "
+"d'investigation|recover#image]]"
 
 #. type: Plain text
 #, no-wrap
@@ -114,49 +124,57 @@ msgid ""
 "   might be able to recover some or most of your data from a partition image\n"
 "   using advanced forensics tools.\n"
 msgstr ""
+"   Si le déverrouillage de votre stockage persistant depuis une autre clé USB Tails échoue, vous\n"
+"   pourriez être en mesure de récupérer une part plus ou moins importante de vos données depuis une image de partition\n"
+"   en utilisant des outils d'investigation avancés.\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"upgrade\">Doing a manual upgrade</h1>\n"
-msgstr ""
+msgstr "<h1 id=\"upgrade\">Faire une mise à jour manuelle</h1>\n"
 
 #. type: Plain text
+#, no-wrap
+msgid "<!-- Indented to deduplicate with same sentence earlier. -->\n"
+msgstr "<!-- Indented to deduplicate with same sentence earlier. -->\n"
+
+#. type: Plain text
+#, no-wrap
 msgid ""
-"Doing a manual upgrade of your broken Tails might allow you to start your "
-"USB stick again and use your Persistent Storage like before."
+"   Doing a manual upgrade of your broken Tails might allow you to start your USB\n"
+"   stick again and use your Persistent Storage like before.\n"
 msgstr ""
+"   Faire une mise à jour manuelle de votre Tails endommagé pourrait vous "
+"permettre de démarrer\n"
+"   à nouveau votre clé USB et d'utiliser votre stockage persistant comme "
+"avant.\n"
 
 #. type: Plain text
 msgid "Refer to our instructions on how to do a manual upgrade, either:"
 msgstr ""
+"Consultez nos instructions pour faire une mise à jour manuelle en fonction "
+"de votre système :"
 
 #. type: Bullet: '- '
 msgid "[[Downloading and upgrading from Windows|upgrade/windows]]"
-msgstr ""
+msgstr "[[Téléchargement et mise à jour depuis Windows|upgrade/windows]]"
 
 #. type: Bullet: '- '
 msgid "[[Downloading and upgrading from macOS|upgrade/mac]]"
-msgstr ""
+msgstr "[[Téléchargement et mise à jour depuis macOS|upgrade/mac]]"
 
 #. type: Bullet: '- '
 msgid "[[Downloading and upgrading from Linux|upgrade/linux]]"
-msgstr ""
+msgstr "[[Téléchargement et mise à jour depuis Linux|upgrade/linux]]"
 
 #. type: Bullet: '- '
 msgid "[[Upgrading by cloning from another Tails|doc/upgrade/#clone]]"
-msgstr ""
+msgstr "[[Mise à jour par clonage depuis un autre Tails|doc/upgrade/#clone]]"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"rsync\">Unlocking from another Tails and copying using <span class=\"code\">rsync</span></h1>\n"
-msgstr ""
-
-#. type: Plain text
-msgid ""
-"If doing a manual upgrade doesn't work, you might be able to unlock your "
-"Persistent Storage from another Tails USB stick and copy its content using "
-"`rsync` on the command line."
-msgstr ""
+msgstr "<h1 id=\"rsync\">Déverrouillage depuis un autre Tails et copie avec <span class=\"code\">rsync</span></h1>\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -223,11 +241,10 @@ msgstr "   </div>\n"
 
 #. type: Bullet: '1. '
 msgid ""
-"Choose **Applications**&nbsp;▸ **Accessories**&nbsp;▸ **Files** to open the "
-"*Files* browser."
+"Choose **Apps&nbsp;▸ Accessories&nbsp;▸ Files** to open the *Files* browser."
 msgstr ""
-"Choisissez **Applications**&nbsp;▸ **Accessoires**&nbsp;▸ **Fichiers** pour "
-"ouvrir le navigateur de *Fichiers*."
+"Choisissez **Applications&nbsp;▸ Accessoires&nbsp;▸ Fichiers** pour ouvrir "
+"le navigateur de *Fichiers*."
 
 #. type: Bullet: '1. '
 msgid "Plug in the USB stick that has your broken Tails on it."
@@ -266,25 +283,12 @@ msgid ""
 "   <p>If no encrypted volume appears, try [[recovering from a partition image\n"
 "   using forensics tools|recover#image]].</p>\n"
 msgstr ""
+"   <p>Si aucun volume chiffré n'apparaît, essayez de [[récupérer depuis une image de partition\n"
+"   en utilisant des outils d'investigation|recover#image]].</p>\n"
 
-#. type: Plain text
-#, no-wrap
-msgid ""
-"1. Choose\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Root Terminal</span>\n"
-"   </span>\n"
-"   to open a terminal with administration rights.\n"
-msgstr ""
-"1. Choisir\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Outils système</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Terminal superutilisateur</span>\n"
-"   </span>\n"
-"   pour ouvrir un terminal avec les droits d'administration.\n"
+#. type: Bullet: '1. '
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Console**."
+msgstr "Choisissez **Applications&nbsp;▸ Outils système&nbsp;▸ Console**."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -296,8 +300,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
-msgstr "   <p class=\"command-root\">rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
+msgid "   <p class=\"command\">sudo rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
+msgstr "   <p class=\"command\">sudo rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -319,40 +323,33 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   You can now eject the <span class=\"guilabel\">TailsData</span> volume in the\n"
-"   <span class=\"application\">Files</span> browser and unplug the USB stick that\n"
+"   You can now eject the **TailsData** volume in the\n"
+"   *Files* browser and unplug the USB stick that\n"
 "   has your broken Tails on it.\n"
 msgstr ""
-"   Vous pouvez maintenant éjecter le volume <span class=\"guilabel\">TailsData</span> dans le\n"
-"   navigateur de <span class=\"application\">Fichiers</span> et débrancher la clé USB sur laquelle\n"
+"   Vous pouvez maintenant éjecter le volume **TailsData** dans le\n"
+"   navigateur de *Fichiers* et débrancher la clé USB sur laquelle\n"
 "   se trouve votre Tails endommagé.\n"
 
 #. type: Plain text
 msgid ""
 "You can also explore the content of the Persistent Storage on your broken "
 "Tails from the *Files* browser. To do so, execute the following command from "
-"the *Root Terminal*:"
+"the *Console*."
 msgstr ""
 "Vous pouvez également explorer le contenu du stockage persistant de votre "
 "Tails endommagé depuis le navigateur de *Fichiers*. Pour ce faire, exécutez "
-"la commande suivante depuis le *terminal superutilisateur* :"
+"la commande suivante depuis la *Console*."
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">nautilus</p>\n"
-msgstr "   <p class=\"command-root\">nautilus</p>\n"
+msgid "   <p class=\"command\">nautilus admin:/media/amnesia/TailsData/</p>\n"
+msgstr "   <p class=\"command\">nautilus admin:/media/amnesia/TailsData/</p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"image\">Recovering from a partition image using forensics tools</h1>\n"
-msgstr ""
-
-#. type: Plain text
-msgid ""
-"If unlocking your Persistent Storage from another Tails USB stick fails, you "
-"might be able to recover some or most of your data from a partition image "
-"using advanced forensics tools."
-msgstr ""
+msgstr "<h1 id=\"image\">Récupération depuis une image de partition en utilisant des outils d'investigation</h1>\n"
 
 #. type: Plain text
 msgid ""
@@ -360,6 +357,9 @@ msgid ""
 "instructions on [[recovering data from the Persistent Storage when it has "
 "file system errors|fsck]]:"
 msgstr ""
+"Nous ne fournissons pas d'instructions étape par étape, mais vous pouvez "
+"adapter nos instructions sur la [[récupération de données depuis le stockage "
+"persistant lorsqu'il a des erreurs de système de fichiers|fsck]] :"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -394,6 +394,34 @@ msgstr ""
 "  USB|fsck#copy]], puis la technique utilisant\n"
 "  [[*Autopsy*|fsck#autopsy]].\n"
 
+#~ msgid ""
+#~ "If doing a manual upgrade doesn't work, you might be able to unlock your "
+#~ "Persistent Storage from another Tails USB stick and copy its content "
+#~ "using `rsync` on the command line."
+#~ msgstr ""
+#~ "Si faire une mise à jour manuelle ne fonctionne pas, vous pourriez être "
+#~ "en mesure de déverrouiller votre stockage persistant depuis une autre clé "
+#~ "USB Tails et de copier son contenu en utilisant `rsync` depuis la ligne "
+#~ "de commande."
+
+#~ msgid ""
+#~ "If unlocking your Persistent Storage from another Tails USB stick fails, "
+#~ "you might be able to recover some or most of your data from a partition "
+#~ "image using advanced forensics tools."
+#~ msgstr ""
+#~ "Si le déverrouillage de votre stockage persistant depuis une autre clé "
+#~ "USB Tails échoue, vous pourriez être en mesure de récupérer une part plus "
+#~ "ou moins importante de vos données depuis une image de partition en "
+#~ "utilisant des outils d'investigation avancés."
+
+#~ msgid ""
+#~ "Doing a manual upgrade of your broken Tails might allow you to start your "
+#~ "USB stick again and use your Persistent Storage like before."
+#~ msgstr ""
+#~ "Faire une mise à jour manuelle de votre Tails endommagé pourrait vous "
+#~ "permettre de démarrer à nouveau votre clé USB et d'utiliser votre "
+#~ "stockage persistant comme avant."
+
 #, no-wrap
 #~ msgid "<!-- XXX: These instructions should be kept in sync with backup.mdwn -->\n"
 #~ msgstr "<!-- XXX: These instructions should be kept in sync with backup.mdwn -->\n"
@@ -418,14 +446,14 @@ msgstr ""
 #~ msgid ""
 #~ "1. Choose\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Accessories</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Files</span></span>\n"
-#~ "   to open the <span class=\"application\">Files</span> browser.\n"
+#~ "     **Applications**&nbsp;▸\n"
+#~ "     **Accessories**&nbsp;▸\n"
+#~ "     **Files**</span>\n"
+#~ "   to open the *Files* browser.\n"
 #~ msgstr ""
 #~ "1. Choisir\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Accessoires</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Fichiers</span></span>\n"
-#~ "   pour ouvrir le navigateur de <span class=\"application\">Fichiers</span>.\n"
+#~ "     **Applications**&nbsp;▸\n"
+#~ "     **Accessoires**&nbsp;▸\n"
+#~ "     **Fichiers**</span>\n"
+#~ "   pour ouvrir le navigateur de *Fichiers*.\n"

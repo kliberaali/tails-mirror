@@ -1,14 +1,18 @@
 #!/bin/sh
-# -*- mode: sh; sh-basic-offset: 8; tab-width: 8; indent-tabs-mode:t; -*-
+# -*- mode: sh; sh-basic-offset: 4; indent-tabs-mode:nil; -*-
 
 set -e
+set -u
+set -o pipefail
 set -x
+
+umask 022
 
 if [ -n "${TAILS_PROXY:-}" ]; then
     export http_proxy="${TAILS_PROXY}"
 fi
 
-if [ "${TAILS_WEBSITE_CACHE}" = 1 ]; then
+if [ "${TAILS_WEBSITE_CACHE}" = "yes" ]; then
     export WEBSITE_CACHE_BASEDIR=/var/cache/tails-website
 fi
 
@@ -30,11 +34,13 @@ as_root_do() {
         ${GIT_REF:+GIT_REF="${GIT_REF}"} \
         ${BASE_BRANCH_GIT_COMMIT:+BASE_BRANCH_GIT_COMMIT="${BASE_BRANCH_GIT_COMMIT}"} \
         ${FEATURE_BRANCH_GIT_COMMIT:+FEATURE_BRANCH_GIT_COMMIT="${FEATURE_BRANCH_GIT_COMMIT}"} \
+        ${TAILS_PROXY_TYPE:+TAILS_PROXY_TYPE="${TAILS_PROXY_TYPE}"} \
+        ${JENKINS_URL:+JENKINS_URL="${JENKINS_URL}"} \
         "${@}"
 }
 
 cleanup() {
-    [ -n "${BUILD_DIR}" ] || return 0
+    [ -n "${BUILD_DIR:-}" ] || return 0
     cd /
     remove_build_dirs
     sudo rm -rf "${BUILD_DIR}"
@@ -169,22 +175,31 @@ fi
 
 if [ "${TAILS_OFFLINE_MODE}" != 1 ]; then
     as_root_do timedatectl set-ntp true
+    set +x
+    ELAPSED=0
     echo -n "Waiting for the time to be synchronized..."
     while ! ntp_synchronized; do
+        if [ "${ELAPSED}" -ge 120 ]; then
+            echo "NTP synchronization didn't succeed within 2 minutes, aborting..." >&2
+            exit 1
+        fi
+        ELAPSED=$((ELAPSED + 1))
         sleep 1
         echo -n "."
     done
     echo " done."
+    set -x
 fi
 if [ -n "$TAILS_DATE_OFFSET" ]; then
     as_root_do timedatectl set-ntp false
-
+    set +x
     echo -n "Waiting for NTP to be disabled..."
     while ntp_enabled; do
         sleep 1
         echo -n "."
     done
     echo " done."
+    set -x
 
     DESIRED_DATE=$(date --utc --date="${TAILS_DATE_OFFSET} days" '+%F %T')
     echo "Setting system time to ${DESIRED_DATE}"
@@ -194,7 +209,7 @@ fi
 shrink_acng_cache "${TAILS_PROXY_TYPE}"
 
 BUILD_DIR=$(mktemp -d /tmp/tails-build.XXXXXXXX)
-if [ "${TAILS_RAM_BUILD}" ]; then
+if [ "${TAILS_RAM_BUILD}" = "yes" ]; then
     as_root_do mount -t tmpfs -o "noatime,size=100%,mode=0770,uid=root,gid=${USER}" tmpfs "${BUILD_DIR}"
 fi
 as_root_do rsync -a "${TAILS_GIT_DIR}"/ "${BUILD_DIR}"/

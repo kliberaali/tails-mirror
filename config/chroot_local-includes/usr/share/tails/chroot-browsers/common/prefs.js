@@ -21,7 +21,7 @@ user_pref("services.settings.server", "");
    access to port 631 isn't allowed through. */
 user_pref("print.postscript.cups.enabled", false);
 
-// Hide "Get Addons" in Add-ons manager
+// Hide "Get Add-ons" in Add-ons manager
 user_pref("extensions.getAddons.showPane", false);
 
 // Disable Pocket service integration
@@ -37,4 +37,4 @@ user_pref("browser.toolbars.bookmarks.visibility", "never");
 // bottom part is outside of the screen
 // (https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues/43693)
 // which we work around through this pref.
-pref("privacy.resistFingerprinting.letterboxing.rememberSize", true);
+user_pref("privacy.resistFingerprinting.letterboxing.rememberSize", true);

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
+"POT-Creation-Date: 2026-03-27 10:22+0000\n"
 "PO-Revision-Date: 2024-06-05 05:53+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Persian <http://weblate.451f.org:8889/projects/tails/desktop/"
@@ -32,8 +32,8 @@ msgid ""
 "Tails."
 msgstr ""
 "محیط دسکتاپ مورد استفادهٔ تیلز [گنوم](https://www.gnome.org) نسخه ۳٫۴ در  "
-"[حالت فال‌بک](https://help.gnome.org/users/gnome-help/3.4/fallback-mode.html."
-"fa) است."
+"[حالت فال‌بک](https://help.gnome.org/users/gnome-help/3.4/fallback-"
+"mode.html.fa) است."
 
 #. type: Plain text
 #, no-wrap
@@ -47,39 +47,55 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy
-msgid ""
-"In the upper left corner of the screen there is one button and three menus:"
+msgid "In the upper-left corner of the screen, there are 2 elements:"
 msgstr "در گوشه بالا راست صفحه دو فهرست وجود دارد:"
-
-#. type: Bullet: '- '
-msgid "The <b>Activities</b> button"
-msgstr ""
-
-#. type: Bullet: '- '
-#, fuzzy
-msgid "The <span class=\"guimenu\">Applications</span> menu"
-msgstr "فهرست <span class=\"guimenu\">ابزارها</span>"
-
-#. type: Bullet: '- '
-#, fuzzy
-msgid "The <span class=\"guimenu\">Places</span> menu"
-msgstr "فهرست <span class=\"guimenu\">Places</span>"
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "<h2 id=\"activities\">Activities overview</h2>\n"
+msgid "[[!img upper-left.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img places.png link=no alt=\"\"]]\n"
+
+#. type: Bullet: '- '
+#, fuzzy
+msgid ""
+"The Activities button [[!img lib/activities.png class=\"symbolic\" "
+"link=\"no\" alt=\"\"]]"
+msgstr "  [[!img lib/apps/settings.png link=\"no\" alt=\"\"]]\n"
+
+#. type: Bullet: '- '
+#, fuzzy
+msgid "The Apps menu"
+msgstr "فهرست **ابزارها**"
+
+#. type: Plain text
+#, fuzzy, no-wrap
+msgid "<h2 id=\"activities\">Activities button</h2>\n"
 msgstr "<a id=\"nautilus\"></a>\n"
 
 #. type: Plain text
-msgid "To access your windows and applications you can either:"
+msgid ""
+"The shape of the Activities button represents your workspaces, the grouping "
+"of windows on your desktop. For example, below is the shape of the "
+"Activities button if you have 3 workspaces and the second workspace is the "
+"one that it displayed right now."
+msgstr ""
+
+#. type: Plain text
+#, fuzzy, no-wrap
+msgid "[[!img lib/workspaces.png class=\"symbolic\" link=\"no\" alt=\"\"]]\n"
+msgstr "[[!img places.png link=no alt=\"\"]]\n"
+
+#. type: Plain text
+#, fuzzy
+msgid "To open the Activities Overview, you can either:"
+msgstr "فهرست **ابزارها**"
+
+#. type: Bullet: '- '
+msgid "Click on the Activities button."
 msgstr ""
 
 #. type: Bullet: '- '
-msgid "Click on the <b>Activities</b> button."
-msgstr ""
-
-#. type: Bullet: '- '
-msgid "Throw your mouse pointer to the top-left hot corner."
+msgid "Throw your mouse pointer to the upper-left corner of the screen."
 msgstr ""
 
 #. type: Bullet: '- '
@@ -96,21 +112,21 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "<h2 id=\"applications\">Applications menu</h2>\n"
+msgid "<h2 id=\"applications\">Apps menu</h2>\n"
 msgstr "<a id=\"app_shortcuts\"></a>\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy
 msgid ""
-"The <span class=\"guimenu\">Applications</span> menu provides shortcuts to the\n"
-"[[included software|about/features]] and to GNOME configuration utilities.\n"
+"The **Apps** menu provides launchers for the [[included software|about/"
+"features]] and GNOME utilities."
 msgstr ""
-"فهرست <span class=\"guimenu\">ابزارها</span> میان‌برهایی برای \n"
+"فهرست **ابزارها** میان‌برهایی برای \n"
 "[[ نرم‌افزارهای موجود|about/features]] و ابزارهای پیکربندی گنوم در خود دارد.\n"
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "[[!img applications.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img applications.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "[[!img applications.png link=no alt=\"\"]]\n"
 
 #. type: Plain text
@@ -145,11 +161,11 @@ msgid ""
 "    touchpad, or displays, choose <b>System Tools&nbsp;▸ Settings</b>.</p>\n"
 msgstr ""
 "<div class=\"text\">\n"
-"  <span class=\"guimenuitem\">تنظیمات سیستم</span>\n"
+"  **تنظیمات سیستم**\n"
 "برای تغییر تنظیمات  مانند صفحه کلید، موش‌واره و صفحهٔ لمسی، یا نمایش <span class=\"menuchoice\">\n"
-"    <span class=\"guisubmenu\">ابزار سیستم</span>&nbsp;▸\n"
-"    <span class=\"guisubmenu\">ترجیحات</span>&nbsp;▸\n"
-"    <span class=\"guimenuitem\">تنظیمات سیستم</span></span>\n"
+"    **ابزار سیستم**&nbsp;▸\n"
+"    **ترجیحات**&nbsp;▸\n"
+"    **تنظیمات سیستم**</span>\n"
 "  </div>\n"
 "</div>\n"
 
@@ -184,10 +200,10 @@ msgid ""
 "    <b>View and Customize Shortcuts</b>.</p>\n"
 msgstr ""
 "<div class=\"text\">\n"
-"  <span class=\"guimenuitem\">کمک</span>: برای دسترسی به کمک دسکتاپ گنوم این‌جا را انتخاب کنید:\n"
+"  **کمک**: برای دسترسی به کمک دسکتاپ گنوم این‌جا را انتخاب کنید:\n"
 "  <span class=\"menuchoice\">\n"
-"    <span class=\"guisubmenu\">موارد کمکی</span>&nbsp;▸\n"
-"    <span class=\"guimenuitem\">کمک</span></span>\n"
+"    **موارد کمکی**&nbsp;▸\n"
+"    **کمک**</span>\n"
 "  </div>\n"
 "</div>\n"
 
@@ -241,11 +257,13 @@ msgid "<h3 id=\"favorites\">Favorites submenu</h3>\n"
 msgstr "<a id=\"app_shortcuts\"></a>\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
+#, fuzzy
 msgid ""
-"In the <span class=\"guisubmenu\">Favorites</span> submenu, a few\n"
-"shortcuts allow you to launch the most frequently used applications:\n"
-msgstr "در سمت چپ این دو فهرست، تعدادی میان‌بر به ابزارهای متداول مورد استفاده وجود دارند."
+"In the **Favorites** submenu, a few shortcuts allow you to launch the most "
+"frequently used applications:"
+msgstr ""
+"در سمت چپ این دو فهرست، تعدادی میان‌بر به ابزارهای متداول مورد استفاده وجود "
+"دارند."
 
 #. type: Plain text
 #, fuzzy, no-wrap
@@ -378,22 +396,22 @@ msgstr ""
 "</div>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
-msgstr "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
+#, fuzzy, no-wrap
+msgid "  [[!img lib/apps/secrets.png link=\"no\" alt=\"\"]]\n"
+msgstr "  [[!img lib/apps/settings.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"  <p><b><i>KeePassXC</i></b> allows you to store and manage secure\n"
+"  <p>The <b><i>Secrets</i></b> password manager allows you to store and manage secure\n"
 "  passwords.</p>\n"
 msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
 msgid ""
-"  <p>See [[managing passwords with\n"
-"  <i>KeePassXC</i>|encryption_and_privacy/manage_passwords]].</p>\n"
+"  <p>See [[managing passwords using the\n"
+"  <i>Secrets</i>|encryption_and_privacy/manage_passwords]] password manager.</p>\n"
 msgstr ""
 "<div class=\"text\">\n"
 "<strong>KeePassX</strong>: ابزار مدیریت کلیدواژه<br/>\n"
@@ -402,40 +420,17 @@ msgstr ""
 "</div>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "  [[!img lib/apps/kleopatra.png link=\"no\" alt=\"\"]]\n"
-msgstr "  [[!img lib/apps/kleopatra.png link=\"no\" alt=\"\"]]\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"  <p><b><i>Kleopatra</i></b> allows you to encrypt text and files using\n"
-"  <i>GnuPG</i>.</p>\n"
-msgstr ""
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"  <p>See [[encrypting text and files using <i>GnuPG</i> and\n"
-"  <i>Kleopatra</i>|encryption_and_privacy/kleopatra]].</p>\n"
-msgstr ""
-
-#. type: Plain text
 #, fuzzy, no-wrap
-msgid "<h2 id=\"places\">Places menu</h2>\n"
-msgstr "<a id=\"help\"></a>\n"
-
-#. type: Plain text
-#, fuzzy, no-wrap
-msgid ""
-"The <span class=\"guimenu\">Places</span> menu provides direct access to different\n"
-"folders and storage media.\n"
-msgstr "فهرست <span class=\"guimenu\">Places</span> امکان دسترسی مستقیم به دستگاه‌های ذخیره را فراهم می‌کند.\n"
-
-#. type: Plain text
-#, fuzzy, no-wrap
-msgid "[[!img places.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "  [[!img lib/apps/files.png link=\"no\" alt=\"\"]]\n"
 msgstr "[[!img places.png link=no alt=\"\"]]\n"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  <p>The <b><i>Files</i></b> browser allows you to browse and organize your\n"
+"  files, create folders, and [[connect to SSH or SFTP\n"
+"  servers|desktop#files]].</p>\n"
+msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
@@ -453,7 +448,7 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "[[!img tor_status.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img tor_status.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "[[!img tor-status.png link=no alt=\"\"]]\n"
 
 #. type: Plain text
@@ -464,7 +459,7 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "<h2 id=\"accessibility\">Accessibility</h2>\n"
+msgid "<h2 id=\"accessibility\">Accessibility menu</h2>\n"
 msgstr "<a id=\"accessibility\"></a>\n"
 
 #. type: Plain text
@@ -475,7 +470,7 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "[[!img accessibility.png link=\"no\" alt=\"\"]]\n"
+msgid "[[!img accessibility.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "[[!img accessibility.png link=no alt=\"\"]]\n"
 
 #. type: Plain text
@@ -495,7 +490,7 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "[[!img keyboard.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img keyboard.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "[[!img keyboard.png link=no alt=\"\"]]\n"
 
 #. type: Plain text
@@ -512,7 +507,7 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "[[!img system-with-wired.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img system-with-wired.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "[[!img system.png link=no alt=\"\"]]\n"
 
 #. type: Plain text
@@ -536,7 +531,7 @@ msgid "<h3 id=\"screen-locker\">Screen locker</h3>\n"
 msgstr "<a id=\"help\"></a>\n"
 
 #. type: Plain text
-msgid "Click on **Lock screen** to lock your screen with a password."
+msgid "Select the **Lock Screen** button to lock your screen with a password."
 msgstr ""
 
 #. type: Bullet: '- '
@@ -547,12 +542,16 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
+#, fuzzy, no-wrap
+msgid "  <div class=\"tip\">\n"
+msgstr "<div class=\"tip\">\n"
+
+#. type: Plain text
 #, no-wrap
 msgid ""
-"  <div class=\"tip\">\n"
 "  <p>Your screen will automatically lock after some time if you have set up an\n"
 "  administration password. To disable this behavior, execute the following\n"
-"  command in a terminal:</p>\n"
+"  command in a console.</p>\n"
 msgstr ""
 
 #. type: Plain text
@@ -568,7 +567,7 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "  [[!img screen_locker.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "  [[!img screen_locker.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "  [[!img screen-locker.png alt=\"\" link=\"no\"]]\n"
 
 #. type: Plain text
@@ -632,8 +631,8 @@ msgid "The default *light* mode with colder colors and more brightness"
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
-msgid "  [[!img light.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+#, fuzzy, no-wrap
+msgid "  [[!img light.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "  [[!img light.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '- '
@@ -642,7 +641,7 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "  [[!img dark.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "  [[!img dark.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "[[!img keyboard.png link=no alt=\"\"]]\n"
 
 #. type: Bullet: '- '
@@ -665,60 +664,47 @@ msgstr "[[!img keyboard.png link=no alt=\"\"]]\n"
 
 #. type: Plain text
 #, fuzzy, no-wrap
+msgid "<div class=\"note\">\n"
+msgstr "  <div class=\"text\">\n"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"<p>Night Light is unavailable when running Tails in a [[virtual\n"
+"machine|doc/advanced_topics/virtualization]].</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, fuzzy, no-wrap
 msgid "<h1 id=\"shortcuts\">Keyboard shortcuts</h1>\n"
 msgstr "<a id=\"app_shortcuts\"></a>\n"
 
 #. type: Plain text
 msgid ""
 "To learn about all keyboard shortcuts in GNOME visit [GNOME Help: Useful "
-"keyboard shortcuts](https://help.gnome.org/users/gnome-help/stable/shell-"
-"keyboard-shortcuts.html.en)  or use the *Settings* application in Tails:"
+"keyboard shortcuts](https://help.gnome.org/gnome-help/shell-keyboard-"
+"shortcuts.html)  or use the *Settings* utility in Tails:"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Choose **Applications&nbsp;▸ Settings**."
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Settings**."
 msgstr ""
 
 #. type: Bullet: '1. '
 msgid ""
-"In the *Settings* application, choose **Keyboard&nbsp;▸ Keyboard "
+"In the *Settings* utility, choose **Keyboard&nbsp;▸ Keyboard "
 "Shortcuts&nbsp;▸ View and Customize Shortcuts**."
 msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "<h1 id=\"files\">The <span class=\"application\">Files</span> browser</h1>\n"
-msgstr "فهرست <span class=\"guimenu\">ابزارها</span>"
+msgid "<h1 id=\"files\">The <i>Files</i> browser</h1>\n"
+msgstr "فهرست **ابزارها**"
 
 #. type: Plain text
-#, fuzzy, no-wrap
 msgid ""
-"To open the <span class=\"application\">Files</span> browser, you can\n"
-"either:\n"
-msgstr "فهرست <span class=\"guimenu\">ابزارها</span>"
-
-#. type: Plain text
-#, fuzzy, no-wrap
-msgid ""
-"- Choose <span class=\"menuchoice\">\n"
-"    <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"    <span class=\"guisubmenu\">Accessories</span>&nbsp;▸\n"
-"    <span class=\"guimenuitem\">Files</span></span>.\n"
+"To open the *Files* browser, choose **Apps&nbsp;▸ Accessories&nbsp;▸ Files**."
 msgstr ""
-"<div class=\"text\">\n"
-"  <span class=\"guimenuitem\">کمک</span>: برای دسترسی به کمک دسکتاپ گنوم این‌جا را انتخاب کنید:\n"
-"  <span class=\"menuchoice\">\n"
-"    <span class=\"guisubmenu\">موارد کمکی</span>&nbsp;▸\n"
-"    <span class=\"guimenuitem\">کمک</span></span>\n"
-"  </div>\n"
-"</div>\n"
-
-#. type: Bullet: '- '
-#, fuzzy
-msgid ""
-"Open one of the shortcuts from the <span class=\"guimenu\">Places</span> "
-"menu."
-msgstr "فهرست <span class=\"guimenu\">Places</span>"
 
 #. type: Plain text
 #, fuzzy, no-wrap
@@ -730,21 +716,19 @@ msgid "To connect to a remote SFTP (SSH File Transfer Protocol) server:"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid ""
-"Choose <span class=\"guilabel\">Other Locations</span> in the sidebar of the "
-"<span class=\"application\">Files</span> browser."
+msgid "Choose **Network** in the sidebar of the *Files* browser."
 msgstr ""
 
 #. type: Bullet: '1. '
 #, fuzzy
 msgid ""
-"Specify an SFTP server in <span class=\"guilabel\">Connect to Server</span> "
-"at the bottom of the right pane. For example:"
+"Specify an SSH or SFTP server in the **Server address** field at the bottom "
+"of the right pane. For example:"
 msgstr ""
 "برای اتصال به سرور FTP یا SFTP  بروید به\n"
 "<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Places</span>&nbsp;▸\n"
-"  <span class=\"guimenuitem\">اتصال به سرور </span></span>\n"
+"  **Places**&nbsp;▸\n"
+"  **اتصال به سرور **</span>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -753,8 +737,49 @@ msgstr ""
 
 #. type: Bullet: '1. '
 #, fuzzy
-msgid "Click <span class=\"bold\">Connect</span>."
-msgstr "فهرست <span class=\"guimenu\">Places</span>"
+msgid "Click **Connect**."
+msgstr "فهرست **Places**"
+
+#, no-wrap
+#~ msgid "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
+#~ msgstr "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
+
+#, fuzzy
+#~ msgid "The **Places** menu"
+#~ msgstr "فهرست **Places**"
+
+#, no-wrap
+#~ msgid "  [[!img lib/apps/kleopatra.png link=\"no\" alt=\"\"]]\n"
+#~ msgstr "  [[!img lib/apps/kleopatra.png link=\"no\" alt=\"\"]]\n"
+
+#, fuzzy, no-wrap
+#~ msgid "<h2 id=\"places\">Places menu</h2>\n"
+#~ msgstr "<a id=\"help\"></a>\n"
+
+#, fuzzy, no-wrap
+#~ msgid ""
+#~ "The **Places** menu provides direct access to different\n"
+#~ "folders and storage media.\n"
+#~ msgstr "فهرست **Places** امکان دسترسی مستقیم به دستگاه‌های ذخیره را فراهم می‌کند.\n"
+
+#, fuzzy, no-wrap
+#~ msgid ""
+#~ "- Choose <span class=\"menuchoice\">\n"
+#~ "    **Applications**&nbsp;▸\n"
+#~ "    **Accessories**&nbsp;▸\n"
+#~ "    **Files**</span>.\n"
+#~ msgstr ""
+#~ "<div class=\"text\">\n"
+#~ "  **کمک**: برای دسترسی به کمک دسکتاپ گنوم این‌جا را انتخاب کنید:\n"
+#~ "  <span class=\"menuchoice\">\n"
+#~ "    **موارد کمکی**&nbsp;▸\n"
+#~ "    **کمک**</span>\n"
+#~ "  </div>\n"
+#~ "</div>\n"
+
+#, fuzzy
+#~ msgid "Open one of the shortcuts from the **Places** menu."
+#~ msgstr "فهرست **Places**"
 
 #, fuzzy, no-wrap
 #~ msgid ""
@@ -777,18 +802,18 @@ msgstr "فهرست <span class=\"guimenu\">Places</span>"
 #, fuzzy, no-wrap
 #~ msgid ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">Help</span>: to access the <span class=\"application\">GNOME Desktop Help</span> choose\n"
+#~ "  **Help**: to access the *GNOME Desktop Help* choose\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">Utilities</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">Help</span></span>\n"
+#~ "    **Utilities**&nbsp;▸\n"
+#~ "    **Help**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 #~ msgstr ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">کمک</span>: برای دسترسی به کمک دسکتاپ گنوم این‌جا را انتخاب کنید:\n"
+#~ "  **کمک**: برای دسترسی به کمک دسکتاپ گنوم این‌جا را انتخاب کنید:\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">موارد کمکی</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">کمک</span></span>\n"
+#~ "    **موارد کمکی**&nbsp;▸\n"
+#~ "    **کمک**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 
@@ -799,21 +824,21 @@ msgstr "فهرست <span class=\"guimenu\">Places</span>"
 #, fuzzy, no-wrap
 #~ msgid ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">About Tails</span>:\n"
+#~ "  **About Tails**:\n"
 #~ "  to know the version of Tails that you are currently running, choose\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">About Tails</span></span>\n"
+#~ "    **Tails**&nbsp;▸\n"
+#~ "    **About Tails**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 #~ msgstr ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">اسب دریایی</span>:\n"
+#~ "  **اسب دریایی**:\n"
 #~ "  برای مدیریت کلید اُپن‌جی‌پی‌جی خود انتخاب کنید:\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">ابزارهای سیستم</span>&nbsp;▸\n"
-#~ "    <span class=\"guisubmenu\">ترجیحات</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">کلیدواژه‌ها و کلید‌ها</span></span>\n"
+#~ "    **ابزارهای سیستم**&nbsp;▸\n"
+#~ "    **ترجیحات**&nbsp;▸\n"
+#~ "    **کلیدواژه‌ها و کلید‌ها**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 
@@ -971,21 +996,21 @@ msgstr "فهرست <span class=\"guimenu\">Places</span>"
 #, fuzzy, no-wrap
 #~ msgid ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">Seahorse</span>:\n"
+#~ "  **Seahorse**:\n"
 #~ "  to manage your OpenPGP keys choose\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">Utilities</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">Passwords and Keys</span></span>\n"
+#~ "    **Utilities**&nbsp;▸\n"
+#~ "    **Passwords and Keys**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 #~ msgstr ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">اسب دریایی</span>:\n"
+#~ "  **اسب دریایی**:\n"
 #~ "  برای مدیریت کلید اُپن‌جی‌پی‌جی خود انتخاب کنید:\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">ابزارهای سیستم</span>&nbsp;▸\n"
-#~ "    <span class=\"guisubmenu\">ترجیحات</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">کلیدواژه‌ها و کلید‌ها</span></span>\n"
+#~ "    **ابزارهای سیستم**&nbsp;▸\n"
+#~ "    **ترجیحات**&nbsp;▸\n"
+#~ "    **کلیدواژه‌ها و کلید‌ها**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 
@@ -1045,7 +1070,7 @@ msgstr "فهرست <span class=\"guimenu\">Places</span>"
 #~| "documentation|encryption_and_privacy/gpgapplet]]</div>\n"
 #~| "</div>\n"
 #~ msgid ""
-#~ "Using the <span class=\"application\">OpenPGP Applet</span> you can\n"
+#~ "Using the *OpenPGP Applet* you can\n"
 #~ "encrypt and decrypt the clipboard using OpenPGP.\n"
 #~ "[[See the corresponding documentation.|encryption_and_privacy/"
 #~ "gpgapplet]]\n"
@@ -1089,17 +1114,14 @@ msgstr "فهرست <span class=\"guimenu\">Places</span>"
 #~ msgid ""
 #~ "Click on the <span class=\"guimenu\">[[!img lib/pan-down.png alt=\"menu "
 #~ "toggle\" class=\"symbolic\" link=\"no\"]]</span> button in the title bar "
-#~ "and choose <span class=\"guilabel\">Show Hidden Files</span>."
+#~ "and choose **Show Hidden Files**."
 #~ msgstr ""
 #~ "برای دیدن فایل‌های مخفی <span class=\"menuchoice\"><span "
 #~ "class=\"guimenu\">دیدن</span>&nbsp;▸ <span class=\"guimenuitem\">نشان "
 #~ "دادن فایل‌های مخفی</span></span> را انتخاب کنید."
 
-#~ msgid ""
-#~ "Delete the <span class=\"filename\">.Trash-1000</span> folder or similar."
-#~ msgstr ""
-#~ "پوشهٔ <span class=\"filename\">.Trash-1000</span> یا پوشه‌ای با نام مشابه "
-#~ "را پاک کنید."
+#~ msgid "Delete the *.Trash-1000* folder or similar."
+#~ msgstr "پوشهٔ *.Trash-1000* یا پوشه‌ای با نام مشابه را پاک کنید."
 
 #, fuzzy
 #~| msgid "Top navigation bar\n"
@@ -1172,11 +1194,9 @@ msgstr "فهرست <span class=\"guimenu\">Places</span>"
 #, fuzzy
 #~ msgid ""
 #~ "Open the file browser, either from the <span class=\"guimenu\">Places</"
-#~ "span> menu or the <span class=\"guilabel\">Home</span> icon on the "
-#~ "desktop."
+#~ "span> menu or the **Home** icon on the desktop."
 #~ msgstr ""
-#~ "*ناتیلوس* را از فهرست <span class=\"guimenu\">Places</span> یا نمایهٔ "
-#~ "<span class=\"guilabel\">رایانه</span> روی دسکتاپ باز کنید."
+#~ "*ناتیلوس* را از فهرست **Places** یا نمایهٔ **رایانه** روی دسکتاپ باز کنید."
 
 #~ msgid ""
 #~ "<p>Apply this technique to the <span class=\"filename\">Persistent</"
@@ -1184,7 +1204,7 @@ msgstr "فهرست <span class=\"guimenu\">Places</span>"
 #~ "folder to empty the trash of the persistent volume.</p>\n"
 #~ msgstr ""
 #~ "<p>برای خالی کردن سطل آشغال درایو مانا این شگرد را روی پوشهٔ\n"
-#~ " <span class=\"filename\">مانا</span> پیاده کنید.</p>\n"
+#~ " *مانا* پیاده کنید.</p>\n"
 
 #~ msgid "Managing files with Nautilus\n"
 #~ msgstr "مدیریت فایل‌ها با ناتیلوس\n"
@@ -1217,7 +1237,7 @@ msgstr "فهرست <span class=\"guimenu\">Places</span>"
 #~| "</div>\n"
 #~| "</div>\n"
 #~ msgid ""
-#~ "The <span class=\"application\">Florence</span> virtual keyboard can\n"
+#~ "The *Florence* virtual keyboard can\n"
 #~ "protect you against a hardware keylogger when typing passwords and "
 #~ "sensitive text.\n"
 #~ "[[See the corresponding documentation.|encryption_and_privacy/"
@@ -1254,12 +1274,10 @@ msgstr "فهرست <span class=\"guimenu\">Places</span>"
 #~ msgstr "این صفحه درباره بخشی از ویژگی‌های مهم دسکتاپ در تیلز است."
 
 #~ msgid ""
-#~ "The <span class=\"guisubmenu\">System Tools</span> submenu allows you to "
-#~ "customize\n"
+#~ "The **System Tools** submenu allows you to customize\n"
 #~ "the GNOME desktop or the system.\n"
 #~ msgstr ""
-#~ "زیرفهرست <span class=\"guisubmenu\">ابزارهای سیستم</span> submenu به شما "
-#~ "اجازه می‌دهد\n"
+#~ "زیرفهرست **ابزارهای سیستم** submenu به شما اجازه می‌دهد\n"
 #~ "دسکتاپ گنوم یا سیستم را مختص خودتان طراحی کنید.\n"
 
 #~ msgid "Among other utilities, it includes:"
@@ -1272,22 +1290,22 @@ msgstr "فهرست <span class=\"guimenu\">Places</span>"
 #, fuzzy
 #~ msgid ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">Synaptic Package Manager</span>:\n"
+#~ "  **Synaptic Package Manager**:\n"
 #~ "  to install, remove, and upgrade software packages choose\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-#~ "    <span class=\"guisubmenu\">Administration</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">Synaptic Package Manager</span></span>\n"
+#~ "    **System Tools**&nbsp;▸\n"
+#~ "    **Administration**&nbsp;▸\n"
+#~ "    **Synaptic Package Manager**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 #~ msgstr ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">Synaptic Package Manager</span>:\n"
+#~ "  **Synaptic Package Manager**:\n"
 #~ "برای نصب کردن، حذف و به‌روزرسانی یک بسته به این قسمت بروید:\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">ابزار سیستم</span>&nbsp;▸\n"
-#~ "    <span class=\"guisubmenu\">مدیریت</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">Synaptic Package Manager</span></span>\n"
+#~ "    **ابزار سیستم**&nbsp;▸\n"
+#~ "    **مدیریت**&nbsp;▸\n"
+#~ "    **Synaptic Package Manager**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 

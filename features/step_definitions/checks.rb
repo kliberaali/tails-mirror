@@ -14,21 +14,34 @@ def assert_all_keys_are_valid_for_n_months(type, months)
 
   ignored_keys = []
 
-  cmd  = type == :OpenPGP ? 'gpg'     : 'apt-key adv'
-  user = type == :OpenPGP ? LIVE_USER : 'root'
+  if type == :OpenPGP
+    gpg_home = "/home/#{LIVE_USER}/.gnupg"
+  else
+    gpg_home = '/tmp/gnupg-new'
+    $vm.execute_successfully(
+      "install --directory --mode=0700 '#{gpg_home}'", user: LIVE_USER
+    )
+    apt_keyrings = $vm.file_glob('/usr/share/keyrings/debian-archive-*.pgp')
+    apt_keyrings.reject! { |f| File.basename(f) == 'debian-archive-removed-keys.pgp' }
+    $vm.execute_successfully(
+      "gpg --homedir '#{gpg_home}' --import #{apt_keyrings.join(' ')}", user: LIVE_USER
+    )
+  end
   keys = $vm.execute_successfully(
-    "#{cmd} --batch --with-colons --fingerprint --list-key", user:
+    "gpg --homedir '#{gpg_home}' --batch --with-colons --fingerprint --list-key",
+    user: LIVE_USER
   ).stdout
             .scan(/^fpr:::::::::([A-Z0-9]+):$/)
             .flatten
             .reject { |fpr| ignored_keys.include?(fpr) }
 
   invalid = keys.reject do |fpr|
-    key_valid_for_n_months?(type, fpr, months)
+    key_valid_for_n_months?(type, fpr, months, gpg_home)
   end
   assert(invalid.empty?,
          "The following #{type} key(s) will not be valid " \
          "in #{months} months: #{invalid.join(', ')}")
+  assert_not_empty(keys, "No #{type} keys.")
 end
 
 def check_key_valid(line, months)
@@ -48,7 +61,7 @@ def get_subkey_use(line)
   uses.split('').sort
 end
 
-def key_valid_for_n_months?(type, fingerprint, months)
+def key_valid_for_n_months?(type, fingerprint, months, gpg_home)
   # we define a check to be valid:
   #  - only if the master key is valid
   #  - only if either:
@@ -65,12 +78,10 @@ def key_valid_for_n_months?(type, fingerprint, months)
   assert([:OpenPGP, :APT].include?(type))
   assert(months.is_a?(Integer))
 
-  cmd  = type == :OpenPGP ? 'gpg'     : 'apt-key adv'
-  user = type == :OpenPGP ? LIVE_USER : 'root'
-  list_options = '--list-options show-unusable-subkeys'
-
   key_description = $vm.execute_successfully(
-    "#{cmd} --batch  #{list_options} --list-key #{fingerprint}", user:
+    "gpg --homedir '#{gpg_home}' --batch --list-options show-unusable-subkeys " \
+    "--list-key #{fingerprint}",
+    user: LIVE_USER
   ).stdout.split("\n")
 
   masterkey = key_description.grep(/^pub\b/)
@@ -86,10 +97,8 @@ def key_valid_for_n_months?(type, fingerprint, months)
   valid_subkeys = subkeys.filter do |subkey_line|
     if type == :APT && !get_subkey_use(subkey_line).include?('S')
       # we don't care about non-signing key
-      return false
-    end
-
-    if check_key_valid(subkey_line, months)
+      false
+    elsif check_key_valid(subkey_line, months)
       true
     else
       debug_log("subkey not valid: #{subkey_line}")
@@ -123,32 +132,39 @@ Then /^the live user is a member of only its own group and "(.*?)"$/ do |groups|
                "live user not in expected groups #{missing}")
 end
 
-Then /^the live user owns its home directory which has strict permissions$/ do
-  home = "/home/#{LIVE_USER}"
+Then /^the (live|root) user owns its home directory which has strict permissions$/ do |name|
+  case name
+  when 'live'
+    user = LIVE_USER
+    home = "/home/#{user}"
+  when 'root'
+    user = 'root'
+    home = '/root'
+  end
   assert_vmcommand_success(
     $vm.execute("test -d #{home}"),
-    "The live user's home doesn't exist or is not a directory"
+    "The #{name} user's home doesn't exist or is not a directory"
   )
   owner = $vm.execute("stat -c %U:%G #{home}").stdout.chomp
   perms = $vm.execute("stat -c %a #{home}").stdout.chomp
-  assert_equal("#{LIVE_USER}:#{LIVE_USER}", owner)
+  assert_equal("#{user}:#{user}", owner)
   assert_equal('700', perms)
 end
 
 def listening_services
   $vm.execute_successfully('ss --no-header -ltupn')
      .stdout.chomp.split("\n").filter_map do |line|
-    splitted = line.split(/[[:blank:]]+/)
-    proto = splitted[0]
+    words = line.split(/[[:blank:]]+/)
+    proto = words[0]
     next unless ['tcp', 'udp'].include?(proto)
 
-    addr, _, port = splitted[4].rpartition(':')
-    users = splitted[6].match(
+    addr, port = words[4].split(':')
+    users = words[6].match(
       /users:\(\("(?<proc>[^"]+)",pid=(?<pid>\d+),fd=(?<fd>\d+)\)\)/
     )
     {
       proto:,
-      state: splitted[1],
+      state: words[1],
       addr:  IPAddr.new(addr),
       port:  port.to_i,
       proc:  users[:proc],
@@ -317,4 +333,52 @@ end
 Then /^the Tor Status icon tells me that Tor is( not)? usable$/ do |not_usable|
   picture = not_usable ? 'TorStatusNotUsable' : 'TorStatusUsable'
   @screen.wait("#{picture}.png", 10)
+end
+
+def tor_connections_from_log
+  $vm.execute(
+    'journalctl -u tails-autotest-tor-circuits-log.service ' \
+    '--no-pager --output=json --grep="Stream event for "',
+    debug_log: false
+  ).stdout.lines.reduce([]) do |messages, line|
+    message = JSON.parse(line)
+    messages << message['TOR_TARGET']
+    messages
+  rescue JSON::ParserError
+    true
+  end
+end
+
+def htpdate_pools_hosts
+  $vm.file_content('/etc/default/htpdate.pools')
+     .lines
+     .select { |x| /^HTP_POOL_[123]=/.match(x) }
+     .map { |line| /^HTP_POOL_[123]="(.*)"/.match(line).captures[0].split(',') }
+     .flatten
+end
+
+def exclude_non_suspicious_connections(conns, expected_hosts: [])
+  conns.reject do |addr|
+    host = addr.split(':').first
+
+    # Exclude connections which are ip-only: while those might be relevant, too, it's
+    # hard to believe that unwanted connections (which are typically originating from
+    # some application telemetry) won't have any valid hostname associated.
+    begin
+      IPAddr.new(host.split('.$').first)
+      next true
+    rescue IPAddr::InvalidAddressError
+      # this means that the host is not an IP, which is what we actually want
+    end
+
+    # Reverse delegation
+    next true if host.include?('.ip6.arpa') || host.include?('.in-addr.arpa')
+    # Automatic upgrades
+    next true if host == 'tails.net'
+    # Exclude hosts which are part of the htpdate pool
+    next true if htpdate_pools_hosts.include?(host)
+    next true if expected_hosts.include?(host)
+
+    false
+  end
 end

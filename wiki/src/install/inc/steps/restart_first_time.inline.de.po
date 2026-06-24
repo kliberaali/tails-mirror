@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-04-17 18:01-0600\n"
-"PO-Revision-Date: 2025-01-14 17:57+0000\n"
+"POT-Creation-Date: 2026-03-30 09:38+0000\n"
+"PO-Revision-Date: 2026-05-01 15:18+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: \n"
 "Language: de\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -144,34 +144,29 @@ msgid "     [[!img install/inc/qrcodes/tails_net_install_clone_mac_back_1.png cl
 msgstr "     [[!img install/inc/qrcodes/tails_net_install_clone_mac_back_1.png class=\"mac-clone\" link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "     [[!img install/inc/qrcodes/tails_net_upgrade_tails_back_1.png class=\"upgrade-tails\" link=\"no\" alt=\"\"]]\n"
+#, no-wrap
 msgid "     [[!img install/inc/qrcodes/tails_net_doc_upgrade_tails_back_1.png class=\"upgrade-tails\" link=\"no\" alt=\"\"]]\n"
-msgstr "     [[!img install/inc/qrcodes/tails_net_upgrade_tails_back_1.png class=\"upgrade-tails\" link=\"no\" alt=\"\"]]\n"
+msgstr "     [[!img install/inc/qrcodes/tails_net_doc_upgrade_tails_back_1.png class=\"upgrade-tails\" link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "     [[!img install/inc/qrcodes/tails_net_upgrade_windows_back_1.png class=\"upgrade-windows\" link=\"no\" alt=\"\"]]\n"
+#, no-wrap
 msgid "     [[!img install/inc/qrcodes/tails_net_doc_upgrade_windows_back_1.png class=\"upgrade-windows\" link=\"no\" alt=\"\"]]\n"
-msgstr "     [[!img install/inc/qrcodes/tails_net_upgrade_windows_back_1.png class=\"upgrade-windows\" link=\"no\" alt=\"\"]]\n"
+msgstr "     [[!img install/inc/qrcodes/tails_net_doc_upgrade_windows_back_1.png class=\"upgrade-windows\" link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "     [[!img install/inc/qrcodes/tails_net_upgrade_mac_back_1.png class=\"upgrade-mac\" link=\"no\" alt=\"\"]]\n"
+#, no-wrap
 msgid "     [[!img install/inc/qrcodes/tails_net_doc_upgrade_mac_back_1.png class=\"upgrade-mac\" link=\"no\" alt=\"\"]]\n"
-msgstr "     [[!img install/inc/qrcodes/tails_net_upgrade_mac_back_1.png class=\"upgrade-mac\" link=\"no\" alt=\"\"]]\n"
+msgstr "     [[!img install/inc/qrcodes/tails_net_doc_upgrade_mac_back_1.png class=\"upgrade-mac\" link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "     [[!img install/inc/qrcodes/tails_net_upgrade_linux_back_1.png class=\"upgrade-linux\" link=\"no\" alt=\"\"]]\n"
+#, no-wrap
 msgid "     [[!img install/inc/qrcodes/tails_net_doc_upgrade_linux_back_1.png class=\"upgrade-linux\" link=\"no\" alt=\"\"]]\n"
-msgstr "     [[!img install/inc/qrcodes/tails_net_upgrade_linux_back_1.png class=\"upgrade-linux\" link=\"no\" alt=\"\"]]\n"
+msgstr "     [[!img install/inc/qrcodes/tails_net_doc_upgrade_linux_back_1.png class=\"upgrade-linux\" link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "     [[!img install/inc/qrcodes/tails_net_upgrade_clone_back_1.png class=\"upgrade-clone\" link=\"no\" alt=\"\"]]\n"
+#, no-wrap
 msgid "     [[!img install/inc/qrcodes/tails_net_doc_upgrade_clone_back_1.png class=\"upgrade-clone\" link=\"no\" alt=\"\"]]\n"
-msgstr "     [[!img install/inc/qrcodes/tails_net_upgrade_clone_back_1.png class=\"upgrade-clone\" link=\"no\" alt=\"\"]]\n"
+msgstr "     [[!img install/inc/qrcodes/tails_net_doc_upgrade_clone_back_1.png class=\"upgrade-clone\" link=\"no\" alt=\"\"]]\n"
 
 #. type: Bullet: '   - '
 msgid "Print these instructions on paper."
@@ -182,19 +177,7 @@ msgid "Take note of the URL of this page:"
 msgstr "Die URL dieser Seite aufschreiben:"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "     <p class=\"code windows\">https://tails.net/install/windows?back=1</p>\n"
-#| "     <p class=\"code mac\">https://tails.net/install/mac?back=1</p>\n"
-#| "     <p class=\"code linux\">https://tails.net/install/linux?back=1</p>\n"
-#| "     <p class=\"code expert\">https://tails.net/install/expert?back=1</p>\n"
-#| "     <p class=\"code pc-clone\">https://tails.net/install/clone/pc?back=1</p>\n"
-#| "     <p class=\"code mac-clone\">https://tails.net/install/clone/mac?back=1</p>\n"
-#| "     <p class=\"code upgrade-tails\">https://tails.net/upgrade/tails?back=1</p>\n"
-#| "     <p class=\"code upgrade-windows\">https://tails.net/upgrade/windows?back=1</p>\n"
-#| "     <p class=\"code upgrade-mac\">https://tails.net/upgrade/mac?back=1</p>\n"
-#| "     <p class=\"code upgrade-linux\">https://tails.net/upgrade/linux?back=1</p>\n"
-#| "     <p class=\"code upgrade-clone\">https://tails.net/upgrade/clone?back=1</p>\n"
+#, no-wrap
 msgid ""
 "     <p class=\"code windows\">https://tails.net/install/windows?back=1</p>\n"
 "     <p class=\"code mac\">https://tails.net/install/mac?back=1</p>\n"
@@ -214,11 +197,11 @@ msgstr ""
 "     <p class=\"code expert\">https://tails.net/install/expert/index.de.html?back=1</p>\n"
 "     <p class=\"code pc-clone\">https://tails.net/install/clone/pc/index.de.html?back=1</p>\n"
 "     <p class=\"code mac-clone\">https://tails.net/install/clone/mac/index.de.html?back=1</p>\n"
-"     <p class=\"code upgrade-tails\">https://tails.net/upgrade/tails/index.de.html?back=1</p>\n"
-"     <p class=\"code upgrade-windows\">https://tails.net/upgrade/windows/index.de.html?back=1</p>\n"
-"     <p class=\"code upgrade-mac\">https://tails.net/upgrade/mac/index.de.html?back=1</p>\n"
-"     <p class=\"code upgrade-linux\">https://tails.net/upgrade/linux/index.de.html?back=1</p>\n"
-"     <p class=\"code upgrade-clone\">https://tails.net/upgrade/clone/index.de.html?back=1</p>\n"
+"     <p class=\"code upgrade-tails\">https://tails.net/doc/upgrade/tails/index.de.html?back=1</p>\n"
+"     <p class=\"code upgrade-windows\">https://tails.net/doc/upgrade/windows/index.de.html?back=1</p>\n"
+"     <p class=\"code upgrade-mac\">https://tails.net/doc/upgrade/mac/index.de.html?back=1</p>\n"
+"     <p class=\"code upgrade-linux\">https://tails.net/doc/upgrade/linux/index.de.html?back=1</p>\n"
+"     <p class=\"code upgrade-clone\">https://tails.net/doc/upgrade/clone/index.de.html?back=1</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -297,15 +280,32 @@ msgid "<ul>\n"
 msgstr "<ul>\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "<li class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">\n"
+#| "<p>If the Boot Menu appears but your USB stick is not listed in the Boot Menu:</p>\n"
+#| "  <ol>\n"
+#| "  <li><p>Wait 2&ndash;3 minutes and try again. Some USB sticks need some rest after installing.</p></li>\n"
+#| "  <li><p>Try all other USB ports on the computer. Some USB ports cannot be used to start from.</p></li>\n"
+#| "  </ol>\n"
+#| "</li>\n"
 msgid ""
 "<li class=\"windows upgrade-windows\">\n"
-"<p>If no Boot Menu appears, refer to the [[instructions on starting Tails using\n"
-"the Boot Menu key|doc/first_steps/start/pc#boot-menu-key]].</p>\n"
+"<p>If the computer doesn't restart on your Tails USB stick:</p>\n"
+"  <ol>\n"
+"    <li><p>Wait 2&ndash;3 minutes and try again. Some USB sticks need some rest after installing.</p></li>\n"
+"    <li><p>Try other options in the <b>Use a device</b> screen, for example <b>USB FDD</b> if available.</p></li>\n"
+"    <li><p>Try all other USB ports on the computer. Some USB ports cannot be used to start from.</p></li>\n"
+"    <li><p>Refer to the [[instructions on starting Tails using the Boot Menu key|doc/first_steps/start/pc#boot-menu-key]].</p></li>\n"
+"  </ol>\n"
 "</li>\n"
 msgstr ""
-"<li class=\"windows upgrade-windows\">\n"
-"<p>Wenn kein Boot-Menü erscheint, siehe die [[Anweisungen zum Starten von Tails mit der Boot-Menü-Taste|doc/first_steps/start/pc#boot-menu-key]].</p>\n"
+"<li class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">  \n"
+"<p>Wenn das Boot-Menü erscheint, Ihr USB-Stick jedoch nicht im Boot-Menü aufgeführt ist:</p>  \n"
+"  <ol>  \n"
+"  <li><p>Warten Sie 2–3 Minuten und versuchen Sie es erneut. Einige USB-Sticks benötigen nach der Installation eine Ruhepause.</p></li>  \n"
+"  <li><p>Versuchen Sie alle anderen USB-Ports am Computer. Einige USB-Ports können nicht zum Booten verwendet werden.</p></li>  \n"
+"  </ol>  \n"
 "</li>\n"
 
 #. type: Plain text
@@ -324,10 +324,18 @@ msgstr ""
 "</li>\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "<li class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">\n"
+#| "<p>If the Boot Menu appears but your USB stick is not listed in the Boot Menu:</p>\n"
+#| "  <ol>\n"
+#| "  <li><p>Wait 2&ndash;3 minutes and try again. Some USB sticks need some rest after installing.</p></li>\n"
+#| "  <li><p>Try all other USB ports on the computer. Some USB ports cannot be used to start from.</p></li>\n"
+#| "  </ol>\n"
+#| "</li>\n"
 msgid ""
-"<li class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">\n"
-"<p>If the Boot Menu appears but your USB stick is not listed in the Boot Menu:</p>\n"
+"<li class=\"linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">\n"
+"<p>If the Boot Menu appears, but your USB stick is not listed in the Boot Menu:</p>\n"
 "  <ol>\n"
 "  <li><p>Wait 2&ndash;3 minutes and try again. Some USB sticks need some rest after installing.</p></li>\n"
 "  <li><p>Try all other USB ports on the computer. Some USB ports cannot be used to start from.</p></li>\n"
@@ -343,11 +351,16 @@ msgstr ""
 "</li>\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "<li>\n"
+#| "<p class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">If your USB stick is listed in the Boot Menu but the Boot Loader does not appear:</p>\n"
+#| "<p class=\"mac mac-clone upgrade-mac\">If your USB stick appears in the list of startup disks but the Boot Loader does not appear:</p>\n"
 msgid ""
 "<li>\n"
-"<p class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">If your USB stick is listed in the Boot Menu but the Boot Loader does not appear:</p>\n"
-"<p class=\"mac mac-clone upgrade-mac\">If your USB stick appears in the list of startup disks but the Boot Loader does not appear:</p>\n"
+"<p class=\"windows upgrade-windows\">If the computer restarts on your Tails USB stick, but the Boot Loader doesn't appear:</p>\n"
+"<p class=\"linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">If your USB stick is listed in the Boot Menu, but the Boot Loader doesn't appear:</p>\n"
+"<p class=\"mac mac-clone upgrade-mac\">If your USB stick appears in the list of startup disks, but the Boot Loader doesn't appear:</p>\n"
 msgstr ""
 "<li>  \n"
 "<p class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">Wenn Ihr USB-Stick im Boot-Menü aufgeführt ist, der Bootloader jedoch nicht erscheint:</p>  \n"
@@ -369,15 +382,23 @@ msgstr ""
 "</li>\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "<li>\n"
+#| "<p class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">If your USB stick is listed in the Boot Menu but the Boot Loader does not appear:</p>\n"
+#| "<p class=\"mac mac-clone upgrade-mac\">If your USB stick appears in the list of startup disks but the Boot Loader does not appear:</p>\n"
 msgid ""
 "<li>\n"
-"<p>If the Boot Loader appears but Tails fails to start after the Boot Loader,\n"
+"<p>If the Boot Loader appears, but Tails fails to start after the Boot Loader,\n"
 "refer to\n"
 "<span class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">[[the troubleshooting section about Tails not starting after the Boot Loader|doc/first_steps/start/pc#not-entirely]].</span>\n"
 "<span class=\"mac mac-clone upgrade-mac\">[[the troubleshooting section about Tails not starting after the Boot Loader|doc/first_steps/start/mac#not-entirely]].</span></p>\n"
 "</li>\n"
 msgstr ""
+"<li>  \n"
+"<p class=\"windows upgrade-windows linux expert pc-clone upgrade-clone upgrade-tails upgrade-linux\">Wenn Ihr USB-Stick im Boot-Menü aufgeführt ist, der Bootloader jedoch nicht erscheint:</p>  \n"
+"<p class=\"mac mac-clone upgrade-mac\">Wenn Ihr USB-Stick in der Liste der Startlaufwerke angezeigt wird, der Bootloader jedoch nicht erscheint:</p>  \n"
+"</li>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -442,8 +463,8 @@ msgstr "Nach dem Boot-Menü erscheint ein Ladebildschirm."
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img inc/screenshots/plymouth.png class=\"screenshot\" link=\"no\" alt=\"\"]]\n"
-msgstr "   [[!img inc/screenshots/plymouth.png class=\"screenshot\" link=\"no\" alt=\"\"]]\n"
+msgid "   [[!img inc/screenshots/plymouth.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img inc/screenshots/plymouth.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -469,21 +490,15 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "   <p class=\"code\">Errors were detected in the partitioning of your Tails USB stick.</p>\n"
-msgstr ""
+msgstr "   <p class=\"code\">Bei der Partitionierung deines Tails-USB-Sticks wurde ein Fehler festgestellt.</p>\n"
 
 #. type: Plain text
 #, fuzzy, no-wrap
 #| msgid "  <p>You have installed Tails on your USB stick.</p>\n"
-msgid "   <p>If the error persists, reinstall on a new USB stick.</p>\n"
-msgstr "  <p>Sie haben Tails auf Ihrem USB-Stick installiert.</p>\n"
-
-#. type: Plain text
-#, no-wrap
 msgid ""
-"   <p>If you are in a place where counterfeit electronics are common, we\n"
-"   recommend that you buy your USB stick from an international supermarket\n"
-"   chain, which should have a more reliable supply chain.</p>\n"
-msgstr ""
+"   <p>If the error persists, reinstall Tails on one of our [[recommended USB\n"
+"   sticks|doc/about/requirements]].</p>\n"
+msgstr "  <p>Sie haben Tails auf Ihrem USB-Stick installiert.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -525,6 +540,17 @@ msgid "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\"
 msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\"\"]]\n"
 
 #, no-wrap
+#~ msgid ""
+#~ "<li class=\"windows upgrade-windows\">\n"
+#~ "<p>If no Boot Menu appears, refer to the [[instructions on starting Tails using\n"
+#~ "the Boot Menu key|doc/first_steps/start/pc#boot-menu-key]].</p>\n"
+#~ "</li>\n"
+#~ msgstr ""
+#~ "<li class=\"windows upgrade-windows\">\n"
+#~ "<p>Wenn kein Boot-Menü erscheint, siehe die [[Anweisungen zum Starten von Tails mit der Boot-Menü-Taste|doc/first_steps/start/pc#boot-menu-key]].</p>\n"
+#~ "</li>\n"
+
+#, no-wrap
 #~ msgid "<div class=\"step-image clone upgrade\">[[!img install/inc/infography/tails.png link=\"no\" alt=\"\"]]</div>\n"
 #~ msgstr "<div class=\"step-image clone upgrade\">[[!img install/inc/infography/tails.png link=\"no\" alt=\"\"]]</div>\n"
 
@@ -559,8 +585,7 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #~| "   <div class=\"note\">\n"
 #~| "   <p>If the computer stops responding or displays error messages "
 #~| "before\n"
-#~| "   getting to <span class=\"application\">Tails Greeter</span>, refer "
-#~| "to\n"
+#~| "   getting to *Tails Greeter*, refer to\n"
 #~| "   [[!toggle id=\"not_entirely\" text=\"the troubleshooting section "
 #~| "about\n"
 #~| "   Tails not starting entirely\"]].</p>\n"
@@ -577,8 +602,7 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #~ "   <div class=\"note\">\n"
 #~ "   <p>Wenn Ihr Computer nicht mehr reagiert oder Fehlermeldungen "
 #~ "anzeigt,\n"
-#~ "   bevor Sie zum <span class=\"application\">Tails Greeter</span> "
-#~ "gelangen, lesen Sie\n"
+#~ "   bevor Sie zum *Tails Greeter* gelangen, lesen Sie\n"
 #~ "   [[!toggle id=\"not_entirely\" text=\"den Abschnitt über Fehlerbehebung "
 #~ "wenn\n"
 #~ "   Tails nicht vollständig startet\"]].</p>\n"
@@ -614,45 +638,37 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #~| msgid ""
 #~| "   The following section applies if the <span class=\"guilabel\">Boot "
 #~| "Tails</span> menu appears but not\n"
-#~| "   <span class=\"application\">Tails Greeter</span> when starting "
-#~| "Tails.\n"
+#~| "   *Tails Greeter* when starting Tails.\n"
 #~ msgid ""
 #~ "   The following section applies if the Boot Loader appears but not\n"
 #~ "   the Welcome Screen when starting Tails.\n"
 #~ msgstr ""
 #~ "   Der folgende Abschnitt trifft zu, wenn das Menü <span "
 #~ "class=\"guilabel\">Boot Tails</span>, aber nicht\n"
-#~ "   der <span class=\"application\">Tails Greeter</span> beim Start von "
-#~ "Tails erscheint.\n"
+#~ "   der *Tails Greeter* beim Start von Tails erscheint.\n"
 
 #, fuzzy
 #~| msgid ""
-#~| "   1. In the <span class=\"guilabel\">Boot Tails</span> menu, choose the "
-#~| "<span class=\"guilabel\">failsafe</span>\n"
+#~| "   1. In the **Boot Tails** menu, choose the **failsafe**\n"
 #~| "   mode which might work better on some computers.\n"
 #~ msgid ""
 #~ "   1. In the Boot Loader, choose the\n"
-#~ "   <span class=\"guilabel\">Troubleshooting Mode</span>\n"
+#~ "   **Troubleshooting Mode**\n"
 #~ "   which might work better on some computers.\n"
 #~ msgstr ""
-#~ "   1. Wählen Sie im Menü <span class=\"guilabel\">Boot Tails</span> die "
-#~ "Option\n"
-#~ "   <span class=\"guilabel\">failsafe</span> aus, welche auf manchen "
-#~ "Computern besser\n"
+#~ "   1. Wählen Sie im Menü **Boot Tails** die Option\n"
+#~ "   **failsafe** aus, welche auf manchen Computern besser\n"
 #~ "   funktionieren kann.\n"
 
 #, fuzzy
 #~| msgid ""
-#~| "   1. If the <span class=\"guilabel\">failsafe</span> mode does not "
-#~| "work\n"
+#~| "   1. If the **failsafe** mode does not work\n"
 #~| "   better, restart the computer again on the first USB stick.\n"
 #~ msgid ""
-#~ "   1. If the <span class=\"guilabel\">Troubleshooting Mode</span> does "
-#~ "not work\n"
+#~ "   1. If the **Troubleshooting Mode** does not work\n"
 #~ "   better, restart the computer again on the first USB stick.\n"
 #~ msgstr ""
-#~ "   1. Wenn der <span class=\"guilabel\">failsafe</span>-Modus nicht "
-#~ "besser funktioniert,\n"
+#~ "   1. Wenn der **failsafe**-Modus nicht besser funktioniert,\n"
 #~ "   starten Sie den Computer erneut mit dem ersten USB-Stick neu.\n"
 
 #, fuzzy
@@ -668,12 +684,11 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #~ "link=\"no\"]]\n"
 
 #~ msgid ""
-#~ "Press the <span class=\"keycap\">Backspace</span> key several times to "
-#~ "remove the <span class=\"code\">quiet</span> option from the command line."
+#~ "Press the **Backspace** key several times to remove the <span "
+#~ "class=\"code\">quiet</span> option from the command line."
 #~ msgstr ""
-#~ "Drücken Sie mehrmals die <span class=\"keycap\">Backspace</span>-Taste, "
-#~ "um die Option <span class=\"code\">quiet</span> von der Kommandozeile zu "
-#~ "entfernen."
+#~ "Drücken Sie mehrmals die **Backspace**-Taste, um die Option <span "
+#~ "class=\"code\">quiet</span> von der Kommandozeile zu entfernen."
 
 #, fuzzy
 #~| msgid "Type `debug nosplash` to add these options to the command line."
@@ -709,17 +724,15 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 
 #, fuzzy
 #~| msgid ""
-#~| "   1. In the <span class=\"guilabel\">Boot Tails</span> menu, press\n"
-#~| "   <span class=\"keycap\">TAB</span>. A command line with a list\n"
+#~| "   1. In the **Boot Tails** menu, press\n"
+#~| "   **TAB**. A command line with a list\n"
 #~| "   of boot options appears at the bottom of the screen.\n"
 #~ msgid ""
-#~ "Press <span class=\"keycap\">Tab</span>. A command line with a list of "
-#~ "boot options appears at the bottom of the screen."
+#~ "Press **Tab**. A command line with a list of boot options appears at the "
+#~ "bottom of the screen."
 #~ msgstr ""
-#~ "   1. Drücken Sie im Menü <span class=\"guilabel\">Boot Tails</span> die "
-#~ "Taste\n"
-#~ "   <span class=\"keycap\">TAB</span>. Eine Kommandozeile mit einer Liste "
-#~ "von\n"
+#~ "   1. Drücken Sie im Menü **Boot Tails** die Taste\n"
+#~ "   **TAB**. Eine Kommandozeile mit einer Liste von\n"
 #~ "   Startoptionen erscheint am unteren Rand des Bildschirms.\n"
 
 #, fuzzy
@@ -727,8 +740,8 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #~| "      [[!img doc/first_steps/welcome_screen/boot-menu-with-options.png "
 #~| "link=\"no\"]]\n"
 #~ msgid ""
-#~ "           [[!img doc/advanced_topics/boot_options/syslinux-with-options."
-#~ "png link=\"no\" alt=\"SYSLINUX with\n"
+#~ "           [[!img doc/advanced_topics/boot_options/syslinux-with-"
+#~ "options.png link=\"no\" alt=\"SYSLINUX with\n"
 #~ "           a list of options starting with '/live/vmlinuz' at the "
 #~ "bottom\"]]\n"
 #~ msgstr ""
@@ -745,17 +758,15 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #~ "hinzuzufügen."
 
 #, fuzzy
-#~| msgid "To start Tails, press <span class=\"keycap\">Enter</span>."
-#~ msgid "Press <span class=\"keycap\">Enter</span> to start Tails."
-#~ msgstr ""
-#~ "Drücken Sie <span class=\"keycap\">Enter</span>, um Tails neu zu starten."
+#~| msgid "To start Tails, press **Enter**."
+#~ msgid "Press **Enter** to start Tails."
+#~ msgstr "Drücken Sie **Enter**, um Tails neu zu starten."
 
 #, fuzzy
 #~| msgid ""
 #~| "   The following section applies if the <span class=\"guilabel\">Boot "
 #~| "Tails</span> menu appears but not\n"
-#~| "   <span class=\"application\">Tails Greeter</span> when starting "
-#~| "Tails.\n"
+#~| "   *Tails Greeter* when starting Tails.\n"
 #~ msgid ""
 #~ "One to two minutes after the <span class=\"application\">Boot Loader "
 #~ "Menu</span>, another screen called <span class=\"application\">Tails "
@@ -763,8 +774,7 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #~ msgstr ""
 #~ "   Der folgende Abschnitt trifft zu, wenn das Menü <span "
 #~ "class=\"guilabel\">Boot Tails</span>, aber nicht\n"
-#~ "   der <span class=\"application\">Tails Greeter</span> beim Start von "
-#~ "Tails erscheint.\n"
+#~ "   der *Tails Greeter* beim Start von Tails erscheint.\n"
 
 #~ msgid ""
 #~ "If the error message is <span class=\"code\">/bin/sh: can't access tty; "
@@ -881,8 +891,7 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #, fuzzy
 #~| msgid ""
 #~| "If the computer starts on Tails, the <span class=\"guilabel\">Boot "
-#~| "Tails</span> menu appears. Choose <span class=\"guilabel\">Live</span> "
-#~| "and press <span class=\"keycap\">Enter</span>."
+#~| "Tails</span> menu appears. Choose **Live** and press **Enter**."
 #~ msgid ""
 #~ "If the computer starts on Tails, the <span class=\"application\">Boot "
 #~ "Loader Menu</span> appears and Tails starts automatically after 4 seconds."
@@ -955,8 +964,7 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #~| msgid ""
 #~| "   The following section applies if the <span class=\"guilabel\">Boot "
 #~| "Tails</span> menu appears but not\n"
-#~| "   <span class=\"application\">Tails Greeter</span> when starting "
-#~| "Tails.\n"
+#~| "   *Tails Greeter* when starting Tails.\n"
 #~ msgid ""
 #~ "   The following section applies if the <span class=\"application\">Boot "
 #~ "Loader Menu</span>\n"
@@ -964,8 +972,7 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #~ msgstr ""
 #~ "   Der folgende Abschnitt trifft zu, wenn das Menü <span "
 #~ "class=\"guilabel\">Boot Tails</span>, aber nicht\n"
-#~ "   der <span class=\"application\">Tails Greeter</span> beim Start von "
-#~ "Tails erscheint.\n"
+#~ "   der *Tails Greeter* beim Start von Tails erscheint.\n"
 
 #, fuzzy
 #~| msgid "Switch on the computer."
@@ -1010,4 +1017,4 @@ msgstr "   [[!img install/inc/screenshots/desktop.png class=\"screenshot\" alt=\
 #~ "class=\"application\">Tails Greeter</span> appears."
 #~ msgstr ""
 #~ "Nach 30&ndash;60 Sekunden erscheint eine andere Bildschirmansicht, die "
-#~ "<span class=\"application\">Tails Greeter</span> genannt wird."
+#~ "*Tails Greeter* genannt wird."

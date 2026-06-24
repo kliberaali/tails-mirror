@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-06-05 10:56+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"POT-Creation-Date: 2026-05-20 11:21+0200\n"
+"PO-Revision-Date: 2026-02-03 20:16+0000\n"
+"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -29,10 +29,9 @@ msgid "[[!toc levels=2]]\n"
 msgstr "[[!toc levels=2]]\n"
 
 #. type: Plain text
-msgid "Tails is based on [[Debian|https://www.debian.org/]] 12 (Bookworm)."
+msgid "Tails is based on [[Debian|https://www.debian.org/]] 13 (Trixie)."
 msgstr ""
-"Tails es basa en [[Debian|https://www.debian.org/index.ca.html]] 12 "
-"(Bookworm)."
+"Tails es basa en [[Debian|https://www.debian.org/index.ca.html]] 13 (Trixie)."
 
 #. type: Title =
 #, no-wrap
@@ -53,10 +52,8 @@ msgid "Networking"
 msgstr "Treball en xarxa"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [Tor](https://www.torproject.org) with:"
 msgid "[Tor](https://www.torproject.org) with:"
-msgstr "- [Tor](https://www.torproject.org/ca/) amb:"
+msgstr "[Tor](https://www.torproject.org/ca/) amb:"
 
 #. type: Bullet: '  * '
 msgid "[[stream isolation|contribute/design/stream_isolation]]"
@@ -82,11 +79,11 @@ msgstr ""
 msgid ""
 "[Tor Browser](https://www.torproject.org) ([[More...|doc/anonymous_internet/"
 "Tor_Browser]]), a web browser based on [Mozilla Firefox](https://"
-"www.mozilla.org/firefox/) and modified to protect your anonymity with:"
+"www.firefox.com/) and modified to protect your anonymity with:"
 msgstr ""
 "[Navegador Tor](https://www.torproject.org) ([[Més…|doc/anonymous_internet/"
 "Tor_Browser]]), un navegador web basat en el [Mozilla Firefox](https://"
-"www.mozilla.org/firefox/) i modificat per protegir el vostre anonimat amb:"
+"www.firefox.com/ca/) i modificat per protegir el vostre anonimat amb:"
 
 #. type: Bullet: '  * '
 msgid ""
@@ -112,54 +109,21 @@ msgstr ""
 "enregistrament ([[Més…|doc/anonymous_internet/pidgin]])"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [OnionShare](https://onionshare.org/) for anonymous file sharing"
 msgid "[OnionShare](https://onionshare.org/) for anonymous file sharing"
 msgstr ""
-"- [OnionShare](https://onionshare.org/) per compartir fitxers anònimament"
+"[OnionShare](https://onionshare.org/) per compartir fitxers anònimament"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Thunderbird](https://www.thunderbird.net/) email client with support "
-#| "for OpenPGP and RSS and Atom news feeds ([[More...|doc/anonymous_internet/"
-#| "thunderbird]])"
-msgid ""
-"[Thunderbird](https://www.thunderbird.net/) email client with support for "
-"OpenPGP and RSS and Atom news feeds ([[More...|doc/anonymous_internet/"
-"thunderbird]])"
-msgstr ""
-"- [Thunderbird](https://www.thunderbird.net/) client de correu electrònic "
-"amb suport per a OpenPGP i canals de notícies RSS i Atom ([[Més…|doc/"
-"anonymous_internet/thunderbird]])"
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Aircrack-ng](http://aircrack-ng.org/) for wireless network auditing"
-msgid "[Aircrack-ng](http://aircrack-ng.org/) for wireless network auditing"
-msgstr ""
-"- [Aircrack-ng](http://aircrack-ng.org/) per a l'auditoria de xarxes sense "
-"fil"
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Electrum](https://electrum.org/), an easy-to-use bitcoin client "
-#| "([[More...|doc/anonymous_internet/electrum]])"
 msgid ""
 "[Electrum](https://electrum.org/), an easy-to-use bitcoin client ([[More...|"
 "doc/anonymous_internet/electrum]])"
 msgstr ""
-"- [Electrum](https://electrum.org/), un client bitcoin fàcil d'utilitzar "
+"[Electrum](https://electrum.org/), un client bitcoin fàcil d'utilitzar "
 "([[Més…|doc/anonymous_internet/electrum]])"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Wget](https://www.gnu.org/software/wget/) and [curl](https://curl.se)"
 msgid "[Wget](https://www.gnu.org/software/wget/) and [curl](https://curl.se)"
-msgstr "- [Wget](https://www.gnu.org/software/wget/) i [curl](https://curl.se)"
+msgstr "[Wget](https://www.gnu.org/software/wget/) i [curl](https://curl.se)"
 
 #. type: Title -
 #, no-wrap
@@ -167,15 +131,11 @@ msgid "Desktop edition"
 msgstr "Edició d'escriptori"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [LibreOffice](https://www.libreoffice.org/) ([[More...|doc/"
-#| "sensitive_documents/office_suite]])"
 msgid ""
 "[LibreOffice](https://www.libreoffice.org/) ([[More...|doc/"
 "sensitive_documents/office_suite]])"
 msgstr ""
-"- [LibreOffice](https://ca.libreoffice.org/) ([[Més…|doc/sensitive_documents/"
+"[LibreOffice](https://ca.libreoffice.org/) ([[Més…|doc/sensitive_documents/"
 "office_suite]])"
 
 #. type: Bullet: '- '
@@ -187,16 +147,12 @@ msgstr ""
 "imatges ([[Més…|doc/sensitive_documents/graphics]])"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [GNOME Sound Recorder](https://wiki.gnome.org/Apps/SoundRecorder) for "
-#| "recording sound"
 msgid ""
 "[GNOME Sound Recorder](https://wiki.gnome.org/Apps/SoundRecorder) for "
 "recording sound"
 msgstr ""
-"- [GNOME Sound Recorder](https://wiki.gnome.org/Apps/SoundRecorder) per "
-"enregistrar so"
+"[Enregistrador de so del GNOME](https://wiki.gnome.org/Apps/SoundRecorder) "
+"per enregistrar so"
 
 #. type: Bullet: '- '
 msgid ""
@@ -207,21 +163,16 @@ msgstr ""
 "doc/sensitive_documents/sound_and_video]])"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Document Scanner](https://apps.gnome.org/SimpleScan/) to scan documents"
 msgid ""
 "[Document Scanner](https://apps.gnome.org/SimpleScan/) to scan documents"
 msgstr ""
-"- [Escàner de documents](https://apps.gnome.org/ca/SimpleScan/) per "
-"escanejar documents"
+"[Escàner de documents](https://apps.gnome.org/ca/SimpleScan/) per escanejar "
+"documents"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [Brasero](https://wiki.gnome.org/Apps/Brasero) to burn CD/DVDs"
 msgid "[Brasero](https://wiki.gnome.org/Apps/Brasero) to burn CD/DVDs"
 msgstr ""
-"- [Brasero](https://wiki.gnome.org/Apps/Brasero) per enregistrar CD i DVD"
+"[Brasero](https://wiki.gnome.org/Apps/Brasero) per enregistrar CD i DVD"
 
 #. type: Bullet: '- '
 msgid ""
@@ -230,16 +181,12 @@ msgstr ""
 "[Sound Juicer](https://wiki.gnome.org/Apps/SoundJuicer) per digitalitzar CDs"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [BookletImposer](http://kjo.herbesfolles.org/bookletimposer/) to "
-#| "convert linear PDF documents into booklets, and vice-versa"
 msgid ""
 "[BookletImposer](http://kjo.herbesfolles.org/bookletimposer/) to convert "
 "linear PDF documents into booklets, and vice-versa"
 msgstr ""
-"- [BookletImposer](http://kjo.herbesfolles.org/bookletimposer/) per "
-"convertir documents PDF lineals en fullets, i viceversa"
+"[BookletImposer](http://kjo.herbesfolles.org/bookletimposer/) per convertir "
+"documents PDF lineals en fullets, i viceversa"
 
 #. type: Title -
 #, no-wrap
@@ -260,10 +207,10 @@ msgstr ""
 #. type: Bullet: '- '
 msgid ""
 "[GnuPG](http://gnupg.org/), the GNU implementation of OpenPGP for email and "
-"data encyption and signing"
+"data encryption and signing"
 msgstr ""
-"[GnuPG](http://gnupg.org/), la implementació GNU d'OpenPGP per a "
-"l'encriptatge i signatura de correu electrònic i dades"
+"[GnuPG](http://gnupg.org/), la implementació GNU d'OpenPGP per al xifratge i "
+"signatura de correu electrònic i dades"
 
 #. type: Bullet: '  * '
 msgid ""
@@ -282,10 +229,16 @@ msgstr ""
 "per a correus electrònics encriptats"
 
 #. type: Bullet: '- '
+#, fuzzy
+#| msgid ""
+#| "[GNOME Screen Keyboard](https://help.gnome.org/users/gnome-help/stable/"
+#| "keyboard-osk.html.en)  for accessibility and protection against hardware "
+#| "[[!wikipedia Keystroke logging desc=\"keyloggers\"]] ([[More...|doc/"
+#| "first_steps/accessibility#keyboard]])"
 msgid ""
-"[GNOME Screen Keyboard](https://help.gnome.org/users/gnome-help/stable/"
-"keyboard-osk.html.en)  for accessibility and protection against hardware [[!"
-"wikipedia Keystroke logging desc=\"keyloggers\"]] ([[More...|doc/first_steps/"
+"[GNOME Screen Keyboard](https://help.gnome.org/gnome-help/keyboard-"
+"osk.html)  for accessibility and protection against hardware [[!wikipedia "
+"Keystroke logging desc=\"keyloggers\"]] ([[More...|doc/first_steps/"
 "accessibility#keyboard]])"
 msgstr ""
 "[Teclat de pantalla del GNOME](https://help.gnome.org/users/gnome-help/"
@@ -294,51 +247,39 @@ msgstr ""
 "tecles\"]] ([[Més…|doc/first_steps/accessibility#keyboard]])"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Metadata Cleaner](https://gitlab.com/rmnvgr/metadata-cleaner) and "
-#| "[mat2](https://0xacab.org/jvoisin/mat2) to remove metadata from files "
-#| "([[More...|doc/sensitive_documents/metadata]])"
 msgid ""
 "[Metadata Cleaner](https://gitlab.com/rmnvgr/metadata-cleaner) and [mat2]"
 "(https://0xacab.org/jvoisin/mat2) to remove metadata from files ([[More...|"
 "doc/sensitive_documents/metadata]])"
 msgstr ""
-"- [Netejador de Metadades](https://gitlab.com/rmnvgr/metadata-cleaner) i "
-"[mat2](https://0xacab.org/jvoisin/mat2) per eliminar metadades dels fitxers "
+"[Netejador de Metadades](https://gitlab.com/rmnvgr/metadata-cleaner) i [mat2]"
+"(https://0xacab.org/jvoisin/mat2) per eliminar metadades dels fitxers "
 "([[Més…|doc/sensitive_documents/metadata]])"
 
 #. type: Bullet: '- '
 #, fuzzy
 #| msgid ""
-#| "- [KeePassXC](https://keepassxc.org/) password manager ([[More...|doc/"
+#| "[KeePassXC](https://keepassxc.org/) password manager ([[More...|doc/"
 #| "encryption_and_privacy/manage_passwords]])"
 msgid ""
-"[KeePassXC](https://keepassxc.org/) password manager ([[More...|doc/"
-"encryption_and_privacy/manage_passwords]])"
+"[GNOME Secrets](https://apps.gnome.org//Secrets/) password manager "
+"([[More...|doc/encryption_and_privacy/manage_passwords]])"
 msgstr ""
-"- [KeePassXC](https://keepassxc.org/) gestor de contrasenyes ([[Més…|doc/"
+"[KeePassXC](https://keepassxc.org/) gestor de contrasenyes ([[Més…|doc/"
 "encryption_and_privacy/manage_passwords]])"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Tesseract OCR](https://tesseract-ocr.github.io/) to convert images "
-#| "containing text into a text document"
 msgid ""
 "[Tesseract OCR](https://tesseract-ocr.github.io/) to convert images "
 "containing text into a text document"
 msgstr ""
-"- [Tesseract OCR](https://tesseract-ocr.github.io/) per convertir imatges "
-"que contenen text en un document de text"
+"[Tesseract OCR](https://tesseract-ocr.github.io/) per convertir imatges que "
+"contenen text en un document de text"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [FFmpeg](https://ffmpeg.org/) to record and convert audio and video"
 msgid "[FFmpeg](https://ffmpeg.org/) to record and convert audio and video"
 msgstr ""
-"- [FFmpeg](https://ffmpeg.org/) per enregistrar i convertir àudio i vídeo"
+"[FFmpeg](https://ffmpeg.org/) per enregistrar i convertir àudio i vídeo"
 
 #. type: Title =
 #, no-wrap
@@ -369,42 +310,30 @@ msgid "Additional features"
 msgstr "Característiques addicionals"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- Automatic mechanism to [[upgrade a USB stick|doc/upgrade]] to newer "
-#| "versions"
 msgid ""
 "Automatic mechanism to [[upgrade a USB stick|doc/upgrade]] to newer versions"
 msgstr ""
-"- Mecanisme automàtic per [[actualitzar un llapis USB|doc/upgrade]] a "
-"versions més noves"
+"Mecanisme automàtic per [[actualitzar un llapis USB|doc/upgrade]] a versions "
+"més noves"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- 64-bit PAE-enabled kernel with NX-bit and SMP support on hardware that "
-#| "supports it"
 msgid ""
 "64-bit PAE-enabled kernel with NX-bit and SMP support on hardware that "
 "supports it"
 msgstr ""
-"- Nucli habilitat per PAE de 64 bits amb suport per a NX-bit i SMP al "
+"Nucli habilitat per PAE de 64 bits amb suport per a NX-bit i SMP al "
 "maquinari que ho admet"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Some basic [[doc/first_steps/accessibility]] features"
 msgid "Some basic [[doc/first_steps/accessibility]] features"
 msgstr ""
-"- Algunes funcionalitats bàsiques d'[[accessibilitat|doc/first_steps/"
+"Algunes funcionalitats bàsiques d'[[accessibilitat|doc/first_steps/"
 "accessibility]]"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Some [[contribute/design/application_isolation]] with AppArmor"
 msgid "Some [[contribute/design/application_isolation]] with AppArmor"
 msgstr ""
-"- Una mica d'[[aïllament d'aplicacions|contribute/design/"
+"Una mica d'[[aïllament d'aplicacions|contribute/design/"
 "application_isolation]] amb AppArmor"
 
 #. type: Bullet: '- '
@@ -446,6 +375,20 @@ msgid ""
 msgstr ""
 "Per facilitar l'ús de Tails en el vostre idioma, podeu [[ajudar amb les "
 "traduccions|contribute/how/translate]]."
+
+#~ msgid ""
+#~ "[Thunderbird](https://www.thunderbird.net/) email client with support for "
+#~ "OpenPGP and RSS and Atom news feeds ([[More...|doc/anonymous_internet/"
+#~ "thunderbird]])"
+#~ msgstr ""
+#~ "[Thunderbird](https://www.thunderbird.net/) client de correu electrònic "
+#~ "amb suport per a OpenPGP i canals de notícies RSS i Atom ([[Més…|doc/"
+#~ "anonymous_internet/thunderbird]])"
+
+#~ msgid "[Aircrack-ng](http://aircrack-ng.org/) for wireless network auditing"
+#~ msgstr ""
+#~ "[Aircrack-ng](http://aircrack-ng.org/) per a l'auditoria de xarxes sense "
+#~ "fil"
 
 #~ msgid ""
 #~ "[HTTPS Everywhere](https://www.eff.org/https-everywhere)  transparently "

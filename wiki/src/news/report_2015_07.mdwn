@@ -18,22 +18,22 @@ Code
 
 ## Upgrades and changes
 
-- Upgrade <span class="application">Tor Browser</span> to 4.5.3, based on Firefox 31.8.0 ESR.
+- Upgrade *Tor Browser* to 4.5.3, based on Firefox 31.8.0 ESR.
 
-- Upgrade <span class="application">Tor</span> to 0.2.6.9-1~d70.wheezy+1+tails2.
+- Upgrade *Tor* to 0.2.6.9-1~d70.wheezy+1+tails2.
 
-- Upgrade <span class="application">Linux</span> to 3.16.7-ckt11-1.
+- Upgrade *Linux* to 3.16.7-ckt11-1.
 
 ## Fixed problems
 
-- Have AppArmor deny <span class="application">Tor Browser</span> access to the list of recently used files.
+- Have AppArmor deny *Tor Browser* access to the list of recently used files.
 
 - Fix automatic upgrades in Windows Camouflage mode.
 
 Documentation and website
 =========================
 
-* We documented how to [[reset a USB stick or SD card using Mac OS X|doc/first_steps/reset/mac]].
+* We documented how to reset a USB stick or SD card using Mac OS X.
 
 * [[FAQ: Should I manually update add-ons included in Tor Browser?|support/faq#update-add-ons]]
 
@@ -63,7 +63,7 @@ Infrastructure
 
 * We started a discussion about having a CRM to handle our user support requests.
 
-* We made progess on the automated tests
+* We made progress on the automated tests
   specification,
   and started working on the corresponding underlying infrastructure,
   starting with extending the storage capacity on our main server and
@@ -96,7 +96,7 @@ Press and testimonials
 
 * 2015-07-29: [Gut geschützt im Internetcafé](http://www.zeit.de/digital/datenschutz/2015-07/urlaub-internetcafe-mail-facebook) by Johannes Wendt in Zeit (in German).
 
-* 2015-07-27: [מדריך: כך תתגוננו מפני מעקב ברשת](http://mekomit.co.il/%D7%94%D7%AA%D7%92%D7%95%D7%A0%D7%A0%D7%95%D7%AA-%D7%9E%D7%A4%D7%A0%D7%99-%D7%9E%D7%A2%D7%A7%D7%91-%D7%A8%D7%A9%D7%AA%D7%95%D7%AA-%D7%97%D7%91%D7%A8%D7%AA%D7%99%D7%95%D7%AA/) (in Hebrew).
+* 2015-07-27: מדריך: כך תתגוננו מפני מעקב ברשת (in Hebrew).
 
 * 2015-07-25: 'Tails' Bantu Amankan Aktivis Daring in Pikiran Rakyat (in Indonesian).
 

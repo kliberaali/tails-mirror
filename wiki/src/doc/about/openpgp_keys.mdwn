@@ -4,8 +4,7 @@ Tails developers maintain several OpenPGP key pairs.
 
 <div class="caution">
 
-<p>Make sure to verify the keys that you download, because there are
-several fake and maybe malicious Tails keys on the key servers.</p>
+<p>Make sure to verify the keys that you download.</p>
 
 <p>For example, if you first [[authenticate the Tails signing key
 through the OpenPGP Web of Trust|install/download#wot]], then
@@ -77,18 +76,13 @@ systems managed by anyone other than Tails core developers.
 Key details
 -----------
 
-    pub   rsa4096/0xDBB802B258ACD84F 2015-01-18 [C] [expires: 2026-01-13]
-          Key fingerprint = A490 D0F4 D311 A415 3E2B  B7CA DBB8 02B2 58AC D84F
-    uid           [  full  ] Tails developers (offline long-term identity key) <tails@boum.org>
-    uid           [  full  ] Tails developers <tails@boum.org>
-    sub   rsa4096/0xD21DAD38AF281C0B 2017-08-28 [S] [expires: 2025-01-25]
-    sub   ed25519/0x90B2B4BD7AED235F 2017-08-28 [S] [expires: 2025-01-25]
-    sub   rsa4096/0x7BFBD2B902EE13D0 2021-10-14 [S] [expires: 2025-01-25]
-    sub   rsa4096/0xE5DBA2E186D5BAFC 2023-10-03 [S] [expires: 2025-01-25]
-    sub   ed25519/0x8E9567D327792707 2024-05-23 [S] [expires: 2026-01-13]
-    sub   ed25519/0xFE2C600D5BB759B5 2024-05-23 [S] [expires: 2026-01-13]
-    sub   ed25519/0xC69FF0E4C08F8209 2024-05-23 [S] [expires: 2026-01-13]
-    sub   ed25519/0xBC8BD3DAC9CD2979 2024-05-23 [S] [expires: 2026-01-13]
+    pub   rsa4096/0xDBB802B258ACD84F 2015-01-18 [SC] [expires: 2027-01-13]
+          A490D0F4D311A4153E2BB7CADBB802B258ACD84F
+    uid                   [ultimate] Tails developers <tails@boum.org>
+    uid                   [ultimate] Tails developers (offline long-term identity key) <tails@boum.org>
+    sub   ed25519/0x8E9567D327792707 2024-05-23 [S] [expires: 2027-01-13]
+    sub   ed25519/0xC69FF0E4C08F8209 2024-05-23 [S] [expires: 2027-01-13]
+    sub   ed25519/0xBC8BD3DAC9CD2979 2024-05-23 [S] [expires: 2027-01-13]
 
 How to get the public key?
 --------------------------
@@ -124,14 +118,10 @@ by core Tails developers.
 Key details
 -----------
 
-    pub   rsa4096 2013-07-24 [SC] [expires: 2025-11-07]
+    pub   rsa4096 2013-07-24 [SC] [expires: 2027-10-08]
           1F56EDD30741048035DAC1C5EC57B56EF0C43132
-    uid           [  full  ] Tails bug squad <tails-bugs@boum.org>
-    uid           [  full  ] Tails bug squad (schleuder list) <tails-bugs-owner@boum.org>
-    uid           [  full  ] Tails private user support <tails-support-private@boum.org>
-    uid           [  full  ] Tails bug squad (schleuder list) <tails-bugs-request@boum.org>
     uid           [ unknown] Tails user support <support@tails.net>
-    sub   rsa4096 2013-07-24 [E] [expires: 2025-11-07]
+    sub   rsa4096 2013-07-24 [E] [expires: 2027-10-08]
 
 How to get the public key?
 --------------------------
@@ -139,101 +129,6 @@ How to get the public key?
 There are multiple ways to get this OpenPGP public key:
 
 - Download it from this website: [[!tails_website tails-bugs.key]].
-
-- Fetch it from your favourite key server.
-
-<a id="press"></a>
-
-Press team key
-==============
-
-Purpose
--------
-
-### Encryption
-
-- Use this key to encrypt private emails sent to
-  [[press@tails.net|doc/about/contact#tails-press]].
-
-Key details
------------
-
-    pub   rsa4096 2024-04-30 [SC]
-          C54B2D6C229607035EECE4D83114691BD78DF1ED
-    uid           [ unknown] press@tails.net <press@tails.net>
-    uid           [ unknown] press@tails.net <press-request@tails.net>
-    uid           [ unknown] press@tails.net <press-owner@tails.net>
-    sub   rsa4096 2024-04-30 [E]
-
-How to get the public key?
---------------------------
-
-There are multiple ways to get this OpenPGP public key:
-
-- Download it from this website: [[!tails_website press-tails-net.key]].
-
-- Fetch it from your favourite key server.
-
-<a id="board"></a>
-
-Board key
-=========
-
-Purpose
--------
-
-### Encryption
-
-- Use this key to encrypt private emails sent to the [[Board|doc/about/contact#board]].
-
-Key details
------------
-
-    pub   rsa4096 2024-04-30 [SC]
-          2DC4FED9D88C30D95A92675788E24FE2064F1511
-    uid           [ unknown] board@tails.net <board@tails.net>
-    uid           [ unknown] board@tails.net <board-request@tails.net>
-    uid           [ unknown] board@tails.net <board-owner@tails.net>
-    sub   rsa4096 2024-04-30 [E]
-
-How to get the public key?
---------------------------
-
-There are multiple ways to get this OpenPGP public key:
-
-- Download it from this website: [[!tails_website board-tails-net.key]].
-
-- Fetch it from your favourite key server.
-
-<a id="fundraising"></a>
-
-Fundraising team key
-====================
-
-Purpose
--------
-
-### Encryption
-
-- Use this key to encrypt private emails sent to
-  [[fundraising@tails.net|doc/about/contact#tails-fundraising]].
-
-Key details
------------
-
-    pub   rsa4096 2024-04-30 [SC]
-          DA1C7908D1C0DC9EAA5915BC3A5B5685A641297B
-    uid           [ unknown] fundraising@tails.net <fundraising@tails.net>
-    uid           [ unknown] fundraising@tails.net <fundraising-request@tails.net>
-    uid           [ unknown] fundraising@tails.net <fundraising-owner@tails.net>
-    sub   rsa4096 2024-04-30 [E]
-
-How to get the public key?
---------------------------
-
-There are multiple ways to get this OpenPGP public key:
-
-- Download it from this website: [[!tails_website fundraising-tails-net.key]].
 
 - Fetch it from your favourite key server.
 

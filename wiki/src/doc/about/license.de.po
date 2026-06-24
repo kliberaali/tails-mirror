@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails Translation\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-10-10 15:09+0000\n"
-"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
+"POT-Creation-Date: 2026-03-18 09:16+0000\n"
+"PO-Revision-Date: 2026-03-26 15:22+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Tails Translation <tails-l10n@boum.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -59,6 +59,12 @@ msgstr ""
 "Allerdings enthält Tails nicht-freie Firmware um auf soviel Hardware wie "
 "möglich laufen zu können."
 
+#. type: Plain text
+msgid ""
+"Tails is a registered trademark of The Tor Project, Inc. See our [Trademark "
+"and Brand policy](https://www.torproject.org/about/trademark/)."
+msgstr ""
+
 #. type: Title =
 #, no-wrap
 msgid "Source code"
@@ -98,11 +104,11 @@ msgid ""
 "used by Tails' _Unsafe Browser_ was downloaded from Mozilla add-ons website "
 "(<https://addons.mozilla.org/en-US/firefox/addon/simplyred/>):"
 msgstr ""
-"Das [[!tails_gitweb config/chroot_local-includes/usr/share/tails/chroot-"
-"browsers/unsafe-browser/extensions/red-2.0-an+fx.xpi desc=\"Rotes Thema\"]] "
-"wird von Tails' _Unsicheren Browser_ verwendet und wurde von der Mozilla-Add-"
-"ons-Website (<https://addons.mozilla.org/en-US/firefox/addon/simplyred/>) "
-"heruntergeladen:"
+"Das [[!tails_gitweb config/chroot_local-includes/usr/share/tails/"
+"chroot-browsers/unsafe-browser/extensions/red-2.0-an+fx.xpi desc="
+"\"Rotes Thema\"]] wird von Tails' _Unsicheren Browser_ verwendet und wurde "
+"von der Mozilla-Add-ons-Website (<https://addons.mozilla.org/de/firefox/"
+"addon/simplyred/>) heruntergeladen:"
 
 #. type: Bullet: '  - '
 msgid "license: Creative Commons Attribution 3.0"
@@ -113,13 +119,141 @@ msgid ""
 "author: [Firefox user 14030863](https://addons.mozilla.org/en-US/firefox/"
 "user/14030863/)"
 msgstr ""
-"Autor: [Firefox user 14030863](https://addons.mozilla.org/en-US/firefox/user/"
+"Autor: [Firefox user 14030863](https://addons.mozilla.org/de/firefox/user/"
 "14030863/)"
+
+#. type: Bullet: '- '
+msgid "Icons copied from [[!debpts gnome-icon-theme]]:"
+msgstr ""
+
+#. type: Bullet: '  - '
+msgid ""
+"[[!tails_gitweb config/chroot_local-includes/usr/share/tails/persistent-"
+"storage/icons/tps-NetworkConnections.png]]"
+msgstr ""
+"[[!tails_gitweb config/chroot_local-includes/usr/share/tails/persistent-"
+"storage/icons/tps-NetworkConnections.png]]"
+
+#. type: Bullet: '  - '
+msgid ""
+"[[!tails_gitweb config/chroot_local-includes/usr/share/tails/persistent-"
+"storage/icons/tps-WelcomeScreen.png]]"
+msgstr ""
+"[[!tails_gitweb config/chroot_local-includes/usr/share/tails/persistent-"
+"storage/icons/tps-WelcomeScreen.png]]"
+
+#. type: Bullet: '  - '
+msgid "license: GPL-2+"
+msgstr ""
+
+#. type: Bullet: '  - '
+msgid "Copyright:"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Andreas Nilsson <nisses.mail@home.se>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Hylke Bons <h.bons@student.rug.nl>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Jakub Steiner <jimmac@novell.com>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Josef Vybíral <cornelius@vybiral.info>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Lapo Calamandrei <calamandrei@gmail.com>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Luca Ferretti <elle.uca@libero.it>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Ricardo González <rick@jinlabs.com>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Riccardo Buzzotta <raozuzu@yahoo.it>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Rodney Dawes <dobey@novell.com>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Tuomas Kuosmanen <tigert@gimp.org>"
+msgstr ""
+
+#. type: Bullet: '    - '
+msgid "2002-2008 Ulisse Perusin <uli.peru@gmail.com>"
+msgstr ""
+
+#. type: Bullet: '- '
+msgid "Forge JS library"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  - license: <details><summary>New BSD License (3-clause)</summary><pre>\n"
+"        New BSD License (3-clause)\n"
+"        Copyright (c) 2010, Digital Bazaar, Inc.\n"
+"        All rights reserved.\n"
+"        Redistribution and use in source and binary forms, with or without\n"
+"        modification, are permitted provided that the following conditions are met:\n"
+"            * Redistributions of source code must retain the above copyright\n"
+"              notice, this list of conditions and the following disclaimer.\n"
+"            * Redistributions in binary form must reproduce the above copyright\n"
+"              notice, this list of conditions and the following disclaimer in the\n"
+"              documentation and/or other materials provided with the distribution.\n"
+"            * Neither the name of Digital Bazaar, Inc. nor the\n"
+"              names of its contributors may be used to endorse or promote products\n"
+"              derived from this software without specific prior written permission.\n"
+"        THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS \"AS IS\" AND\n"
+"        ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED\n"
+"        WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE\n"
+"        DISCLAIMED. IN NO EVENT SHALL DIGITAL BAZAAR BE LIABLE FOR ANY\n"
+"        DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES\n"
+"        (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;\n"
+"        LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND\n"
+"        ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT\n"
+"        (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS\n"
+"        SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+"    </pre></details>\n"
+"  - Copyright:\n"
+"    - 2010 - present: Digital Bazaar, Inc.\n"
+msgstr ""
 
 #. type: Title =
 #, no-wrap
 msgid "Website"
 msgstr "Webseite"
+
+#. type: Plain text
+msgid "This website uses the following fonts:"
+msgstr ""
+
+#. type: Bullet: '- '
+msgid ""
+"[Source Sans 3](https://fonts.google.com/specimen/Source+Sans+3/license), "
+"copyright 2010&ndash;2020 [Adobe Systems Incorporated](http://"
+"www.adobe.com/), licensed under the [SIL Open Font License, Version 1.1]"
+"(https://openfontlicense.org/open-font-license-official-text/)."
+msgstr ""
+
+#. type: Bullet: '- '
+msgid ""
+"[Source Code Pro](https://fonts.google.com/specimen/Source+Code+Pro/"
+"license)  copyright 2010&ndash;2020 [Adobe Systems Incorporated](http://"
+"www.adobe.com/), licensed under the [SIL Open Font License, Version 1.1]"
+"(https://openfontlicense.org/open-font-license-official-text/)."
+msgstr ""
 
 #. type: Plain text
 msgid ""
@@ -145,28 +279,6 @@ msgstr "- Debian Logo: Copyright (c) 1999 Software in the Public Interest."
 
 #. type: Bullet: '- '
 msgid ""
-"Onion logo: registered trademark of The Tor Project, Inc.; the Tails project "
-"is authorized to use it under certain conditions; licensed under Creative "
-"Commons Attribution 3.0 United States License."
-msgstr ""
-"Onion Logo: Eingetragenes Warenzeichen von The Tor Project, Inc.; das Tails "
-"Projekt ist berechtigt, es unter bestimmten Bedingungen zu nutzen; "
-"lizensiert unter Creative Commons Attribution 3.0 United States License."
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [Forge](https://github.com/digitalbazaar/forge/), copyright Digital "
-#| "Bazaar, Inc."
-msgid ""
-"[Forge](https://github.com/digitalbazaar/forge/), copyright Digital Bazaar, "
-"Inc."
-msgstr ""
-"- [Forge](https://github.com/digitalbazaar/forge/), Copyright Digital "
-"Bazaar, Inc."
-
-#. type: Bullet: '- '
-msgid ""
 "The drawings on our [[Home|index]], [[About|about]], and [[Warnings|doc/"
 "about/warnings]] pages are licensed under the [Creative Commons Attribution-"
 "ShareAlike 4.0 International License](https://creativecommons.org/licenses/"
@@ -176,9 +288,9 @@ msgstr ""
 "Die Zeichnungen auf unseren Seiten [[Start|index]], [[Über|about]] und "
 "[[Warnungen|doc/about/warnings]] sind lizenziert unter der [Creative Commons "
 "Namensnennung - Weitergabe unter gleichen Bedingungen 4.0 International "
-"Lizenz](https://creativecommons.org/licenses/by-sa/4.0/), Urheberrecht "
-"[Andrés Fernández Cordón](https://anhdres.com/) ([[Quelle|lib/drawings.zip]] "
-"für Adobe Illustrator)."
+"Lizenz](https://creativecommons.org/licenses/by-sa/4.0/deed.de), "
+"Urheberrecht [Andrés Fernández Cordón](https://anhdres.com/) ("
+"[[Quelle|lib/drawings.zip]] für Adobe Illustrator)."
 
 #. type: Bullet: '- '
 msgid ""
@@ -189,7 +301,7 @@ msgstr ""
 "Alle [[Zeichnungen unserer Personas|contribute/personas]] sind lizenziert "
 "unter der [Creative Commons Namensnennung - Weitergabe unter gleichen "
 "Bedingungen 4.0 International Lizenz](https://creativecommons.org/licenses/"
-"by-sa/4.0/), Urheberrecht Thomas Verguet."
+"by-sa/4.0/deed.de), Urheberrecht Thomas Verguet."
 
 #. type: Bullet: '- '
 #, fuzzy
@@ -390,6 +502,26 @@ msgid ""
 msgstr ""
 "[[Befehlszeile|https://thenounproject.com/icon/command-line-39108]]: "
 "Öffentliches Domänenwerk, von Daniel Gamage."
+
+#, fuzzy
+#~| msgid ""
+#~| "- [Forge](https://github.com/digitalbazaar/forge/), copyright Digital "
+#~| "Bazaar, Inc."
+#~ msgid ""
+#~ "[Forge](https://github.com/digitalbazaar/forge/), copyright Digital "
+#~ "Bazaar, Inc."
+#~ msgstr ""
+#~ "- [Forge](https://github.com/digitalbazaar/forge/), Copyright Digital "
+#~ "Bazaar, Inc."
+
+#~ msgid ""
+#~ "Onion logo: registered trademark of The Tor Project, Inc.; the Tails "
+#~ "project is authorized to use it under certain conditions; licensed under "
+#~ "Creative Commons Attribution 3.0 United States License."
+#~ msgstr ""
+#~ "Onion Logo: Eingetragenes Warenzeichen von The Tor Project, Inc.; das "
+#~ "Tails Projekt ist berechtigt, es unter bestimmten Bedingungen zu nutzen; "
+#~ "lizensiert unter Creative Commons Attribution 3.0 United States License."
 
 #, fuzzy
 #~| msgid ""

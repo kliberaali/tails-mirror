@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-02-05 10:34+0100\n"
+"POT-Creation-Date: 2025-11-05 08:59+0000\n"
 "PO-Revision-Date: 2018-03-13 11:44+0000\n"
 "Last-Translator: emmapeel <emma.peel@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -26,7 +26,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<span class=\"application\">Onion Circuits</span> displays information about\n"
+"*Onion Circuits* displays information about\n"
 "the current Tor circuits and connections.\n"
 msgstr ""
 
@@ -72,7 +72,7 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img onion-circuits.png link=no]]\n"
+msgid "[[!img onion-circuits.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr ""
 
 #. type: Plain text
@@ -103,8 +103,8 @@ msgstr ""
 #. type: Bullet: '   - '
 msgid ""
 "Tor uses only 2 different relays as your entry guards, as a way of "
-"[protecting against *end-to-end correlation* attacks](https://support."
-"torproject.org/about/entry-guards/)."
+"[protecting against *end-to-end correlation* attacks](https://"
+"support.torproject.org/about-tor/how-tor-works/entry-guards/)."
 msgstr ""
 
 #. type: Bullet: '   - '
@@ -128,7 +128,7 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img doc/anonymous_internet/tor/tor.png link=\"no\" alt=\"Schematics of a connection to Tor with the client, the 3 relays, and the destination server.\"]]\n"
+msgid "[[!img doc/anonymous_internet/tor/tor.png link=\"no\" class=\"svg\" alt=\"Schematics of a connection to Tor with the client, the 3 relays, and the destination server.\"]]\n"
 msgstr ""
 
 #. type: Plain text

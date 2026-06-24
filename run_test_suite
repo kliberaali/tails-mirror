@@ -8,6 +8,7 @@ NAME=$(basename "${0}")
 
 GENERAL_DEPENDENCIES="
 cucumber
+dbus-x11
 devscripts
 dnsmasq-base
 ffmpeg
@@ -24,8 +25,11 @@ openssh-server
 ovmf
 pry
 python3-opencv
+python3-paramiko
 python3-pil
+python3-pydantic
 python3-slixmpp
+python3-tomli-w
 qemu-system-x86
 qrencode
 ruby-bindex
@@ -33,7 +37,6 @@ ruby-binding-of-caller
 ruby-guestfs
 ruby-json
 ruby-libvirt
-ruby-net-dns
 ruby-packetfu
 ruby-rb-inotify
 ruby-rspec
@@ -44,9 +47,11 @@ tcplay
 tesseract-ocr
 tesseract-ocr-eng
 tor
+tshark
 unclutter
 virt-viewer
 xdotool
+xfwm4
 xvfb
 "
 
@@ -55,8 +60,9 @@ MINIMUM_TOR_VERSION=0.4.4.6
 
 usage() {
     echo "Usage: $NAME [OPTION]... [--] [CUCUMBER_ARGS]...
-Sets up an appropriate environment and invokes cucumber. Note that this script
-must be run from the Tails source directory root.
+Sets up an appropriate environment and invokes cucumber.
+
+This script must be run from the root of the Tails source.
 
 Options for '@product' features:
   --allow-non-root   Normally the test suite must be run as root, but if you
@@ -67,14 +73,16 @@ Options for '@product' features:
                      its location during a scenario failure. This is useful if
                      you intend to serve the artifacts via the web, for
                      instance.
-  --capture          Captures failed scenarios into videos stored in the
-                     temporary directory (see --tmpdir below) using x264
-                     encoding. Requires x264.
-  --capture-all      Keep videos for all scenarios, including those that
-                     succeed (implies --capture).
+  --capture          Save video recordings of the system under test's screen,
+                     for failed scenarios, in the temporary directory
+                     (see --tmpdir). Requires x264.
+  --capture-all      Save video recording for all scenarios, including
+                     successful ones (implies --capture).
   --collect-always   Keep artifacts (logs, videos) even for successful scenarios
+  --extra-boot-options OPTIONS
+                     Add OPTIONS to the kernel cmdline
   --interactive-debugging
-                     On failure, pause test suite until pressing Enter. Also
+                     On failure, pause the test suite until pressing Enter. Also
                      offer the option to open an interactive Ruby shell (pry)
                      in the Cucumber world's context.
   --image-bumping-mode
@@ -93,7 +101,7 @@ Options for '@product' features:
                      Expect this to break many test cases.
   --late-patch
   --late-patch=FILE
-                     Copies files into the VM before running the test suite,
+                     Copy files into the VM before running the test suite,
                      which often can avoid a rebuild.
                      FILE is a text file where each line contains tab-separated
                      source and destination. If only a source is given, it is
@@ -104,7 +112,7 @@ Options for '@product' features:
                      config/chroot_local-includes that have changed since the
                      commit the system under testing was built from, including
                      untracked files.
-  --early-patch      Boots the system with the \"early_patch=umount\" cmdline option,
+  --early-patch      Boot the system with the \"early_patch=umount\" cmdline option,
                      so all changes since the commit the system under testing was
                      built from are copied in, including untracked, unstaged, and
                      uncommitted changes.
@@ -115,27 +123,22 @@ Options for '@product' features:
                      failure screenshots, pcap files and disk images
                      (default is TMPDIR in the environment, and if unset,
                      /tmp/TailsToaster).
-  --view             Shows the test session in a windows. Requires x11vnc
-                     and tigervnc-viewer.
+  --(no-)view        Display the system under test's screen in a separate
+                     window. Requires x11vnc and tigervnc-viewer.
   --view-interact    The test session can be \"touched\". For debugging purposes
                      only.
-  --vnc-server-only  Starts a VNC server for the test session. Requires x11vnc.
+  --vnc-server-only  Start a VNC server for the test session. Requires x11vnc.
   --iso IMAGE        Test '@product' features using IMAGE.
   --old-iso IMAGE    For some '@product' features (e.g. usb_install) we need
-                     an older version of Tails, which this options sets to
-                     IMAGE. If none is given, it defaults to the same IMAGE
-                     given by --iso, which will be good enough for most testing
-                     purposes.
+                     an older version of Tails, which this option specifies.
+                     If this option is not used, the test suite defaults
+                     to the image passed to --iso.
 
 Note that '@source' features has no relevant options.
 
 CUCUMBER_ARGS can be used to specify which features to be run, but also any
 cucumber option, although then you must pass \`--\` first to let this wrapper
-script know that we're done with *its* options. For debugging purposes, a
-'debug' formatter has been added so pretty debugging can be enabled with
-\`--format debug\`. You could even combine the default (pretty) formatter with
-pretty debugging printed to a file with \`--format pretty --format debug
---out debug.log\`.
+script know that we're done with *its* options.
 "
 }
 
@@ -174,18 +177,6 @@ check_tor_version() {
     fi
 }
 
-check_virt_viewer_version() {
-    local version
-    version="$(dpkg-query --show --showformat='${VERSION}' virt-viewer)"
-    if dpkg --compare-versions "${version}" ge 10.0; then
-        if ! echo "${version}" | grep -q 'tails$'; then
-            error 'Please install virt-viewer from the isotester-bookworm APT suite' \
-                '(instructions: https://tails.net/contribute/release_process/test/setup/' \
-                'details: https://gitlab.tails.boum.org/tails/tails/-/issues/19064)'
-        fi
-    fi
-}
-
 display_in_use() {
     [ -e "/tmp/.X${1#:}-lock" ] || [ -e "/tmp/.X11-unix/X${1#:}" ]
 }
@@ -213,6 +204,23 @@ start_xvfb() {
         sleep 1
     done
     echo "Virtual X framebuffer started on display ${TARGET_DISPLAY}"
+    # Start an X11 Window Manager to get a more standard environment
+    # compared to a WM-less one. Some tools don't work without a WM
+    # (e.g. wmctrl) and some misbehave (e.g. virt-viewer 10.0-11.0
+    # doesn't hide the header bar in full-screen mode).
+    if [ -n "${SUDO_COMMAND:-}" ]; then
+        # When this script is started with sudo then xfwm4 fails to
+        # start, complaining about "Xfconf could not be initialized"
+        # and "Missing data from default files", which is avoided if
+        # started like this:
+        XFWM4_WRAPPER="sudo --user=$USER --login --"
+    else
+        XFWM4_WRAPPER=""
+    fi
+    if [ -z "${DBUS_SESSION_BUS_ADDRESS:-}" ]; then
+        XFWM4_WRAPPER="${XFWM4_WRAPPER} dbus-launch --"
+    fi
+    ${XFWM4_WRAPPER} xfwm4 --display="$TARGET_DISPLAY" 2>/dev/null &
     # Hide the mouse cursor so it won't be in the way when we are
     # trying to match images.
     unclutter -display "$TARGET_DISPLAY" -root -idle 0.1 >/dev/null 2>&1 &
@@ -267,7 +275,7 @@ EARLY_PATCH=${EARLY_PATCH-}
 EXTRA_BOOT_OPTIONS=${EXTRA_BOOT_OPTIONS-}
 ALL_TESTS=${ALL_TESTS-}
 
-LONGOPTS="allow-non-root,artifacts-base-uri:,view,view-interact,vnc-server-only,capture,capture-all,collect-always,help,tmpdir:,keep-chutney,keep-snapshots,disable-chutney,late-patch::,early-patch,extra-boot-options:,all-tests,iso:,old-iso:,interactive-debugging,image-bumping-mode"
+LONGOPTS="allow-non-root,artifacts-base-uri:,view,no-view,view-interact,vnc-server-only,capture,capture-all,collect-always,help,tmpdir:,keep-chutney,keep-snapshots,disable-chutney,late-patch::,early-patch,extra-boot-options:,all-tests,iso:,old-iso:,interactive-debugging,image-bumping-mode"
 OPTS=$(getopt -o "" --longoptions $LONGOPTS -n "${NAME}" -- "$@")
 eval set -- "$OPTS"
 while [ $# -gt 0 ]; do
@@ -286,6 +294,11 @@ while [ $# -gt 0 ]; do
         VNC_VIEWER=yes
         VNC_VIEWER_VIEWONLY=yes
         VNC_SERVER=yes
+        ;;
+    --no-view)
+        VNC_VIEWER=
+        VNC_VIEWER_VIEWONLY=
+        VNC_SERVER=
         ;;
     --view-interact)
         VNC_VIEWER=yes
@@ -344,7 +357,7 @@ while [ $# -gt 0 ]; do
         export EXTRA_BOOT_OPTIONS="$1"
         ;;
     --all-tests)
-        ALL_TESTS="yes"
+        export ALL_TESTS="yes"
         ;;
     --tmpdir)
         shift
@@ -383,7 +396,6 @@ fi
 # shellcheck disable=SC2086
 check_dependencies ${GENERAL_DEPENDENCIES}
 check_tor_version
-check_virt_viewer_version
 
 TARGET_DISPLAY=$(next_free_display)
 
@@ -396,40 +408,7 @@ if [ -n "${VNC_VIEWER:-}" ]; then
     start_vnc_viewer
 fi
 
-TAGS_ARGS=""
-if [ -n "${JENKINS_URL:-}" ]; then
-    . auto/scripts/utils.sh
-
-    ## Branch names suffixes, which trigger different test suite behaviors, are documented in
-    ## wiki/src/contribute/release_process/test/automated_tests.mdwn
-    ## Prefixes, which are about both build & tests, are documented in
-    ## wiki/src/contribute/git.mdwn
-
-    if echo "${GIT_BRANCH}" | grep -q -E '[+-]real-Tor$'; then
-        export DISABLE_CHUTNEY="yes"
-        TAGS_ARGS="--tag @supports_real_tor"
-    # The current Git state may not reflect the state at the time the
-    # upstream job was started (e.g. since then we git fetch + git
-    # reset --hard) so we trust the Git state described in Jenkins'
-    # environment variables instead.
-    elif echo "${GIT_BRANCH}" | grep -q -E '[+-]force-all-tests$' ||
-        git_on_a_tag ||
-        [ "${GIT_BRANCH#origin/}" = feature/bookworm ] ||
-        [ "${GIT_BRANCH#origin/}" = testing ] ||
-        [ "${GIT_BRANCH#origin/}" = devel ] ||
-        [ -n "${ALL_TESTS:-}" ]; then
-        TAGS_ARGS=""
-    else
-        TAGS_ARGS="${TAGS_ARGS} --tag ~@fragile --tag ~@skip_by_default"
-    fi
-    if [ "${UPSTREAMJOB_GIT_COMMIT}" != "${UPSTREAMJOB_GIT_BASE_BRANCH_HEAD}" ] &&
-        git_only_doc_changes_since "${UPSTREAMJOB_GIT_BASE_BRANCH_HEAD}"; then
-        TAGS_ARGS="${TAGS_ARGS} --tag @doc"
-    fi
-fi
-
 export USER_DISPLAY="${DISPLAY:-}"
 export DISPLAY=${TARGET_DISPLAY}
 
-# shellcheck disable=SC2086
-cucumber --expand ${TAGS_ARGS} "${@}"
+./bin/ci-configuration run-test -- "$@"

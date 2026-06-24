@@ -1,3 +1,6 @@
+CHUTNEY_DATA_DIR = "#{$config['TMPDIR']}/chutney-data".freeze
+CHUTNEY_NETWORK_DEFINITION = "#{GIT_DIR}/features/chutney/test-network".freeze
+
 class ChutneyBootstrapFailure < StandardError
 end
 
@@ -17,34 +20,30 @@ def chutney_status_log(cmd)
              'waiting for bootstrap (might take a few minutes)'
            when 'done'
              'started!'
+           when 'failed'
+             'failed to bootstrap despite retrying, aborting run'
            else
              return
            end
   debug_log("Chutney Tor network simulation: #{action} ...")
 end
 
-def chutney_env
-  {
-    'CHUTNEY_LISTEN_ADDRESS' => $vmnet.bridge_ip_address.to_s,
-    'CHUTNEY_DATA_DIR'       => "#{$config['TMPDIR']}/chutney-data",
-    # The default value (60s) is too short for "chutney wait_for_bootstrap"
-    # to succeed reliably.
-    'CHUTNEY_START_TIME'     => ENV['CHUTNEY_START_TIME'] || '600',
-    'CHUTNEY_TOR_SANDBOX'    => '0',
-  }
+def chutney_disable_info_level_logging
+  Dir.glob("#{CHUTNEY_DATA_DIR}/nodes/*/torrc") do |torrc_path|
+    File.write(torrc_path, File.read(torrc_path).gsub(/^Log info .*$/, ''))
+  end
 end
 
-def chutney_cmd(cmd, **opts)
+def chutney_cmd(cmd, *args, **opts)
   chutney_script = "#{GIT_DIR}/features/scripts/chutney"
-  network_definition = "#{GIT_DIR}/features/chutney/test-network"
   chutney_status_log(cmd)
   cmd = 'stop' if cmd == 'stop_old'
-  cmd_helper([chutney_script, cmd, network_definition], env: chutney_env, **opts)
+  cmd_helper([chutney_script, '--data-dir', CHUTNEY_DATA_DIR, cmd, *args], **opts)
 end
 
 def chutney_data_dir_cleanup
-  if File.directory?(chutney_env['CHUTNEY_DATA_DIR'])
-    FileUtils.rm_r(chutney_env['CHUTNEY_DATA_DIR'])
+  if File.directory?(CHUTNEY_DATA_DIR)
+    FileUtils.rm_r(CHUTNEY_DATA_DIR)
   end
 end
 
@@ -52,7 +51,7 @@ def chutney_processes_match_args
   [
     '--full',
     '--exact',
-    "tor -f #{chutney_env['CHUTNEY_DATA_DIR']}/nodes.*/.*/torrc (--quiet|--hush)",
+    "tor -f #{CHUTNEY_DATA_DIR}/nodes.*/.*/torrc (--quiet|--hush)",
   ]
 end
 
@@ -62,6 +61,15 @@ rescue CommandFailed
   false
 else
   true
+end
+
+def wait_until_chutney_is_working
+  assert_not_nil($chutney_bootstraping)
+  chutney_status_log('wait_for_bootstrap')
+  $chutney_bootstraping.lock
+  raise $chutney_bootstrap_failure unless $chutney_bootstrap_failure.nil?
+ensure
+  $chutney_bootstraping.unlock
 end
 
 def kill_chutney_processes(sigkill: false)
@@ -88,7 +96,7 @@ def clean_up_old_chutney_processes
   # are about to use. If chutney's data dir also was removed, this
   # will prevent chutney from starting the network unless the tor
   # processes are killed manually.
-  if File.directory?(chutney_env['CHUTNEY_DATA_DIR'])
+  if File.directory?(CHUTNEY_DATA_DIR)
     begin
       chutney_cmd('stop_old')
       return unless chutney_processes_running?
@@ -111,39 +119,42 @@ def initialize_chutney
   # setup can be used throughout the same test suite run.
   return if $chutney_initialized
 
+  recovering_chutney = KEEP_CHUTNEY && File.directory?(CHUTNEY_DATA_DIR)
   clean_up_old_chutney_processes
-  if KEEP_CHUTNEY
+  if recovering_chutney
     # We sometimes look for strings in the Chutney nodes' logs so we
     # clear them so previous runs do not affect the current one.
     Dir.glob("#{$config['TMPDIR']}/chutney-data/nodes/*/notice.log") do |log|
       FileUtils.rm_f(log)
     end
-    begin
-      chutney_cmd('start')
-    rescue CommandFailed => e
-      if File.directory?(chutney_env['CHUTNEY_DATA_DIR'])
-        raise e, %{#{e.message}
+  else
+    chutney_data_dir_cleanup
+    chutney_cmd(
+      'init',
+      '--net-from-script-path', CHUTNEY_NETWORK_DEFINITION,
+      '--listen-address', $vmnet.bridge_ip_address.to_s
+    )
+    chutney_cmd('configure')
+    chutney_disable_info_level_logging
+  end
+  begin
+    chutney_cmd('start')
+  rescue CommandFailed => e
+    raise e unless recovering_chutney
+
+    raise e, %{#{e.message}
 
 Note: You are running with --keep-snapshots or --keep-chutney, but Chutney
 failed to start with its current data directory. To recover you likely
 want to delete Chutney's data directory and all test suite snapshots:
 
-    sudo rm -r #{chutney_env['CHUTNEY_DATA_DIR']}
+    sudo rm -r #{CHUTNEY_DATA_DIR}
 
     for snapshot in $(virsh snapshot-list --name TailsToaster); do
       virsh snapshot-delete TailsToaster --snapshotname "${snapshot}"
     done
 
 }
-      else
-        chutney_cmd('configure')
-        chutney_cmd('start')
-      end
-    end
-  else
-    chutney_data_dir_cleanup
-    chutney_cmd('configure')
-    chutney_cmd('start')
   end
 
   at_exit do
@@ -151,22 +162,39 @@ want to delete Chutney's data directory and all test suite snapshots:
     chutney_data_dir_cleanup unless KEEP_CHUTNEY
   end
 
+  Thread.new do
+    ensure_chutney_bootstraps
+  rescue StandardError => e
+    chutney_status_log('failed')
+    $chutney_bootstrap_failure = e
+  end
+
   $chutney_initialized = true
 end
 # rubocop:enable Metrics/MethodLength
 
-def wait_until_chutney_is_working
-  return if $chutney_working
+# rubocop:disable Metrics/AbcSize
+def ensure_chutney_bootstraps
+  return unless $chutney_bootstraping.nil?
 
-  initialize_chutney
+  $chutney_bootstraping = Mutex.new
+  $chutney_bootstraping.lock
 
-  # Documentation: submodules/chutney/README, "Waiting for the network" section
+  restart_chutney = proc do
+    debug_log('Chutney failed to bootstrap, retrying...')
+    chutney_cmd('stop')
+    chutney_cmd('start')
+  end
+
   begin
-    chutney_cmd('wait_for_bootstrap', suppress_output: true)
-  rescue CommandFailed => e
+    retry_action(2, recovery_proc: restart_chutney) do
+      # Documentation: submodules/chutney/README, "Waiting for the network" section
+      chutney_cmd('wait_for_bootstrap', output_in_exception: false)
+    end
+  rescue MaxRetriesFailure => e
     # The output from this command is massive, so let's just keep the
     # last status report from the failed command's output.
-    message = "#{e.message}\n#{e.command_output[/^Bootstrap failed:.*/m]}"
+    message = "#{e.cause.message}\n#{e.cause.command_output[/^Bootstrap failed:.*/m]}"
     raise ChutneyBootstrapFailure, message
   end
 
@@ -193,11 +221,11 @@ def wait_until_chutney_is_working
 
       log = File.read("#{node_path}/notice.log")
       unless log[/Self-testing indicates your ORPort .* is reachable from the outside/]
-        raise
+        raise 'Chutney bridge: ORPort not reachable yet'
       end
 
       if torrc[/^ServerTransportListenAddr/] && !log['Registered server transport']
-        raise
+        raise 'Chutney bridge: server transport not registered yet'
       end
     end
     true
@@ -205,7 +233,10 @@ def wait_until_chutney_is_working
 
   chutney_status_log('done')
   $chutney_working = true
+ensure
+  $chutney_bootstraping.unlock
 end
+# rubocop:enable Metrics/AbcSize
 
 def configure_simulated_Tor_network # rubocop:disable Naming/MethodName
   # At the moment this function essentially assumes that we boot with 'the
@@ -286,8 +317,9 @@ def finalize_simulated_Tor_network_configuration # rubocop:disable Naming/Method
   # Since we use a simulated Tor network (via Chutney) we have to
   # switch to its default bridges.
   default_bridges_path = '/usr/share/tails/tca/default_bridges.txt'
-  $vm.file_overwrite(default_bridges_path, '')
-  chutney_bridges('obfs4', chutney_tag: 'defbr').each do |bridge|
-    $vm.file_append(default_bridges_path, bridge[:line])
-  end
+  bridges = chutney_bridges('obfs4', chutney_tag: 'defbr')
+  $vm.file_overwrite(
+    default_bridges_path,
+    bridges.map { |l| l[:line] }
+  )
 end

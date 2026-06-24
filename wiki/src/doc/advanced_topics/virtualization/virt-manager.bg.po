@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-05-02 21:29+0000\n"
+"POT-Creation-Date: 2026-03-31 22:07+0000\n"
 "PO-Revision-Date: 2024-10-20 20:09+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: \n"
@@ -61,7 +61,7 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "<p>The following instructions have been tested on Debian 12 (Bookworm).</p>\n"
+msgid "<p>The following instructions have been tested on Debian 13 (Trixie).</p>\n"
 msgstr ""
 
 #. type: Title =
@@ -119,21 +119,13 @@ msgid "Installation"
 msgstr ""
 
 #. type: Plain text
-msgid "To install *virt-manager* in Debian, execute the following command:"
+msgid ""
+"To install *virt-manager* in Debian or Ubuntu, execute the following command:"
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
 msgid "<p class=\"command\">sudo apt install virt-manager libvirt-daemon-system</p>\n"
-msgstr ""
-
-#. type: Plain text
-msgid "To install *virt-manager* in Ubuntu, execute the following command:"
-msgstr ""
-
-#. type: Plain text
-#, no-wrap
-msgid "<p class=\"command\">sudo apt install virt-manager libvirt-bin qemu-kvm</p>\n"
 msgstr ""
 
 #. type: Title =
@@ -159,9 +151,8 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid ""
-"To create a new virtual machine, choose <span class=\"menuchoice\"> <span "
-"class=\"guimenu\">File</span>&nbsp;▸ <span class=\"guimenuitem\">New Virtual "
-"Machine</span></span>."
+"To create a new virtual machine, choose <b>File&nbsp;▸ New Virtual Machine</"
+"b>."
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -174,7 +165,7 @@ msgstr ""
 
 #. type: Bullet: '   1. '
 msgid ""
-"**Choose ISO image**, then **Browse...**, and **Browse Local** to browse for "
+"Select the **Browse** button and then the **Browse Local** button to choose "
 "the ISO image that you want to start from."
 msgstr ""
 
@@ -183,14 +174,14 @@ msgid ""
 "Unselect **Automatically detected from the installation media / source**."
 msgstr ""
 
-#. type: Bullet: '   1. '
+#. type: Bullet: '   3. '
 msgid ""
-"Specify **Debian 11** in the field **Choose the operating system you are "
+"Enter **Debian 13** in the field **Choose the operating system you are "
 "installing**."
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "In *step 3*, allocate at least 2048 MB of RAM."
+msgid "In *step 3*, allocate at least 3072 MB of memory."
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -212,26 +203,24 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"If you get the error message \"<span class=\"guilabel\">Error starting\n"
-"domain: Requested operation is not valid: network 'default' is not\n"
-"active</span>\", then try to start the default virtual network:\n"
+"If you get the error message\n"
+"\"<b>Error starting domain: Requested operation is not valid: network 'default' is not active</b>\",\n"
+"then try to start the default virtual network:\n"
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
 msgid ""
 "<ol>\n"
-"<li>Click on <span class=\"guilabel\">QEMU/KVM - Not Connected</span>.</li>\n"
-"<li>Choose <span class=\"menuchoice\">\n"
-"    <span class=\"guimenu\">Edit</span>&nbsp;▸\n"
-"    <span class=\"guimenuitem\">Connection details</span></span> to\n"
-"    administer the connection to your local\n"
-"    <span class=\"application\">QEMU</span> system.</li>\n"
-"<li>Click on <span class=\"guilabel\">Virtual Networks</span> tab, then\n"
-"    select the <span class=\"guilabel\">default</span> virtual network in\n"
+"<li>Click on <b>QEMU/KVM - Not Connected</b>.</li>\n"
+"<li>Choose <b>Edit&nbsp;▸ Connection details</b>\n"
+"    to administer the connection to your local\n"
+"    <i>QEMU</i> system.</li>\n"
+"<li>Click on <b>Virtual Networks</b> tab, then\n"
+"    select the <b>default</b> virtual network in\n"
 "    the left pane.</li>\n"
 "<li>Click on the [[!img lib/media-playback-start.png alt=\"Start Network\"\n"
-"    link=no class=symbolic]] icon on the bottom of the left pane to\n"
+"    link=\"no\" class=\"symbolic\"]] icon on the bottom of the left pane to\n"
 "    start the default virtual network.</li>\n"
 "</ol>\n"
 msgstr ""
@@ -288,8 +277,18 @@ msgstr ""
 
 #. type: Bullet: '   1. '
 msgid ""
-"Choose **Browse...**, and **Browse Local** to browse for the USB image that "
-"you want to start from."
+"Select the **Browse** button and then the **Browse Local** button to choose "
+"the USB image that you want to start from."
+msgstr ""
+
+#. type: Bullet: '   1. '
+msgid ""
+"Specify **Debian 13** in the field **Choose the operating system you are "
+"installing**."
+msgstr ""
+
+#. type: Bullet: '1. '
+msgid "In *step 3*, allocate at least 3072 MB of RAM."
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -321,7 +320,7 @@ msgid "Expand the **Advanced options**."
 msgstr ""
 
 #. type: Bullet: '   1. '
-msgid "Enable **Removable**."
+msgid "Select **Removable**."
 msgstr ""
 
 #. type: Bullet: '   1. '
@@ -403,8 +402,8 @@ msgstr ""
 
 #. type: Plain text
 msgid ""
-"You can also disconnect the original ISO image and start directly from the "
-"USB stick once Tails is already installed on it. To do so:"
+"You can also remove the original ISO image and start directly from the USB "
+"stick once Tails is already installed on it. To do so:"
 msgstr ""
 
 #. type: Bullet: '  1. '
@@ -418,7 +417,7 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '  1. '
-msgid "Click on the **Disconnect** button in the right pane."
+msgid "Select **Remove** in the right pane."
 msgstr ""
 
 #. type: Bullet: '  1. '

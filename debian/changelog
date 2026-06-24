@@ -1,8 +1,4293 @@
-tails (6.17) UNRELEASED; urgency=medium
+tails (7.10) UNRELEASED; urgency=medium
 
   * Dummy entry for next release.
 
- -- anonym <anonym@riseup.net>  Thu, 29 May 2025 10:25:19 +0200
+ -- boyska <boyska@riseup.net>  Thu, 18 Jun 2026 13:36:12 +0200
+
+tails (7.9) unstable; urgency=medium
+
+  * Upgrade to Tor Browser 15.0.16 based on Firefox ESR  140.12 (tails/tails!3070)
+
+    Closes issues:
+      - Upgrade to Tor Browser 15.0.16 based on Firefox ESR  140.12 (tails/tails#21619)
+      - Refresh `about:tor` patches for Tails 7.9 (tails/tails#21620)
+
+    Commits:
+      - Fetch Tor Browser from our own archive
+      - Drop obsolete case
+      - Upgrade Tor Browser to 15.0.16-build1 (refs: tails#21619)
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.12.0esr-15.0-1-build1
+      - CI: run all tests for 21619-tor-browser-15.0.16
+
+  * tails-uefi-ca-detect relies on DB, not KEK (tails/tails!3062)
+
+    Closes issues:
+      - Check for old UEFI CA encourages some users to disable Secure Boot for no
+        reason (tails/tails#21643)
+
+    Commits:
+      - tails-uefi-ca-detect relies on DB, not KEK
+
+  * Test suite: remove DVD when setting a disk boot device (tails/tails!3074)
+
+    Closes issues:
+      - Test suite: step 'Tails is running from USB drive "temp"' is fragile
+        (tails/tails#21578)
+
+    Commits:
+      - Test suite: don't raise when attempting to empty an already empty DVD drive
+      - Test suite: remove DVD when setting a disk boot device
+
+  * Test suite: wait until "Installed" tab is ready before interacting
+    (tails/tails!3073)
+
+    Closes issues:
+      - Test suite: GNOME Software interactions are fragile due to timing of loading
+        screens vs. test suite actions (tails/tails#21653)
+
+    Commits:
+      - Test suite: wait until "Installed" tab is ready before interacting
+
+  * Update "debian" APT snapshot to 2026061501 (tails/tails!3071)
+
+    Closes issues:
+      - needed-package-updates: firmware-nonfree 20260410-1 → 20260519-1~bpo13+1
+        (tails/tails#21655)
+
+    Commits:
+      - Update "debian" APT snapshot to 2026061501
+
+  * Restart GNOME Software whenever the Flatpak persistence storage feature is
+    enabled from amnesia's GNOME session (tails/tails!3068)
+
+    Commits:
+      - GNOME Softare: fix issue that made "Install" button turn to "Uninstall" instead
+        of "Open"
+
+  * GitLab CI: use tpo/tpa/base-images/debian:* instead of sysadmin-team/container-
+    images/debian:* (tails/tails!3064)
+
+    Commits:
+      - Point to container images policy
+      - GitLab CI: use tpo/tpa/base-images/debian:* instead of sysadmin-team/container-
+        images/debian:*
+      - Update comment to match current policy
+
+  * post-RM doc update (tails/tails!3056)
+
+    Commits:
+      - Revert "Avoid the need for rsync.lizard to slowly download IUKs from Jenkins"
+      - Don't rely on implementation details and ensure we don't skip a step
+      - Be clearer
+      - Avoid the need for rsync.lizard to slowly download IUKs from Jenkins
+      - Bring back Thunderbird testing frequency
+      - Fix typo
+      - disable CI for this branch
+      - copying images has progress info
+      - doc how to copyy images fast despite network slowness
+      - optimized IUK verification
+      - clarify when Thunderbird should be tested
+      - make the progress bar more handy
+      - update expected time
+      - leave less space to doubt
+      - I have seen instances taking 5 minutes
+
+  * Remove obsolete transitional APT pinning (tails/tails!3050)
+
+    Commits:
+      - Remove obsolete transitional APT pinning
+
+  * Support installing Flatpak apps (guarded by feature flag) (tails/tails!3009)
+
+    Closes issues:
+      - Implement support for Flatpak apps installation over Tor in Tails (P202 1.1)
+        (tails/tails#21548)
+      - Develop automated integration tests for managing Flatpak apps (P202 1.4)
+        (tails/tails#21551)
+      - Tor TransPort has no isolation flags (tails/tails#6378)
+
+    Commits:
+      - Flatpak design doc: explain why GNOME Software must start after Tor has
+        bootstrapped
+      - Move the real flatpak and gnome-software out of $PATH
+      - flatpak wrapper: do Tor stream isolation
+      - Test suite: make step work when no alert is showing
+      - Test suite: refactor
+      - Build system: make apt-cacher-ng treat .flatpakrepo files as volatile
+      - Test suite: verify that killed Flatpaks are killed
+      - Don't convert Type of gnome-software.service
+      - Add shell guardrail
+      - GNOME Software wrapper: set textdomain to make translations work
+      - Test suite: improve scenario name
+      - Test suite: do proper inclusion check instead of using a regex
+      - Test suite: double timeout when waiting for Flatpak apps to install
+      - Persistence design doc: document feature states
+      - Test suite: start Flatpaks apps with launch_app()
+      - Test suite: start GNOME Software without D-Bus ping
+      - gtk-abspath-launch: add option to not send D-Bus ping
+      - Test suite: test the GNOME Software only starts when we want it to
+      - Prevent some ways GNOME Software can be started before Tor has bootstrapped
+      - Test suite: ensure that there's no Tor leaks when installing Flatpak apps
+      - Test suite: reliably start Flatpaks
+      - flatpak: don't treat flatpak processes as conflicting with the Flatpak
+        persistence feature
+      - Test suite: temporarily (?) drop GNOME Software as conflicting app for Flatpak
+        persistence feature
+      - Rubocop: ignore Layout/LineLength for snapshots' parent_checkpoint
+      - flatpak: unconditionally enable Flathub for the live user
+      - Test suite: work around GNOME Software not fetching updates in Tails
+      - Appease rubocop
+      - shfmt
+      - Flatpak design doc: document a few more conclusions
+      - Design doc: update transparent proxying setup
+      - Flatpak design doc: add skeleton
+      - Test suite: add scenario for installing, running and uninstalling a Flatpak
+      - Test suite: adapt permission/ownership check for Flatpak persistence feature
+      - Test suite: ensure that gnome-software-plugin-deb is not installed
+      - Test suite: improve code handling kernel cmdline
+      - Test suite: adjust for reintroduction of transparent proxying
+      - Hide the GNOME Software .desktop entry unless the flatpak feature flag is
+        enabled
+      - Appease ruff: UP007
+      - flatpak: enable the Flathub repo for the live user when the Flatpak persistence
+        feature is activated
+      - Build system: refactor code for cached apt-cacher-ng https fetch
+      - tor: use same stream isolation options for TransPort as the default SocksPort
+      - flatpak: mask flatpak persistence feature unless feature flag is set
+      - tps: add machinery for masking persistence features
+      - tps: add Flatpak persistence feature (refs: tails#21566)
+      - Enable transparent proxying through tor for the live user
+      - Disable the GNOME Software search provider for GNOME Shell
+      - flatpak: proxy through tor
+      - Install GNOME Software but only with the Flatpak plugin
+
+ -- Tails developers <foundations@tails.net>  Wed, 17 Jun 2026 12:44:09 +0200
+
+tails (7.8.1) unstable; urgency=medium
+
+  * Upgrade tor to 0.4.9.9 (tails/tails!3046)
+
+    Closes issues:
+      - Upgrade tor to 0.4.9.9 (tails/tails#21631)
+
+    Commits:
+      - Upgrade tor to 0.4.9.9
+      - Set this branch to run all tests
+
+  * Unsafe Browser: reset TTL to the default Linux value (tails/tails-private!8)
+
+    Commits:
+      - Unsafe Browser: reset TTL to the default Linux value
+
+  * Let Debian security update supersede our temporary yelp custom package
+    (tails/tails!3047)
+
+    Closes issues:
+      - Let Debian security update supersede our temporary yelp custom packages
+        (tails/tails#21636)
+
+    Commits:
+      - Let Debian security update supersede our temporary yelp custom package
+
+  * CI: ignore irrelevant carl9170fw 1.9.9-690-gc6e7ab0-0.2 update
+    (tails/tails!3042)
+
+    Closes issues:
+      - needed-package-updates: carl9170fw 1.9.9-690-gc6e7ab0-0.1 →
+        1.9.9-690-gc6e7ab0-0.2 (tails/tails#21634)
+
+    Commits:
+      - CI: ignore irrelevant carl9170fw 1.9.9-690-gc6e7ab0-0.2 update
+
+  * Design doc: add tooling to review links to closed issues and do the first pass
+    (tails/tails!3041)
+
+    Closes issues:
+      - Regularly review links to closed issues in design doc (tails/tails#21630)
+
+    Commits:
+      - Set default target directory for better ergonomics
+      - Use code pattern that's easier to reason about
+      - Fix typos
+      - shfmt
+      - Design doc: update or remove references to fixed problems
+      - Design doc: update broken links
+      - Design doc: remove obsolete plans for future work
+      - closed-issues-linked-from-website: ignore legit links
+      - Design doc: remove obsolete "XXX"
+      - closed-issues-linked-from-website: support ignoring a list of issues
+      - closed-issues-linked-from-website: also support checking the design doc
+
+  * Ensure we eventually disclose security vulnerabilities as per our policy
+    (tails/tails!3036)
+
+    Commits:
+      - Give the RM an escape route
+      - Remove now-duplicate work that we haven't been doing consistently
+      - Ensure we eventually disclose security vulnerabilities as per our policy
+
+  * Stop installing tcpdump (tails/tails!3034)
+
+    Closes issues:
+      - Stop installing tcpdump (tails/tails#21618)
+
+    Commits:
+      - Manual QA: install tcpdump when needed
+      - Stop installing tcpdump
+
+  * Let Debian security updates supersede our temporary evince, haveged, and
+    libgcrypt20 custom packages (tails/tails!3032)
+
+    Closes issues:
+      - Let Debian security updates supersede our temporary evince, haveged, and
+        libgcrypt20 custom packages (tails/tails#21615)
+
+    Commits:
+      - Let Debian security updates supersede our temporary evince, haveged, and
+        libgcrypt20 custom packages
+
+  * Test suite: drop warning from Net::DNS monkeypatch (tails/tails!3030)
+
+    Commits:
+      - Test suite: drop warning from Net::DNS monkeypatch
+
+  * Add issue template for team sprint (tails/tails!3026)
+
+    Commits:
+      - Add issue template for team sprint
+
+  * Release process: post-7.8 improvements (tails/tails!3025)
+
+    Commits:
+      - Remove busywork
+      - Release process: deduplicate and add missing steps
+      - Fix spelling
+      - Remove superfluous "set -x"
+      - Fix typos
+      - Release process: assume unprivileged user namespaces are enabled
+
+ -- Tails developers <foundations@tails.net>  Wed, 03 Jun 2026 12:58:13 +0200
+
+tails (7.8) unstable; urgency=medium
+
+  * Upgrade to Tor Browser 15.0.14 (tails/tails!3017)
+
+    Closes issues:
+      - Upgrade to Tor Browser based on Firefox ESR 140.11 (tails/tails#21537)
+
+    Commits:
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.11.0esr-15.0-1-build3
+      - Update instructions for importing changes from the official Mozilla Firefox
+        Flatpak
+      - Upgrade Tor Browser to 15.0.14-build1 (refs: tails#21537)
+      - CI: run all tests for 21537-tor-browser-15.0.14
+
+  * Mitigate the Fragnesia Linux kernel LPE (tails/tails!3000)
+
+    Closes issues:
+      - Fragnesia (Linux LPE) (tails/tails#21601)
+
+    Commits:
+      - Generalize blocklisting of esp4, esp6, and rxrpc
+      - Mitigate the Drity Frag Linux kernel LPE
+
+  * Mitigate Flatpak Sandbox Escape via Yelp (tails/tails!3015)
+
+    Closes issues:
+      - Flatpak Sandbox Escape via Yelp (tails/tails#21584)
+
+    Commits:
+      - Upgrade yelp to 42.2-4tails1 (refs: tails#21584)
+
+  * Fix CVE-2026-46529 (evince), CVE-2026-41989 (libgcrypt20),
+    and CVE-2026-41054 (haveged) (tails/tails!3020)
+
+  * Only ask users to update the Secure Boot CA if Secure Boot is enabled
+    (tails/tails!2972)
+
+    Closes issues:
+      - Confusing notifications about updating the Secure Boot CA while Secure Boot is
+        disabled (tails/tails#21539)
+
+    Commits:
+      - ruff format
+      - detects booting from MBR as SECURE_BOOT_DISABLED
+      - tests for SECURE_BOOT_DISABLED
+      - Stop interpreting mokutil failure as SECURE_BOOT_DISABLED
+      - be more explicit about cases which need no user action
+      - actually check if secure boot is disabled
+
+  * Upgrade to Trixie 13.5 (tails/tails!3014)
+
+    Closes issues:
+      - Upgrade to Trixie 13.5 (tails/tails#21170)
+
+    Commits:
+      - CI: run all tests
+      - Upgrade to Trixie 13.5
+
+  * WhisperBack reports installed Flatpak apps and runtimes (tails/tails!3006)
+
+    Closes issues:
+      - Add Flatpak support to WhisperBack (P202 1.3) (tails/tails#21550)
+
+    Commits:
+      - add empty lines to improve readability
+      - also report locales
+      - ruff E741: avoid ambiguous variable name
+      - ruff format
+      - whisperback-search supports tails-flatpak-info
+      - whisperback include details about flatpak
+
+  * Post-7.7.3 release process improvements (tails/tails!3005)
+
+    Closes issues:
+      - Release process: drop the "Build the almost-final images" step
+        (tails/tails#19015)
+
+    Commits:
+      - Add boyska's compare-directories-sizes
+      - Remove useless cat
+      - Ensure variable is set
+      - Fix incompatible types
+      - Remove UDFs for versions we'll never release
+      - Remove UDFs for versions we'll never release
+      - Remove obsolete type issue suppression
+      - ruff format
+      - shfmt
+      - Release process: drop the need to build the almost-final images locally
+      - Release process: move CI checks to "Pre-freeze"
+      - Release process: maximize the chances we have an almost-final image built on
+        Jenkins by the time we need it
+      - Release process: be explicit about the destination of the merge
+      - Release process: make heading more specific
+      - Release process: check earlier for Tor Browser update
+      - Add pipefail guard rail
+      - Update type annotation
+      - Verify that needed variables are set
+      - Add pipefail guard rail
+      - Release process: improve phrasing
+      - Give link its text
+      - Release process: use consistent spelling
+      - Release process: add missing heading
+      - copy-images-to-rsync-server-and-verify: allow skipping the download
+      - Don't use confusing variable name
+      - Don't reuse variable name for something else
+      - Clean up after ourselves
+      - Use a helpful exit code
+      - shfmt
+      - Lint
+      - Move code from manual QA doc to script
+      - Release process: fix formatting
+      - Release process: make link clickable and simplify phrasing
+      - Release process: fix typo
+      - Release process: drop obsolete "isotester" terminology and simply phrasing
+      - Release process: increase expected IUK size
+      - Release process: fix typo
+      - Release process: add missing word
+      - Fix doc structure
+      - Add pipefail safety net
+      - prepare-included-website-for-release: don't abort if there are no changes to
+        commit
+
+  * Test suite: switch to boot loader that contains the new 2023 Secure Boot keys
+    (tails/tails!2969)
+
+    Closes issues:
+      - Test suite: system under testing lacks 2023 UEFI CA keys when configured to use
+        Secure Boot (tails/tails#21529)
+
+    Commits:
+      - Test suite: make sure NVRAM is reset at startup
+      - Test suite: drop obsolete workaround
+      - Test suite: switch to boot loader that contains the new 2023 Secure Boot keys
+
+  * Stop installing Thunderbird packages in the images (tails/tails!2835)
+
+    Closes issues:
+      - Install & update Thunderbird from Debian repositories instead of shipping a
+        perpetually outdated version (tails/tails#21375)
+
+    Commits:
+      - Polish UX and doc
+      - Adjust test suite to updated dialog UI
+      - Update doc to Thunderbird no longer being included
+      - Fix heading levels
+      - Adjust wrapper to Thunderbird no longer being included
+      - Don't display a Thunderbird launcher while the package is still not installed
+      - Partially revert "Better support the user when they try to start Thunderbird
+        before it's installed"
+      - Git, please ignore Flycheck temporary files, thanks
+      - shfmt
+      - Remove unused import
+      - Remove overly noisy set -x
+      - Better support the user when they try to start Thunderbird before it's
+        installed
+      - Test suite: adjust to updated Thunderbird migration dialog
+      - Test suite: avoid having to deal with Thunderbird when we don't need it
+      - RuboCop: ignore Ruby LSP dynamically generated files
+      - Test suite: fix Style/HashEachMethods offenses
+      - rubocop --autocorrect
+      - Test suite: fix waiting for package installation
+      - Test suite: ensure Thunderbird is installed for the tests that use it
+      - Test suite: improve step name
+      - run_test_suite: improve phrasing of help text
+      - run_test_suite: remove obsolete details
+      - Test suite: have "XXX" comments reference the corresponding issue
+      - Test suite: remove duplicate word
+      - Test suite: improve phrasing of step
+      - Consistently use the "add-on" spelling in code comments
+      - Test suite: give step a clearer name
+      - Include the Thunderbird icon in our image
+      - Add some shell guardrails
+      - shfmt
+      - Add thunderbird.desktop that explains how to install Thunderbird
+      - Add some shell guardrails
+      - Thunderbird AppArmor profile: don't enable anymore, drop customization
+      - Thunderbird: update doc and UI strings that announced the migration
+      - Stop installing Thunderbird packages in the images
+
+ -- Tails developers <foundations@tails.net>  Wed, 20 May 2026 10:54:27 +0000
+
+tails (7.7.3) unstable; urgency=medium
+
+  * Upgrade Linux to 6.12.86
+
+    Fixes Dirty Frag.
+
+  * Upgrade Thunderbird to 1:140.10.1esr-1~deb13u1
+
+  * Upgrade tor to 0.4.9.8 (tails/tails!2998)
+
+    Closes issues:
+      - Upgrade tor to 0.4.9.8 (tails/tails#21573)
+
+    Commits:
+      - Output correct TOML
+      - Fix TOML
+      - Use correct variable
+      - Upgrade tor to 0.4.9.8
+      - Set this branch to run all tests
+
+  * Upgrade to Tor Browser 15.0.12 based on Firefox ESR 140.10.2 (tails/tails!2994)
+
+    Closes issues:
+      - Upgrade to Tor Browser 15.0.12 based on Firefox ESR 140.10.2
+        (tails/tails#21562)
+
+    Commits:
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.10.2esr-15.0-1-build1
+      - Upgrade Tor Browser to 15.0.12 (refs: tails#21562)
+      - CI: run all tests for 21562-tor-browser-15.0.12
+
+  * Automate a bit more the tor upgrade process (tails/tails!2995)
+
+    Commits:
+      - Automate a bit more the tor upgrade process
+      - GitLab: add issue template for upgrading tor
+
+  * Mostly stop using @boum.org email addresses that have autoreplies
+    (tails/tails!2989)
+
+    Commits:
+      - Remove unused import
+      - Remove unused __all__
+      - Remove unused local variable (Ruff F841)
+      - Remove unnecessary UTF-8 encoding declaration (Ruff UP009)
+      - shfmt
+      - ruff format
+      - Mostly stop using @boum.org email addresses that have autoreplies
+
+  * GitLab CI: forbid commits whose message starts with XXX or WIP
+    (tails/tails!2975)
+
+    Commits:
+      - Make wording more generic
+      - GitLab CI: forbid commits whose message starts with XXX or WIP
+
+  * Bump debian APT snapshot so we get electrum 4.7.2+dfsg-1~bpo13+1
+    (tails/tails!2971)
+
+    Upgrade firmwares to 20260410-1.
+
+    Closes issues:
+      - needed-package-updates: electrum 4.7.0+dfsg-1~bpo13+1 → 4.7.2+dfsg-1~bpo13+1
+        (tails/tails#21528)
+
+    Commits:
+      - Bump debian APT snapshot so we get electrum 4.7.2+dfsg-1~bpo13+1
+
+  * Test suite: bump to the pc-q35-10.0 machine (tails/tails!2970)
+
+    Closes issues:
+      - Automated test suite is broken with QEMU 11 (tails/tails#21532)
+
+    Commits:
+      - Test suite: ignore two ACPI-related failures in the journal
+      - Test suite: bump to the pc-q35-10.0 machine (refs: tails#21532)
+
+ -- Tails developers <foundations@tails.net>  Mon, 11 May 2026 07:47:08 +0000
+
+tails (7.7.2) unstable; urgency=medium
+
+  * Upgrade Linux to 6.12.85-1 (DSA 6238-1, Copy Fail aka. CVE-2026-31431)
+
+  * Forbid AF_ALG to mitigate Copy Fail (tails/tails!2984)
+
+    Closes issues:
+      - Copy Fail (CVE-2026-31431) (tails/tails#21542)
+
+    Commits:
+      - Forbid AF_ALG
+
+ -- Tails developers <tails@boum.org>  Fri, 01 May 2026 08:33:45 +0000
+
+tails (7.7.1) unstable; urgency=medium
+
+  * Upgrade Thunderbird to 1:140.10.0esr-1~deb13u1
+
+  * Upgrade to Tor Browser 15.0.11 based on Firefox ESR 140.10.1 (tails/tails!2973)
+
+    Closes issues:
+      - Upgrade to Tor Browser 15.0.11 based on Firefox ESR 140.10.1
+        (tails/tails#21534)
+
+    Commits:
+      - Upgrade Tor Browser to 15.0.11 (refs: tails#21534)
+      - CI: run all tests for 21534-tor-browser-15.0.11
+
+  * about:tor: bump Tails version to 7.7.1 (tails/tails!2977)
+
+    Closes issues:
+      - Refresh about:tor patches for Tails 7.7.1 (tails/tails#21535)
+
+    Commits:
+      - about:tor: bump Tails version to 7.7.1
+
+  * Test suite: remove meaningless AppArmor policy tests (tails/tails!2953)
+
+    Commits:
+      - Test suite: remove AppArmor policy tests for Totem
+      - Test suite: remove AppArmor policy tests for Evince
+      - Test suite: remove AppArmor policy tests for Pidgin
+
+  * CI also fails on amend! and squash! commits (tails/tails!2951)
+
+    Commits:
+      - Lint
+      - Fix regexp matching
+      - GitLab CI: also fail on amend! commits
+      - Make terminology less specific
+      - CI also fails on squash! commits
+
+  * Stop making our ISO hybrid (tails/tails!2947)
+
+    Closes issues:
+      - Stop making our ISO hybrid (tails/tails#21518)
+      - Prevent starting from the ISO image on USB (tails/tails#18067)
+
+    Commits:
+      - shfmt
+      - Remove comment that has long expired its shelf life
+      - Don't suggest we support building with something else than "--binary-images
+        iso"
+      - Remove obsolete import
+      - Remove obsolete debugging output
+      - Stop making our ISO hybrid
+
+ -- Tails developers <tails@boum.org>  Wed, 29 Apr 2026 12:54:41 +0200
+
+tails (7.7) unstable; urgency=medium
+
+  * Upgrade Thunderbird to 1:140.9.1esr-1~deb13u1
+
+  * Upgrade to Tor Browser 15.0.10 based on ESR 140.10 (tails/tails!2950)
+
+    Closes issues:
+      - Upgrade to Tor Browser based on Firefox ESR 140.10 (tails/tails#21484)
+      - Refresh about:tor patches for 7.7 (tails/tails#21485)
+
+    Commits:
+      - Commit CI configuration when preparing Tor Browser import branches
+      - CI: run all tests for 21484-tor-browser-15.0.10
+      - Upgrade Tor Browser to 15.0.10 (refs: tails#21484)
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.10.0esr-15.0-1-build1
+
+  * Warn user about old UEFI CA (tails/tails!2928)
+
+    Closes issues:
+      - Get ready for upcoming UEFI CA expiration & transition (tails/tails#21079)
+
+    Commits:
+      - Put the most important words first
+      - Use plural consistently
+      - Add screenshot
+      - FTBFS if hook fails
+      - change language to secure boot certificates (plural)
+      - test that serializing and loading actually works
+      - stop using pydantic
+      - drop OS detection
+      - also warn users which have no other OS
+      - note for ourselves is converted to GitLab thread
+      - updating the doc for the actual code that has been written
+      - simplify mokutil parsing code
+      - apply rubocop style suggestion
+      - fix CI dependencies for test-python-doctest
+      - fix CI dependencies for tailslib
+      - localize tails-uefi-ca-notify-user in Italian
+      - localize tails-uefi-ca-notify-user
+      - update test after language change in notification
+      - fix: actually handle actions after showing the notification
+      - fix: we're not running this as root
+      - improve notification language
+      - test that documentation can be opened
+      - Draft doc for Secure Boot update
+      - tails-uefi-ca-notify runs after other notifications have been hidden
+      - move code to a function
+      - assume that mokutil fails because secure boot is disabled
+      - fix: serialize to json... only once!
+      - UEFI CA: automated tests
+      - Display a notification for Uefi CA
+      - remove unneeded build hook dependency
+      - Detect Uefi CA status
+
+  * Make privacy.resistFingerprinting.letterboxing.rememberSize customization apply
+    to Unsafe Browser (tails/tails!2954)
+
+    Commits:
+      - Make privacy.resistFingerprinting.letterboxing.rememberSize customization apply
+        to Unsafe Browser
+
+  * Prevent upgrade of our forked packages to unpatched versions from Debian
+    (tails/tails!2949)
+
+    Closes issues:
+      - Prevent "upgrade" of the Debian packages we patch (tails/tails#21517)
+
+    Commits:
+      - Test suite: adjust to new pinning setup
+      - needed-package-updates: fix guidance provided when one of our custom packages
+        is outdated
+      - Prevent upgrade of our forked packages to unpatched versions from Debian
+
+  * Fix permissions for /root (tails/tails!2948)
+
+    Closes issues:
+      - /root is world-readable (tails/tails#21514)
+
+    Commits:
+      - Test suite: check permissions and ownership of /root (refs: tails/tails#21514)
+      - Fix permissions for /root (refs: tails/tails#21514)
+
+  * Misc design doc updates and Tor Browser prefs cleanup (tails/tails!2946)
+
+    Closes issues:
+      - Design doc is outdated wrt. Onion Grater listen port (tails/tails#21515)
+
+    Commits:
+      - Improve phrasing
+      - Be more specific
+      - Update obsolete references to the Tor Browser Bundle
+      - Remove obsolete pref
+      - Fix paragraphs layout
+      - Remove obsolete environment variable
+      - Update obsolete references to Torbutton
+      - Remove unnecessary mention of Torbutton in a comment
+      - Design doc: update onion-grater port
+
+  * run_test_suite: remove misleading useless check (tails/tails!2945)
+
+    Commits:
+      - Disable tests on this branch
+      - run_test_suite: remove misleading useless check
+
+  * Improve DSA handling in release process (tails/tails!2942)
+
+    Commits:
+      - Release process: improve phrasing
+      - Release process: clarify distinction between releases and upcoming DSA checks
+      - Fix typo in label in issue template
+
+ -- Tails developers <tails@boum.org>  Wed, 22 Apr 2026 09:24:44 +0200
+
+tails (7.6.2) unstable; urgency=medium
+
+  * Upgrade Flatpak to 1.16.6-1~deb13u1tails1 (tails/tails!2933)
+
+    Closes issues:
+      - Update our Flatpak custom package to 1.16.6-1~deb13u1 (tails/tails#21509)
+
+    Commits:
+      - Upgrade Flatpak to 1.16.6-1~deb13u1tails1
+
+  * run_test_suite supports (again) passing options to cucumber (tails/tails!2919)
+
+    Closes issues:
+      - Processes started in run_test_suite are no longer cleaned up on exit
+        (tails/tails#21503)
+      - No longer possible to pass arbitrary cucumber arguments to ./run_test_suite?
+        (tails/tails#21496)
+
+    Commits:
+      - run_test_suite supports (again) passing options to cucumber
+      - make sure TRAPs are run
+
+  * GitLab CI: ensure test-ci-configuration has all the Git history it needs
+    (tails/tails!2914)
+
+    Commits:
+      - explain why GIT_DEPTH=0 works
+      - GitLab CI: ensure test-ci-configuration has all the Git history it needs
+
+  * Run fragile tests on stable and run needed_package_updates.feature on fewer
+    branches (tails/tails!2905)
+
+    Closes issues:
+      - Test suite: needed_package_updates.feature fails too loudly on Jenkins
+        (tails/tails#21316)
+
+    Commits:
+      - Test suite: run needed_package_updates.feature on fewer branches
+      - Run @fragile tests on the stable branch too
+
+  * GitLab CI: fail the pipeline if the MR adds fixup commits (tails/tails!2904)
+
+    Closes issues:
+      - Fail the GitLab CI pipeline if the MR adds fixup commits (tails/tails#21495)
+
+    Commits:
+      - Skip CI for this branch
+      - GitLab CI: fail the pipeline if the MR adds fixup commits
+
+  * Add exFAT support in initramfs so kexec-based bootloaders can find the ISO
+    (tails/tails!1802)
+
+    Closes issues:
+      - initrd/kernel packed in ISO doesn't support exfat (tails/tails#20621)
+
+    Commits:
+      - config/chroot_local-includes/usr/share/initramfs-tools/hooks/exfat: add exfat
+        support initramfs so kexec based bootloader can find ISO under partition
+        pointed by UUI
+
+ -- Tails developers <tails@boum.org>  Tue, 14 Apr 2026 11:14:49 +0200
+
+tails (7.6.1) unstable; urgency=medium
+
+  * Upgrade Thunderbird to 1:140.9.0esr-1~deb13u1
+
+  * Upgrade to Tor Browser 15.0.9 based on Firefox ESR 140.9.1 (tails/tails!2917)
+
+    Closes issues:
+      - Refresh about:tor patches for 7.6.1 (tails/tails#21498)
+      - Upgrade to Tor Browser 15.0.9 based on Firefox ESR 140.9.1 (tails/tails#21497)
+
+    Commits:
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.9.1esr-15.0-1-build1
+      - Upgrade Tor Browser to 15.0.9 (refs: tails#21497)
+
+  * Update firmware-nonfree to 20260309-1 (tails/tails!2896)
+
+    Closes issues:
+      - needed-package-updates: firmware-nonfree 20260221-1 → 20260309-1
+        (tails/tails#21494)
+
+    Commits:
+      - Update firmware-nonfree to 20260309-1
+
+  * Test suite: document and enforce new dependency on python3-pydantic
+    (tails/tails!2903)
+
+    Commits:
+      - Test suite: document and enforce new dependency on python3-pydantic
+
+  * Tor Connection: open GNOME Text Editor via tca-portal command (refs:
+    tails#21478) (tails/tails!2899)
+
+    Closes issues:
+      - Don't spawn gnome-text-editor from Tor Connection (tails/tails#21478)
+
+    Commits:
+      - TCA: open GNOME Text Editor via tca-portal command (refs: tails#21478)
+
+  * Deprecate the fallback DNS pool and mirrors.json (tails/tails!2887)
+
+    Commits:
+      - Remove obsolete references to mirrors.json
+      - Deprecate the fallback DNS pool
+
+  * Update torbrowser-launcher to current upstream (tails/tails!2883)
+
+    Commits:
+      - Update torbrowser-launcher to current upstream
+
+  * Upgrade to tor 0.4.9.6 (tails/tails!2882)
+
+    Closes issues:
+      - Upgrade tor to 0.4.9.6 (tails/tails#21482)
+
+    Commits:
+      - Upgrade to tor 0.4.9.6 (refs: tails/tails#21482)
+
+  * Apply style guide (tails/tails!2864)
+
+    Commits:
+      - Test suite: adjust to UI update
+      - Use more consistent terminology across options
+      - Fix style guide from 04f57549bc8
+
+  * Test suite: work around ASP notification race (tails/tails!2863)
+
+    Closes issues:
+      - Test suite: step "I can open the Additional Software log file from the
+        notification" became fragile recently (tails/tails#21443)
+
+    Commits:
+      - Test suite: drop workaround
+      - Test suite: work around ASP notification race (refs: tails#21443)
+
+  * Give developers the means to configure Jenkins CI for a MR (tails/tails!2662)
+
+    Closes issues:
+      - Give developers the means to configure CI for a MR (tails/tails#21159)
+
+    Commits:
+      - The Jenkins job generator script does not honor this config
+      - tests shouldn't depend on git status
+      - run ci-configuration tests in GitLab CI
+      - git_only_doc_changes_since adapted for testing
+      - ./bin/ci-configuration test will run unit tests
+      - make get_cucumber_options testable
+      - FIX: --tag @doc not applied if all tests are to be run
+      - FIX: if specific tests are selected, that takes priority
+      - ALL_TESTS shouldn't be assumed to be true
+      - add --dry-run, for easier debugging
+      - change "run" help to reflect changes
+      - test a branch without any special configuration
+      - fix git_only_doc_changes_since
+      - shfmt a file
+      - command line arguments override configuration
+      - log details about command being run
+      - tails_gitweb_puppet_control → tor_gitweb_puppet_control
+      - auto/scripts/utils.sh is executable
+      - enable CI on this branch again
+      - Revert "skip tests in Jenkins"
+      - Use GIT_* variables, as set by Jenkins
+      - skip tests in Jenkins
+      - ruff
+      - Make it clear that we're not disabling GitLab CI
+      - improve language
+      - Simplify code
+      - Stop supporting branch naming in documentation
+      - New shortcut links to new puppet repository
+      - don't special-case wip/ anymore
+      - Verbs in help are consistently conjugated
+      - avoid creating one more top-level directory
+      - distinguish between actual branch name and normalized one
+      - provide ready-to-use examples for ci/configure/
+      - mention ci/configure in relevant documentation
+      - disable builds for this branch
+      - Builds can be disabled on Jenkins
+      - CI can be configured from yaml files
+
+ -- Tails developers <tails@boum.org>  Tue, 07 Apr 2026 14:02:39 +0200
+
+tails (7.6) unstable; urgency=medium
+
+  * Upgrade to Linux 6.12.74
+
+  * Upgrade Thunderbird to 1:140.8.0esr-1~deb13u1
+
+  * Upgrade to Tor Browser 15.0.8 based on ESR 140.9 (tails/tails!2862)
+
+    Closes issues:
+      - Refresh our about:tor patches for Tails 7.6 (tails/tails#21449)
+      - Upgrade to Tor Browser based on ESR 140.9 (tails/tails#21450)
+
+    Commits:
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 15.0.8 (refs: tails#21450)
+      - Tor Browser: refresh custom about:tor patches onto origin/tor-
+        browser-140.9.0esr-15.0-1
+
+  * Fix Upgrader in Turkish (tails/tails!2848)
+
+    Closes issues:
+      - Upgrade not available if language is set to Turkish (tails/tails#21466)
+
+    Commits:
+      - Fix Upgrader in Turkish
+
+  * Thunderbird migration: fix links to documentation (tails/tails!2827)
+
+    Closes issues:
+      - "Learn More" link for Thunderbird Migration notification is broken
+        (tails/tails#21455)
+
+    Commits:
+      - Thunderbird migration: fix links to documentation
+
+  * Remove Qt5 (tails/tails!2852)
+
+    Closes issues:
+      - Remove Qt5 (tails/tails#21085)
+
+    Commits:
+      - needed-package-updates: ignore python-electrum-ecc 0.0.7+ds-1~bpo13+1
+      - remove one more Qt5 support package
+      - Add more packages that we should not ship
+      - remove Qt5 support packages
+      - Upgrade Electrum to 4.7.0
+      - test that no Qt5 package is installed
+
+  * Upgrade to Debian 13.4 (tails/tails!2845)
+
+    Closes issues:
+      - Upgrade to Trixie 13.4 (tails/tails#21169)
+
+    Commits:
+      - Enable the 21169-upgrade-debian-13-4-force-all-tests APT overlay (refs:
+        #21169).
+      - bump to an existing snapshot
+      - upgrade to Debian Trixie 13.4
+
+  * Bump debian APT snapshot so we get firmware-nonfree 20260110-1
+    (tails/tails!2832)
+
+    Closes issues:
+      - needed-package-updates: firmware-nonfree 20251111-1 → 20260110-1
+        (tails/tails#21458)
+
+    Commits:
+      - Bump debian APT snapshot so we get firmware-nonfree 20260110-1
+
+  * Localize dialog for saving language (tails/tails!2823)
+
+    Closes issues:
+      - Confirmation dialog for saving language and keyboard layout in cleartext does
+        not use available translations (tails/tails#21448)
+
+    Commits:
+      - document why TranslatableWindow-based objects must be created early
+      - refresh-translations
+      - ruff format
+      - Dialog to Save language Unencrypted is localized
+      - translating in current language is available to every object
+
+  * Chutney: update to current upstream at 6b2e7eb2b72607538fad39beec937c94ab9e48ac
+    (tails/tails!2813)
+
+    Closes issues:
+      - Upgrade Chutney (2026Q1) (tails/tails#21393)
+
+    Commits:
+      - shfmt
+      - bin/test-rerun.sh: fix for recent versions of Chutney
+      - Test suite: use constants instead of methods that return a static value
+      - Test suite: only disable the Tor sandbox for Chutney nodes where it is required
+      - Test suite: move code
+      - Test suite: set Chutney's data directory with command-line option instead of
+        env var
+      - Chutney: update to current upstream at 6b2e7eb2b72607538fad39beec937c94ab9e48ac
+      - Test suite: prefer setting Chutney options via parameters instead of env vars
+      - Test suite: refactor Chutney init logic
+      - Chutney: update to current upstream at 925c8baad0b62b670c4a488e3d680904b1853a8e
+
+  * Fix minor issues in code comments and release QA (tails/tails!2812)
+
+    Commits:
+      - Release QA: add expected commit
+      - Add missing word
+      - Fix copy'n'paste error in comment
+
+  * Test suite: identify known issue where the XMPP friend fails to go online
+    (refs: tails#21440) (tails/tails!2807)
+
+    Closes issues:
+      - Step "my XMPP friend goes online" is fragile (tails/tails#21440)
+
+    Commits:
+      - Test suite: identify known issue where the XMPP friend fails to go online
+        (refs: tails#21440)
+
+  * Upgrade forge to v1.3.3 (tails/tails!2806)
+
+    Commits:
+      - comply with BSD 3-clause terms
+      - specify forge.js license in documentation
+      - remove leftover from previous upgrade method
+      - make it harder for evil CDNs to target us
+      - Get latest forge release from CDN
+      - change instructions to upgrade forge
+
+  * Stop testing https-get-expired in sid (tails/tails!2804)
+
+    Commits:
+      - GitLab CI: when relevant, run jobs in the Debian version Tails is based on
+      - fix grammar
+      - clarify comment
+      - reorganize image-related variables
+      - ensure https-get-expired CI runs on the debian suite we're based on
+      - stop testing https-get-expired on sid
+      - Make sure this job is run when relevant
+      - determine directory name automatically
+      - bump go version to 1.26
+
+  * nvd-info handles missing or invalid data better (tails/tails!2800)
+
+    Commits:
+      - missing data can be ignored
+      - invalid cve files are reported
+      - invalid CVEs descriptions are treated as missing
+
+  * Support fetching bridges via Circumvention Settings API in Tor Connection
+    (tails/tails!2730)
+
+    Closes issues:
+      - Support automatic bridge retrieval (tails/tails#15331)
+      - Display status of proxy configuration in error screen (tails/tails#21445)
+      - "Connect to Tor" button hidden by default on 800 high resolution
+        (tails/tails#20113)
+      - Tor Connection: allow the user to retry from the error screen
+        (tails/tails#18539)
+
+    Commits:
+      - ruff format
+      - Test suite: add scenario testing that TCA reports Moat API errors as intended
+      - TCA: dump Moat error details as json
+      - ruff format
+      - handle one more possible failure mode
+      - reorganize code to make it clearer how is the output formed
+      - reformat imports
+      - Test suite: test that we can set a region when asking for bridge settings in
+        TCA
+      - TCA: report any uncaught exception in tails-circumvention-settings as an
+        internal-error
+      - TCA: move error response handling to the same place
+      - TCA: merge requests-error into internal-error
+      - TCA: always allow "Connect to Tor" from error page
+      - Revert "TCA: rename "Connect to Tor" on error page to "Retry connecting to
+        Tor""
+      - Test suite: use assert_not_empty
+      - TCA: use our own exception class
+      - TCA: ignore non-socks5 lyrebird CMETHOD listeners instead of bailing
+      - TCA: report internal Moat script errors
+      - Test suite: adapt labels after style guide fixes
+      - TCA: set a timeout when waiting for meek requests
+      - TCA: make --defaults-fallback work when requests raises an exception
+      - TCA: do retries in a way that actually works with POST
+      - Apply style guide
+      - Test suite: remove obsolete scenario and step definitions
+      - Test suite: delete feature that was testing Moat with the real Tor network
+      - Test suite: user new helper instead of hardcoding supported bridge transports
+      - Test suite: improve scenario name
+      - Test suite: test that TCA can configure bridges settings obtained via Moat
+      - Test suite: fix permission of qe code image
+      - TCA: add specific error header for when default bridges fail
+      - TCA: rename "Connect to Tor" on error page to "Retry connecting to Tor"
+      - TCA: enable "Connect to Tor" button on error page if the time was synced
+      - TCA: only restore bridge configuration state that user explicitly selected
+      - Test suite: use more specific step
+      - Test suite: improve gherkin
+      - Test suite: adapt to new TCA error labels
+      - Comment
+      - TCA: Use front/reflector fallback when querying Moat
+      - unwrap more wrappers, as enabled by @contextmanager
+      - simplify mocked response
+      - rubocop formatting
+      - reference relevant docs
+      - Test suite: handle the case of multiple default bridges in step
+      - Test suite: hardcode variable more correctly :)
+      - Convert into @contextmanager
+      - Improve code readability
+      - Remove dead code
+      - Replace asserts with exceptions
+      - TCA: display proxy address when configured (refs: tails#21445)
+      - TCA: increase window height so the full error page fits
+      - TCA: ellipsize too long bridge line
+      - TCA: improve log message
+      - TCA: report Moat failures to the user
+      - TCA: only set fix_attempt when a proxy was actually configured
+      - TCA: don't unset fix_attempt when showing the error page
+      - TCA: handle moat state when restoring the bridge config page
+      - TCA: add button to transition from error page to configure bridge page
+      - Test suite: add feature testing TCA fetching and using bridges with Moat
+      - Test suite: inline otherwise unused step
+      - Test suite: drop useless comment
+      - Test suite: deal with notifications after logging in
+      - Test suite: test TCA with mocked Moat distributor
+      - TCA: only request supported bridges from the Circumvention Settings API
+      - TCA: run tails-circumvention-settings as debian-tor
+      - Don't try to kill process if Popen() failed
+      - TCA: rework how we present errors when fetching bridge settings
+      - TCA: make error page's explanation label selectable
+      - TCA: show any python3-requests exception to the user
+      - TCA: retry fetching bridge settings on failure
+      - TCA: try bridges obtained via the Circumvention Settings API one-by-one, in
+        order
+      - TCA: handle errors returned by the Circumvention Settings API
+      - TCA: match region completions anywhere not just from the beginning
+      - TCA: pick country names from pycountry more carefully
+      - TCA: remove duplicate regions and headers from completion popup
+      - TCA: validate region setting before allowing to fetch via the Circumvention
+        Settings API
+      - Drop unused argument
+      - TCA: duplicate most frequently selected regions at the top
+      - TCA: localize regions
+      - TCA: add text entry to region combo box and enable completion
+      - TCA: populate region dropdown dynamically
+      - TCA: remove superfluous "Region" label
+      - TCA: improve labels
+      - TCA: use all supported bridges fetched via the Circumvention Settings API
+      - TCA: fallback to default settings if the Circumvention Settiongs API returns
+        empty
+      - Refactor
+      - TCA: use any configured proxy when fetching via the Circumvention Settings API
+      - Use argparse
+      - TCA: add option to fetch bridge settings using the Circumvention Settings API
+      - TCA: perform Circumvention Settings API requests with domain fronting over meek
+      - TCA: optionally specify region when querying the Circumvention Settings API
+      - TCA: add portal command to query the Circumvention Settings API
+
+  * Migrate from KeePassXC to GNOME Secrets (tails/tails!2724)
+
+    Closes issues:
+      - Migrate from KeePassXC to GNOME Secrets (tails/tails#19136)
+      - Set DefaultDatabaseFileName in KeePassXC (tails/tails#19028)
+      - KeePassXC does not clear clipboard if KeePassXC doesn't have the focus
+        (tails/tails#20307)
+      - keepassxc with hardware card/yubikey just hangs (tails/tails#21308)
+
+    Commits:
+      - Document the value added by import-kdbx-in-secrets
+      - Apply 1 suggestion(s) to 1 file(s)
+      - translate strings in Italian
+      - refresh-translations
+      - synchronize changes to dconf database
+      - dump debug information
+      - Test: kdbx files can be opened from Files
+      - change wording of rename dialog
+      - Test that GNOME Secrets can be opened
+      - adapt TOTP doc for Secrets
+      - import kdbx files only once
+      - Revert "add an extra step to investigate why this fails on Jenkins"
+      - import-kdbx-in-secrets is run when secrets is run
+      - Bump version number
+      - mark changes we'll need to do in Tails 8.0
+      - add an extra step to investigate why this fails on Jenkins
+      - Fix unit dependencies
+      - import-kdbx-in-secrets reports errors
+      - Update doc to Secrets
+      - Use consistent typography
+      - Test integration with Secrets
+      - add some logging to import-kdbx-in-secrets
+      - When GenericName is available, it will be already used
+      - localize
+      - Change menu name of Secrets
+      - Smart logic to set the default database
+      - patch Secrets to have a standard filename
+      - open secrets clicking on kdbx files
+      - remove doc: there is no way to do this, and less need for
+      - remove link to guide
+      - Secrets is not affected by #19695
+      - KeePassXC → Secrets in the website
+      - make Secrets save automatically
+      - Migration to Secrets: help the user by importing kdbx files in recently opened
+      - Mention both KeepassXC and Secrets
+      - Move from KeepassXC to GNOME Secrets
+
+  * Test suite: identify common failures and report them more clearly
+    (tails/tails!2616)
+
+    Closes issues:
+      - Test suite should identify common failures and report them more clearly
+        (tails/tails#19269)
+
+    Commits:
+      - Improve exception message
+      - Correctly compare with the Match's image, not the match object itself
+      - Test suite: make tails#21211 easier to identify
+      - Test suite: make tails#20282 easier to identify
+
+ -- Tails developers <tails@boum.org>  Wed, 25 Mar 2026 11:46:41 +0100
+
+tails (7.5) unstable; urgency=medium
+
+  * Upgrade to Tor Browser 15.0.7 based on ESR 140.8 (tails/tails!2803)
+
+    Closes issues:
+      - Upgrade Tor Browser based on ESR 140.8 (tails/tails#21387)
+      - Refresh our about:tor patches for Tails 7.5 (tails/tails#21388)
+
+    Commits:
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 15.0.7-build1 (refs: tails#21387)
+      - Avoid losing Git history
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.8.0esr-15.0-1-build2
+
+  * Install the Thunderbird es-mx langpack (tails/tails!2802)
+
+    Closes issues:
+      - Consider installing the Thunderbird es-mx langpack by default, instead of es-es
+        (tails/tails#21434)
+
+    Commits:
+      - Install the Thunderbird es-mx langpack
+
+  * Remove CAP_SYS_PTRACE from CapabilityBoundingSet for tails-notify-user
+    (tails/tails!2798)
+
+    Closes issues:
+      - Remove CAP_SYS_PTRACE from CapabilityBoundingSet for tails-notify-user
+        (tails/tails#21433)
+
+    Commits:
+      - tails-additional-software-*.service: remove CAP_SYS_PTRACE from
+        CapabilityBoundingSet
+
+  * Test suite: deal with GNOME Console's "Close Window?" confirmation
+    (tails/tails!2797)
+
+    Closes issues:
+      - Scenario fails: "I cannot perform administrative tasks unless I have set up an
+        administration password in the Welcome Screen", bis (tails/tails#21432)
+
+    Commits:
+      - Test suite: deal with GNOME Console's "Close Window?" confirmation (refs:
+        tails#21432)
+
+  * Upgrade to tor 0.4.9.5 (tails/tails!2792)
+
+    Closes issues:
+      - Upgrade to tor 0.4.9.5 (tails/tails#21428)
+
+    Commits:
+      - Upgrade to tor 0.4.9.5
+
+  * Tighten and document onion-grater profiles (tails/tails!2791)
+
+    Closes issues:
+      - Audit onion-grater configuration (2026 edition) (tails/tails#20821)
+
+    Commits:
+      - onion-grater profiles: document rules used by Tor Browser
+      - onion-grater profiles: document rules for OnionShare
+      - onion-grater profiles: document rules needed for simply using stem
+      - onion-grater: drop unused GETCONF rule from OnionCircuits
+
+  * supports label-exp which start with a bang (tails/tails!2785)
+
+    Commits:
+      - supports label-exp which start with a bang
+
+  * Ensure Thunderbird is kept up-to-date (tails/tails!2738)
+
+    Closes issues:
+      - Replace sudo rules with polkit JavaScript rules when appropriate
+        (tails/tails#19213)
+
+    Commits:
+      - Ensure we don't have both success and failure files on the filesystem
+      - Lint
+      - Remove unused import
+      - Fix docstring to match typing information
+      - Use polkit rather than sudo to allow amnesia to start gnome-session.target
+      - systemd user services: explicitly pass --system to systemctl when interacting
+        with system units
+      - Test suite: fix new false positive
+      - Add blank lines to clarify that the comments apply to the whole paragraph
+      - Correctness
+      - Test suite: don't expect tails-additional-software-upgrade.service to start
+        when Additional Software is disabled
+      - Test suite: fix new false positive
+      - Test suite: move configuration to a more global place
+      - Add screenshots
+      - Apply style guide
+      - Apply style guide
+      - Shorten and use consistent wording
+      - Clarify
+      - Shorten
+      - Nitpick
+      - Use consistent wording in both failure modes
+      - Simplify
+      - We might not have yet the APT info to know whether a language pack is available
+      - Add TOC
+      - Fix broken link
+      - Encode release & date for Thunderbird removal
+      - Test suite: adjust to UI update
+      - Use doc URL provided by sajolida
+      - Fix typo
+      - Be less techy
+      - Draft doc for the 3 migration cases
+      - Compact
+      - Language packs will still be included until Tails 7.N+x
+      - Fix TODO:UX syntax
+      - Thunderbird migration: automate migration for case B
+      - Refactoring: move code to function
+      - Thunderbird migration: don't handle USB sticks with no Persistent Storage
+      - Refactoring: move method to library so it can be reused
+      - shfmt
+      - Don't tell users we added Thunderbird to ASP when they did it themselves
+      - Remove unused import
+      - Fix typo and phrasing
+      - Early patch: reload polkit if rules have changed
+      - Thunderbird migration: mostly use designed strings
+      - Test suite: deal with the new Thunderbird wrapper's dialog
+      - Test suite: refactor (extract code to method)
+      - shfmt
+      - Update doc to Iteration 1 of #21375
+      - Notify the user about the Thunderbird migration when they start the app
+      - tailslib.migration: allow using on the command line as amnesia
+      - Only apply the Thunderbird migration once
+      - Lint
+      - GitLab CI: skip non-existing doctests for thunderbird.py
+      - Add pipefail to modified script
+      - shfmt
+      - Lint: wrap long lines
+      - Remove incorrect typing annotation
+      - Lint: fix Ruff G004
+      - Sort imports and remove unused imports
+      - Recently updated/created on-activated-hooks: consistently use /run/nosymfollow
+      - Maintain a persistent directory to track the state of migrations
+      - Add pipefail
+      - Maintain .tails/ in persistent storage and migrate dont-ask-again there
+      - Fix comment
+      - Modernize argument passing style
+      - Document environment variable
+      - Ensure our Thunderbird wrapper survives installation/upgrade from Debian
+      - Install Thunderbird l10n packages with Additional Software
+      - Ensure Thunderbird is kept up-to-date thanks to the Additional Software feature
+      - Add typing information
+      - Refactoring: introduce and use more generic function
+      - Refactoring: move has_additional_packages_list to additional_software library
+      - Refactoring: move add_additional_packages to additional_software library
+      - Update Additional Software config between installation and upgrade
+      - Additional Software: better document capabilities needed by tails-notify-user
+      - Make it easier to keep in sync copies of the list of tier-1 languages
+      - Use polkit rather than sudo to allow amnesia to start tails-additional-
+        software-install.service
+      - Stop patching Thunderbird
+
+ -- Tails developers <tails@boum.org>  Wed, 25 Feb 2026 13:08:52 +0100
+
+tails (7.4.2) unstable; urgency=medium
+
+  * Make cleartext storage actually set the language (tails/tails!2720)
+
+    Closes issues:
+      - Using the language loaded from cleartext doesn't really set the language
+        (tails/tails#21383)
+
+    Commits:
+      - ruff format
+      - UserManager doesn't seem to be ready: sleep
+      - calling usermanager_loaded should not happen before setting the language
+      - avoid calls to set_language being lost if they happen before usermanager is
+        ready
+      - ruff localization_settings
+      - Give the Welcome Screen some time to write on disk
+      - reproduce #21383 in test suite
+
+  * Check scenarios requiring @doc (tails/tails!2775)
+
+    Closes issues:
+      - Check that all relevant scenarios have the @doc tag (2026 edition)
+        (tails/tails#20799)
+
+    Commits:
+      - Clarify why not adding
+
+  * Test suite: close GNOME Console in a non-racy way (tails/tails!2767)
+
+    Closes issues:
+      - Scenario fails: "If cannot perform administrative tasks unless I have set up an
+        administration password in the Welcome Screen" (tails/tails#21413)
+
+    Commits:
+      - Test suite: close GNOME Console in a non-racy way (refs: tails#21413)
+      - Fix typo
+
+  * Remove obsolete configuration migration path that seems to break Electrum
+    startup in some cases (tails/tails!2761)
+
+    Closes issues:
+      - Electrum doesn't open ("daemon already running") (tails/tails#21390)
+
+    Commits:
+      - Electrum wrapper: remove obsolete configuration migration path
+
+  * Upgrade po4a to Trixie and ikiwiki to Forky (tails/tails!2758)
+
+    Commits:
+      - Upgrade po4a to Trixie and ikiwiki to Forky
+
+  * Fix opening the Wi-Fi settings from Tor Connection (tails/tails!2757)
+
+    Closes issues:
+      - Fix Wi-Fi settings when open from Tor Connection (tails/tails#18587)
+
+    Commits:
+      - Fix: the wifi settings opened from Tor Connection works
+
+  * needed-package-updates: ignore open-ath9k-htc-firmware
+    1.4.0-110-ge888634+dfsg1-0.3 (tails/tails!2755)
+
+    Closes issues:
+      - needed-package-updates: open-ath9k-htc-firmware (tails/tails#21409)
+
+    Commits:
+      - needed-package-updates: ignore open-ath9k-htc-firmware
+        1.4.0-110-ge888634+dfsg1-0.3
+
+  * Test suite: wait a bit longer for the backup tool's dialogs (tails/tails!2744)
+
+    Commits:
+      - Test suite: wait a bit longer for the backup tool's dialogs
+
+ -- Tails developers <tails@boum.org>  Tue, 10 Feb 2026 16:45:17 +0100
+
+tails (7.4.1) unstable; urgency=medium
+
+  * Upgrade Thunderbird to 1:140.7.0esr-1~deb13u1
+
+  * Upgrade to tor 0.4.8.22 (tails/tails!2748)
+
+    Commits:
+      - Bump APT snapshot for the torproject archive: upgrade to tor 0.4.8.22
+
+  * Update comment based on discussion on tails#19064 (tails/tails!2745)
+
+    Commits:
+      - Update comment based on discussion on tails#19064
+
+  * Don't install cups-browsed anymore (tails/tails!2723)
+
+    Closes issues:
+      - Remove cups-browsed (tails/tails#21386)
+
+    Commits:
+      - Don't install cups-browsed anymore
+
+  * Thunderbird: fix OAuth2 support (tails/tails!2721)
+
+    Closes issues:
+      - Gmail authentication stuck on white screen (tails/tails#21384)
+
+    Commits:
+      - Thunderbird AppArmor profile: allow operations needed for OAuth2 support
+
+  * Vagrant box: do not mount /tmp as tmpfs (tails/tails!2712)
+
+    Closes issues:
+      - FTBFS when not building in RAM (tails/tails#21377)
+
+    Commits:
+      - Vagrant box: do not mount /tmp as tmpfs
+
+  * htpdate pool: switch from getfedora.org to www.fedoraproject.org
+    (tails/tails!2708)
+
+    Commits:
+      - Point to the correct address for Fedora's captive portal detection service
+      - htpdate pool: switch from getfedora.org to www.fedoraproject.org
+
+  * Persistent Storage .ui.in files: open + save with Cambalache (tails/tails!2694)
+
+    Closes issues:
+      - Migrate away from glade (tails/tails#21282)
+
+    Commits:
+      - Git: ignore Cambalache's *.ui.cmb files
+      - Persistent Storage .ui.in files: open + save with Cambalache
+
+  * Turn https://tails.net/donate/ into a lightweight proxy page (tails/tails!2682)
+
+    Commits:
+      - Fix broken link
+      - Fix link
+      - Fix broken link
+      - Fix broken link
+      - Match current path
+      - Make it easier to donate from the local copy of the website
+      - Point old news back to https://tails.net/donate/
+      - Bring back a minimal proxy to https://donate.torproject.org/
+      - Fix core pages
+      - Remove https://tails.net/donate/
+
+  * Update the doc to about:tor homepage (tails/tails!2658)
+
+    Commits:
+      - Remove obsolete bug notices
+      - Apply 1 suggestion(s) to 1 file(s)
+      - Apply 1 suggestion(s) to 1 file(s)
+      - Remove unused files
+      - Document limitation in doc
+      - Remove PO files for deleted pages
+      - Remove /home
+
+  * build-tails: add a 2 minute timeout for NTP synchronization (tails/tails!2657)
+
+    Commits:
+      - build-tails: add a 2 minute timeout for NTP synchronization
+      - build-tails: disable set -x when waiting and printing progress
+
+  * TCA: add feedback while opening Wi-Fi settings (tails/tails!2650)
+
+    Commits:
+      - TCA: add feedback while opening Wi-Fi settings
+
+ -- Tails developers <tails@boum.org>  Thu, 29 Jan 2026 11:53:42 +0100
+
+tails (7.4) unstable; urgency=medium
+
+  * Upgrade to Linux 6.12.63
+
+  * Upgrade Thunderbird to 1:140.6.0esr-1~deb13u1
+
+  * Upgrade to Tor Browser 15.0.4 based on ESR 140.7 (tails/tails!2692)
+
+    Closes issues:
+      - Upgrade to Tor Browser 15.0.4 based on ESR 140.7 (tails/tails#21345)
+      - Refresh about:tor patches for Tails 7.4 (tails/tails#21346)
+
+    Commits:
+      - Refresh org.boum.tails.TorBrowser flatpak manifest
+      - Upgrade Tor Browser to 15.0.4-build1 (refs: tails#21345)
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.7.0esr-15.0-1-build1
+
+  * Upgrade to Trixie 13.3 (tails/tails!2691)
+
+    Closes issues:
+      - Upgrade to Trixie 13.3 (tails/tails#21168)
+      - Kleopatra no longer opens .gpg files after double-clicking in Tails 7.0+
+        (tails/tails#21281)
+      - Trying to unlock VeraCrypt volume with  wrong password can crash GNOME Shell
+        (tails/tails#21286)
+
+    Commits:
+      - Cleanup
+      - Enable the 21168-trixie-13.3-force-all-tests APT overlay (refs: #21168).
+      - Bump APT snapshots for Vagrant box
+      - Upgrade to Trixie 13.3
+
+  * CI: ignore carl9170fw 1.9.9-690-gc6e7ab0-0.1 (irrelevant changes)
+    (tails/tails!2678)
+
+    Closes issues:
+      - Update src:carl9170fw or ignore the new version (tails/tails#21368)
+
+    Commits:
+      - CI: ignore carl9170fw 1.9.9-690-gc6e7ab0-0.1 (irrelevant changes)
+
+  * Fix a variety of problems in the about:tor patches refresh process
+    (tails/tails!2688)
+
+    Commits:
+      - Use consistent example (aka. default) value for TAILS_GIT_REPO
+      - Document collaboration process between the 2 steps of upgrading Tor Browser
+      - Improve phrasing
+      - Point to the correct section of the process
+      - about:tor process: support rebasing onto an untagged branch and fix steps order
+      - about:tor process: use the correct branch
+
+  * GitLab CI: upgrade "Ensure MR from master into stable" to Trixie container
+    (tails/tails!2685)
+
+    Closes issues:
+      - GitLab CI "Ensure MR from master into stable" job: use Debian 13 (Trixie)
+        container (tails/tails#21371)
+
+    Commits:
+      - GitLab CI: upgrade "Ensure MR from master into stable" to Trixie container
+
+  * Take down YEC (tails/tails!2681)
+
+    Commits:
+      - Take down YEC
+      - Point to checklist
+
+  * Thunderbird AppArmor policy: fix the sandbox by allowing user namespaces
+    (tails/tails!2675)
+
+    Closes issues:
+      - Thunderbird's sandbox is degraded due to user namespace creation being blocked
+        (tails/tails#21334)
+
+    Commits:
+      - Thunderbird AppArmor policy: fix the sandbox by allowing user namespaces
+
+  * Rakefile: export empty variables too (tails/tails!2674)
+
+    Closes issues:
+      - Build fails when `TAILS_BUILD_OPTIONS` contains `noram` (tails/tails#21367)
+
+    Commits:
+      - Use 'yes' and 'no' as the possible values of 'TAILS_WEBSITE_CACHE'
+      - Use 'yes' and 'no' as the possible values of 'TAILS_RAM_BUILD'
+
+  * Switch to new candidate, cleaner fix for no-overview GNOME extension (refs:
+    tails#21205) (tails/tails!2669)
+
+    Commits:
+      - Try new fix for no-overview GNOME extension (refs: tails#21205)
+
+  * Migrate language from Glade to GtkBuilder (tails/tails!2661)
+
+    Commits:
+      - update comment still mentioning glade
+      - Remove Glade-specific doc
+      - Use a better definition for "Glade files" now that it isn't in Debian
+
+  * Upgrade Chutney (2025Q4) (tails/chutney!6)
+
+    Commits:
+      - Bump shadow commit
+      - network-config-tests-diff: don't ignore installed packages
+      - network-config-tests-diff: use venv for both executions
+      - network-config-tests-diff: put shadow logs in named subdirs
+      - Additional launcher doc-comments
+      - Add test test_basic_ssh to test ssh launcher
+      - LocalNodeBuilder: ensure we communicate with monitored tor process
+      - LocalLauncher.launch_detached: provide a stdin fileno
+      - Add NodeConfig.launcher_backend
+      - Add SshLauncher
+      - get_tor_version: better error message on failure
+      - Launcher: add the cwd parameter
+      - Launcher: remove unused bufsize parameter
+      - Launcher: force usage of capture_strategy
+      - Launcher.launch_detached: force most args to be specified by name
+      - Create our own abstract Popen object
+      - ChutneyMissingBinaryError: refactor to single initializer
+      - Make Launcher abstract and add a LocalLauncher implementation
+      - Replace Launcher.launch_process
+      - Replace Launcher.run's capture_output with capture_strategy
+      - Add KnownBins to encapsulate knowledge about known bins
+      - Implement Launcher.run using Launcher.popen
+      - Add Launcher.popen
+      - Launcher.run: only support text-mode
+      - chutney.launcher: replace usage of `universal_newlines` with `text`
+      - Move subprocess launching to chutney.launcher.Launcher
+      - shellcheck-tests.sh: use bash and set pipefail
+      - CI unit-tests: install chutney and its python deps
+      - unit-tests.sh: use pipefail
+      - chutney-as-module-tests: test offsetted addresses with ipv6
+      - chutney-as-module-tests.py: drop unused IPv6Address import
+      - chutney-as-module-tests.py: format
+      - chutney-as-module-tests: add .py suffix so that linters find it
+      - CI: run chutney-as-module-tests
+      - chutney-as-module-tests: add test_offsetted_addresses
+      - chutney-as-module-tests: simplify using Network.bootstrap
+      - chutney-as-module-tests: factor out base node configs
+      - chutney-as-module-tests: add setUp and tearDown overrides
+      - chutney-as-module-tests: use unittest framework
+      - start new chutney-as-module-tests suite
+      - TorNet.as_jsonable_dict: export ip and ipv6_addr
+      - Add NodeConfig.address_assignment_strategy
+      - Node: add and use ip and ipv6_addr properties
+      - LocalNodeBuilder._generate_hs_state: set DataDirectory
+      - CI: rebuild arti when feature list changes
+      - CI: build arti with features required for restricted discovery
+      - Add network hs-v3-rd-arti
+      - Implement restricted discovery hs for tor backend
+      - LocalArtiNodeController.updateLastStatus: detect if oniondesc won't be
+        published
+      - verify: use auth'd clients to connect to restricted-discovery hs
+      - Network.configure: register restricted discovery client keys
+      - Only call preConfig once for each Node
+      - Implement LocalArtiNodeBuilder.set_hs_client_pubkey
+      - Add NodeBuilder.set_hs_client_pubkey
+      - implement LocalArtiNodeBuilder.get_hs_client_pubkey
+      - Add NodeBuilder.get_hs_client_pubkey
+      - Add NodeConfig.hs_client_restricted_discovery_server_tags
+      - Add config option hs_restricted_discovery
+      - LocalNodeBuilder._generate_hs_state: warn periodically if taking too long
+      - Make hidden service hostname available after preConfig step
+      - torrc: use NodeConfig.hs_directory instead of hard-coding 'hidden_service'
+      - Add LocalNodeBuilder._get_hs_hostname_path
+      - LocalNodeBuilder: generate hidden service state during config
+      - LocalArtiNodeBuilder: generate hs key if needed when fetching address
+      - Add `*.egg-info/` to gitignore
+      - ci: Bump arti
+      - arti: Advertise dirports in prop330 fashion
+      - CI: update black to 25.1.0
+      - CI: update flake8 to 7.3.0
+      - CI: bump mypy to 1.17.1
+      - LocalNodeController: ensure we don't try to destructure "None"
+      - LocalNodeController: don't assume a Collection supports set operations
+      - TorNet: conditionally import by python version
+      - LocalArtiNodeController: handle missing sqlite tables
+      - tor controller: avoid key errors when processing descriptors
+      - arti: Advertise dirports in arti.toml
+      - Traffic.py: improve timeout/cancellation behavior
+      - Improve CHUTNEY_PATH comments/errors
+      - Fix deprecation warning about importlib.abc.Traversable.
+      - TrafficTester: don't record "send" success until flush completes
+      - TrafficTester: record remaining bytes to send
+      - TrafficTester: record bytes remaining to receive and check
+
+  * Upgrade Chutney (2025Q4) (tails/tails!2655)
+
+    Closes issues:
+      - Upgrade Chutney (2025Q4) (tails/tails#21064)
+
+    Commits:
+      - Test suite: require new dependency for chutney (refs: tails#21064)
+      - Chutney: update to current upstream at fb0bff1ffad593314a2692aa0f1d65db6f0251c9
+
+  * Release process improvements post-7.3.1 (tails/tails!2652)
+
+    Commits:
+      - Release process: move trace bumping into relevant script
+      - Indentation
+      - Release process: fix variable scoping issue
+      - Release process: create temporary directory under /tmp
+      - Release process: automate++
+      - Restore improvements that were lost in Git history re-write of tails!2618
+
+  * Publish Tails 7.3.1 (tails/tails!2649)
+
+    Commits:
+      - Publish Tails 7.3.1
+      - Releasing version 7.3.1
+      - Update various website source files for 7.3.1
+      - Write release notes for 7.3.1
+      - Update image description file for download verification
+      - Update upgrade-description files.
+      - Mark Tails 7.3.1 as released.
+      - Update version and date for 7.3.1.
+      - Update changelog for 7.3.1.
+      - about:tor: bump Tails version to 7.3.1
+      - Add the aborted 7.3 to IGNORED_TAGS
+      - Mark Tails 7.3 as released.
+      - Updating SquashFS sort file
+      - Update version and date for 7.3.
+      - Update changelog for 7.3.
+      - Update PO files.
+      - Use correct order of arguments
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.6.0esr-15.0-1-build4
+      - Improve rebase instruction
+      - improve spelling
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 15.0.3 (refs: tails#21299)
+      - Make iuk-source-versions safe wrt 3rd-party remotes providing tags
+      - Update submodule after torbrowser-launcher!16 was merged
+      - Clarify what filesystem the cache will be on
+      - Clarify comment
+      - Thunderbird: set various "phone-home" URLs to empty string (refs: tails#21331)
+      - tps: expand comment to ensure developers have all relevant use cases in mind
+      - Bump debian APT snapshot so we get firmware-nonfree 20251111-1
+      - Move back about:tor customization instructions to the UX page
+      - Future-proof in case pipes are added later
+      - Improve regular expressions
+      - Drop useless chaining under set -e
+      - Use a freshly extracted Tor Browser when testing about:tor customization
+      - Adapt instructions for customizing about:tor to be based on tor-browser.git
+      - ruff format
+      - Tails Cloner: filter read-only drives
+      - Move all instruction about about:tor to the same place
+      - Adjust header level
+      - Run in subshell + set -eu
+      - Refactor more shell code from instructions into its own script
+      - Set suitable Due Date for issue about rebasing about:tor patches
+      - Test suite: move step definition for improved scoping
+      - Clarify how Tor Browser's filesystem is sandboxed as a Flatpak
+      - Test suite: add debugging for tails#20297
+      - update doc for new configuration field
+      - move steps to thunderbird.rb, for more scoping
+      - rubocop reformatting
+      - don't modify exclude_non_suspicious_connections arguments
+      - refactor exclude_non_suspicious_connections
+      - No connection should be without a colon
+      - simplify code
+      - Test suite: escape apostrophes to avoid quoting issues in the shell
+      - Test suite: avoid modifying caller's data
+      - Test suite: simplify
+      - Test suite: use helpers for journal grep:ing in more places (refs: tails#21267)
+      - Test suite: log when we're waiting for Chutney at the synchronization point
+      - Test suite: improve correctness of tpsd locale change check
+      - Test suite: use systemd_journal instead of custom command (refs: tails#21267)
+      - Test suite: refactor
+      - Test suite: follow ruby pattern about boolean methods
+      - Properly check for IPv4
+      - remove useless event.reason field
+      - terminate cleanly
+      - allow connecting to the email domain server
+      - allow Thunderbird connections to addons.thunderbird.net
+      - suppress logging command output
+      - Fix the assertion logic
+      - refactor: make code more ruby-esque
+      - follow rubocop tip
+      - subdomains of email-address domain are allowed
+      - Check if Thunderbird connects to telemetry
+      - Exclude Thunderbird-specific allowed connections
+      - Most obvious false positives are excluded
+      - Check if Thunderbird leaks connections to Telemetry
+      - don't miss emails flagged as spam
+      - resolve SyntaxWarning
+      - whisperback email: omit empty sections
+      - ShellCheck: disable check that is false for dash since Debian Trixie
+      - Test suite: drop workaround for spice-vdagent
+      - GitLab CI: don't fail if a MR modifies rm-config but source branch is stable
+      - RM role: create issue for rebasing about:tor patches (refs: tails#21265)
+      - Refactor shell code from instructions into its own script
+      - Release process: ensure that the about:tor patches refer to the correct version
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.5.0esr-15.0-1-build2 for Tails 7.2
+      - Strip comments from .tld files before generating diff
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.5.0esr-15.0-1-build2 for Tails 7.2
+      - Tor Browser: document how to refresh Tails' custom about:tor patches (refs:
+        tails#21265)
+      - Bump APT snapshot for the torproject archive: upgrade to tor 0.4.8.21
+      - Fix "truecryt" typo
+      - Disable gnome-keyring-daemon.socket for Debian-gdm user
+      - Test suite: bump images for new virt-viewer fullscreen mode (refs: tails#19064)
+      - Test suite: ensure dbus is running for xfwm4
+      - Test suite: assert that a window manager is running before starting virt-viewer
+      - Test suite: make xfwm4 not crash when test suite is started with sudo
+      - Test suite: run xfwm4 in the test suite's X virtual framebuffer
+      - Bump APT snapshot for the "torproject" archive: upgrade to tor 0.4.8.20
+      - Bump APT snapshot for the "debian" archive: upgrade to Trixie 13.2
+      - Add dummy changelog entry for 7.3.
+      - Tor Browser: use XDG cache directory outside of ~/.var/app/
+      - Link to l10n doc
+      - Document how to depend on the time/date
+      - Document how to modify about:tor
+
+  * Use 24-hour time format (tails/tails!2646)
+
+    Closes issues:
+      - Use 24-hour time format (tails/tails#21342)
+
+    Commits:
+      - Use 24-hour time format
+
+  * Remove support for BitTorrent download (tails/tails!2633)
+
+    Closes issues:
+      - Support for BitTorrent v2 in our Torrents (tails/tails#17983)
+      - Consider providing a magnet link for BitTorrent download (tails/tails#9191)
+
+    Commits:
+      - Rephrase and explain
+      - Remove broken link
+      - Remove dead code
+      - Rephrase
+      - Consistency
+      - Remove extra vertical space
+      - Remove duplicated code
+      - Fix display of "Verify" button
+      - Adapt to removal of BitTorrent
+      - Don't remove files which doesn't exist anymore
+      - shfmt
+      - update translations
+      - Remove BitTorrent from RM configuration
+      - Remove bittorrent-related js code
+      - don't generate torrents in the release process anymore
+      - more removal of torrents from RM and Mirrors
+      - clarify that bittorrent files are no longer provided
+      - remove bits of website that are torrent-related
+      - remove torrents from release process and mirrors
+      - stop announcing torrents to users
+
+  * Upgrade Vagrant box to Trixie and misc build system improvements
+    (tails/tails!2543)
+
+    Closes issues:
+      - Migrate away from deprecated apt-key(8): Vagrant box (tails/tails#19701)
+      - Fails to build reproducibly when base branch state changes between builds
+        (tails/tails#21179)
+      - Upgrade Vagrant basebox to Debian Trixie (tails/tails#20249)
+      - Stop pretending you can build a Debian package out of tails.git
+        (tails/tails#20778)
+
+    Commits:
+      - Revert "first_boot_repartition: align the end of the updated system partition"
+      - Ensure /tmp permissions are correct
+      - first_boot_repartition: align the end of the updated system partition
+      - first_boot_repartition: settle after modifying the partition table
+      - Move `parted --fix` earlier
+      - shfmt
+      - partitioning: include parted in initrd
+      - Ensure our partition table is correct from parted's point-of-view
+      - Be less noisy
+      - ruff format
+      - Fix ruff B904
+      - Update codestyle, thanks to ruff's guidance
+      - Silence ruff false positive
+      - ruff format
+      - Ensure fatresize does not block the boot with an interactive question
+      - create-usb-image-from-iso: revert workarounds not needed since years
+      - create-usb-image-from-iso: fix confusion between image size and system
+        partition size
+      - create-usb-image-from-iso: remove unused --free-space option
+      - Sort .shellcheckrc
+      - Release process: improve formatting
+      - shfmt
+      - shellcheck: allow pipefail in sh scripts, since we can now assume Trixie
+      - Drop deduplication via hardlinks of /usr/share/doc: SquashFS compression does
+        it
+      - Fix comment phrasing
+      - Consistently don't assume we're in /
+      - Revert "Increase logging for tails-unblock-network."
+      - Stop pretending you can build a Debian package out of tails.git
+      - Don't make included files group-writeable int the SquashFS
+      - Make script more robust
+      - Add "set -u" and "set -o pipefail" to a couple build scripts
+      - Remove useless checks: this script works fine under dash without set -e and set
+        -u
+      - Update Emacs modeline to match current formatting standard
+      - Don't pollute the build output with "set -x" output meant for runtime
+      - Make output of auto/build more consistent
+      - Update error message
+      - Remove useless check
+      - Make debootstrap keyring compatible with sqv
+      - Make variable name reflect contents
+      - Fix reproducible build when base branch state changes between builds
+      - Vagrant box: install zstd for faster initramfs compression
+      - Upgrade Vagrant box to Trixie
+      - Fix comment
+      - shfmt
+      - Don't add our key to the list that's trusted or all repositories
+      - Improve test.
+      - Avoid deprecated apt-key in the basebox build.
+      - Do not use proprietary keybox format to exchange trust roots.
+
+  * Save keyboard and language options (tails/tails!2180)
+
+    Closes issues:
+      - Persistent Storage feature: language and keyboard layout in Welcome Screen
+        (tails/tails#5501)
+
+    Commits:
+      - Be more specific in the expected test result
+      - remove useless calls to translate()
+      - clarify that language and keyboard are being saved in cleartext storage
+      - clarify when tests also validate keyboard
+      - Greeter's language → Welcome Screen's language
+      - Greeter's formats → Welcome Screen's
+      - Improve design, avoid using deprecated "Greeter" term
+      - Don't show confirmation dialog before user action
+      - Set confirmation dialog to be modal
+      - More informative log message
+      - Remove useless debug messages
+      - Improve debug messages
+      - Refactor
+      - test detects French language in Welcome Screen
+      - ruff format
+      - fix tests: formats only get restored when they are manually set
+      - test explicitly what happens to formats
+      - support both cleartext and encrypted settings for language and keyboard
+      - adapt test to the changes in greeter options
+      - change test image for the Tails Greeter
+      - makes the `methods` method a bit more usable
+      - fix dogtail code
+      - ruff format
+      - shfmt
+      - fix spelling
+      - test interaction with Persistent Storage
+      - improve log messages
+      - disable Save switch for ISOs
+      - generate-sudoers can be early-patched
+      - don't hardcode language
+      - some more typing in greeter
+      - fix ruby in test suite
+      - When data is loaded from disk, Save is enabled
+      - save/delete data when toggling the Save switch
+      - add "delete" to tails-cleartext-storage
+      - Make test suite match language less strictly
+      - only saves when the user says so
+      - add a Save button
+      - Prepare test suite for Save toggle button
+      - more ruff fixes
+      - ruff automatic fix+format
+      - clearer logging for save()
+      - Settings have their own logger
+      - writes to both disk and transient settings dir
+      - Simplify return types
+      - bypass tails-cleartext-storage if run from ISO
+      - Automated tests for tails#5501
+      - move more logic to CleartextStorageMixin
+      - greeter settings actually read cleartext storage
+      - load/write data from greeter
+      - building blocks for #5501
+      - Revert "draft changes for #5501"
+      - draft changes for #5501
+
+ -- Tails developers <tails@boum.org>  Wed, 14 Jan 2026 12:26:45 +0100
+
+tails (7.3.1) unstable; urgency=medium
+
+  * Upgrade Thunderbird to 1:140.5.0esr-1~deb13u1
+
+  * Upgrade to Tor Browser 15.0.3 based on ESR 140.6 (tails/tails!2638)
+
+    Closes issues:
+      - Upgrade to Tor Browser 15.0.3 based on ESR 140.6 (tails/tails#21299)
+
+    Commits:
+      - Use correct order of arguments
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.6.0esr-15.0-1-build4
+      - Improve rebase instruction
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 15.0.3 (refs: tails#21299)
+
+  * Bump debian APT snapshot so we get firmware-nonfree 20251111-1
+    (tails/tails!2622)
+
+    Closes issues:
+      - needed-package-updates: firmware-nonfree 20251021-1 → 20251111-1
+        (tails/tails#21315)
+
+    Commits:
+      - Bump debian APT snapshot so we get firmware-nonfree 20251111-1
+
+  * Upgrade tor to 0.4.8.21 (tails/tails!2605)
+
+    Closes issues:
+      - Upgrade to tor 0.4.8.21 (tails/tails#21306)
+
+    Commits:
+      - Bump APT snapshot for the torproject archive: upgrade to tor 0.4.8.21
+
+  * Document how to refresh Tails' custom about:tor patches (tails/tails!2602)
+
+    Closes issues:
+      - Document and automate updating our about:tor customization patch series
+        (tails/tails#21265)
+
+    Commits:
+      - Move back about:tor customization instructions to the UX page
+      - Future-proof in case pipes are added later
+      - Improve regular expressions
+      - Drop useless chaining under set -e
+      - Use a freshly extracted Tor Browser when testing about:tor customization
+      - Adapt instructions for customizing about:tor to be based on tor-browser.git
+      - Move all instruction about about:tor to the same place
+      - Adjust header level
+      - Run in subshell + set -eu
+      - Refactor more shell code from instructions into its own script
+      - Set suitable Due Date for issue about rebasing about:tor patches
+      - ShellCheck: disable check that is false for dash since Debian Trixie
+      - RM role: create issue for rebasing about:tor patches (refs: tails#21265)
+      - Refactor shell code from instructions into its own script
+      - Release process: ensure that the about:tor patches refer to the correct version
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.5.0esr-15.0-1-build2 for Tails 7.2
+      - Strip comments from .tld files before generating diff
+      - Tor Browser: refresh custom about:tor patches onto tor-
+        browser-140.5.0esr-15.0-1-build2 for Tails 7.2
+      - Tor Browser: document how to refresh Tails' custom about:tor patches (refs:
+        tails#21265)
+      - Link to l10n doc
+      - Document how to depend on the time/date
+      - Document how to modify about:tor
+
+  * Upgrade to Trixie 13.2 and tor 0.4.8.20 (tails/tails!2592)
+
+    Closes issues:
+      - Upgrade to Trixie 13.2 (tails/tails#21167)
+      - Upgrade to tor 0.4.8.20 (tails/tails#21296)
+
+    Commits:
+      - Bump APT snapshot for the "torproject" archive: upgrade to tor 0.4.8.20
+      - Bump APT snapshot for the "debian" archive: upgrade to Trixie 13.2
+
+  * Automatically test that Thunderbird doesn't connect to unwanted services
+    (tails/tails!2565)
+
+    Commits:
+      - Test suite: move step definition for improved scoping
+      - update doc for new configuration field
+      - move steps to thunderbird.rb, for more scoping
+      - rubocop reformatting
+      - don't modify exclude_non_suspicious_connections arguments
+      - refactor exclude_non_suspicious_connections
+      - No connection should be without a colon
+      - simplify code
+      - Properly check for IPv4
+      - remove useless event.reason field
+      - terminate cleanly
+      - allow connecting to the email domain server
+      - allow Thunderbird connections to addons.thunderbird.net
+      - suppress logging command output
+      - Fix the assertion logic
+      - refactor: make code more ruby-esque
+      - follow rubocop tip
+      - subdomains of email-address domain are allowed
+      - Check if Thunderbird connects to telemetry
+      - Exclude Thunderbird-specific allowed connections
+      - Most obvious false positives are excluded
+      - Check if Thunderbird leaks connections to Telemetry
+
+  * Ignore tags from 3rd-party repos (tails/tails!2636)
+
+    Closes issues:
+      - Release process should not be impacted by tags fetched from third-party Git
+        repositories (tails/tails#21295)
+
+    Commits:
+      - improve spelling
+      - Make iuk-source-versions safe wrt 3rd-party remotes providing tags
+
+  * Thunderbird: configure empty URLs for telemetry etc (tails/tails!2625)
+
+    Closes issues:
+      - Thunderbird: configure empty URLs for telemetry (etc) instead of
+        thereisnosuchserver.tails.net (tails/tails#21331)
+
+    Commits:
+      - Clarify comment
+      - Thunderbird: set various "phone-home" URLs to empty string (refs: tails#21331)
+
+  * tps: expand comment to ensure developers have all relevant use cases in mind
+    (tails/tails!2623)
+
+    Commits:
+      - tps: expand comment to ensure developers have all relevant use cases in mind
+
+  * Be more specific about the directory layout we support for the release process
+    (tails/tails!2618)
+
+    Commits:
+      - don't clutter /tmp/ with rm-config temporary files
+      - rm-config: better error reporting
+      - IUKs are built using isos.git as source
+      - iuks_dir is set explicitly
+
+  * Test suite: drop workaround for spice-vdagent (tails/tails!2609)
+
+    Closes issues:
+      - Drop test suite workaround for spice-vdagent not connecting (tails/tails#21314)
+
+    Commits:
+      - Test suite: drop workaround for spice-vdagent
+
+  * Test suite: refactor how the journal is greped (tails/tails!2608)
+
+    Closes issues:
+      - Test suite: use systemd_journal_includes in "tpsd is localized to the selected
+        locale" (tails/tails#21267)
+
+    Commits:
+      - Test suite: escape apostrophes to avoid quoting issues in the shell
+      - Test suite: avoid modifying caller's data
+      - Test suite: simplify
+      - Test suite: use helpers for journal grep:ing in more places (refs: tails#21267)
+      - Test suite: log when we're waiting for Chutney at the synchronization point
+      - Test suite: improve correctness of tpsd locale change check
+      - Test suite: use systemd_journal instead of custom command (refs: tails#21267)
+      - Test suite: refactor
+      - Test suite: follow ruby pattern about boolean methods
+
+  * Fix "truecryt" typo (tails/tails!2603)
+
+    Commits:
+      - Fix "truecryt" typo
+
+  * GitLab CI: don't fail if a MR modifies rm-config but source branch is master
+    (tails/tails!2599)
+
+    Commits:
+      - GitLab CI: don't fail if a MR modifies rm-config but source branch is master
+
+  * frontdesk-visible WhisperBack improvements (tails/tails!2597)
+
+    Commits:
+      - don't miss emails flagged as spam
+      - resolve SyntaxWarning
+      - whisperback email: omit empty sections
+
+  * Disable gnome-keyring-daemon.socket for Debian-gdm user (tails/tails!2595)
+
+    Closes issues:
+      - Long delay in Welcome Screen on Trixie for developers (tails/tails#21103)
+
+    Commits:
+      - Disable gnome-keyring-daemon.socket for Debian-gdm user
+
+  * Release process improvements from 7.2 (tails/tails!2586)
+
+    Commits:
+      - Release process: make layout less error-prone
+      - Release process: also pick up remote changes to the stable branch
+      - Release process: adjust to support my local setup
+      - Release process: remove obsolete explanation
+      - Release process: ensure we have something to push so push options are honored
+      - Release process: replace deprecated option with current one
+      - Release QA: remove obsolete leftovers
+      - Release process: don't ask the RM to do stuff in a shell that's not available
+        yet
+      - Release process: stop assuming lizard isoworkers
+      - Improve SquashFS sort file cleanup
+      - Adjust SquashFS sort file cleanup to merged-/usr
+      - Enable pipefail in 1 more shell script
+      - RM role: fix grammar and remove hard-coded reference to previous release
+        schedule
+      - Release process: ensure iuks_dir exists, rather than just checking
+
+  * Test suite: run xfwm4 in the test suite's X virtual framebuffer
+    (tails/tails!2585)
+
+    Closes issues:
+      - virt-viewer 11.0 breaks our test suite (tails/tails#19064)
+
+    Commits:
+      - Test suite: bump images for new virt-viewer fullscreen mode (refs: tails#19064)
+      - Test suite: ensure dbus is running for xfwm4
+      - Test suite: assert that a window manager is running before starting virt-viewer
+      - Test suite: make xfwm4 not crash when test suite is started with sudo
+      - Test suite: run xfwm4 in the test suite's X virtual framebuffer
+
+  * Tor Browser: use XDG cache directory outside of ~/.var/app/ (tails/tails!2550)
+
+    Closes issues:
+      - Tor Browser cache persists when custom Flatpak persistence is enabled
+        (tails/tails#21220)
+
+    Commits:
+      - Update submodule after torbrowser-launcher!16 was merged
+      - Clarify what filesystem the cache will be on
+      - Clarify how Tor Browser's filesystem is sandboxed as a Flatpak
+      - Tor Browser: use XDG cache directory outside of ~/.var/app/
+
+  * GitLab CI: have "Ensure MR from stable into devel" use the
+    python3-gitlab:trixie image (tails/tails!2545)
+
+    Commits:
+      - GitLab CI: have "Ensure MR from stable into devel" use the
+        python3-gitlab:trixie image
+
+  * Test suite: add debugging for #20297 (tails/tails!2044)
+
+    Commits:
+      - Test suite: add debugging for tails#20297
+
+ -- Tails developers <tails@boum.org>  Wed, 10 Dec 2025 15:32:08 +0100
+
+tails (7.2) unstable; urgency=medium
+
+  * Upgrade Thunderbird to 1:140.4.0esr-1~deb13u1
+
+  * Upgrade to Linux 6.12.57 (tails/tails!2582)
+
+    Closes issues:
+      - Upgrade to Linux 6.12.57 (tails/tails#21294)
+
+    Commits:
+      - Enable the 21294-linux-6.12.57 APT overlay (refs: #21294).
+
+  * Upgrade to Tor Browser 15.0.1 based on ESR 140.5 (tails/tails!2576)
+
+    Closes issues:
+      - Upgrade to Tor Browser 15.0.1 based on ESR 140.5 (tails/tails#21287)
+
+    Commits:
+      - bump image
+      - Tor Browser: refresh about:tor patches for Tails 7.2
+      - Tor Browser: refresh browser-omni.patch for version 15.0.1 (refs: tails#21287)
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 15.0.1 (refs: tails#21287)
+
+  * Implement YEC 2025 on Tails website (tails/tails!2513)
+
+    Commits:
+      - Update PO files
+      - Move YEC banner back to a dedicated sidebar2 element
+      - Use relative path
+      - Hide YEC in Unsafe Browser home page
+      - Move YEC banner back to a dedicated sidebar2 element
+      - Translate YEC 2025 in German and Spanish
+      - Update PO files
+      - Persist banner closure across session
+      - Close banner when button is clicked
+      - Fix copy
+      - Remove donation inline on /home
+      - Update PO files for YEC banner
+      - Point to donate.torproject.org from banner as well
+      - Implement YEC 2025 banner
+      - Remove old donation banner
+
+  * Disable Thunderbird telemetry and other remote services (tails/tails!2578)
+
+    Closes issues:
+      - Thunderbird making Telemetry and outbound connections on startup
+        (tails/tails#21275)
+
+    Commits:
+      - Disable Thunderbird telemetry and other remote services
+
+  * Fix EOY campaign test suite for RTL languages (tails/tails!2533)
+
+    Commits:
+      - use the same terminology used elsewhere
+      - Support EOY campaign in RTL languages
+
+  * Upgrade firmware-nonfree to 20251021-1 (tails/tails!2571)
+
+    Commits:
+      - bump debian snapshot
+
+  * Build system: remove the "noproxy" build option (tails/tails!2547)
+
+    Closes issues:
+      - noproxy build option is broken (tails/tails#17075)
+
+    Commits:
+      - Build system: remove the "noproxy" build option
+
+  * GitLab CI: have deploy-website use the rsync:trixie image (tails/tails!2544)
+
+    Commits:
+      - GitLab CI: have deploy-website use the rsync:trixie image
+
+  * Test suite: increase size of the 'live_hd' temporary medium (tails/tails!2542)
+
+    Commits:
+      - Test suite: consistently use a 7200 MiB disk when installing our USB image
+      - Test suite: don't implicitly rely on our ISO being a hybrid one
+      - Test suite: increase size of the 'live_hd' temporary medium to 2500 MiB
+
+  * Test suite: drop code that was only needed on Bookworm (tails/tails!2540)
+
+    Closes issues:
+      - Test suite: drop our PacketFu ICMPv6 module copy (tails/tails#20554)
+      - Chutney: revert "Drop usage of typeguard.check_type()" (tails/tails#21013)
+      - Test suite: drop support code for old versions of python3-slixmpp
+        (tails/tails#20957)
+
+    Commits:
+      - Update Chutney submodule to the master branch that now has the MR merged
+      - Test suite: drop support code for old versions of python3-slixmpp
+      - Chutney: revert "Drop usage of typeguard.check_type()"
+      - Test suite: drop our PacketFu ICMPv6 module copy
+
+  * Revert "Drop usage of typeguard.check_type()" (tails/chutney!5)
+
+    Commits:
+      - Revert "Drop usage of typeguard.check_type()"
+
+  * Time-based notifications: ensure we have a correct clock (tails/tails!2539)
+
+    Closes issues:
+      - Don't show "Don't ask again" notification until the clock is synchronized
+        (tails/tails#21270)
+
+    Commits:
+      - Time-based notifications: ensure we have a correct clock
+      - systemd --user: add a synchronization point after htpdate has succeeded
+
+  * Remove Root Console launcher (tails/tails!2529)
+
+    Closes issues:
+      - Remove the Root Console launcher (tails/tails#21209)
+      - Root Terminal does not work in 7.0~rc1 and 7.0~rc2 on sid with virtio GPU and
+        3d acceleration disabled (tails/tails#21123)
+
+    Commits:
+      - Allow longer command lines
+      - Improve consistency
+      - Rewrite without Root Console
+      - Apply style guide
+      - Remove useless slashes
+      - Clarify
+      - don't mention bugs we don't have anymore
+      - doc: use sudo instead of opening a Root Console
+      - Simplify test
+      - Revert "Merge branch '21123-root-console-without-3d-acceleration' into
+        'testing'"
+      - clarify why we have this comment
+      - Remove Root Console launcher
+
+  * Remove dead code to enumerate languages supported by our website
+    (tails/tails!2527)
+
+    Commits:
+      - shfmt
+      - Remove dead code
+      - Remove obsolete import
+
+  * post-RM doc updates (tails/tails!2525)
+
+    Commits:
+      - Verify IUKs: don't explore the whole tree of source versions
+      - give meaningful name to IUKs temp directory
+      - give a title to web/release MR
+
+  * Test suite: retry on Chutney bootstrap failure (tails/tails!2503)
+
+    Closes issues:
+      - Test suite: after recent Chutney updates it sometimes fails with
+        ChutneyBootstrapFailure (tails/tails#21201)
+
+    Commits:
+      - Test suite: add clarifying comment
+      - Test suite: retry bootstrapping Chutney on failure
+      - Test suite: abort run on ChutneyBootstrapFailure
+
+  * Upgrade Tor Browser to 15.0 stable based on Firefox 140 (tails/tails!2341)
+
+    Closes issues:
+      - Upgrade to Tor Browser stable based on Firefox 140 (tails/tails#20771)
+      - Use apt-cacher-ng's HTTPS/// trick to download Tor Browser tarballs over https
+        (tails/tails#20494)
+      - Update doc to Tor Browser 15.0 and Firefox 140 (tails/tails#21219)
+
+    Commits:
+      - Update doc to Tor Browser 15.0
+      - Test suite: fix updated image
+      - Test suite: update expected image
+      - Test suite: address case where 1 image has to match 2 slightly different
+        screens
+      - Test suite: update expected images
+      - Make the overview of the next steps complete
+      - Fix document structure
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 15.0-build2 (refs: tails#20771)
+      - 10-tbb: support HTTPS URLs via apt-cacher-ng
+      - gk is not building Tor Browser releases anymore
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 15.0-build1 (refs: tails#20771)
+      - Update expected image
+      - Refresh org.boum.tails.TorBrowser flatpak manifest
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 15.0a4 (refs: tails#20771)
+      - Test suite: improve method documentation
+      - Test suite: rename flag to something more descriptive
+      - Add comment explaining inline patch in 10-tbb hook
+      - Test suite: adjust regexps used to find browser processes so they can handle
+        arguments
+      - Upgrade Tor Browser to 15.0a3 (refs: tails#20770)
+      - Test suite: refer to the monkeypatch by path instead of nebulous "this"
+      - Test suite: monkeypatch Net::DNS to handle parsing HTTPS type DNS queries
+      - Upgrade Tor Browser to 15.0a2 (refs: tails#20770)
+      - Test suite: adapt localized Tor Browser tests to 15.0a1 (refs: tails#20770)
+      - Test suite: dogtailify step
+      - Test suite: bump images for Tor Browser 15.0a1 (refs: tails#20770)
+      - Test suite: deal with Tor Browser omitting https:// in navigation bar
+      - Test suite: make tests compatible with Tor Browser alpha releases
+      - Test suite: hide cursor after opening new tab
+      - Test suite: adjust Dogtail path to change in Tor Browser 15.0a1
+      - Refresh omni.ja patch against Tor Browser 15.0a1 (refs: tails#20770)
+      - Upgrade Tor Browser to 15.0a1 (refs: tails#20770)
+
+ -- Tails developers <tails@boum.org>  Wed, 12 Nov 2025 12:22:20 +0000
+
+tails (7.1) unstable; urgency=medium
+
+  * Upgrade to Tor Browser 14.5.8 (tails/tails!2506)
+
+    Closes issues:
+      - Upgrade Tor Browser for 7.1 (tails/tails#21254)
+
+    Commits:
+      - remove globals from lan-web-server
+      - ruff: easy parts
+      - test suite web server sets content-type for HTML
+      - fix HTML syntax error
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.5.8 (refs: tails#21254)
+
+  * Upgrade tor to 0.4.8.19 (tails/tails!2518)
+
+    Closes issues:
+      - Upgrade tor to 0.4.8.19 (tails/tails#21256)
+
+    Commits:
+      - Upgrade to Tor 0.4.8.19
+
+  * Customize about:tor (tails/tails!2510)
+
+    Closes issues:
+      - Customize about:tor (tails/tails#21224)
+      - "Your connection to Tor is not being managed by Tor Browser" in about:tor can
+        sound alarming (tails/tails#21215)
+
+    Commits:
+      - Test suite: future proof against 2025 EOY campaign
+      - Tor Browser: don't break reproducibility when updating omni.ja
+      - Tor Browser: use the same patch options as when patching omni.ja elsewhere
+      - Tor Browser: set pref enabling Tails specific customizations
+      - Tor Browser: customize the about:tor page (refs: tails#21224)
+
+  * Update Thunderbird patches from
+    tails/thunderbird@4dda8fff122d6398f2a158bfe41ddcb071d2d408 (tails/tails!2494)
+
+    Closes issues:
+      - Upgrade to Thunderbird 140 (tails/tails#20772)
+
+    Commits:
+      - Update Thunderbird patches from
+        tails/thunderbird@4dda8fff122d6398f2a158bfe41ddcb071d2d408
+
+  * Switch to about:tor as the homepage of Tor Browser (tails/tails!2487)
+
+    Closes issues:
+      - Switch to about:tor as the homepage of Tor Browser (tails/tails#21223)
+
+    Commits:
+      - Test suite: drop step that already is implicit in the previous step
+      - shfmt
+      - Test suite: adjust to Tor Browser using about:tor as homepage
+      - Test suite: improve gherkin
+      - Tor Browser: change homepage to about:tor (refs: tails#21223)
+
+  * Tor Connection: fix typo in help displayed when offline (tails/tails!2507)
+
+    Commits:
+      - Tor Connection: fix typo in help displayed when offline
+
+  * needed-package-updates: report info about the freshness of UDD mirror
+    (tails/tails!2500)
+
+    Closes issues:
+      - needed-package-updates should report info about the freshness of UDD mirror
+        (tails/tails#21244)
+
+    Commits:
+      - needed-package-updates: compute delta between current time and last mirror
+        update
+      - needed-package-updates: report info about the freshness of UDD mirror
+
+  * Release process: don't advertise torrents on defunct tracker (tails/tails!2493)
+
+    Commits:
+      - Release process: don't advertise torrents on defunct tracker (refs:
+        tails#21238)
+
+  * Test suite: drop unused Pidgin steps and images (tails/tails!2489)
+
+    Commits:
+      - Test suite: drop unused Pidgin steps and images
+
+  * Release process: fixes after 7.0 (tails/tails!2478)
+
+    Commits:
+      - Release process: review image links generated by bin/generate-Tor-blog-post
+        (refs: tails#21237)
+      - Drop all v1 UDFs
+      - Drop old, unused 2.*~test* UDFs.
+      - Release process: nitpick about which branch to check snapshot EOL for
+      - Release process: ensure up-to-date devel after a final major release
+      - Release process: remove unused UDFs from the master branch, not stable
+      - Release process: drop obsolete and currently incorrect instruction
+      - Release process: add sqopv as dependency
+      - Release process: fix .packages comparison for major releases
+      - Release process: fix link to preview images for final major releases
+
+  * Remove ifupdown (tails/tails!2475)
+
+    Closes issues:
+      - Consider removing ifupdown (tails/tails#20948)
+
+    Commits:
+      - Don't assume apt-get unpacks its arguments
+      - Optimize unwanted packages removal
+      - Remove ifupdown
+
+  * Upgrade to Tor 0.4.8.18 (tails/tails!2474)
+
+    Closes issues:
+      - Upgrade to Tor 0.4.8.18 (tails/tails#21231)
+
+    Commits:
+      - Upgrade to Tor 0.4.8.18
+
+  * Avoid re-running htpdate when it has already succeeded (tails/tails!2468)
+
+    Closes issues:
+      - Test suite: frequent HtpdateError in scenario "The same Tor configuration is
+        applied when the network is reconnected" (tails/tails#21014)
+
+    Commits:
+      - Remove useless comment line.
+      - don't restart htpdate if it already succeeded
+      - set label_status even when we're in another step
+
+  * tpsd: change locale dynamically according to org.freedesktop.locale1
+    (tails/tails!2459)
+
+    Closes issues:
+      - Make tpsd translate its strings to the locale selected at the Welcome Screen
+        (tails/tails#21210)
+
+    Commits:
+      - use context managers where possible
+      - Future-proof this code
+      - tpsd: enforce GIL to allow thread-safe modification of os.environ
+      - Test suite: simplify tpsd locale check
+      - Parse /etc/locale.conf accurately
+      - Test suite: verify that tpsd is localized in the selected locale
+      - Restart systemd-localed.service to ensure org.freedesktop.locale1 updates
+      - Revert "tps-frontend: translate status strings that we got over D-Bus"
+      - tpsd: change locale dynamically according to org.freedesktop.locale1
+
+  * Explain better the administration password when asking for it
+    (tails/tails!2294)
+
+    Closes issues:
+      - Explain better the administration password when asking for it
+        (tails/tails#15268)
+
+    Commits:
+      - refresh-translations
+      - Root Console policy logic is moved to Python
+      - refactor to make it easier to change more policies
+      - use f-string instead of % for interpolation
+      - translate string in Italian
+      - refresh-translations
+      - already translated messages must be removed
+      - translate strings in polkit messages generated in Python
+      - Modify policies instead of overriding them
+      - Backport sajolida's strings improvements
+      - move policies to a directory whose name is more specific
+      - simplify code
+      - Adapt to the migration to GNOME Console
+      - better polkit messages for Root Terminal
+      - better polkit messages for Synaptic
+
+ -- Tails developers <tails@boum.org>  Mon, 13 Oct 2025 12:49:16 +0200
+
+tails (7.0) unstable; urgency=medium
+
+  * Upgrade to Linux 6.12.43-1
+
+  * Upgrade Thunderbird to 1:128.14.0esr-1~deb13u1
+
+  * Resolve "Upgrade Tor Browser for 7.0" (tails/tails!2467)
+
+    Closes issues:
+      - Upgrade Tor Browser for 7.0 (tails/tails#21208)
+
+    Commits:
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.5.7-build1 (refs: tails#21208)
+
+  * Bump debian snapshot (tails/tails!2411)
+
+    Closes issues:
+      - Bump debian APT snapshot in testing branch (tails/tails#21152)
+
+    Commits:
+      - Bump debian snapshot
+
+  * Test suite: fix check for systemd adjusting the clock to its built-in epoch
+    (tails/tails!2465)
+
+    Commits:
+      - Test suite: adjust to current systemd message
+      - Test suite: make journalctl options vs. matches ordering more future-proof
+      - Fix option name
+      - Test suite: add regexp support to systemd_journal_includes
+
+  * Bump the 'debian' APT snapshot to 2025091102 (tails/tails!2458)
+
+    Closes issues:
+      - Bump 'debian' APT snapshot on the testing branch for "[SUA 275-1] Updated
+        systemd packages" (tails/tails#21212)
+
+    Commits:
+      - Update submodule after live-build!5 was merged
+      - Fix script description
+      - Fix enabling the ${LB_DISTRIBUTION}-updates APT source
+      - Patch live-build in its source tree rather than at build time
+      - Enable the ${LB_DISTRIBUTION}-updates APT source
+      - Bump the 'debian' APT snapshot to 2025091102
+
+  * Root Console: force GSK_RENDERER=cairo to fix display (tails/tails!2451)
+
+    Closes issues:
+      - Root Terminal does not work in 7.0~rc1 and 7.0~rc2 on sid with virtio GPU
+        and 3d acceleration disabled (tails/tails#21123)
+
+    Commits:
+      - Test suite: replace improper use of Dogtail with image matching
+      - Test suite: replace brittle OCR with Dogtail
+      - Lint to appease rubocop
+      - Test suite: add scenario making sure the Root Console can start
+      - Test suite: add support for pkexec'd applications to launch_app()
+      - Test suite: migrate to modern Ruby
+      - Root Console: force GSK_RENDERER=cairo to fix display
+
+  * Upgrade to Trixie 13.1 (tails/tails!2445)
+
+    Closes issues:
+      - Upgrade testing branch to Trixie 13.1 (tails/tails#21166)
+
+    Commits:
+      - Upgrade to Trixie 13.1
+
+  * Fix translations in several Python applications (tails/tails!2441)
+
+    Closes issues:
+      - Audit gettext usage in Python scripts in Trixie (tails/tails#21145)
+      - Translations for "Create Persistent Storage" in Welcome Screen are not
+        used (tails/tails#20938)
+      - Translations of status UI displayed while creating Persistent Storage
+        are not used (tails/tails#20939)
+
+    Commits:
+      - Migrate from deprecated /etc/default/locale to /etc/locale.conf
+      - Fix E713 to appease ruff
+      - Fix UP035, UP006 to appease ruff
+      - ruff format
+      - Fix RUF012 to appease ruff
+      - Fix EXE001 to appease ruff
+      - Fix UP024 to appease ruff
+      - Welcome Screen: add support for Handy.ActionRow to TranslatableWindow
+      - tails-additional-software-notify: fix gettext (tails#21145)
+      - additional_software.py: fix gettext (refs: tails#21145)
+      - asp-install: set locale and fix gettext (refs: tails#21145)
+      - Refactor
+      - asp-handle-package-changes: fix gettext (refs: tails#21145)
+      - asp-handle-package-changes: set the chosen locale (refs: tails#21145)
+      - Set system locale with update-locale
+      - Screen Locker: translate forgotten "Show Password" checkbox label
+      - tps-frontend: translate status strings that we got over D-Bus
+
+  * port https-get-expired to go 1.24 (tails/tails!2436)
+
+    Closes issues:
+      - Check that https-get-expired is still up to date (tails/tails#20406)
+
+    Commits:
+      - refactor building https-get-expired to DRY
+      - port https-get-expired to go 1.24
+
+  * Stop translating news and security sections of our website (tails/tails!2428)
+
+    Closes issues:
+      - Stop translating news and security pages (tails/tails#21137)
+
+    Commits:
+      - Remove page that has been deleted
+      - Simplify
+      - Merge duplicate pages
+      - Remove obsolete comment
+      - Delete news/*/*.po and security/*/*.po: not translatable anymore
+      - ikiwiki: don't translate security/*/* and news/*/* either
+      - Refresh PO files, unfuzzy related strings, and cleanup obsolete strings
+      - Drop unsupported documentation
+      - Update location of a bunch of infrastructure configuration in Puppet
+      - Update location of a bunch of rss2email configuration in Puppet
+      - Update inlines: drop currentlang() for pages that are not translatable anymore
+      - Delete news/*.po and security/*.po: not translatable anymore
+      - Update location of a bunch of infrastructure configuration in Puppet
+      - Update what the ikiwiki.setup file in Puppet is used for
+      - Fix ikiwiki shortcut to Puppet code
+      - Stop translating news and security pages
+
+  * Revert "APT: postpone sha1.second_preimage_resistance requirement to
+    2027-02-01" (tails/tails!2424)
+
+    Closes issues:
+      - Remove customized APT Sequoia configuration (tails/tails#21087)
+
+    Commits:
+      - Revert "APT: postpone sha1.second_preimage_resistance requirement to
+        2027-02-01"
+      - refresh torproject APT key
+
+  * Test suite: lower required coverage for user space anti-test (tails/tails!2417)
+
+    Closes issues:
+      - Pattern coverage anti-test for user space processes fails on Trixie
+        (tails/tails#21012)
+
+    Commits:
+      - Test suite: lower required coverage for user space anti-test
+
+  * Ensure minimal key can verify all relevant UDF signatures (tails/tails!2397)
+
+    Closes issues:
+      - Ensure that tails-signing-minimal.key is always sufficient to verify all
+        current UDF signatures (tails/tails#21156)
+      - Automatically check the validity of UDFs signatures with both the full or
+        minimal signing key, separately (tails/tails#21157)
+
+    Commits:
+      - fix regexp for versions >= 10
+      - sign older UDFs
+      - sign UDFs
+      - more informative error message
+      - automatically determine version in CI
+      - more explicit if statement
+      - remove leftover redirection to stderr
+      - supports VERSION >= 10
+      - GitLab CI: check the validity of UDFs signatures
+      - codespell
+      - improve the ergonomics of sign-(updated-)udfs
+      - Document arguments for sign-updated-udfs
+      - shfmt
+      - check-udfs-signature can sign again failing ones
+      - sign-updated-udfs can force specific files
+      - refactor sign-updated-udfs code
+      - Don't check UDFs for very old releases
+      - report all errors
+      - stable output
+      - check with minimal signing key, too
+      - make the script more robust
+      - move code to a new script as-is
+
+  * Repair "Copy to" shortcut to Android phone, Hide GnuPG Log Viewer from the Apps
+    menu (tails/tails!2464)
+
+    Closes issues:
+      - "Copy to" shortmenu from Files doesn't work to phones (tails/tails#21213)
+      - Hide GnuPG Log Viewer from the Apps menu (tails/tails#21214)
+
+    Commits:
+      - Hide the GnuPG Log Viewer from the Apps menu
+      - Install gvfs-fuse: repairs "Copy to" shortcut to Android phone over MTP
+
+  * Replace 0001-sane-clock with systemd's implementation (tails/tails!2457)
+
+    Closes issues:
+      - Replace 0001-sane-clock with systemd's implementation (tails/tails#21070)
+
+    Commits:
+      - Lint
+      - Test suite: fix checking if systemd advanced the clock
+      - Test suite: fix logic error
+      - Make hooks executable bit consistent
+      - Fix error message
+      - Replace 0001-sane-clock with systemd's implementation
+
+  * Welcome Screen cleanups (tails/tails!2456)
+
+    Closes issues:
+      - Drop obsolete Network Connection option from Welcome Screen
+        (tails/tails#20470)
+      - Remove explanation from 2022-12 about enabling the Unsafe Browser by default
+        (tails/tails#21080)
+
+    Commits:
+      - Welcome Screen: drop obsolete Network Connection option (refs: tails#20470)
+      - Welcome Screen: drop explanation for Unsafe Browser setting (refs: tails#21080)
+
+  * Skip the onboarding of GIMP (tails/tails!2450)
+
+    Closes issues:
+      - Skip the onboarding of GIMP (tails/tails#21142)
+
+    Commits:
+      - skip the onboarding of GIMP
+
+  * Fix installed_custom_packages_are_monitored() (tails/tails!2449)
+
+    Closes issues:
+      - 99-custom-packages-check did not catch unmonitored custom apparmor package
+        (tails/tails#21207)
+
+    Commits:
+      - Require custom AppArmor packages
+      - Fix installed_custom_packages_are_monitored()
+
+  * Upgrader: use sqopv instead of sqop; and remove gnome-power-manager
+    (tails/tails!2439)
+
+    Closes issues:
+      - Upgrader: use sqopv instead of sqop (tails/tails#20708)
+      - Remove gnome-power-manager (tails/tails#21143)
+
+    Commits:
+      - check-udfs-signature: use sqopv instead of sqop
+      - Remove gnome-power-manager
+      - Upgrader: use sqopv instead of sqop
+
+  * Test suite: Dogtailify to avoid lost key press (tails/tails!2434)
+
+    Closes issues:
+      - Test suite: lost Return key press when enabling persistence at Welcome
+        Screen since Trixie (tails/tails#21196)
+
+    Commits:
+      - Test suite: Dogtailify to avoid lost key press (refs: tails#21196)
+
+  * Fix startup notification for WhisperBack (tails/tails!2429)
+
+    Closes issues:
+      - Buggy startup notification for WhisperBack (tails/tails#20201)
+
+    Commits:
+      - Whisperback: keep DESKTOP_STARTUP_ID environment variable
+
+  * Test suite: restart udisks and tpsd after corrupting Persistent Storage
+    (tails/tails!2427)
+
+    Closes issues:
+      - Test suite: restart udisks2 and tpsd at the end of the "I corrupt the
+        Persistent Storage filesystem on USB drive ..." step (tails/tails#21193)
+
+    Commits:
+      - Test suite: restart udisks and tpsd after corruption Persistent Storage
+
+  * Drop workaround for flatpak#6256 (tails/tails!2426)
+
+    Closes issues:
+      - Drop workaround for flatpak#6256 (--installation is not respected for
+        overrides) (tails/tails#21060)
+
+    Commits:
+      - Drop workaround for flatpak#6256 (refs: tails#21060)
+
+  * Test suite: drop Pidgin MUC scenarios and related code (tails/tails!2423)
+
+    Closes issues:
+      - Test suite: remove MUC scenarios from pidgin.feature (tails/tails#21184)
+
+    Commits:
+      - Stop installing xclip
+      - Ruff format
+      - Test suite: drop Pidgin MUC scenarios and related code
+
+  * Attempt to fix no-overview GNOME extension from sometimes failing
+    (tails/tails!2420)
+
+    Closes issues:
+      - Trixie: no-overview@fthx sometimes fails to close the Activities
+        Overview (tails/tails#21030)
+
+    Commits:
+      - Attempt to fix no-overview GNOME extension from sometimes failing
+
+  * GitLab CI: fail if a MR modifies rm-config and targets another branch than
+    master (tails/tails!2407)
+
+    Closes issues:
+      - Confusing behavior if rm-config is modified elsewhere than on the master
+        branch (tails/tails#21175)
+
+    Commits:
+      - GitLab CI: fix commit branch regexp
+      - GitLab CI: fail if a MR modifies rm-config's templates or config files, and
+        targets another branch than master
+      - GitLab CI: fail if a MR modifies rm-config and targets another branch than
+        master
+
+  * Make curl use socks5h instead of socks5 (tails/tails!2403)
+
+    Closes issues:
+      - We should use socks5h instead of socks5 when possible (tails/tails#21160)
+
+    Commits:
+      - Make curl use Socks5h instead of Socks5.
+
+  * Upgrader: log the URL of the UDF it's trying to download (tails/tails!2390)
+
+    Closes issues:
+      - Upgrader: log the URL of the UDF it's trying to download
+        (tails/tails#21155)
+
+    Commits:
+      - Tails::Download::HTTPS: log the URL we're trying to download
+      - Drop unused method delegations
+
+  * Update our doc to Tails 7.0 (Trixie) (tails/tails!2366)
+
+    Closes issues:
+      - Update our doc to Tails 7.0 (Trixie) (P165 A.1.4) (tails/tails#20203)
+
+    Commits:
+      - Revert "Update PO files"
+      - Remove /usr/local/bin/thunderbird from our l10n machinery: no l10n strings
+        anymore
+      - Update PO files
+      - Add missing images
+      - Add a note about obfs4 bridges < 0.0.12
+      - Help me remember what's up
+      - Revert "Document changes to Night Light"
+      - Fix broken links
+      - shfmt
+      - Thunderbird: stop notifying users about Enigmail migration
+      - Update last screenshots
+      - Apply style guide
+      - Remove broken link
+      - Update screenshots
+      - Fix link
+      - Align table cells to the top
+      - Prevent note numbers to wrap on their own
+      - Clarify
+      - Tranform into a note
+      - Update to Trixie
+      - Fix spelling
+      - Use US spelling
+      - Style guide
+      - The 'key servers' don't really exist anymore
+      - Add missing alt tags
+      - Add missing 'screenshot' classes
+      - Consistency
+      - Link to screenshots
+      - Don't repeat title
+      - Apply style guide
+      - Update to Trixie
+      - Update to Trixie
+      - Improve link
+      - People cannot contact us on amnesia-news
+      - Add comparison diagram with VPN
+      - Deduplicate PO strings
+      - Recommend GNOME Camera instead of Cheese
+      - Social media can't be used in Tails in practice
+      - User agent now has Linux x86_64
+      - No more youtube-dl in Trixie
+      - This dialog has no title anymore
+      - Fix grammar
+      - Clarify context
+      - Fix upstream link
+      - Fix sentence
+      - Update to Trixie
+      - Fix Markdown
+      - Apply style guide
+      - Update to Trixie
+      - Put more important stuff first
+      - Remove XMPP support channel
+      - Fix formatting
+      - Delete doc about OpenPGP migration in Thunderbird
+      - Consistency
+      - Document how to access all accessibility settings
+      - Document duplicate unlocking dialog (#21116)
+      - Remove old migration note
+      - Reorder for 7.0
+      - No more 'Recipients' tab in Trixie
+      - Fix typo
+      - Update to Trixie
+      - Use command template
+      - Remove 'Eject' button
+      - Reuse language across similar procedures
+      - Adjust to new button icon
+      - Adjust to new name in Screen Reader
+      - Add missing images
+      - Simplify
+      - Apply style guide
+      - Use consistent phrasing
+      - Improve procedure
+      - Remove the places menu (#21086)
+      - Click is mouse-specific
+      - Link to Microsoft's summary of core webs
+      - Document Tor circuit button
+      - Click is mouse specific
+      - Be more clear
+      - Improve grammar
+      - Clarify
+      - Update to Debian Trixie
+      - Be more objective
+      - Rewrite using Disks
+      - Remove old notes
+      - Replace Kleopatra with Files in doc on Favorites
+      - Update to Trixie
+      - Document changes to Night Light
+      - Update requirements
+      - Replace Terminal with Console in doc
+      - Always put "Replace" on the same line as "Execute"
+      - Fix path in macOS
+      - Update to GUI option
+      - Update to new Activities button
+      - Replace **Applications** menu with *Apps* menu
+      - Misc improvements
+      - Refresh
+      - Fix grammar
+      - Fix link
+      - Improve grammar
+      - Fix grammar
+      - Refresh
+      - These don't sound like arguments against Ubuntu as phrased
+      - Clarify
+      - Ubuntu One is something different now
+      - Update stats
+      - Reuse illustration
+      - Fix indentation
+      - Split as 2 different attacks
+      - Don't point to Contribute so prominently
+      - Unwrap
+      - Add another reason to trust Tails
+      - Put less technical point first
+      - Stop pointing to a redirection
+      - Use caps (more) consistently
+      - Stop pointing to a redirection
+
+  * Bring back the pre-compiled AppArmor policy (tails/tails!2361)
+
+    Closes issues:
+      - Bring back the pre-compiled AppArmor policy (tails/tails#21105)
+
+    Commits:
+      - Enable the 21105-bring-back-precompiled-apparmor-policy APT overlay (refs:
+        #21105).
+      - shfmt
+      - Revert "Temporarily drop the pre-compiled AppArmor policy"
+
+  * Switch to zstd for SquashFS compression of released ISO/USB images
+    (tails/tails!2360)
+
+    Closes issues:
+      - Consider switching SquashFS compression to zstd (tails/tails#18655)
+      - Boot is much slower for release builds (defaultcomp) than dev builds
+        (fastcomp) (tails/tails#21100)
+
+    Commits:
+      - Switch to zstd for SquashFS compression of released ISO/USB images
+
+  * Simplify build memory requirements (tails/tails!2152)
+
+    Commits:
+      - Bump memory for Trixie builds on Jenkins
+      - drop useless parameter
+      - fix typo
+      - TAILS_RAM_BUILD=1 is enough to have a ram build
+      - the previous formula didn't work for disk builds
+      - simpler formulas for disk and ram builds
+      - Building from ram is not default anymore
+
+ -- Tails developers <tails@boum.org>  Wed, 17 Sep 2025 12:48:22 +0200
+
+tails (7.0~rc2) unstable; urgency=medium
+
+  * Upgrade to Linux 6.12.41-1 (tails/tails#21138)
+
+  * Bump RAM requirements to 3 GiB and show warning when not met (tails/tails!2375)
+
+    Closes issues:
+      - Bump memory requirements to 3 GB (tails/tails#18040)
+      - Next time we bump RAM requirements: notify user at runtime if RAM requirements are not met (tails/tails#5502)
+      - Trixie uses more RAM → breaks some common usage scenarios (tails/tails#21114)
+
+    Commits:
+      - Fix gettext in tails-{virt,low-ram}-notify-user
+      - ruff format
+      - Add tails-low-ram-notify-user to internationalization machinery
+      - Improve variable name
+      - Display the amount of RAM present when warning about insufficient RAM
+      - Fix comparison
+      - Allow some slack before showing warning about insufficient RAM
+      - Notify user if their system has an insufficient amount of RAM installed
+      - Group gettext stuff higher up
+      - Fix Ruff F821
+      - Fix Ruff PLW1510
+      - Fix Ruff UP004
+      - Ruff format
+      - Test suite: bump memory allocated to the system under test to 3 GiB.
+      - Update references to memory requirements after bumping to 3 GiB
+      - Document new RAM requirement of 3 GiB (refs: tails/tails#18040)
+
+  * Remove the Places menu (tails/tails!2362)
+
+    Closes issues:
+      - Remove the Places menu (tails/tails#21086)
+      - Trixie: GNOME Places menu does not show GNOME bookmarks initially (tails/tails#20981)
+
+    Commits:
+      - Test suite: remove SFTP automated test
+      - Test suite: remove dead code
+      - Remove the Places menu
+
+  * Various low-hanging fruits for 7.0~rc1 (tails/tails!2356)
+
+    Closes issues:
+      - Rename Root Terminal into Root Console in Trixie (tails/tails#21110)
+      - Calls to localectl in PostLogin/Default are broken and useless on Trixie (tails/tails#21118)
+      - Install rtkit (tails/tails#21119)
+      - Skip the onboarding of Inkscape (tails/tails#21091)
+      - Root Terminal does not work in 7.0~rc1 (tails/tails#21123)
+
+    Commits:
+      - Fix typos in comments
+      - Fix typo in comment
+      - Acknowledge new user & group
+      - Avoid rtkit installation stealing UID/GID that we already use
+      - Rename "Root Terminal" to "Root Console"
+      - Skip the onboarding of Inkscape
+      - Install rtkit
+      - Remove broken and useless calls to localectl
+
+  * Test suite: fix things that are broken due to Trixie update phase 4
+    (tails/tails!2351)
+
+    Commits:
+      - Fixup recent changes to `I install "..." using Synaptic` step
+      - Test suite: bump timeout
+      - Test suite: wait() for PidginAddAccountProtocolXMPP.png instead of just find()
+      - port synaptic test to images
+      - Upgrade some dogtail call for Trixie
+      - FIX makepp not in Debian Trixie
+
+  * Start tails-create-netns.service as part of multi-user.target rather than
+    sysinit.target (tails/tails!2344)
+
+    Closes issues:
+      - Consider making tails-create-netns.service less strictly ordered (tails/tails#18369)
+
+    Commits:
+      - Start tails-create-netns.service as part of multi-user.target rather than
+        sysinit.target
+
+ -- Tails developers <tails@boum.org>  Wed, 20 Aug 2025 13:58:54 +0200
+
+tails (6.19) unstable; urgency=medium
+
+  * Upgrade to Tor Browser based on Firefox ESR 128.14 (tails/tails!2378)
+
+    Closes issues:
+      - Upgrade to Tor Browser based on Firefox ESR 128.14 (tails/tails#21082)
+
+    Commits:
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.5.6-build1 (refs: tails#21082)
+
+  * Upgrade to Linux 6.1.147-1, tor 0.4.8.17 (tails/tails!2373)
+
+    Closes issues:
+      - Upgrade to tor 0.4.8.17 (tails/tails#21038)
+      - Upgrade stable branch to Linux 6.1.147-1 (DSA 5973-1) (tails/tails#21139)
+
+    Commits:
+      - Upgrade tor to 0.4.8.17 (refs: tails/tails#21038)
+
+  * Upgrade Thunderbird to 1:128.13.0esr-1~deb12u1
+
+  * tag-apt-snapshots: generate index files under dist/* even for empty dists
+    (tails/tails!2355)
+
+    Commits:
+      - shfmt
+      - tag-apt-snapshots: generate index files under dist/* even for empty dists
+
+  * Tor Connection: remove irrelevant error message on bridge configuration screen
+    in Hiding mode (tails/tails!2324)
+
+    Closes issues:
+      - Tor Connection displays irrelevant "⚠️ Error" on Hiding screen
+        (tails/tails#21081)
+
+    Commits:
+      - Remove irrelevant error message
+
+  * improve RM doc after 7.0~rc1 (tails/tails!2359)
+
+    Commits:
+      - Revert "don't use tildes in Tor blog slug"
+      - shfmt
+      - don't use tildes in Tor blog slug
+      - allow IUK_SOURCE_VERSIONS to be empty (as in ~rc1)
+      - clarify meaning of major release
+      - Give conditional headings consistent prefix
+      - fix dir name for tor blog
+      - fix when VERSION has a tilde
+      - expand acronyms
+      - FIX how to verify IUKs for RCs
+      - FIX instructions for checking RC propagation
+      - explain how to generate UDFs for RCs
+      - creates UDF for the first beta/rc of next major debian
+      - trace git-annex commands
+      - Add progress info
+      - use set -eu inside ssh, too
+
+  * whisperback-search: add support for parsing RAM (tails/tails!2354)
+
+    Commits:
+      - whisperback-search: add support for parsing RAM
+
+  * Use the "tails" category instead of the "partners" one on the Tor blog
+    (tails/tails!2336)
+
+    Commits:
+      - Use the "tails" category instead of the "partners" one on the Tor blog
+
+  * make ruff faster by spawning much fewer processes (tails/tails!2333)
+
+    Commits:
+      - shfmt
+      - Aesthetics
+      - add pipefail
+      - don't save in memory
+      - make ruff faster by spawning much less processes
+
+  * Update Chutney 2025Q3 edition (tails/tails!2295)
+
+    Closes issues:
+      - Upgrade Chutney (2025Q3) (tails/tails#21020)
+
+    Commits:
+      - Chutney: update to current upstream at f9435e45f826a265dd3b7d341356cb04f1aa7b09
+      - Test suite & Chutney: drop Chutney commit allowing to configure node log-levels
+
+  * Improve tca-portal child process handling (tails/tails!2244)
+
+    Commits:
+      - ruff format
+      - Reduce amount of zombies in tca-portal
+      - Handle reader connection reset in tca-portal
+
+ -- Tails developers <tails@boum.org>  Wed, 20 Aug 2025 09:39:38 +0000
+
+tails (7.0~rc1) unstable; urgency=medium
+
+  * Bump memory requirements for Trixie (tails/tails!2326)
+
+    Commits:
+      - Bump memory requirements for Trixie
+
+  * Improve Trixie images size and boot time (tails/tails!2342)
+
+    Commits:
+      - Run updated clean-squashfs-sort-file
+      - Update SquashFS sort file, again
+      - shfmt
+      - Remove unused imports
+      - boot-profile: update IGNORE_PREFIX for Trixie
+      - Updating SquashFS sort file
+      - Remove overly noisy "set -x"
+      - clean-squashfs-sort-file: add more non-existing files
+      - Exclude empty /debootstrap from the SquashFS
+      - Don't include hunspell dictionaries in the bdic format
+      - live-boot: don't include tools and drivers we don't need in the initrd
+      - Drop initramfs hook to delete unwanted kernel modules & firmware
+      - Add missing "set -u" to add_module initramfs-tools hook
+      - Drop overly noisy "set -x"
+      - Add missing "prereqs" argument support to the add_modules initramfs-tools hook
+      - Disable units with ConditionNeedsUpdate=
+
+  * Fix progress bar while cloning (tails/tails!2338)
+
+    Commits:
+      - ruff format
+      - don't rely on mountpoint name
+      - fix SyntaxWarning
+      - terminate is now thread-safe
+      - add typing information
+
+  * Temporarily drop the pre-compiled AppArmor policy (tails/tails!2332)
+
+    Commits:
+      - Temporarily drop the pre-compiled AppArmor policy
+
+  * Release process: don't wait for non-existing IUKs from N.x to (N+1).0
+    (tails/tails!2331)
+
+    Commits:
+      - Add comment to explain why we don't need a check that was just removed
+      - remove comment which is now irrelevant
+      - ruff reformat
+      - test_iuk_source_versions is now a set
+      - Improve phrasing in comments
+      - Release process: don't wait for non-existing IUKs from N.x to (N+1).0
+
+  * Remove Kleopatra from favorites (tails/tails!2330)
+
+    Commits:
+      - Revert "Add Kleopatra to the Favorites submenu"
+
+  * APT: postpone sha1.second_preimage_resistance requirement to 2027-02-01
+    (tails/tails!2329)
+
+    Commits:
+      - APT: postpone sha1.second_preimage_resistance requirement to 2027-02-01
+
+  * Restore icons in Persistent Storage settings (tails/tails!2322)
+
+    Commits:
+      - Restore icons in Persistent Storage settings
+
+  * Fix  Notification of Additional Software successful installation on startup is
+    broken on Trixie (tails/tails!2317)
+
+    Commits:
+      - ruff format
+      - no need to wait if we use a "wrong" AppName
+      - migrate to argparse
+
+  * Upgrader: force GSK_RENDERER=cairo to fix display of zenity dialogs without 3D
+    acceleration (tails/tails!2309)
+
+    Commits:
+      - Upgrader: force GSK_RENDERER=cairo to fix display of zenity dialogs
+
+  * Zenity: drop --ellipsize everywhere (tails/tails!2203)
+
+    Commits:
+      - shfmt
+      - Appease ruff
+      - Zenity: drop --ellipsize everywhere
+
+  * fix syntaxwarning in onion-grater (tails/tails!2173)
+
+    Commits:
+      - Avoid useless string concatenation
+      - ruff reformat
+      - fix more ruff complaints
+      - Fix function-uses-loop-variable
+      - ruff fix+format
+      - fix SyntaxWarning on onion-grater
+
+  * Replace GNOME Terminal with Console (tails/tails!2345)
+
+    Commits:
+      - shfmt
+      - Test suite: don't .grabFocus with Console
+      - Test suite: adapt to migration from GNOME Terminal to Console
+      - Test suite: also wait properly for prompt if we restart the terminal
+      - Test suite: don't match against old shell history
+      - Test suite: actually wait for shell prompt before interacting with the terminal
+      - Replace GNOME Terminal with Console (refs: tails/tails#20161)
+
+  * Ruff lint parts of the Welcome Screen (tails/tails!2321)
+
+    Commits:
+      - Ruff format
+      - Silence a Ruff false positive
+      - Ruff lint parts of the Welcome Screen
+
+  * Stop installing aircrack-ng and sq (tails/tails!2310)
+
+    Commits:
+      - shfmt
+      - Drop obsolete workaround
+      - Stop installing sq
+      - Stop installing aircrack-ng and explicitly install tails-spoof-mac's
+        dependencies
+
+  * Test suite: fix things that are broken due to Trixie update phase 3
+    (tails/tails!2299)
+
+    Commits:
+      - Adapt example to something that actually works in Trixie
+      - Test suite: adapt to Evince's new internal name in Trixie
+      - Test suite: bump images for Tails Upgrader after Trixie migration
+      - Test suite: bump timeout
+      - Revert "Test suite: adapt to changes in `pmap --show-path` output in Trixie"
+      - Test suite: adapt to Totem's new internal name in Trixie
+      - Test suite: search for "Start Tails" button with support for localization
+
+  * Don't monitor in-house "private" backports (tails/tails!2240)
+
+    Commits:
+      - Don't monitor in-house "private" backports
+
+  * Fix versioning scheme for our forked Debian packages vs. Debian security &
+    stable updates (tails/tails!2233)
+
+    Commits:
+      - Encourage writing automated tests to ensure custom packages behave as expected
+      - Make hook verify its own freshness
+      - Use APT overlay with packages that follow new versioning scheme
+      - Adjust to new versioning scheme
+      - Enforce new versioning scheme for packages forked from Debian
+
+  * Test suite: fix things that are broken due to Trixie update phase 2
+    (tails/tails!2215)
+
+    Commits:
+      - Test suite: add missing words to comment and improve it
+      - Test suite: be less invasive when changing ownership
+      - shfmt
+      - Test suite: drop useless variable
+      - Test suite: adapt to apt-key being obsoleted in Trixie
+      - Test suite: fix method return vs block return value issue
+      - Test suite: Add expected journal entries introduced in Trixie
+      - Don't try to add the live user to the non-existent powerdev group
+      - Stop removing the live user from the sudo group it isn't part of
+      - Test suite: use more appropriate find(...) instead of wait(..., 1)
+      - Test suite: Dogtailify part of step
+      - Test suite: drop Dogtail workaround
+      - Test suite: Dogtailify step
+      - Test suite: Dogtailify step
+      - Test suite: Dogtailify step
+      - Test suite: drop Dogtail workarounds
+      - Test suite: bump timeout for starting Tor Browser
+      - Test suite: detect when no-overview@fthx fails to exit the Activities Overview
+      - Test suite: drop workaround in FileChooser dialog
+      - Test suite: disable GTK4 shadows for Dogtail compatibility (refs: tails#21022)
+      - Test suite: adapt zenity interactions vs changes in Trixie
+      - Test suite: adapt how we shut down/restart using the applet on Trixie
+      - Test suite: wait for Ponytail to be ready before usage
+      - Test suite: bump images
+      - Test suite: work around rare Pidgin tooltip issue
+      - Test suite: deal with zenity not starting fast enough vs Dogtail
+      - Test suite: work around weird issue when Nautilus is used as FileChooser
+      - Test suite: wait for Nautilus-as-FileChooser-portal
+      - Test suite: make step more reliable
+      - Test suite: adapt to changes in `pmap --show-path` output in Trixie
+      - Test suite: adapt to modern Ruby
+      - Enable automated-testing@tails.net for the GDM session later
+      - Test suite: drop workaround (refs: tails#20894)
+      - Test suite: lock/unmount VeraCrupt volumes/containers via Nautilus
+
+  * Test suite: fix things that are broken due to Trixie update (tails/tails!2183)
+
+    Commits:
+      - Test suite: improve method name
+      - Test suite: drop special casing for Hindi
+      - Test suite: enable localization tests for Hindi and Indonesian
+      - Test suite: drop obsolete comment
+      - Test suite: drop Dogtail workarounds
+      - Test suite: drop Dogtail workaround for GNOME Shell notification issue fixed in
+        Trixie
+      - Test suite: drop Dogtail workaround for GNOME Settings issue fixed in Trixie
+      - Test suite: drop Dogtail workarounds that are fixed in Trixie
+      - Test suite: adapt step vs Trixie
+      - Test suite: drop Dogtail click workaround
+      - Revert "Test suite: work around Dogtail click issue"
+      - Remote Shell server: handle XDG_SESSION_TYPE vs Trixie
+      - Test suite: adapt default keyboard layout for Arabic vs Trixie
+      - Test suite: bump image vs Trixie
+      - Test suite: make step language agnostic
+      - Test suite: adapt to Trixie's GNOME Activities Overview button
+      - Test suite: add method for printing Dogtail node's ancestry
+      - Test suite: work around GNOME Places not listing bookmarks
+      - Test suite: adapt for Nautilus-based FileChooser portal
+      - Test suite: update step definitions vs Trixie update
+
+  * GitLab CI: install missing test dependencies (tails/tails!2158)
+
+    Commits:
+      - GitLab CI: install package that ships distutils.version, needed by tailslib.git
+      - GitLab CI: install package that ships chattr binary which is needed by test
+
+  * Upgrade to Debian Trixie (tails/tails!2157)
+
+    Commits:
+      - shfmt
+      - Test suite: don't .grabFocus with Console
+      - Test suite: adapt to migration from GNOME Terminal to Console
+      - Test suite: also wait properly for prompt if we restart the terminal
+      - Test suite: don't match against old shell history
+      - Test suite: actually wait for shell prompt before interacting with the terminal
+      - Replace GNOME Terminal with Console (refs: tails/tails#20161)
+      - Run updated clean-squashfs-sort-file
+      - Update SquashFS sort file, again
+      - shfmt
+      - Remove unused imports
+      - boot-profile: update IGNORE_PREFIX for Trixie
+      - Updating SquashFS sort file
+      - Remove overly noisy "set -x"
+      - clean-squashfs-sort-file: add more non-existing files
+      - Exclude empty /debootstrap from the SquashFS
+      - Don't include hunspell dictionaries in the bdic format
+      - live-boot: don't include tools and drivers we don't need in the initrd
+      - Drop initramfs hook to delete unwanted kernel modules & firmware
+      - Add missing "set -u" to add_module initramfs-tools hook
+      - Drop overly noisy "set -x"
+      - Add missing "prereqs" argument support to the add_modules initramfs-tools hook
+      - Disable units with ConditionNeedsUpdate=
+      - Temporarily drop the pre-compiled AppArmor policy
+      - ruff format
+      - no need to wait if we use a "wrong" AppName
+      - migrate to argparse
+      - ruff format
+      - don't rely on mountpoint name
+      - fix SyntaxWarning
+      - terminate is now thread-safe
+      - add typing information
+      - Install libdrm-nouveau2 and libdrm-radeon1
+      - Add comment to explain why we don't need a check that was just removed
+      - APT: postpone sha1.second_preimage_resistance requirement to 2027-02-01
+      - remove comment which is now irrelevant
+      - ruff reformat
+      - test_iuk_source_versions is now a set
+      - shfmt
+      - Drop obsolete workaround
+      - Stop installing sq
+      - Stop installing aircrack-ng and explicitly install tails-spoof-mac's
+        dependencies
+      - Adapt example to something that actually works in Trixie
+      - Test suite: adapt to Evince's new internal name in Trixie
+      - Test suite: bump images for Tails Upgrader after Trixie migration
+      - Test suite: bump timeout
+      - Revert "Test suite: adapt to changes in `pmap --show-path` output in Trixie"
+      - Test suite: adapt to Totem's new internal name in Trixie
+      - Test suite: search for "Start Tails" button with support for localization
+      - Improve phrasing in comments
+      - Release process: don't wait for non-existing IUKs from N.x to (N+1).0
+      - Revert "Add Kleopatra to the Favorites submenu"
+      - Ruff format
+      - Silence a Ruff false positive
+      - Ruff lint parts of the Welcome Screen
+      - Upgrader: force GSK_RENDERER=cairo to fix display of zenity dialogs
+      - Restore icons in Persistent Storage settings
+      - Bump memory requirements for Trixie
+      - Welcome Screen: fix icons in Additional Settings
+      - Remove incorrect and over-detailed comment
+      - shfmt
+      - Fix typo
+      - Fix typo in comment
+      - Refresh expected /etc/group
+      - shfmt
+      - Don't include /root/.config/go/ in the SquashFS
+      - Finish merge conflict resolution
+      - Don't monitor in-house "private" backports
+      - Revert "Use APT overlay with packages that follow new versioning scheme"
+      - Encourage writing automated tests to ensure custom packages behave as expected
+      - Make hook verify its own freshness
+      - Use APT overlay with packages that follow new versioning scheme
+      - Adjust to new versioning scheme
+      - Enforce new versioning scheme for packages forked from Debian
+      - Test suite: add missing words to comment and improve it
+      - Test suite: be less invasive when changing ownership
+      - shfmt
+      - Test suite: drop useless variable
+      - Test suite: adapt to apt-key being obsoleted in Trixie
+      - Test suite: fix method return vs block return value issue
+      - Test suite: Add expected journal entries introduced in Trixie
+      - Don't try to add the live user to the non-existent powerdev group
+      - Stop removing the live user from the sudo group it isn't part of
+      - Test suite: use more appropriate find(...) instead of wait(..., 1)
+      - Test suite: Dogtailify part of step
+      - Test suite: drop Dogtail workaround
+      - Test suite: Dogtailify step
+      - Test suite: Dogtailify step
+      - Test suite: Dogtailify step
+      - Test suite: drop Dogtail workarounds
+      - Test suite: bump timeout for starting Tor Browser
+      - Test suite: detect when no-overview@fthx fails to exit the Activities Overview
+      - Test suite: drop workaround in FileChooser dialog
+      - Test suite: disable GTK4 shadows for Dogtail compatibility (refs: tails#21022)
+      - Test suite: adapt zenity interactions vs changes in Trixie
+      - Test suite: adapt how we shut down/restart using the applet on Trixie
+      - Test suite: wait for Ponytail to be ready before usage
+      - Test suite: bump images
+      - Test suite: work around rare Pidgin tooltip issue
+      - Test suite: deal with zenity not starting fast enough vs Dogtail
+      - Test suite: work around weird issue when Nautilus is used as FileChooser
+      - Test suite: wait for Nautilus-as-FileChooser-portal
+      - Test suite: make step more reliable
+      - Test suite: adapt to changes in `pmap --show-path` output in Trixie
+      - Test suite: adapt to modern Ruby
+      - Enable automated-testing@tails.net for the GDM session later
+      - Test suite: drop workaround (refs: tails#20894)
+      - Test suite: lock/unmount VeraCrupt volumes/containers via Nautilus
+      - Fix syntax to disable sending the hostname via DHCP, again
+      - Drop python3-nautilus
+      - Drop obsolete mousetweaks package
+      - Add translations for Qt 6
+      - Enable Qt6 / Adwaita & GNOME integration
+      - Drop workarounds to make Qt apps use the GNOME cursor size
+      - Only install GNOME Shell extensions that we enable by default
+      - Add keywords to desktop files to restore discoverability
+      - Move Synaptic configuration to the new Trixie location
+      - Update live-tools disabling for Trixie
+      - Test suite: improve method name
+      - Test suite: drop special casing for Hindi
+      - Refresh tails-000-standard.list packages list for Trixie, take 2
+      - Fix syntax to disable sending the hostname via DHCP
+      - Test suite: enable localization tests for Hindi and Indonesian
+      - Test suite: drop obsolete comment
+      - Revert "don't override buttons which work just fine"
+      - shfmt
+      - Appease ruff
+      - Don't try to install unar
+      - Zenity: drop --ellipsize everywhere
+      - Test suite: drop Dogtail workarounds
+      - Test suite: drop Dogtail workaround for GNOME Shell notification issue fixed in
+        Trixie
+      - Test suite: drop Dogtail workaround for GNOME Settings issue fixed in Trixie
+      - Test suite: drop Dogtail workarounds that are fixed in Trixie
+      - Test suite: adapt step vs Trixie
+      - Test suite: drop Dogtail click workaround
+      - Revert "Test suite: work around Dogtail click issue"
+      - Remote Shell server: handle XDG_SESSION_TYPE vs Trixie
+      - Test suite: adapt default keyboard layout for Arabic vs Trixie
+      - Test suite: bump image vs Trixie
+      - Test suite: make step language agnostic
+      - Test suite: adapt to Trixie's GNOME Activities Overview button
+      - Test suite: add method for printing Dogtail node's ancestry
+      - Test suite: work around GNOME Places not listing bookmarks
+      - Test suite: adapt for Nautilus-based FileChooser portal
+      - Test suite: update step definitions vs Trixie update
+      - Avoid useless string concatenation
+      - ruff reformat
+      - fix more ruff complaints
+      - Fix function-uses-loop-variable
+      - ruff fix+format
+      - fix SyntaxWarning on onion-grater
+      - bump memory requirements
+      - Test suite: drop redundant use of `self`
+      - Test suite: improve formatting
+      - Test suite: don't raise empty RuntimeException
+      - Test suite: bump image
+      - Test suite: drop empty cucumber .feature
+      - Test suite: simplify
+      - Test suite: fix 'I close the "zenity" app'
+      - Test suite: work around Dogtail click issue
+      - Test suite: exclude another socket file when comparing source and backup
+      - Test suite: fix searches in GNOME Activities Overview
+      - Test suite: work around Welcome Screen Dogtail issue
+      - Test suite: mass replace for Trixie: gnome-terminal-server → org.gnome.Terminal
+      - Test suite: make a smart Dogtail::Node.click()
+      - Test suite: mass replace 'push button' → 'button'
+      - JavaScript improvements from review
+      - Test suite: use click action instead of .click()
+      - Test suite: adapt early Dogtail usage vs Trixie
+      - Test suite: bump a few images
+      - Test suite: close unsafe mode notification at Welcome Screen
+      - Test suite: workaround issue that breaks Dogtail during the Welcome Screen
+      - Test suite: make Dogtail::Node.click() use Ponytail for real clicks
+      - Install mesa-vulkan-drivers (refs: tails#20947)
+      - Remote Shell: prevent Dogtail crashing PythonSession on Trixie (refs:
+        tails#20953)
+      - Drop obsolete comment (refs: tails#20954)
+      - Enable automated-testing@ extension during automated testing
+      - Add GNOME Shell Extension for supporting Dogtail
+      - Refresh and unfuzzy plymouthd.conf patch
+      - Ignore SLF001 false positive
+      - Use absolute path (fixes S607)
+      - Sort imports to ruff's liking
+      - ruff format
+      - Ruff auto-fix changed files
+      - Update link to issue
+      - Update expected /etc/passwd
+      - Update expected /etc/passwd and /etc/group: drop removed dhcpcd user
+      - GitLab CI: install package that ships distutils.version, needed by tailslib.git
+      - GitLab CI: install package that ships chattr binary which is needed by test
+      - shfmt
+      - Developer tools: target a version of Python that's supported by ruff
+      - rubocop: require a supported TargetRubyVersion
+      - Adjust to new package name
+      - Don't install wtmpdb
+      - Fix typo
+      - Adjust to new package name
+      - Stop installing network-manager-gnome, install nm-connection-editor instead
+      - Ship keepassxc-minimal instead of keepassxc-full
+      - Adjust to new package name
+      - Ensure we don't ship dhcpcd-base
+      - don't override buttons which work just fine
+      - fix removed _addItems
+      - fix: variable declaration is required by new JS version
+      - look for system menu until it succeeds
+      - remove useless code and modules
+      - upgrade PanelMenu.Button to GNOME 48
+      - document hacking tips for GNOME Extensions
+      - actually make date extension work
+      - port torstatus extension to class
+      - Port status-menu-helper extension to class
+      - Port date extension to class
+      - Upgrade GNOME Shell extensions to ESM
+      - Make debug=greeter on the kernel cmdline work on Trixie
+      - Debian 12 is not Trixie
+      - Test suite: drop unused images
+      - Tails::Download::HTTPS: drop custom ciphers list
+      - Tails::Download::HTTPS: switch to TLS 1.3
+      - Update org.boum.tails.Platform to freedesktop-sdk-24.08.18
+      - Re-enable userns rule in Tor Browser AppArmor profile
+      - Update no-overview@fthx GNOME Shell extension to v48 for Trixie
+      - GNOME Shell extensions: declare compatibility with Trixie
+      - Avoid merged rule with conflicting x modifiers
+      - Refresh patch
+      - Have callback accept 4th argument
+      - Welcome Screen: update required WebKit2 version
+      - Don't try to delete or load the fscache kernel module: now built-in
+      - Don't needlessly copy modules used by early_patch to the initramfs
+      - Remove obsolete explanation
+      - Start sync'ing gdm-tails.json for Trixie
+      - Don't try to use non-existing CSS, this breaks gnome-shell
+      - Ensure we don't ship dhcpcd
+      - Update expected /etc/passwd for Trixie
+      - Disable the plasmashell AppArmor profile
+      - Avoid merged rule with conflicting x modifiers
+      - Adjust path for Trixie
+      - NetworkManager: disable dhcp-send-hostname globally
+      - Update check for custom packages
+      - Stop installing a fake gnome-backgrounds package
+      - Avoid UID 108 conflict
+      - Drop zenity patch: there's no zenity.ui file anymore on Trixie
+      - Refresh patch
+      - Temporarily drop Window List styling patch
+      - Drop obsolete patch
+      - Refresh patch
+      - Drop obsolete patch
+      - Enable diceware word list for French
+      - Remove diceware word lists now included upstream
+      - Enable the feature-trixie APT overlay (refs: #feature/trixie).
+      - Update latest checked version
+      - Drop obsolete APT pinning
+      - Update package name for Trixie
+      - Refresh tails-000-standard.list packages list for Trixie
+      - Remove spurious blank line
+      - Replace obsolete sq-keyring-linter with sq
+      - Drop Bookworm transition package which is not in Trixie, install the bits we
+        need instead
+      - Update package name for Trixie
+      - Rubocop: target Trixie's Ruby version
+      - GitLab CI: use Trixie images for Tails Team stuff
+      - Replace eog with Loupe (refs: tails/tails#20640)
+      - Adjust to new locale configuration file
+      - Developer tool: target Python 3.13
+      - Switch to xdg-desktop-portal-gnome
+      - Require Trixie or newer to build, release, and test Tails
+      - Drop unneeded TODO: this is tracked on GitLab
+      - Cleanup obsolete stuff
+      - run_test_suite: run all tests on feature/trixie
+      - Upgrade to Debian 13 (Trixie)
+
+  * Restore basic functionality for the automated test suite on Trixie
+    (tails/tails!2146)
+
+    Commits:
+      - Test suite: drop redundant use of `self`
+      - Test suite: improve formatting
+      - Test suite: don't raise empty RuntimeException
+      - Test suite: bump image
+      - Test suite: drop empty cucumber .feature
+      - Test suite: simplify
+      - Test suite: fix 'I close the "zenity" app'
+      - Test suite: work around Dogtail click issue
+      - Test suite: exclude another socket file when comparing source and backup
+      - Test suite: fix searches in GNOME Activities Overview
+      - Test suite: work around Welcome Screen Dogtail issue
+      - Test suite: mass replace for Trixie: gnome-terminal-server → org.gnome.Terminal
+      - Test suite: make a smart Dogtail::Node.click()
+      - Test suite: mass replace 'push button' → 'button'
+      - JavaScript improvements from review
+      - Test suite: use click action instead of .click()
+      - Test suite: adapt early Dogtail usage vs Trixie
+      - Test suite: bump a few images
+      - Test suite: close unsafe mode notification at Welcome Screen
+      - Test suite: workaround issue that breaks Dogtail during the Welcome Screen
+      - Test suite: make Dogtail::Node.click() use Ponytail for real clicks
+      - Install mesa-vulkan-drivers (refs: tails#20947)
+      - Remote Shell: prevent Dogtail crashing PythonSession on Trixie (refs:
+        tails#20953)
+      - Drop obsolete comment (refs: tails#20954)
+      - Enable automated-testing@ extension during automated testing
+      - Add GNOME Shell Extension for supporting Dogtail
+
+ -- Tails developers <tails@boum.org>  Wed, 06 Aug 2025 13:05:03 +0200
+
+tails (6.18) unstable; urgency=medium
+
+  * Upgrade to Thunderbird 1:128.12.0esr-1~deb12u1
+
+  * Upgrade Tor Browser to 14.5.5 (tails/tails!2316)
+
+    Closes issues:
+      - Upgrade to Tor Browser 14.5.5 based on Firefox 128.13 (tails/tails#21054)
+
+    Commits:
+      - Upgrade Tor Browser to 14.5.5-build1 (refs: tails#21054)
+
+  * Install b43 firmware from our tails-workarounds Git submodule
+    (tails/tails!2304)
+
+    Closes issues:
+      - All branches FTBFS: download URL used by firmware-b43-installer is broken
+        (tails/tails#21048)
+      - Attempts to rebuild reproducibly fail: firmware-b43-installer postinst fails
+        (tails/tails#21057)
+
+    Commits:
+      - Point workarounds submodule to its master after tails/workarounds!2 was merged
+      - CI: workaround overly eager adoption of new package versioning scheme
+      - Install b43 firmware from our tails-workarounds Git submodule
+
+  * Don't include /root/.wget-hsts in the SquashFS (tails/tails!2303)
+
+    Closes issues:
+      - stable and devel fail to build reproducibly since at least 2025-07-18
+        (tails/tails#21063)
+
+    Commits:
+      - Don't include /root/.wget-hsts in the SquashFS
+
+  * CI: ignore Trixie's b43-fwcutter (tails/tails!2318)
+
+    Commits:
+      - CI: ignore Trixie's b43-fwcutter
+
+  * Import b43 firmware tarball (tails/workarounds!2)
+
+    Commits:
+      - Import tarball
+
+  * Test suite: rewrite step using Dogtail (tails/tails!2298)
+
+    Commits:
+      - Test suite: rewrite step using Dogtail
+
+  * Move the Tails Flatpak runtime and fake Flatpaks to its own installation
+    (tails/tails!2292)
+
+    Closes issues:
+      - Tor Browser fake flatpak does not play well with persistent
+        /var/lib/flatpak/app (tails/tails#21016)
+
+    Commits:
+      - Anticipate the fix for flatpak#6256
+      - Explain Flatpak overrides vs --installation bug
+      - Drop pointless comment
+      - Move the Tails Flatpak runtime and fake Flatpaks to its own installation
+
+  * Fix logo URL in README (tails/tails!2278)
+
+    Commits:
+      - Edit README.md
+
+  * Add WebTunnel support (tails/tails!2271)
+
+    Closes issues:
+      - Add WebTunnel support (tails/tails#20267)
+      - Explain which pluggable transports are supported in Tor Connection
+        (tails/tails#21052)
+
+    Commits:
+      - Clarify why scenario is not connecting
+      - Let's check that Tor is actually functional
+      - Simplify
+      - Mention WebTunnel
+      - There is no CAPTCHA anymore
+      - Apply style guide consistently
+      - Clarify style guide for pluggable transports
+      - Improve structure
+      - ruff: improve typing imports
+      - remove broken configuration for meek
+      - Simplify code
+      - Revert "enable obfs4proxy debug logging"
+      - Fix inconsistent spacing
+      - fix spelling of WebTunnel
+      - Test webtunnel with clock East of UTC
+      - rubocop format
+      - one more scenario supports real_tor
+      - FIX test suite logic
+      - Update test suite after changing error message
+      - use IPv6 as fake-IP
+      - Hide combobox when there is only one option
+      - include webtunnel in placeholder
+      - Improve text explaining what bridges are
+      - move variable definition to Before hook
+      - simplify code
+      - explicitly fail for new bridge types
+      - change regexp to align with more common style
+      - refactor assertion
+      - fix grammar
+      - fix WebTunnel spelling
+      - fix doctests
+      - Test webtunnel QR codes
+      - check tor leaks for webtunnel bridges
+      - add a fallback webtunnel bridge
+      - write default_bridges.txt in a single call
+      - support bridges with real Tor
+      - Tails scenarios can use the real Tor network
+      - fix contributor's doc: interactive gtk debug for tca
+      - draft automated test suite
+      - more bridge types can be attempted
+      - more typing
+      - trivially extend most obfs4 code to webtunnel
+      - Add @doc to scenarios impacted by changes to the website
+
+  * Configure codespell, run it in GitLab CI, and fix typos (tails/tails!2236)
+
+    Commits:
+      - GitLab CI: use Trixie for the new codespell job
+      - GitLab CI: output codespell version
+      - Remove stray char
+      - Lint
+      - Fix spelling errors in wiki/src/news and make this folder covered by codespell
+      - Ignore irrelevant file instead of ignoring words it contains
+      - Be more specific
+      - Ignore irrelevant files instead of ignoring words from them
+      - Be more specific
+      - Prefer the more common "advertise" over "advertize"
+      - Fix typos and remove them from the codespell ignore-words-list
+      - avoid-gtk-launch GitLab CI job: remove useless cargo-culted tweaks
+      - GitLab CI: add codespell job
+      - Configure codespell
+
+  * Test suite: add back debugging context to the debugging REPL with
+    --interactive-debugging (refs: tails#21027) (tails/tails!2231)
+
+    Closes issues:
+      - Test suite: --interactive-debugging lost its exception binding to pause()
+        (tails/tails#21027)
+
+    Commits:
+      - Test suite: add back debugging context to --interactive-debugging (refs:
+        tails#21027)
+
+ -- Tails developers <tails@boum.org>  Thu, 24 Jul 2025 12:26:03 +0200
+
+tails (6.17) unstable; urgency=medium
+
+  * Resolve "Upgrade the Tor Browser for 6.17" (tails/tails!2252)
+
+    Closes issues:
+      - Upgrade the Tor Browser for 6.17 (tails/tails#21023)
+
+    Commits:
+      - Fetch Tor Browser from our own archive
+      - Upgrade Tor Browser to 14.5.4-build1 (refs: tails#21023)
+
+  * Unsafe Browser: don't display the contents of about:tor on new tabs
+    (tails/tails!2214)
+
+    Closes issues:
+      - Unsafe Browser homepage for new tabs is the Tor Browser's (tails/tails#21004)
+
+    Commits:
+      - Unsafe Browser: don't display the contents of about:tor on new tabs
+
+  * Update uBlock origin (tails/tails!2254)
+
+    Closes issues:
+      - uBlock is not up-to-date (tails/tails#21036)
+
+    Commits:
+      - Bump debian snapshot
+
+  * Don't include a useless copy of CPU microcode in the SquashFS (refs:
+    tails#21001) (tails/tails!2232)
+
+    Closes issues:
+      - Remove useless CPU microcodes from SquashFS (tails/tails#21001)
+
+    Commits:
+      - Don't include CPU microcode in the SquashFS (refs: tails#21001)
+
+  * Fix typos (tails/tails!2230)
+
+    Commits:
+      - Fix typo in filename
+      - Fix typos and style
+      - Fix a/an typos
+      - Fix typos
+
+  * onion-grater: Write 250 OK in the same syscall as its \r\n (tails/tails!2228)
+
+    Commits:
+      - more ruff fixes
+      - ruff format
+      - Write 250 OK in the same syscall as its \r\n
+
+  * Migrate the tails-dev chat room from XMPP to Matrix (tails/tails!2224)
+
+    Commits:
+      - Migrate the tails-dev chat room from XMPP to Matrix
+
+  * Ensure we install custom packages for flatpak, gnome-settings-daemon, and
+    gnome-shell (tails/tails!2223)
+
+    Commits:
+      - Make regexp stricter
+      - shfmt
+      - Ensure we install custom packages for flatpak, gnome-settings-daemon, and
+        gnome-shell
+
+  * Merge branch 'master' into 'stable' (tails/tails!2222)
+
+    Closes issues:
+      - Virtualization doc: take into account Microsoft Recall (tails/tails#21000)
+      - Document better the lack of support for Apple chips (tails/tails#20807)
+      - Clarify that data is not securely erased from the USB stick when installing
+        (tails/tails#20749)
+
+    Commits:
+      - Translated using Weblate (Spanish)
+      - Weblate commit
+      - Weblate commit
+      - Weblate commit
+      - updated PO files
+      - Use Microsoft Recall as an example
+      - Warn earlier that we only have solutions for Linux
+      - updated PO files
+      - Document better the lack of support for Apple chips
+      - Apple is at M4 already
+      - updated PO files
+      - Data is not securely erased when installing
+      - Translated using Weblate (Catalan)
+      - Migrate the tails-dev chat room from XMPP to Matrix
+      - Overwrite style.css
+      - Translated using Weblate (Portuguese)
+
+  * Vagrant: upgrade to po4a/bookworm and ikiwiki/trixie (tails/tails!2220)
+
+    Commits:
+      - shfmt
+      - Drop obsolete variable
+      - Vagrant: upgrade to po4a/bookworm and ikiwiki/trixie
+
+  * Release process, website build: require ikiwiki from Trixie and po4a 0.69 from
+    Bookworm (tails/tails!2219)
+
+    Commits:
+      - GitLab CI: use ikiwiki:trixie container image
+      - Refresh PO files with ikiwiki/trixie and po4a/bookworm
+      - Fix typos
+      - Release process, website build: require ikiwiki from Trixie and po4a 0.69 from
+        Bookworm
+
+  * Refresh org.boum.tails.TorBrowser Flatpak manifest (tails/tails!2208)
+
+    Commits:
+      - shfmt
+      - Document why we can't remove this
+      - Refresh org.boum.tails.TorBrowser flatpak manifest
+
+  * CI: ignore flatpak 1.16.1-1~bpo12+1 (tails/tails!2206)
+
+    Closes issues:
+      - neede-package-updates: flatpak 1.16.1-1~bpo12+1 (tails/tails#20999)
+
+    Commits:
+      - CI: ignore flatpak 1.16.1-1~bpo12+1
+
+  * screen-locker: Add "Show Password" checkbox (tails/tails!2201)
+
+    Closes issues:
+      - "Show password" checkbox for tails-screen-locker dialog (tails/tails#20965)
+
+    Commits:
+      - Appease ruff check
+      - Appease ruff format
+      - screen-locker: Add "Show Password" checkbox
+
+  * htpdate pool: replace unreliable www.gnu.org with mullvad.net
+    (tails/tails!2200)
+
+    Closes issues:
+      - www.gnu.org is unreliable in htpdate pool (tails/tails#20992)
+
+    Commits:
+      - htpdate pool: replace unreliable www.gnu.org with mullvad.net
+
+  * Improve website navigation: 2025 edition (tails/tails!2046)
+
+    Closes issues:
+      - Have a secondary navigation in our documentation (tails/tails#20393)
+      - Consider using a hamburger menu to navigate the website on mobile
+        (tails/tails#20065)
+      - Use a bigger font everywhere on our website (tails/tails#17665)
+      - H1 and H2 headings are hard to differentiate (tails/tails#20805)
+      - Use a variable font on our website (tails/tails#16188)
+      - Add H1 heading at the beginning of page content (tails/tails#7506)
+      - Add WCAG "skip to main content" quick link (tails/tails#7507)
+      - Move Contribute from our top navigation to the footer only (tails/tails#20835)
+      - Start integrating our doc for contributors with Tor's, identifying other
+        problems in this section along the way (tails/tails#20768)
+
+    Commits:
+      - shfmt
+      - Fix link to contact page
+      - Fix link to upgrade doc
+      - Fix link to upgrade doc
+      - Remove stray PO files
+      - Avoid having different widths for each element in smaller screens
+      - Don't shring doc index on smaller screen
+      - Improve right padding
+      - Simplify HTML
+      - Improve vertical rhythm
+      - Add back feed links
+      - Remove artificial category
+      - Don't translate /upgrade anymore
+      - Animate caret
+      - Allow collapsing accordions
+      - Add authoritative reference
+      - Add timestamp
+      - Add license information for fonts
+      - Remove dead CSS
+      - Remove unused images
+      - Tails is now made by TPI
+      - Apply 1 suggestion(s) to 1 file(s)
+      - Update core pages
+      - Update PO files
+      - Fix broken links
+      - Document headings
+      - Prevent too much vertical space between page title and first heading
+      - Remove dead page
+      - Use consistent headings in inline news
+      - Update PO files
+      - Update PO files
+      - Redesign the headings scale
+      - Fix headings level
+      - Add back custom CSS
+      - Fix navigation for the section "Download, installation, and upgrade"
+      - Display pointer on caret
+      - Prevent jump to top of the page
+      - Separate the click on the caret from the click to open the page
+      - Fix vertical rhythm
+      - Force margin between doc index and footer
+      - Remove dead pages from po_translatable_pages
+      - Remove useless template
+      - Remove dead CSS
+      - Adapt custom CSS to navigation and font changes
+      - Add back 'meta' directives
+      - Simplify
+      - Remove deprecated reporting mechanism
+      - Update PO files
+      - Add all navigation elements to core pages
+      - Rescue translations
+      - Remove duplicated aria-label
+      - Rename PO files
+      - Add <h1> at the beginning of page content
+      - Add a skip navigation link
+      - Improve the underlining of links in footer
+      - Remove /contribute from our main navigation
+      - Display display on mobile
+      - Improve page structure for accessibility
+      - Improve scanability of doc index
+      - Use a variable font size
+      - Add caret to identify parent topics
+      - Add padding on top of page title
+      - Fix vertical alignment of crumbs and language switcher
+      - Prevent language switcher from wrapping below the crumbs
+      - Add bottom padding
+      - Use float instead of flex
+      - Add horizontal scroll to long commands instead of overflowing
+      - Improve compatibility with different page width
+      - Move doc index to a better place
+      - Fix alignment of languages in RTL
+      - Make the doc index responsive
+      - Give more space to long commands
+      - Remove dead code
+      - Use a bigger font everywhere on our website (#17665)
+      - Use Source Sans everywhere
+      - Rework the basic HTML structure of pages
+      - Indent templates
+      - Remove noise from Ikiwiki templates
+      - Display language switcher below breadcrumbs when they wrap
+      - Prototype documentation index
+      - Remove cruft
+      - Use consistent tree style
+      - Add missing subpage
+      - Move /about/contact under /doc/about
+      - Remove external link from doc index
+      - Improve index
+      - Avoid linking to subtrees
+      - Move all navigation elements to a dedicated folder
+      - Expand banner and footer on entire width
+      - Remove striped background
+
+  * Update Chutney (2025Q2 edition) (tails/tails!2033)
+
+    Closes issues:
+      - Upgrade Chutney (2025Q2 edition) (tails/tails#18215)
+      - chutney: `ModuleNotFoundError: No module named 'cgitb'` (tails/tails#20761)
+
+    Commits:
+      - Test suite: fallback to kill approach when chutney stop fails
+      - Test suite: log when resorting to kill leftover Chutney processes
+      - Test suite: adapt pgrep/pkill regex vs newer Chutney
+      - Test suite: refactor again
+      - Test suite: refactor
+      - Test suite: only keep the last Chutney data dir as artifact on failure
+      - Test suite: bump the number of Chutney dirauths to 4
+      - Chutney: drop usage of typeguard.check_type()
+      - Test suite: disable info-level logging for Chutney nodes
+      - Test suite: don't repeat scenario name and exception with --interactive-
+        debugging
+      - Test suite: improve handling of leftover tor processes from previous runs
+      - Test suite: make the output on Chutney bootstrap failure more manageble
+      - Test suite: add option to make cmd_helper() less verbose on error
+      - Test suite: also save the Chutney data directory as artifact on Chutney
+        bootstrap failure
+      - Test suite: raise new CommandFailed exception on cmd_helper() failure
+      - Reset Chutney to most recent revision (refs: tails#18215)
+
+ -- Tails developers <tails@boum.org>  Wed, 25 Jun 2025 12:31:50 +0200
 
 tails (6.16) unstable; urgency=medium
 
@@ -24323,7 +28608,7 @@ tails (0.5) unstable; urgency=low
 
   * Pidgin
   - Automatically connect to irc.oftc.net with a randomized nickname,
-    so as not to advertize the use of T(A)ILS; this nickname is made of:
+    so as not to advertise the use of T(A)ILS; this nickname is made of:
      . a random firstname picked from the 2000 most registered by the U.S.
        social security administration in the 70s;
      . two random digits.

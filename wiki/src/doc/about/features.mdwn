@@ -2,7 +2,7 @@
 
 [[!toc levels=2]]
 
-Tails is based on [[Debian|https://www.debian.org/]] 12 (Bookworm).
+Tails is based on [[Debian|https://www.debian.org/]] 13 (Trixie).
 
 Included software
 =================
@@ -23,7 +23,7 @@ Networking
   network configuration ([[More...|doc/anonymous_internet/networkmanager]])
 
 - [Tor Browser](https://www.torproject.org) ([[More...|doc/anonymous_internet/Tor_Browser]]), a web
-  browser based on [Mozilla Firefox](https://www.mozilla.org/firefox/) and modified to protect your anonymity with:
+  browser based on [Mozilla Firefox](https://www.firefox.com/) and modified to protect your anonymity with:
 
   * [NoScript](http://noscript.net/), to have even more control over JavaScript
 
@@ -34,10 +34,6 @@ Networking
   Messaging ([[More...|doc/anonymous_internet/pidgin]])
 
 - [OnionShare](https://onionshare.org/) for anonymous file sharing
-
-- [Thunderbird](https://www.thunderbird.net/) email client with support for OpenPGP and RSS and Atom news feeds ([[More...|doc/anonymous_internet/thunderbird]])
-
-- [Aircrack-ng](http://aircrack-ng.org/) for wireless network auditing
 
 - [Electrum](https://electrum.org/), an easy-to-use bitcoin client ([[More...|doc/anonymous_internet/electrum]])
 
@@ -72,19 +68,19 @@ Encryption and privacy
   [VeraCrypt](https://veracrypt.fr) encrypted volumes (like USB sticks) ([[More...|doc/encryption_and_privacy/encrypted_volumes]])
 
 - [GnuPG](http://gnupg.org/), the GNU implementation of OpenPGP for email and
-  data encyption and signing
+  data encryption and signing
 
   * [Kleopatra](https://apps.kde.org/kleopatra/) provides a graphical interface to manage and use GnuPG on text and files
 
   * [Thunderbird](https://www.thunderbird.net/) has an integrated OpenPGP feature for encrypted emails
 
-- [GNOME Screen Keyboard](https://help.gnome.org/users/gnome-help/stable/keyboard-osk.html.en)
+- [GNOME Screen Keyboard](https://help.gnome.org/gnome-help/keyboard-osk.html)
   for accessibility and protection against hardware
   [[!wikipedia Keystroke logging desc="keyloggers"]] ([[More...|doc/first_steps/accessibility#keyboard]])
 
 - [Metadata Cleaner](https://gitlab.com/rmnvgr/metadata-cleaner) and [mat2](https://0xacab.org/jvoisin/mat2) to remove metadata from files ([[More...|doc/sensitive_documents/metadata]])
 
-- [KeePassXC](https://keepassxc.org/) password manager ([[More...|doc/encryption_and_privacy/manage_passwords]])
+- [GNOME Secrets](https://apps.gnome.org//Secrets/) password manager ([[More...|doc/encryption_and_privacy/manage_passwords]])
 
 - [Tesseract OCR](https://tesseract-ocr.github.io/) to convert images containing text into a text document
 

@@ -17,7 +17,7 @@
 # Emir SARI, 2020
 # Emma Peel, 2018,2020
 # imratirtil <d.imra.gundogdu@gmail.com>, 2014
-# Kaya Zeren <kayazeren@gmail.com>, 2015-2022
+# Kaya Zeren <kayazeren@gmail.com>, 2015-2022, 2025, 2026.
 # metint, 2014
 # metint, 2014
 # Ozancan Karataş <ozancankaratas96@outlook.com>, 2015-2016
@@ -30,13 +30,19 @@
 # Ümit Türk <zucchinitr@gmail.com>, 2013
 # Volkan Gezer <volkangezer@gmail.com>, 2013-2016
 # Yasin Özel <iletisim@yasinozel.com.tr>, 2013
+# emma peel <emma.peel@riseup.net>, 2025, 2026.
+# Poyraz <zynoxyer@proton.me>, 2025.
+# Zynox <zynoxyer@proton.me>, 2025.
+# Weblate <noreply-mt-weblate@weblate.org>, 2025.
+# Oğuz Ersen <oguz@ersen.moe>, 2026.
+# axolot <berkantgzr@protonmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Tor Project\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-28 10:55+0200\n"
-"PO-Revision-Date: 2025-03-31 20:55+0000\n"
-"Last-Translator: Anonymous <noreply@weblate.org>\n"
+"POT-Creation-Date: 2026-06-17 11:02+0200\n"
+"PO-Revision-Date: 2026-05-19 18:11+0000\n"
+"Last-Translator: Kaya Zeren <kayazeren@gmail.com>\n"
 "Language-Team: Turkish <https://hosted.weblate.org/projects/tor/tails-gui/tr/"
 ">\n"
 "Language: tr\n"
@@ -44,9 +50,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.11-dev\n"
+"X-Generator: Weblate 2026.6.dev0\n"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:209
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:242
 #, python-brace-format
 msgid ""
 "{details} Please check your list of additional software or read the system "
@@ -55,7 +61,7 @@ msgstr ""
 "{details} Lütfen ek uygulama listenizi denetleyin ya da sorunu anlamak için "
 "sistem günlüğüne bakın."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:216
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:249
 msgid ""
 "Please check your list of additional software or read the system log to "
 "understand the problem."
@@ -63,44 +69,54 @@ msgstr ""
 "Lütfen ek uygulama listenizi denetleyin ya da sorunu anlamak için sistem "
 "günlüğüne bakın."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:222
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:255
 msgid "Show Log"
 msgstr "Günlüğü görüntüle"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:222
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:255
 msgid "Configure"
 msgstr "Yapılandır"
 
-#. Translators: Don't translate {packages}, it's a placeholder and will
-#. be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:45
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:76
+#: config/chroot_local-includes/usr/local/lib/change-apps-menu-name:25
+msgid "Password Manager"
+msgstr "Parola yöneticisi"
+
+#: config/chroot_local-includes/usr/local/lib/change-apps-menu-name:26
+msgid "password"
+msgstr "parola"
+
+#: config/chroot_local-includes/usr/local/lib/change-apps-menu-name:26
+msgid "password-manager"
+msgstr "parola-yoneticisi"
+
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:57
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:95
 #, python-brace-format
 msgid "Add {packages} to your additional software?"
 msgstr "{packages} ek uygulamalara eklensin mi?"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:47
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:61
 msgid ""
 "To install it automatically from your persistent storage when starting Tails."
 msgstr ""
 "Tails başlatılırken kalıcı depolama biriminizden otomatik olarak kurmak için."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:49
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:64
 msgid "Install Every Time"
 msgstr "Her defasında kurulsun"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:50
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:82
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:65
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:104
 msgid "Install Only Once"
 msgstr "Yalnızca bir kez kurulsun"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:57
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:88
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:172
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:74
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:112
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:206
 msgid "The configuration of your additional software failed."
 msgstr "Ek uygulamanız yapılandırılamadı."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:78
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:99
 msgid ""
 "To install it automatically when starting Tails, you can create a Persistent "
 "Storage and activate the <b>Additional Software</b> feature."
@@ -108,74 +124,71 @@ msgstr ""
 "Tails başlatılırken otomatik kurulum yapılması için bir kalıcı depolama "
 "birimi oluşturarak <b>Ek uygulamalar</b> özelliğini etkinleştirebilirsiniz."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:81
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:270
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:289
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:103
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:312
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:331
 msgid "Create Persistent Storage"
 msgstr "Kalıcı depolama birimi oluştur"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:90
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:113
 msgid "Creating your Persistent Storage failed."
 msgstr "Kalıcı depolama birimi oluşturulamadı."
 
-#. Translators: Don't translate {packages}, it's a placeholder and
-#. will be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:99
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:124
 #, python-brace-format
 msgid "You could install {packages} automatically when starting Tails"
 msgstr "Tails başlatılırken otomatik olarak {packages} kurabilirsiniz"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:102
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:126
 msgid "To do so, you need to run Tails from a USB stick."
 msgstr "Bunun için Tails sistemini bir USB bellekten çalıştırmalısınız."
 
-#. Translators: Don't translate {packages}, it's a placeholder and will be
-#. replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:159
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:190
 #, python-brace-format
 msgid "Remove {packages} from your additional software?"
 msgstr "{packages} ek uygulamalarınızdan kaldırılsın mı?"
 
 #. Translators: Don't translate {packages}, it's a placeholder
 #. and will be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:163
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:195
 #, python-brace-format
 msgid "This will stop installing {packages} automatically."
 msgstr "Bu işlem otomatik {packages} kurulumunu durduracak."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:165
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:198
 #: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:188
 msgid "Remove"
 msgstr "Kaldır"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:166
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:199
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/add_settings_dialog.py:40
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:178
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:483
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:834
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:728
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:119
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:376
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:185
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:199
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:525
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:945
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:744
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:128
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:378
 msgid "Cancel"
 msgstr "İptal"
 
 #. Translators: Don't translate {beginning} or {last}, they are
 #. placeholders and will be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:186
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:219
 #, python-brace-format
 msgid "{beginning} and {last}"
 msgstr "{beginning} ile {last}"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:187
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:220
 msgid ", "
 msgstr ", "
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:37
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:45
 msgid "The check for upgrades of your additional software failed"
 msgstr "Ek uygulamalarınızın güncellemeleri denetlenemedi"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:39
 #: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:47
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:59
 msgid ""
 "Please check your network connection, restart Tails, or read the system log "
 "to understand the problem."
@@ -183,29 +196,29 @@ msgstr ""
 "Lütfen ağ bağlantınızı denetleyin, Tails sistemini yeniden başlatın ya da "
 "sorunu anlamak için sistem günlüğüne bakın."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:46
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:57
 msgid "The upgrade of your additional software failed"
 msgstr "Ek uygulama güncellenemedi"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:111
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:127
 msgid "Installing your additional software from persistent storage..."
 msgstr "Ek uygulamalarınız kalıcı depolama biriminden kuruluyor..."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:113
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:128
 msgid "This can take several minutes."
 msgstr "Bu işlem bir kaç dakika sürebilir."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:126
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:146
 msgid "The installation of your additional software failed"
 msgstr "Ek uygulama kurulamadı"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:142
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:161
 msgid "Additional software installed successfully"
 msgstr "Ek uygulama kuruldu"
 
 #: config/chroot_local-includes/usr/share/tails/additional-software/configuration-window.ui:8
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.AdditionalSoftware.desktop.in.h:1
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:646
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:648
 msgid "Additional Software"
 msgstr "Ek uygulamalar"
 
@@ -240,8 +253,7 @@ msgstr ""
 msgid "_Create persistent storage"
 msgstr "_Kalıcı depolama birimi oluştur"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:69
-#, fuzzy
+#: config/chroot_local-includes/usr/local/bin/electrum:62
 msgid ""
 "Tails needs donations to keep everybody free and safe online.\n"
 "\n"
@@ -251,41 +263,43 @@ msgstr ""
 "Tails herkesin özgürlüğünü ve çevrim içi güvenliğini korumak için bağışlara "
 "gerek duyuyor.\n"
 "\n"
-"En küçük katkıların bile izlenme ve sansüre karşı mücadelemizde yardımı "
+"En küçük katkılar bile izlenme ve sansüre karşı mücadelemizde yardımcı "
 "olur!\n"
 "\n"
-"<a href=\"file:///usr/share/doc/tails/website/"
-"donate.en.html#expenses\">Paramızı nasıl harcıyoruz.</a>"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:79
+#: config/chroot_local-includes/usr/local/bin/electrum:72
 msgid ""
 "Tails protects your wallet.\n"
 "\n"
 "Help us keep your bitcoins safe!\n"
 "\n"
 msgstr ""
+"Tails cüzdanınızı korur.\n"
+"\n"
+"Bitcoin birikimlerinizi korumamız için bize destek olun!\n"
+"\n"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:156
+#: config/chroot_local-includes/usr/local/bin/electrum:140
 msgid "Donate Now"
 msgstr "Bağış yapın"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:158
+#: config/chroot_local-includes/usr/local/bin/electrum:142
 msgid "Later"
 msgstr "Daha sonra"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:173
+#: config/chroot_local-includes/usr/local/bin/electrum:156
 msgid "Opening Electrum with our donation address..."
 msgstr "Electrum bağış adresimiz ile açılıyor..."
 
-#: config/chroot_local-includes/usr/local/bin/electrum:174
+#: config/chroot_local-includes/usr/local/bin/electrum:157
 msgid "Thank you for making the Internet a safer place!"
 msgstr "İnterneti daha güvenli bir yer yaptığınız için teşekkürler!"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:208
+#: config/chroot_local-includes/usr/local/bin/electrum:191
 msgid "Persistence is disabled for Electrum"
 msgstr "Electrum için kalıcılık devre dışı bırakıldı"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:210
+#: config/chroot_local-includes/usr/local/bin/electrum:193
 msgid ""
 "When you reboot Tails, all of Electrum's data will be lost, including your "
 "Bitcoin wallet.\n"
@@ -297,15 +311,15 @@ msgstr ""
 "Electrum uygulamasının yalnızca kalıcılık özelliği etkin iken çalıştırılması "
 "önerilir."
 
-#: config/chroot_local-includes/usr/local/bin/electrum:212
+#: config/chroot_local-includes/usr/local/bin/electrum:195
 msgid "Do you want to start Electrum anyway?"
 msgstr "Electrum yine de başlatılsın mı?"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:218
+#: config/chroot_local-includes/usr/local/bin/electrum:201
 msgid "_Launch"
 msgstr "_Başlat"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:219
+#: config/chroot_local-includes/usr/local/bin/electrum:202
 msgid "_Exit"
 msgstr "Çı_kış"
 
@@ -389,8 +403,7 @@ msgstr "GB"
 msgid "bytes"
 msgstr "bayt"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:296
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:295
 msgid ""
 "<b>An error occurred while updating the signing key.</b>\\n\\n<b>This "
 "prevents determining whether an upgrade is available from our website.</"
@@ -400,19 +413,18 @@ msgstr ""
 "<b>İmzalama anahtarı güncellenirken bir sorun çıktı.</b>\\n\\n\\<b>Bu durum "
 "sitemizde bir güncelleme olup olmadığının belirlenmesini engeller.</"
 "b>\\n\\nGüncellemeleri denetlemek için ağ bağlantınızı gözden geçirin ve "
-"Tails sistemini yeniden başlatın.\\n\\nSorun sürüyorsa, file:///usr/share/"
-"doc/tails/website/doc/upgrade/error/check.en.html adresine bakabilirsiniz."
+"Tails sistemini yeniden başlatın.\\n\\nSorun sürerse el ile güncellemeyi "
+"deneyin."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:310
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:309
 msgid "Error while downloading the signing key"
 msgstr "İmzalama anahtarı indirilirken sorun çıktı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:343
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:342
 msgid "Error while checking for upgrades"
 msgstr "Güncellemeler denetlenirken sorun çıktı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:345
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:344
 msgid ""
 "<b>Could not determine whether an upgrade is available from our website.</"
 "b>\n"
@@ -426,54 +438,52 @@ msgstr ""
 "Güncellemeleri denetlemek için ağ bağlantınızı gözden geçirin ve Tails "
 "sistemini yeniden başlatın.\n"
 "\n"
-"Sorun sürüyorsa, file:///usr/share/doc/tails/website/doc/upgrade/error/"
-"check.en.html adresine bakabilirsiniz."
+"Sorun sürerse, el ile güncellemeyi deneyin."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:360
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:359
 msgid "no automatic upgrade is available from our website for this version"
 msgstr "sitemizde bu sürüm için otomatik güncelleme desteği yok"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:366
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:365
 msgid "your device was not created using a USB image or Tails Cloner"
 msgstr "aygıtınız bir USB kalıbı ya da Tails Cloner ile oluşturulmamış"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:371
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:370
 msgid "Tails was started from a DVD or a read-only device"
 msgstr "Tails bir DVD ya da salt okunur aygıt üzerinden başlatıldı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:376
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:375
 msgid "there is not enough free space on the Tails system partition"
 msgstr "Tails sistem bölümünde yeterli boş alan yok"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:381
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:380
 msgid "not enough memory is available on this system"
 msgstr "bu sistemde yeterli bellek yok"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:386
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:385
 #, perl-brace-format
 msgid "No explanation available for reason '{reason}'."
 msgstr "'{reason}' gerekçesi için bir açıklama yok."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:409
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:408
 msgid "The system is up-to-date"
 msgstr "Sistem güncel"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:412
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:411
 msgid ""
 "You are currently running the latest version. There is no upgrade "
 "available.\n"
-msgstr ""
+msgstr "Güncel sürümü kullanıyorsunuz. Herhangi bir yükseltme yok.\n"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:415
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:414
 msgid "Tails is up to date"
-msgstr "Sistem güncel"
+msgstr "Tails sistemi güncel"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:421
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:420
 msgid "This version of Tails is outdated, and may have security issues."
 msgstr "Bu Tails sürümü güncel değil ve güvenlik sorunları olabilir."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:451
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:450
 #, perl-brace-format
 msgid ""
 "The available incremental upgrade requires {space_needed} of free space on "
@@ -482,7 +492,7 @@ msgstr ""
 "Kullanılabilecek artımlı yükseltme için Tails sistem bölümünde "
 "{space_needed} boş alan gerekli ancak yalnızca {free_space} var."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:463
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:462
 #, perl-brace-format
 msgid ""
 "The available incremental upgrade requires {memory_needed} of free memory, "
@@ -491,20 +501,20 @@ msgstr ""
 "Kullanılabilecek artımlı yükseltme için {memory_needed} boş bellek gerekli "
 "ancak yalnızca {free_memory} var."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:474
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:473
 msgid ""
-"An error ocurred while detecting available upgrades.\n"
+"An error occurred while detecting available upgrades.\n"
 "This should not happen. Please report a bug."
 msgstr ""
 "Yayınlanmış güncellemeler belirlenirken bir sorun çıktı.\n"
 "Bu olmamalıydı. Lütfen bu sorunu bildirin."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:477
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:496
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:476
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:495
 msgid "Error while detecting available upgrades"
 msgstr "Güncellemeler denetlenirken sorun çıktı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:492
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:491
 msgid ""
 "An incremental upgrade is available, but no full upgrade is.\n"
 "This should not happen. Please report a bug."
@@ -512,7 +522,7 @@ msgstr ""
 "Artımlı bir yükseltme varken tam yükseltme yok gibi görünüyor.\n"
 "Bu olmamalıydı. Lütfen bu sorunu bildirin."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:505
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:504
 #, perl-brace-format
 msgid ""
 "<b>You should upgrade to {name} {version}.</b>\n"
@@ -529,7 +539,7 @@ msgid ""
 msgstr ""
 "<b>{name} {version} sürümüne güncellemeniz gerekli.</b>\n"
 "\n"
-"Bu sürüm hakkında ayrıntılı bilgi almak için, {details_url} adresine "
+"Bu sürüm ile ilgili ayrıntılı bilgi almak için, {details_url} adresine "
 "bakabilirsiniz.\n"
 "\n"
 "Bu güncelleme sırasında açık tüm uygulamaları kapatmanız önerilir.\n"
@@ -539,19 +549,19 @@ msgstr ""
 "\n"
 "Şimdi güncellemek ister misiniz?"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:518
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:517
 msgid "Upgrade available"
 msgstr "Güncelleme yayınlanmış"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:519
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:518
 msgid "Upgrade now"
 msgstr "Şimdi güncelle"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:520
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:519
 msgid "Upgrade later"
 msgstr "Daha sonra güncelle"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:528
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:527
 #, perl-brace-format
 msgid ""
 "<b>You should do a manual upgrade to the latest version of {name}.</b>\n"
@@ -565,7 +575,7 @@ msgid ""
 msgstr ""
 "<b>Güncel {name} sürümüne el ile güncellemelisiniz.</b>\n"
 "\n"
-"Bu sürüm hakkında ayrıntılı bilgi almak için {details_url} adresine "
+"Bu sürüm ile ilgili ayrıntılı bilgi almak için {details_url} adresine "
 "bakabilirsiniz\n"
 "\n"
 "Aygıtınız bu yeni Tails sürümüne otomatik olarak güncellenemez: "
@@ -574,36 +584,33 @@ msgstr ""
 "El ile güncellemenin nasıl yapılacağını öğrenmek için {manual_upgrade_url} "
 "adresine bakabilirsiniz"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:538
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:537
 msgid "New version available"
 msgstr "Yeni bir sürüm yayınlanmış"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:619
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:618
 msgid "Downloading upgrade"
 msgstr "Güncelleme indiriliyor"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:621
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:620
 #, perl-brace-format
 msgid "Downloading the upgrade to {name} {version}..."
 msgstr "{name} {version} güncellemesi indiriliyor..."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:712
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:711
 msgid ""
 "<b>The upgrade could not be downloaded.</b>\\n\\nCheck your network "
 "connection, and restart Tails to try upgrading again."
 msgstr ""
 "<b>Güncelleme indirilemedi.</b>\\n\\nAğ bağlantınızı denetleyin, ve Tails "
-"sistemini yeniden başlatıp yeniden güncellemeyi deneyin.\\n\\nSorun "
-"sürüyorsa, file:///usr/share/doc/tails/website/doc/upgrade/error/"
-"download.en.html adresine bakabilirsiniz."
+"sistemini yeniden başlatıp yeniden güncellemeyi deneyin."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:715
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:730
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:714
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:729
 msgid "Error while downloading the upgrade"
 msgstr "Güncelleme indirilirken sorun çıktı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:725
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:724
 #, perl-brace-format
 msgid ""
 "Output file '{output_file}' does not exist, but tails-iuk-get-target-file "
@@ -612,15 +619,15 @@ msgstr ""
 "'{output_file}' çıktı dosyası bulunamadı ancak tails-iuk-get-target-file "
 "bunu bir sorun olarak bildirmedi. Lütfen bu hatayı bildirin."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:741
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:740
 msgid "Error while creating temporary downloading directory"
 msgstr "Geçiçi indirme klasörü oluşturulurken sorun çıktı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:744
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:743
 msgid "Failed to create temporary download directory"
 msgstr "Geçici indirme klasörü oluşturulamadı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:756
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:755
 msgid ""
 "The upgrade was successfully downloaded.\n"
 "\n"
@@ -634,15 +641,15 @@ msgstr ""
 "\n"
 "Lütfen çalışmalarınızı kaydedip açık olan tüm uygulamaları kapatın."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:761
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:760
 msgid "Upgrade successfully downloaded"
 msgstr "Güncelleme indirildi"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:762
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:761
 msgid "Apply upgrade"
 msgstr "Güncellemeyi uygula"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:769
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:768
 msgid ""
 "<b>Your Tails device was successfully upgraded.</b>\n"
 "\n"
@@ -658,47 +665,47 @@ msgstr ""
 "\n"
 "Şimdi yeniden başlatmak ister misiniz?"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:774
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:773
 msgid "Restart Tails"
 msgstr "Tails sistemini yeniden başlat"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:775
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:774
 msgid "Restart now"
 msgstr "Şimdi yeniden başlat"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:776
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:775
 msgid "Restart later"
 msgstr "Daha sonra yeniden başlat"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:787
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:786
 msgid "Error while restarting the system"
 msgstr "Sistem yeniden başlatılırken sorun çıktı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:788
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:787
 msgid "Failed to restart the system"
 msgstr "Sistem yeniden başlatılamadı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:801
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:800
 msgid "Error while shutting down the network"
 msgstr "Ağ kapatılırken sorun çıktı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:802
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:801
 msgid "Failed to shutdown network"
 msgstr "Ağ kapatılamadı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:812
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:811
 msgid "Error while cancelling the upgrade download"
 msgstr "Güncellemenin indirilmesi iptal edilirken sorun çıktı"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:813
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:812
 msgid "Failed to cancel the upgrade download"
 msgstr "Güncellemenin indirilmesi iptal edilemedi"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:819
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:818
 msgid "Upgrading the system"
 msgstr "Sistem güncelleniyor"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:821
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:820
 msgid ""
 "<b>Your Tails device is being upgraded...</b>\n"
 "\n"
@@ -708,8 +715,7 @@ msgstr ""
 "\n"
 "Güvenlik nedeniyle ağ bağlantısı devre dışı bırakıldı."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:856
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:855
 msgid ""
 "<b>An error occurred while installing the upgrade.</b>\\n\\nYour Tails "
 "device needs to be repaired and might be unable to restart.\\n\\nPlease "
@@ -721,9 +727,17 @@ msgstr ""
 "share/doc/tails/website/doc/upgrade/error/install.en.html adresindeki "
 "yönergeleri izleyin."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:861
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:860
 msgid "Error while installing the upgrade"
 msgstr "Güncelleme kurulurken sorun çıktı"
+
+#: config/chroot_local-includes/usr/local/bin/gnome-software:13
+msgid "GNOME Software"
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/bin/gnome-software:14
+msgid "GNOME Software can only start once Tor has bootstrapped."
+msgstr ""
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/add_settings_dialog.py:32
 msgid "Additional Settings"
@@ -750,67 +764,80 @@ msgid "_Offline Mode"
 msgstr "Çevrim dışı _kip"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:276
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:445
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:399
 msgid "Enable networking (default)"
 msgstr "Ağ kullanılsın (varsayılan)"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:278
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:491
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:445
 msgid "Disable all networking"
 msgstr "Tüm ağ devre dışı bırakılsın"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:339
-msgid "_Network Connection"
-msgstr "_Ağ bağlantısı"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:347
-msgid "Obsolete"
-msgstr "Kullanımdan kaldırılmış"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:362
 msgid "_Unsafe Browser"
-msgstr "_Unsafe Browser"
+msgstr "_Unsafe  Browser"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:371
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:348
 msgid "Enabled (default)"
 msgstr "Etkinleştirilmiş (varsayılan)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:373
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:350
 msgid "Disabled"
 msgstr "Devre dışı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:442
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:419
 msgid "On (default)"
 msgstr "Açık (varsayılan)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:444
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:421
 msgid "On"
 msgstr "Açık"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:446
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:423
 msgid "Off"
 msgstr "Kapalı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:448
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:425
 msgid "Off (default)"
 msgstr "Kapalı (varsayılan)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:174
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:181
 msgid "Persistent Storage Still Locked"
 msgstr "Kalıcı depolama birimi hala kilitli"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:176
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:183
 msgid ""
 "Do you really want to start Tails without unlocking your Persistent Storage?"
 msgstr ""
 "Tails sistemini kalıcı depolama biriminizin kilidini açmadan yeniden "
 "başlatmak istediğinize emin misiniz?"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:179
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:186
 msgid "Start Without Persistent Storage"
 msgstr "Kalıcı depolama birimi olmadan başla"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:247
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:193
+msgid "Language and Keyboard layout"
+msgstr "Dil ve klavye yerleşimi"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:195
+msgid ""
+"Your language and keyboard layout will be saved unencrypted on your Tails "
+"USB stick and applied automatically in the future.\n"
+"\n"
+"Someone who finds your Tails USB stick can see your language and keyboard "
+"layout."
+msgstr ""
+"Dil ve klavye yerleşiminiz Tails USB belleğinize şifrelenmemiş olarak "
+"kaydedilecek ve gelecekte otomatik olarak uygulanacak.\n"
+"\n"
+"Tails USB belleğinizi bulan biri dilinizi ve klavye yerleşiminizi görebilir."
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:200
+msgid "Save Unencrypted"
+msgstr "Şifrelemeden kaydet"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:288
 msgid ""
 "Impossible to unlock the Persistent Storage because the USB stick is read-"
 "only."
@@ -818,38 +845,38 @@ msgstr ""
 "USB bellek salt okunur olduğu için kalıcı depolama biriminin kilidi "
 "açılamadı."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:408
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:440
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:449
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:482
 msgid "Unlocking…"
 msgstr "Kilit açılıyor…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:448
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:490
 msgid "Checking the file system…"
 msgstr "Dosya sistemi denetleniyor…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:481
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:523
 msgid "Repairing the File System"
 msgstr "Dosya sistemi onarılıyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:482
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:524
 msgid "This might take a long time..."
 msgstr "Bu işlem uzun sürebilir..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:500
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:542
 msgid "Failed to repair the file system of your Persistent Storage."
 msgstr "Kalıcı depolama biriminizin dosya sistemi onarılamadı."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:502
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:544
 msgid "Start Tails to send an error report and learn how to recover your data."
 msgstr ""
 "Hata bildirimi göndermek ve verinizi nasıl kurtarabileceğinizi öğrenmek için "
 "Tails sistemini başlatın."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:516
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:559
 msgid "File System Repaired Successfully"
 msgstr "Dosya sistemi onarıldı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:518
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:561
 msgid ""
 "It's possible that some data was lost during the repair. Please check the "
 "contents of your Persistent Storage and restore any lost data from a backup."
@@ -857,12 +884,12 @@ msgstr ""
 "Onarım sırasında verilerin bir kısmı kaybolabilir. Lütfen kalıcı depolama "
 "biriminizin içeriğini denetleyin ve kayıp veri varsa bir yedekten kurtarın."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:522
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:565
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-partitioning-errors:32
 msgid "Close"
 msgstr "Kapat"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:537
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:580
 msgid ""
 "You aborted the repair of the file system. You can either start Tails "
 "without Persistent Storage or restart the computer to try repairing the file "
@@ -872,13 +899,13 @@ msgstr ""
 "depolama birimi olmadan başlatabilir ya da dosya sistemini onarmayı yeniden "
 "denemek için bilgisayarı yeniden başlatabilirsiniz."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:756
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:866
 msgid "Start Tails and open the Persistent Storage settings to find out more."
 msgstr ""
 "Ayrıntılı bilgi almak için Tails sistemini başlatın ve kalıcı depolama "
 "birimi ayarlarını açın."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:785
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:896
 msgid ""
 "Your Persistent Storage is unlocked. Its content will be available until you "
 "shut down Tails."
@@ -886,11 +913,11 @@ msgstr ""
 "Kalıcı depolama biriminizin kilidi açıldı. İçeriği Tails sistemi kapatılana "
 "kadar kullanılabilir."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:800
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:911
 msgid "Incorrect passphrase. Please try again."
 msgstr "Parola ifadesi yanlış. Lütfen yeniden deneyin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:811
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:922
 msgid ""
 "Error reading data from your Persistent Storage. The hardware of your USB "
 "stick is probably failing."
@@ -898,48 +925,48 @@ msgstr ""
 "Kalıcı depolama biriminden veri okurken bir sorun çıktı. Büyük olasılıkla "
 "USB belleğinizin donanımı bozuluyor."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:813
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:924
 msgid "Start Tails to learn how to recover your data."
 msgstr ""
 "Verinizi nasıl kurtarabileceğinizi öğrenmek için Tails sistemini başlatın."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:824
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:935
 msgid "File System Errors"
 msgstr "Dosya sistemi hataları"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:826
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:937
 msgid ""
 "Errors were detected in the file system of your Persistent Storage.\n"
-"                \n"
+"\n"
 "Tails can try to fix these errors, but this might erase some of your data "
 "and take a long time.\n"
 "\n"
 "If you already have an up-to-date backup of your Persistent Storage, we "
 "recommend that you try to repair.\n"
-"                \n"
+"\n"
 "If you don't have a backup, we recommend that you create a partition image "
 "of your Persistent Storage first."
 msgstr ""
-"Kalıcı depolama biriminizin dosya sisteminde hatalar bulundu.\n"
-"                \n"
-"Tails bu hataları düzeltmeye çalışabilir, ancak verilerinizin bir bölümü "
+"Kalıcı depolama biriminizin dosya sisteminde sorunlar bulundu.\n"
+"\n"
+"Tails bu sorunları düzeltmeye çalışabilir, ancak verilerinizin bir bölümü "
 "silinebilir ve işlem oldukça uzun sürebilir.\n"
 "\n"
 "Güncel bir kalıcı depolama birimi yedeğiniz varsa, onarmayı denemenizi "
 "öneririz.\n"
-"                \n"
+"\n"
 "Yedeğiniz yoksa, öncelikle kalıcı depolama biriminiz için bir bölüm yedeği "
 "oluşturmanızı öneririz."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:835
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:946
 msgid "Repair File System"
 msgstr "Dosya sistemini onar"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:836
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:947
 msgid "Create Partition Image"
 msgstr "Bölüm kalıbı oluştur"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:847
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:958
 msgid ""
 "Start Tails to learn how to create a partition image of your Persistent "
 "Storage."
@@ -947,12 +974,12 @@ msgstr ""
 "Kalıcı depolama birimi yedeği oluşturmayı öğrenmek için Tails sistemini "
 "başlatın."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:856
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:967
 msgid "Failed to unlock the Persistent Storage due to file system errors."
 msgstr ""
 "Dosya sistemi hataları nedeniyle kalıcı depolama biriminin kilidi açılamadı."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:865
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:976
 msgid ""
 "Failed to upgrade the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -960,7 +987,7 @@ msgstr ""
 "Kalıcı depolama birimi yükseltilemedi. Lütfen Tails sistemini başlatın ve "
 "bir hata bildirimi gönderin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:872
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:983
 msgid ""
 "Failed to unlock the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -968,7 +995,7 @@ msgstr ""
 "Kalıcı depolama biriminin kilidi açılamadı. Lütfen Tails sistemini başlatın "
 "ve bir hata bildirimi gönderin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:880
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:991
 msgid ""
 "Failed to activate the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -976,7 +1003,7 @@ msgstr ""
 "Kalıcı depolama birimi etkinleştirilemedi. Lütfen Tails sistemini başlatın "
 "ve bir hata bildirimi gönderin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:891
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:1002
 msgid "Upgrading the Persistent Storage. This might take a while…"
 msgstr "Kalıcı depolama birimi yükseltiliyor. Bu işlem biraz zaman alabilir…"
 
@@ -1014,21 +1041,21 @@ msgstr "Biçim_ler"
 msgid "_Keyboard Layout"
 msgstr "_Klavye düzeni"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:321
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:322
 #, python-format
 msgid "Unable to write on %(device)s, skipping."
 msgstr "%(device)s aygıtına yazılamadı, atlanıyor."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:370
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:371
 #, python-format
 msgid "Wrote to device at %(speed)d MB/s"
 msgstr "Aygıta %(speed)d MB/s hızında yazılıyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:382
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:383
 msgid "Extracting live image to the target device..."
 msgstr "Canlı işletim sistemi kalıbı hedef aygıta ayıklanıyor..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:477
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:478
 #, python-format
 msgid ""
 "There was a problem executing the following command: `%(command)s`.\n"
@@ -1037,7 +1064,7 @@ msgstr ""
 "Şu komut yürütülürken bir sorun çıktı: `%(command)s`.\n"
 "Ayrıntılı bir hata bildirimi \"%(filename)s\" dosyasına yazıldı."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:496
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:497
 #, python-format
 msgid ""
 "Not enough free space on device.\n"
@@ -1046,157 +1073,157 @@ msgstr ""
 "Aygıt üzerinde yeterli boş alan yok.\n"
 "%(iso_size)dMB ISO + %(overlay_size)dMB kaplama > %(free_space)dMB boş alan"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:509
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:510
 #, python-format
 msgid "Creating %sMB persistent overlay"
 msgstr "%sMB kalıcı depolama birimi kaplaması oluşturuluyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:575
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:576
 #, python-format
 msgid "Unable to copy %(infile)s to %(outfile)s: %(message)s"
 msgstr "%(infile)s %(outfile)s konumuna kopyalanamadı: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:588
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:589
 msgid "Removing existing Tails system"
 msgstr "Var olan Tails sistemi kaldırılıyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:599
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:600
 #, python-format
 msgid "Unable to remove file from previous Tails system: %(message)s"
 msgstr "Önceki Tails sisteminden dosya kaldırılamadı: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:609
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:610
 #, python-format
 msgid "Unable to chmod %(file)s: %(message)s"
 msgstr "chmod yürütülemedi %(file)s: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:617
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:618
 #, python-format
 msgid "Unable to remove directory from previous Tails system: %(message)s"
 msgstr "Önceki Tails sisteminden klasör kaldırılamadı: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:668
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:669
 #, python-format
 msgid "Cannot find device %s"
 msgstr "%s aygıtı bulunamadı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:704
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1024
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:705
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1025
 msgid "Unknown filesystem.  Your device may need to be reformatted."
 msgstr ""
 "Dosya sistemi bilinmiyor. Aygıtınızın yeniden biçimlendirilmesi gerekebilir."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:707
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1027
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:708
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1028
 #, python-format
 msgid "Unsupported filesystem: %s"
 msgstr "Dosya sistemi desteklenmiyor: %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:723
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:724
 #, python-format
 msgid "Unknown GLib exception while trying to mount device: %(message)s"
 msgstr ""
 "Aygıt takılmaya çalışılırken bilinmeyen bir Glib sorunu çıktı: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:730
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:731
 #, python-format
 msgid "Unable to mount device: %(message)s"
 msgstr "Aygıt takılamadı: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:735
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:736
 msgid "No mount points found"
 msgstr "Bir takılma noktası bulunamadı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:805
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:806
 msgid "Target device has opened files"
 msgstr "Hedef aygıtta açık dosyalar var"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:833
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:834
 #, python-format
 msgid "Mount %s exists after unmounting"
 msgstr "Çıkarma işleminden sonra %s takılı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:864
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:865
 #, python-format
 msgid "Partitioning device %(device)s"
 msgstr "%(device)s aygıtı bölümleniyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1008
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1009
 #, python-format
 msgid "Unsupported device '%(device)s', please report a bug."
 msgstr "'%(device)s' aygıtı desteklenmiyor, lütfen bu sorunu bildirin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1011
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1012
 msgid "Trying to continue anyway."
 msgstr "Yine de sürdürülmeye çalışılıyor."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1020
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1021
 msgid "Verifying filesystem..."
 msgstr "Dosya sistemi doğrulanıyor..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1043
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1044
 #, python-format
 msgid "Unable to change volume label: %s"
 msgstr "Birim etiketi değiştirilemedi: %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1049
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1050
 msgid "Installing bootloader..."
 msgstr "Başlatıcı kuruluyor..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1057
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1058
 #, python-format
 msgid "Removing %(file)s"
 msgstr "%(file)s siliniyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1086
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1087
 msgid "Cloning Persistent Storage..."
 msgstr "Kalıcı depolama birimi kopyalanıyor..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1169
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1170
 #, python-format
 msgid "%s already bootable"
 msgstr "%s zaten başlatılabilir"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1190
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1191
 msgid "Unable to find partition"
 msgstr "Bölüm bulunamadı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1212
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1213
 #, python-format
 msgid "Formatting %(device)s as FAT32"
 msgstr "%(device)s FAT32 olarak biçimlendiriliyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1289
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1290
 #, python-format
 msgid "Reading extracted MBR from %s"
 msgstr "%s üzerinden ayıklanan MBR okunuyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1294
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1295
 #, python-format
 msgid "Could not read the extracted MBR from %(path)s"
 msgstr "%(path)s üzerinden ayıklanan MBR okunamadı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1308
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1309
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1310
 #, python-format
 msgid "Resetting Master Boot Record of %s"
-msgstr "%s üzerindeki ana ön yükleme kaydı (MBR) sıfırlanıyor"
+msgstr "%s üzerindeki ana yükleme kaydı sıfırlanıyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1313
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1314
 #, python-format
 msgid "Writing random seed to LBA 34 of %s"
 msgstr "%s LBA 34 bölümüne rastgele tohum yazılıyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1320
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1321
 msgid "Drive is a loopback, skipping MBR reset"
 msgstr ""
 "Sürücü kapalı bir çevrim. Ana ön yükleme kaydı (MBR) sıfırlaması atlanıyor"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1324
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1325
 msgid "Synchronizing data on disk..."
 msgstr "Diskteki veriler eşitleniyor..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:148
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:157
 msgid ""
 "Unable to clone because the target USB stick is being used. Close all open "
 "files on the target USB stick, restart Tails Cloner, and try to clone again."
@@ -1205,7 +1232,7 @@ msgstr ""
 "açık dosyaları kapatın, Tails kopyalayıcıyı yeniden başlatın ve yeniden "
 "kopyalamayı deneyin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:180
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:189
 msgid ""
 "Error: Cannot set the label or obtain the UUID of your device.  Unable to "
 "continue."
@@ -1213,67 +1240,67 @@ msgstr ""
 "Hata: Etiket ayarlanamıyor ya da aygıtınızın UUID kodu alınamıyor. İşlem "
 "sürdürülemiyor."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:225
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:234
 #, python-format
 msgid "Cloning complete! (%s)"
 msgstr "Kopyalama tamamlandı! (%s)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:230
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:239
 msgid "Tails installation failed!"
 msgstr "Tails kurulumu tamamlanamadı!"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:332
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:341
 #: ../config/chroot_local-includes/usr/share/applications/tails-installer.desktop.in.h:1
 msgid "Tails Cloner"
 msgstr "Tails Cloner"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:384
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:393
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:164
 msgid "Clone the current Tails"
 msgstr "Geçerli Tails kurulumunu kopyala"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:392
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:401
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:200
 msgid "Use a downloaded Tails ISO image"
 msgstr "İndirilmiş bir Tails ISO kalıbı kullan"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:444
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:453
 msgid "Upgrade"
 msgstr "Güncelle"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:445
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:454
 msgid "Manual Upgrade Instructions"
 msgstr "El ile güncelleme yönergeleri"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:456
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:714
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:465
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:730
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:374
 msgid "Install"
 msgstr "Kur"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:459
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:468
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:131
 msgid "Installation Instructions"
 msgstr "Kurulum yönergeleri"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:462
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:471
 msgid "Backup Instructions"
 msgstr "Yedekleme yönergeleri"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:473
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:482
 #, python-format
 msgid "%(size)s %(vendor)s %(model)s device (%(device)s)"
 msgstr "%(size)s %(vendor)s %(model)s aygıt (%(device)s)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:486
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:495
 msgid "No ISO image selected"
 msgstr "Herhangi bir ISO kalıbı seçilmemiş"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:486
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:495
 msgid "Please select a Tails ISO image."
 msgstr "Lütfen bir Tails ISO kalıbı seçin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:537
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:546
 msgid ""
 "Clone the current Persistent Storage\n"
 "Impossible to clone the Persistent Storage because it is locked."
@@ -1281,12 +1308,12 @@ msgstr ""
 "Geçerli kalıcı depolama birimini kopyala\n"
 "Kalıcı depolama birimi kilitli olduğundan kopyalanamıyor."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:541
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:550
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:180
 msgid "Clone the current Persistent Storage"
 msgstr "Kalıcı depolama birimini kopyala"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:544
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:553
 msgid ""
 "Clone the current Persistent Storage\n"
 "You can only choose to reinstall when cloning the Persistent Storage."
@@ -1294,7 +1321,7 @@ msgstr ""
 "Geçerli kalıcı depolama birimini kopyala\n"
 "Kalıcı depolama birimini kopyalarken yalnızca yeniden kurmayı seçebilirsiniz."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:582
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:591
 #, python-format
 msgid ""
 "The USB stick \"%(pretty_name)s\" is configured as non-removable by its "
@@ -1305,7 +1332,12 @@ msgstr ""
 "yapılandırılmış olduğundan Tails buradan başlatılamayacak. Lütfen farklı bir "
 "modele kurmayı deneyin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:592
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:600
+#, python-format
+msgid "The device \"%(pretty_name)s\" is read-only."
+msgstr "\"%(pretty_name)s\" aygıtı salt okunur."
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:608
 #, python-format
 msgid ""
 "The device \"%(pretty_name)s\" is too small to install Tails (at least "
@@ -1314,7 +1346,7 @@ msgstr ""
 "\"%(pretty_name)s\" aygıtı Tails sisteminin kurulması için çok küçük (en az "
 "%(size)s GB gereklidir)."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:607
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:623
 #, python-format
 msgid ""
 "To upgrade device \"%(pretty_name)s\" from this Tails, you need to use a "
@@ -1325,29 +1357,29 @@ msgstr ""
 "Tails ISO kalıbına gerek duyacaksınız:\n"
 "%(dl_url)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:628
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:644
 msgid "No device suitable to install Tails could be found"
 msgstr "Tails kurucusuna uygun bir aygıt bulunamadı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:631
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:647
 #, python-format
 msgid "Plug in a USB stick of at least %0.1f GB."
 msgstr "En az %0.1f GB boyutunda bir USB bellek takın."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:644
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:660
 msgid "An error happened while installing Tails"
 msgstr "Tails kurulurken bir sorun çıktı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:701
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:717
 msgid "Installation complete!"
 msgstr "Kurulum tamamlandı!"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:757
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:773
 #, python-format
 msgid "%(parent_size)s %(vendor)s %(model)s device (%(device)s)"
 msgstr "%(parent_size)s %(vendor)s %(model)s aygıt (%(device)s)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:770
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:786
 msgid ""
 "\n"
 "\n"
@@ -1357,11 +1389,11 @@ msgstr ""
 "\n"
 "Bu USB bellekteki kalıcı depolama birimi kaybolacak."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:772
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:788
 msgid "Delete Persistent Storage and Reinstall"
 msgstr "Kalıcı depolama birimini sil ve yeniden kur"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:774
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:790
 msgid ""
 "\n"
 "\n"
@@ -1371,24 +1403,24 @@ msgstr ""
 "\n"
 "Bu USB bellekteki tüm veriler kaybolacak."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:775
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:791
 msgid "Delete All Data and Install"
 msgstr "Tüm verileri sil ve kur"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:776
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:792
 #, python-format
 msgid "%(description)s%(delete_message)s"
 msgstr "%(description)s%(delete_message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:781
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:797
 msgid "Confirm the target USB stick"
 msgstr "Hedef USB belleği onaylayın"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:811
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:827
 msgid "Unable to mount device"
 msgstr "Aygıt takılamadı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:840
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:856
 msgid ""
 "The selected file is unreadable. Please fix its permissions or select "
 "another file."
@@ -1396,7 +1428,7 @@ msgstr ""
 "Seçilen dosya okunamıyor. Lütfen dosya izinlerini denetleyin ya da başka bir "
 "dosya seçin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:850
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:866
 msgid ""
 "Unable to use the selected file.  You may have better luck if you move your "
 "ISO to the root of your drive (ie: C:\\)"
@@ -1404,7 +1436,7 @@ msgstr ""
 "Seçilmiş dosya kullanılamadı. ISO kalıbını diskinizin kök klasörüne "
 "taşımanız işe yarayabilir (C:\\ gibi)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:859
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:875
 #, python-format
 msgid "%(filename)s selected"
 msgstr "%(filename)s seçildi"
@@ -1457,35 +1489,36 @@ msgstr ""
 msgid "Could not open device for writing."
 msgstr "Aygıt yazılmak üzere açılamadı."
 
-#: config/chroot_local-includes/usr/local/bin/keepassxc:24
+#: config/chroot_local-includes/usr/local/bin/secrets:19
 #, sh-format
 msgid ""
-"<b><big>Do you want to rename your <i>KeePassXC</i> database?</big></b>\n"
-"\n"
-"You have a <i>KeePassXC</i> database in your <i>Persistent</i> folder:\n"
+"You have a <i>KeePassXC</i> or <i>Secrets</i> database in your "
+"<i>Persistent</i> folder:\n"
 "\n"
 "<i>${filename}</i>\n"
 "\n"
-"Renaming your database to <i>${default_filename}</i> would allow "
-"<i>KeePassXC</i> to open it automatically in the future."
+"Renaming your database to <i>${default_filename}</i> allows <i>Secrets</i> "
+"to open it automatically in the future."
 msgstr ""
-"<b><big><i>KeePassXC</i> veri tabanınızı yeniden adlandırmak ister misiniz?</"
-"big></b>\n"
-"\n"
-"<i>Kalıcı depolama</i> klasörünüzde bir <i>KeePassXC</i> veri tabanı var:\n"
+"<i>Persistent</i> klasörünüzde bir <i>KeePassXC</i> veya <i>Secrets</i> veri "
+"tabanı bulunuyor:\n"
 "\n"
 "<i>${filename}</i>\n"
 "\n"
-"Veri tabanınızı <i>${default_filename}</i> olarak yeniden adlandırarak "
-"gelecekte <i>KeePassXC</i> ile otomatik olarak açılmasını sağlayabilirsiniz."
+"Veri tabanınızı <i>${default_filename}</i> olarak yeniden adlandırırsanız, "
+"<i>Secrets</i> ileride bu veri tabanını otomatik olarak açabilir."
 
-#: config/chroot_local-includes/usr/local/bin/keepassxc:33
+#: config/chroot_local-includes/usr/local/bin/secrets:25
 msgid "Rename"
 msgstr "Yeniden adlandır"
 
-#: config/chroot_local-includes/usr/local/bin/keepassxc:35
+#: config/chroot_local-includes/usr/local/bin/secrets:27
 msgid "Keep current name"
 msgstr "Geçerli ad korunsun"
+
+#: config/chroot_local-includes/usr/local/bin/secrets:29
+msgid "Rename Password Database?"
+msgstr "Parola veri tabanının adı değiştirilsin mi?"
 
 #: config/chroot_local-includes/usr/local/bin/replace-su-with-sudo:19
 msgid "su is disabled. Please use sudo instead."
@@ -1516,7 +1549,10 @@ msgid "Dismiss"
 msgstr "Yok say"
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-ioerrors:11
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:40
+#: config/chroot_local-includes/usr/local/lib/tails-additional-software-notify:63
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:44
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:52
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:45
 msgid "Learn More"
 msgstr "Ayrıntılı bilgi alın"
 
@@ -1553,13 +1589,12 @@ msgstr ""
 "yeniden kurun."
 
 #: config/chroot_local-includes/usr/src/perl5lib/lib/Tails/RunningSystem.pm:207
-#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:77
+#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:79
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:79
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:37
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:314
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:460
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:593
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1096
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:375
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:521
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:654
 msgid "Error"
 msgstr "Hata"
 
@@ -1579,20 +1614,20 @@ msgstr ""
 "Tails sisteminin çalıştığı bir sürücü bulunamadı. 'toram' seçeneğini mi "
 "kullanıyorsunuz?"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:86
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:110
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:103
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:120
 msgid "Lock Screen"
 msgstr "Ekranı kilitle"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:90
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:107
 msgid "Suspend"
 msgstr "Duraklat"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:94
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:111
 msgid "Restart"
 msgstr "Yeniden başlat"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:98
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:115
 msgid "Power Off"
 msgstr "Gücü kapat"
 
@@ -1607,9 +1642,8 @@ msgid "About Tails"
 msgstr "Tails hakkında"
 
 #: config/chroot_local-includes/usr/local/bin/tails-about:34
-#, fuzzy
 msgid "Check for Upgrades"
-msgstr "Güncellemeler denetlenirken sorun çıktı"
+msgstr "Güncellemeleri denetle"
 
 #: config/chroot_local-includes/usr/local/bin/tails-about:57
 msgid "UNRELEASED"
@@ -1619,10 +1653,6 @@ msgstr "YAYINLANMAMIŞ"
 #, python-format
 msgid "Built from %s"
 msgstr "%s kullanılarak oluşturuldu"
-
-#: config/chroot_local-includes/usr/local/lib/tails-additional-software-notify:36
-msgid "Documentation"
-msgstr "Belgeler"
 
 #: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:114
 #, python-brace-format
@@ -1699,20 +1729,45 @@ msgstr "[açıklama yok]"
 msgid "Failed to synchronize the clock!"
 msgstr "Saat eşitlenemedi!"
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:125
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:26
+msgid "Insufficient Memory Detected"
+msgstr "Belleğin yetersiz olduğu algılandı"
+
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:28
+#, python-brace-format
+msgid ""
+"Tails requires {required_ram_gb} GB of RAM, but this computer only has "
+"{installed_ram_gb} GB. You might experience reduced performance, "
+"instability, or crashes."
+msgstr ""
+"Tails için {required_ram_gb} GB RAM bellek gerekir. Ancak bu bilgisayarda "
+"yalnızca {installed_ram_gb} GB RAM var. Başarım düşüşü, kararsızlık veya "
+"çökme gibi sorunlar yaşayabilirsiniz."
+
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:41
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:47
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:42
+msgid "Don't Show Again"
+msgstr "Bir daha gösterme"
+
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:132
 msgid "Screen Locker"
 msgstr "Ekran kilitleyici"
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:131
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:138
 msgid "Set up a password to unlock the screen."
 msgstr "Ekran kilidini açmak için bir parola ayarlayın."
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:149
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2277
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:147
+msgid "Show Password"
+msgstr "Parolayı görüntüle"
+
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:151
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2580
 msgid "Password"
 msgstr "Parola"
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:150
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:152
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:109
 msgid "Confirm"
 msgstr "Onayla"
@@ -1721,7 +1776,7 @@ msgstr "Onayla"
 msgid "This version of Tails has known security issues:"
 msgstr "Bu Tails sürümünde bilinen bazı güvenlik sorunları var:"
 
-#: config/chroot_local-includes/usr/local/bin/tails-security-check:132
+#: config/chroot_local-includes/usr/local/bin/tails-security-check:131
 msgid "Known security issues"
 msgstr "Bilinen güvenlik sorunları"
 
@@ -1817,7 +1872,21 @@ msgstr ""
 "Ağ arayüzü için MAC adresi anonimleştirmesi yapılamadı. Hatayı giderme "
 "girişimi de başarısız olduğundan tüm ağ devre dışı bırakıldı."
 
-#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:36
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:28
+msgid "Secure Boot Update Needed"
+msgstr "Güvenli önyükleme güncellemesi gerekli"
+
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:30
+msgid ""
+"Tails will no longer start on this computer at some point in the future. "
+"Apply all available updates from your regular operating system to update to "
+"the latest Secure Boot certificates of Microsoft."
+msgstr ""
+"Tails OS, gelecekte bu bilgisayarda açılmayacak. Güncel Microsoft güvenli "
+"önyükleme sertifikalarını kullanmak için normal işletim sisteminizdeki tüm "
+"güncellemeleri yapın."
+
+#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:37
 #, python-brace-format
 msgid ""
 "<b>Not enough memory available to check for upgrades.</b>\n"
@@ -1841,20 +1910,20 @@ msgstr ""
 "Ya da el ile güncelleyin.\n"
 "Bilgiler: {manual_upgrade_url}"
 
-#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:76
+#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:78
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:36
 msgid "error:"
 msgstr "hata:"
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:21
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:24
 msgid "Warning: virtual machine detected!"
 msgstr "Uyarı: Sanal makine algılandı!"
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:23
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:26
 msgid "Warning: non-free virtual machine detected!"
 msgstr "Uyarı: Özgür olmayan sanal makine algılandı!"
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:25
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:28
 msgid ""
 "Both the host operating system and the virtualization software are able to "
 "monitor what you are doing in Tails. Only free software can be considered "
@@ -1865,21 +1934,30 @@ msgstr ""
 "işlemleri izler. Sunucu işletim sistemi ve sanallaştırma uygulaması için "
 "yalnızca özgür yazılımlar güvenilir olarak düşünülebilir."
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:38
-msgid "Don't Show Again"
-msgstr "Bir daha gösterme"
-
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/config.py:9
 #: config/chroot_local-includes/usr/local/bin/tca:10
 #: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:1
 msgid "Tor Connection"
 msgstr "Tor bağlantısı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:200
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:283
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:331
+msgid "Automatic"
+msgstr "Otomatik"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:284
+msgid "Frequently selected regions"
+msgstr "Sık seçilen bölgeler"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:291
+msgid "Other regions"
+msgstr "Diğer bölgeler"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:369
 msgid "_Use a bridge that you already know"
 msgstr "_Bildiğim bir köprüyü kullanacağım"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:242
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:411
 msgid ""
 "To save your bridge, <a href=\"doc/persistent_storage\">unlock your "
 "Persistent Storage</a>."
@@ -1887,7 +1965,7 @@ msgstr ""
 "Köprünüzü kaydetmek için <a href=\"doc/persistent_storage\">kalıcı depolama "
 "biriminizin kilidini açın</a>."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:249
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:418
 msgid ""
 "To save your bridge, <a href=\"doc/persistent_storage\">create a Persistent "
 "Storage</a> on your Tails USB stick."
@@ -1895,91 +1973,110 @@ msgstr ""
 "Köprünüzü kaydetmek için, Tails USB diskinizde <a href=\"doc/"
 "persistent_storage\">bir kalıcı depolama birimi oluşturun</a>."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:269
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:792
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:438
 #, python-brace-format
 msgid "Invalid: {exception}"
 msgstr "Geçersiz: {exception}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:281
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:805
-msgid "You need to configure an obfs4 bridge to hide that you are using Tor"
-msgstr "Tor kullandığınızı gizlemek için bir obfs4 köprüsü yapılandırmalısınız"
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:450
+msgid ""
+"You need to configure a WebTunnel or an obfs4 bridge to hide that you are "
+"using Tor"
+msgstr ""
+"Tor kullandığınızı gizlemek için bir WebTunnel ya da obfs4 köprüsü "
+"yapılandırmanız gerekir"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:336
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:514
 msgid "Failed to configure your Persistent Storage"
 msgstr "Kalıcı depolama biriminiz yapılandırılamadı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:388
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:566
 msgid "Failed to detect a webcam. Maybe your webcam is too old."
 msgstr ""
 "Bir İnternet kamerası algılanamadı. Kullandığınız kamera çok eski olabilir."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:399
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:577
 msgid "Failed to scan QR code. Try with more light or closer to the camera."
 msgstr ""
-"QR kodu taranamadı. Daha iyi bir aydınlatma ile ve kamerayı yaklaştırarak "
+"Kare kod taranamadı. Daha iyi bir aydınlatma ile ve kamerayı yaklaştırarak "
 "yeniden deneyin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:410
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:588
 msgid "Invalid QR code. Try sending another email and scanning again."
-msgstr "QR kodu geçersiz. Başka bir e-posta göndermeyi ve taramayı deneyin."
+msgstr "Kare kod geçersiz. Başka bir e-posta göndermeyi ve taramayı deneyin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:468
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:649
 msgid "Synchronizing the system's clock…"
 msgstr "Sistem saati eşitleniyor…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:520
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:726
+msgid "Asking for a Tor bridge based on your region…"
+msgstr "Bulunduğunuz bölgeye göre bir Tor köprüsü istemek…"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:774
 msgid "Connecting to Tor without bridges…"
 msgstr "Köprü kullanmadan Tor bağlantısı kuruluyor…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:527
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:551
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:781
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:813
 msgid "Connecting to Tor with default bridges…"
 msgstr "Varsayılan köprüler kullanılarak Tor bağlantısı kuruluyor…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:534
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:789
+msgid "Connecting to Tor with a bridge based on your region…"
+msgstr "Bulunduğunuz bölgedeki bir köprü ile Tor bağlantısı kurmak…"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:796
 msgid "Connecting to Tor with a custom bridge…"
 msgstr "Özel köprü kullanılarak Tor bağlantısı kuruluyor…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:642
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:914
 msgid "Connected to Tor successfully with bridges"
 msgstr "Tor bağlantısı, köprüler üzerinden kuruldu"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:644
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2037
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:916
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2340
 msgid "Connected to Tor successfully"
 msgstr "Tor bağlantısı kuruldu"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:648
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2062
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:920
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2365
 msgid "You can now browse the Internet anonymously and uncensored."
 msgstr ""
 "Artık anonim kalarak ve sansüre takılmadan İnternet üzerinde "
 "gezinebilirsiniz."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:720
-msgid "This local network seems to be blocking access to Tor."
-msgstr "Bu yerel ağ Tor bağlantısı kurulmasını engelliyor gibi görünüyor."
+#. Translators: only translate "Bridge:" and adjust
+#. text-direction
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:985
+#, python-brace-format
+msgid "Bridge: <b>{bridge}</b>"
+msgstr "Köprü: <b>{bridge}</b>"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:795
-msgid "Bridge address malformed"
-msgstr "Köprü adresi hatalı"
+#. Translators: only translate "Error code:" and adjust
+#. text-direction
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:997
+#, python-brace-format
+msgid "Error code: {code}"
+msgstr "Hata kodu: {code}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:813
-msgid "Setting a bridge is needed if you want to hide that you are using Tor"
-msgstr "Tor kullandığınızı gizlemek istiyorsanız bir köprü ayarlamalısınız"
+#. Translators: only translate "Proxy:" and adjust
+#. text-direction
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1024
+#, python-brace-format
+msgid "Proxy: <b>{proxy}</b>"
+msgstr "Vekil sunucu: <b>{proxy}</b>"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1052
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1323
 #, python-brace-format
 msgid "Scanned {bridge_type} bridge: <b>{bridge_info}</b>."
 msgstr "{bridge_type} köprüsü tarandı: <b>{bridge_info}</b>."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1141
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1408
 msgid "Are you sure you want to lose progress?"
 msgstr "Değişiklikleri kaybolmasını istediğinize emin misiniz?"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1145
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1412
 msgid ""
 "Tails will continue connecting to Tor after you close the Tor Connection "
 "assistant.\n"
@@ -1987,41 +2084,19 @@ msgid ""
 "If connecting to Tor fails, you will have to wait again until the end of the "
 "progress bar to be able to troubleshoot your connection."
 msgstr ""
-"Tails, Tor bağlantı yardımcısını kapattıktan sonra da Tor bağlantısı kurmayı "
+"Tails, Tor Bağlantı Yardımcısı kapatıldıktan sonra da Tor bağlantısı kurmayı "
 "sürdürecek.\n"
 "\n"
 "Tor bağlantısı kurulamazsa, bağlantı sorununu gidermek için ilerleme "
 "çubuğunun sona ulaşmasını beklemeniz gerekecek."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1151
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1418
 msgid "Close and Lose Progress"
 msgstr "Kapat ve ilerlemeyi kaybet"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1153
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1420
 msgid "Wait"
 msgstr "Bekle"
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:41
-msgid "You need to migrate your OpenPGP keys"
-msgstr "OpenPGP anahtarlarınızı aktarmanız gerekli"
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:43
-msgid ""
-"<i>Thunderbird</i> 78 now replaces the <i>Enigmail</i> extension with built-"
-"in support for OpenPGP encryption. To continue using your OpenPGP keys in "
-"<i>Thunderbird</i>, follow our migration instructions."
-msgstr ""
-"<i>Thunderbird</i> 78 OpenPGP şifrelemesi desteği için <i>Enigmail</i> "
-"uzantısını kullanıyor. OpenPGP anahtarlarınızı <i>Thunderbird</i> ile "
-"kullanmayı sürdürmek için aktarma yönergelerimizi izleyin."
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:45
-msgid "_Open Migration Instructions"
-msgstr "_Aktarma yönergelerini aç"
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:46
-msgid "_Migrate Later"
-msgstr "_Sonra aktar"
 
 #: config/chroot_local-includes/usr/local/lib/launch-tor-browser:38
 msgid "Tor is not ready"
@@ -2039,20 +2114,20 @@ msgstr "Tor browser çevrim dışı başlatılsın"
 msgid "Open Tor Connection"
 msgstr "Tor bağlantısını aç"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:37
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:38
 msgid "Tor Status"
 msgstr "Tor durumu"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:46
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:47
 msgid "Open Tor Connection Assistant"
-msgstr "Tor bağlantı yardımcısını aç"
+msgstr "Tor Bağlantı Yardımcısını aç"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:50
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2103
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:51
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2406
 msgid "View Tor Circuits"
 msgstr "Tor devrelerini görüntüle"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:348
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:353
 #, python-brace-format
 msgid ""
 "Only {available_memory} KiB of memory is available, need at least "
@@ -2066,11 +2141,11 @@ msgstr ""
 "Bazı uygulamaları kapattıktan ya da yeniden başlattıkran sonra yeniden "
 "deneyin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:362
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:367
 msgid "Creating a partition for the Persistent Storage..."
 msgstr "Kalıcı depolama birimi için bir bölüm oluşturuluyor..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:384
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:389
 msgid ""
 "Initializing the LUKS encryption... The computer might stop responding for a "
 "few seconds."
@@ -2078,23 +2153,23 @@ msgstr ""
 "LUKS şifrelemesi başlatılıyor... Bilgisayar bir kaç saniye yanıt vermeyi "
 "durdurabilir."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:413
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:420
 msgid "Unlocking the encryption..."
 msgstr "Şifreleme kilidi açılıyor..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:421
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:428
 msgid "Formatting the file system..."
 msgstr "Dosya sistemi biçimlendiriliyor..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:439
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:446
 msgid "Activating the Persistent Storage..."
 msgstr "Kalıcı depolama birimi etkinleştiriliyor..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:444
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:451
 msgid "Finishing setting up the Persistent Storage..."
 msgstr "Kalıcı depolama biriminin kurulumu tamamlanıyor..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:697
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:704
 msgid ""
 "Can't unmount Persistent Storage, some process is still using it. Please "
 "close all applications that could be accessing it and try again. If that "
@@ -2106,7 +2181,7 @@ msgstr ""
 "yaramazsaTails sistemini yeniden başlatıp kilidini açmadan kalıcı depolama "
 "birimini silmeyi deneyin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:730
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:737
 msgid ""
 "Not enough memory to change the passphrase of the Persistent Storage. Try "
 "again after closing some applications or rebooting."
@@ -2127,7 +2202,7 @@ msgstr ""
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:30
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:49
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:1
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:25
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:24
 msgid "Persistent Storage"
 msgstr "Kalıcı depolama birimi"
 
@@ -2139,61 +2214,61 @@ msgstr "Kalıcı depolama birimi hizmeti başlatılamadı"
 msgid "Could not find the WhisperBack application"
 msgstr "WhisperBack uygulaması bulunamadı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:94
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:96
 msgid "Delete Data…"
 msgstr "Verileri sil…"
 
 #. Translators: Don't translate {feature}, it's a placeholder
 #. and will be replaced.
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:100
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:102
 #, python-brace-format
 msgid "Delete {feature} data"
 msgstr "{feature} verilerini sil"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:122
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:124
 msgid "Activation failed"
 msgstr "Etkinleştirilemedi"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:178
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:180
 msgid "Activation failed. Try again or delete data."
 msgstr "Etkinleştirilemedi. Yeniden deneyin ya da verileri silin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:180
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:182
 msgid "Activation failed. Try again."
 msgstr "Etkinleştirilemedi. Yeniden deneyin."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:182
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:184
 msgid "The data of this feature is still saved."
 msgstr "Bu özelliğin verileri hala kayıtlı."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:289
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:296
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:291
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:298
 msgid "Error activating feature {}"
 msgstr "{} özelliği etkinleştirilirken sorun çıktı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:297
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:299
 msgid "An error occurred while activating the feature."
 msgstr "Özellik etkinleştirilirken bir sorun çıktı."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:298
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:347
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:411
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:300
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:349
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:413
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/change_passphrase_dialog.py:115
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:270
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:298
 msgid "Details"
 msgstr "Ayrıntılar"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:338
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:345
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:340
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:347
 msgid "Error deactivating feature {}"
 msgstr "{} özelliği etkisizleştirilirken sorun çıktı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:346
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:348
 msgid "An error occurred while deactivating the feature."
 msgstr "Özellik etkisizleştirilirken bir sorun çıktı."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:366
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:368
 msgid ""
 "Delete all the data of the {} feature that is saved in the Persistent "
 "Storage?\n"
@@ -2205,45 +2280,45 @@ msgstr ""
 "\n"
 "İptal ederseniz, bu özelliği yeniden açtığınızda veriler geri yüklenir."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:377
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:379
 msgid "_Delete Data"
 msgstr "_Verileri sil"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:407
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:409
 msgid "Error deleting data of feature {}"
 msgstr "{} özelliğinin verileri silinirken sorun çıktı"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:408
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:410
 msgid "An error occurred while deleting the data of feature {}."
 msgstr "{} özelliğinin verileri silinirken bir sorun çıktı."
 
 #. Translators: Don't translate {applications}, it's a placeholder
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:515
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:517
 #, python-brace-format
 msgid "Close {applications} to continue"
 msgstr "İlerlemek için {applications} kapatın"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:516
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:518
 msgid " and "
 msgstr " ve "
 
 #. Translators: Don't translate {app} and {pid}, they
 #. are placeholders.
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:527
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:529
 #, python-brace-format
 msgid "{app} (PID: {pid})"
 msgstr "{app} (PID: {pid})"
 
 #. Translators: Don't translate {app} and {pids}, they
 #. are placeholders.
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:532
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:534
 #, python-brace-format
 msgid "{app} (PIDs: {pids})"
 msgstr "{app} (PIDs: {pids})"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/change_passphrase_dialog.py:37
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:8
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:56
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:15
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:55
 msgid "Change Passphrase"
 msgstr "Parolayı değiştir"
 
@@ -2319,7 +2394,7 @@ msgstr "Kalıcı depolama birimi silinemez"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:183
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:218
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:36
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:35
 msgid "Delete Persistent Storage"
 msgstr "Kalıcı depolama birimini sil"
 
@@ -2333,8 +2408,8 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:191
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:56
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:304
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:121
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:301
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:124
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:219
 msgid "_Cancel"
 msgstr "İ_ptal"
@@ -2607,7 +2682,7 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:85
 #: ../config/chroot_local-includes/usr/share/applications/unsafe-browser.desktop.in.h:1
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:544
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:498
 msgid "Unsafe Browser"
 msgstr "Unsafe Browser"
 
@@ -2658,27 +2733,27 @@ msgstr "E-posta gönderiliyor"
 msgid "This could take a while..."
 msgstr "Bu işlem biraz zaman alabilir..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:197
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:199
 msgid "The contact email address doesn't seem valid."
 msgstr "İletişim e-posta adresi geçerli gibi görünmüyor."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:218
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:220
 msgid "Unable to send the mail: SMTP error."
 msgstr "E-posta gönderilemedi: SMTP sorunu."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:220
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:222
 msgid "Unable to connect to the server."
 msgstr "Sunucu ile bağlantı kurulamadı."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:222
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:224
 msgid "Tor is not ready yet"
 msgstr "Tor hazır değil"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:224
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:226
 msgid "Unable to create or to send the mail."
 msgstr "E-posta oluşturulamadı ya da gönderilemedi."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:229
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:231
 msgid ""
 "\n"
 "\n"
@@ -2688,16 +2763,15 @@ msgstr ""
 "\n"
 "Tor ağına bağlı olduğunuzdan emin olun ve yeniden gönder üzerine tıklayın."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:239
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:241
 msgid "Your message has been sent."
 msgstr "İletiniz gönderildi."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:248
-#, fuzzy
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:250
 msgid "An error occurred during encryption."
 msgstr "Şifreleme sırasında bir sorun çıktı."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:317
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:319
 msgid "This doesn't seem to be a valid URL or OpenPGP key."
 msgstr "Bu geçerli bir İnternet adresine ya da OpenPGP anahtarına benzemiyor."
 
@@ -2726,6 +2800,25 @@ msgstr ""
 "Tor ağı ve İnternet bağlantısı kurmak için çevrim dışı kipi olmadan yeniden "
 "Tails başlatın."
 
+#: config/chroot_local-includes/usr/local/lib/polkit-policy-change-message:65
+msgid ""
+"Authentication is required to run the Synaptic Package Manager. Enter the "
+"administration password that you set up in the Welcome Screen."
+msgstr ""
+"Synaptic paket yöneticisini çalıştırmak için kimlik doğrulaması gereklidir. "
+"Karşılama ekranında ayarladığınız yönetim parolasını yazın."
+
+#: config/chroot_local-includes/usr/local/lib/polkit-policy-change-message:71
+msgid ""
+"For better security, no administration password is set up in Tails by "
+"default. To run the Synaptic Package Manager, restart Tails and set up an "
+"administration password in the Welcome Screen."
+msgstr ""
+"Daha iyi güvenlik sağlamak için, Tails üzerinde varsayılan olarak herhangi "
+"bir yönetim parolası ayarlanmaz. Synaptic paket yöneticisini çalıştırmak "
+"için Tails sistemini yeniden başlatın ve karşılama ekranından bir yönetim "
+"parolası ayarlayın."
+
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:2
 msgid ""
 "Configure which files and application configuration are saved between "
@@ -2734,13 +2827,9 @@ msgstr ""
 "Çalışma oturumları arasında kaydedilecek dosya ve uygulama ayarlarını "
 "yapılandırır"
 
-#: ../config/chroot_local-includes/usr/share/applications/root-terminal.desktop.in.h:1
-msgid "Root Terminal"
-msgstr "Root uçbirimi"
-
-#: ../config/chroot_local-includes/usr/share/applications/root-terminal.desktop.in.h:2
-msgid "Opens a terminal as the root user, using gksu to ask for the password"
-msgstr "Uçbirimi root kullanıcı ile açar. Parola sormak için gksu kullanır"
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:3
+msgid "configuration;saved"
+msgstr "yapılandırma;kaydedildi"
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-documentation.desktop.in.h:1
 msgid "Tails Documentation"
@@ -2750,9 +2839,13 @@ msgstr "Tails belgeleri"
 msgid "Learn how to use Tails"
 msgstr "Tails sistemini nasıl kullanacağınızı öğrenin"
 
+#: ../config/chroot_local-includes/usr/share/applications/tails-documentation.desktop.in.h:3
+msgid "learn"
+msgstr "öğren"
+
 #: ../config/chroot_local-includes/usr/share/applications/tails-about.desktop.in.h:2
 msgid "Learn more about Tails"
-msgstr "Tails hakkında ayrıntılı bilgi alın"
+msgstr "Tails ile ilgili ayrıntılı bilgi alın"
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-backup.desktop.in.h:1
 msgid "Back Up Persistent Storage"
@@ -2763,13 +2856,25 @@ msgid ""
 "Make a backup of the Tails Persistent Storage to another Tails USB stick"
 msgstr "Tails kalıcı depolama birimini başka bir Tails USB belleğine yedekle"
 
+#: ../config/chroot_local-includes/usr/share/applications/tails-backup.desktop.in.h:3
+msgid "backup"
+msgstr "yedek"
+
 #: ../config/chroot_local-includes/usr/share/applications/tails-installer.desktop.in.h:2
 msgid "Install, clone, upgrade Tails"
 msgstr "Tails sistemini kur, kopyala, yükselt"
 
+#: ../config/chroot_local-includes/usr/share/applications/tails-installer.desktop.in.h:3
+msgid "install;clone;upgrade;manual"
+msgstr "yükle;çoğalt;yükselt;rehber"
+
 #: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:2
 msgid "Connect Tails to the Tor network"
 msgstr "Tails ile Tor ağı bağlantısını kur"
+
+#: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:3
+msgid "connect;tor;network"
+msgstr "bağlan;tor;ağ"
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:1
 msgid "Tor Browser"
@@ -2779,6 +2884,10 @@ msgstr "Tor Browser"
 msgid "Anonymous Web Browser"
 msgstr "Anonim tarayıcı"
 
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:3
+msgid "web;tor;browser"
+msgstr "internet;tor;tarayıcı"
+
 #: ../config/chroot_local-includes/usr/share/applications/unsafe-browser.desktop.in.h:2
 msgid "Browse the World Wide Web without anonymity"
 msgstr "İnternette anonim olmadan gezin"
@@ -2787,9 +2896,17 @@ msgstr "İnternette anonim olmadan gezin"
 msgid "Unsafe Web Browser"
 msgstr "Güvenli olmayan tarayıcı"
 
+#: ../config/chroot_local-includes/usr/share/applications/unsafe-browser.desktop.in.h:4
+msgid "web;captive;portal"
+msgstr "internet;oturum;açma"
+
 #: ../config/chroot_local-includes/usr/share/applications/unlock-veracrypt-volumes.desktop.in.h:2
 msgid "Mount VeraCrypt encrypted file containers and devices"
 msgstr "VeraCrypt ile şifrelenmiş dosya kapsayıcı ve aygıtlarını bağla"
+
+#: ../config/chroot_local-includes/usr/share/applications/unlock-veracrypt-volumes.desktop.in.h:3
+msgid "mount;encrypted;container;truecrypt"
+msgstr "bağlama;şifrelenmiş;kapsayıcı;truecrypt"
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.AdditionalSoftware.desktop.in.h:2
 msgid ""
@@ -2798,6 +2915,10 @@ msgid ""
 msgstr ""
 "Tails başlatılırken kalıcı depolama biriminizden kurulacak ek uygulamaları "
 "yapılandırın"
+
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.AdditionalSoftware.desktop.in.h:3
+msgid "persistent;storage;package;install"
+msgstr "kalıcı;depolama;paket;kur"
 
 #: ../config/chroot_local-includes/usr/share/applications/whisperback.desktop.in.h:1
 msgid "WhisperBack Error Reporting"
@@ -2815,10 +2936,6 @@ msgstr "geri bildirim;sorun;hara;bildirim;tails;"
 msgid "Tails specific tools"
 msgstr "Özel Tails araçları"
 
-#: ../config/chroot_local-includes/usr/share/polkit-1/actions/org.boum.tails.root-terminal.policy.in.h:1
-msgid "To start a Root Terminal, you need to authenticate."
-msgstr "Bir Root uçbirimi başlatmak için kimliğinizi doğrulamalısınız."
-
 #: ../config/chroot_local-includes/usr/share/polkit-1/actions/org.boum.tails.AdditionalSoftware.policy.in.h:1
 msgid "Remove an additional software package"
 msgstr "Bir ek uygulama paketini kaldır"
@@ -2833,7 +2950,7 @@ msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:18
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:56
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:827
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:869
 msgid "Administration Password"
 msgstr "Yönetim parolası"
 
@@ -2859,7 +2976,7 @@ msgid "Disable"
 msgstr "Devre dışı bırak"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:186
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:831
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:873
 msgid "MAC Address Anonymization"
 msgstr "MAC adresi anonimleştirme"
 
@@ -2885,35 +3002,10 @@ msgid "Don't anonymize MAC addresses"
 msgstr "MAC adresleri anonimleştirilmesin"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:343
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:835
-msgid "Network Configuration"
-msgstr "Ağ yapılandırması"
-
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:359
-msgid ""
-"We replaced this additional setting in Tails 4.19 (June 2021) with a Tor "
-"Connection assistant integrated in the desktop.\n"
-"\n"
-"You will be asked whether you want to use Tor bridges when connecting to Tor "
-"after starting Tails.\n"
-"\n"
-"If you want to work offline, enable the Offline Mode in the additional "
-"settings."
-msgstr ""
-"Tails 4.19 sürümündeki (Haziran 2021) bu ek ayarı masaüstü ile bütünleşik "
-"bir Tor bağlantısı yardımcısı ile değiştirdik.\n"
-"\n"
-"Tails sistemini başlattıktan sonra Tor ağı ile bağlantı kurulurken Tor "
-"köprülerini kullanmak isteyip istemediğiniz sorulacak.\n"
-"\n"
-"Çevrim dışı çalışmak istiyorsanız, ek ayarlardan çevrim dışı kip seçeneğini "
-"açın."
-
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:389
 msgid "Offline Mode"
 msgstr "Çevrim dışı kip"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:405
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:359
 msgid ""
 "If you want to work completely offline, you can disable all networking for "
 "increased security."
@@ -2921,7 +3013,7 @@ msgstr ""
 "Tam olarak çevrim dışı çalışmak istiyorsanız, güvenliği arttırmak için tüm "
 "ağı devre dışı bırakabilirsiniz."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:560
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:514
 msgid ""
 "The Unsafe Browser allows you to sign in to a network using a captive "
 "portal.\n"
@@ -2931,11 +3023,7 @@ msgid ""
 "enter information such as an email address.\n"
 "\n"
 "The Unsafe Browser is not anonymous and can deanonymize you. Use it only to "
-"sign in to networks.\n"
-"\n"
-"The Unsafe Browser is enabled by default again since Tails 5.8 (December "
-"2022), after we fixed the security vulnerabilities that made us disable it "
-"by default in Tails 4.8 (June 2020)."
+"sign in to networks."
 msgstr ""
 "Unsafe Browser bir kısıtlama portalı oturumu açmanızı sağlar.\n"
 "\n"
@@ -2945,18 +3033,13 @@ msgstr ""
 "\n"
 "Unsafe Browser anonim değildir ve kimliğinizin açığa çıkmasına neden "
 "olabilir. O yüzden yalnızca kısıtlama portallarına oturum açmak için "
-"kullanın.\n"
-"\n"
-"Unsafe Browser Tails 4.8 sürümünde (Haziran 2020) varsayılan olarak "
-"kullanılmasını devre dışı bırakmamıza neden olan güvenlik açıkları "
-"düzeltildikten sonra, Tails 5.8 sürümünden (Aralık 2022) beri yeniden "
-"varsayılan olarak kullanılacak şekilde etkinleştirilmiştir."
+"kullanın."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:608
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:560
 msgid "Enable the Unsafe Browser (default)"
 msgstr "Unsafe Browser kullanılsın (varsayılan)"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:654
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:606
 msgid "Disable the Unsafe Browser"
 msgstr "Unsafe Browser kullanılmasın"
 
@@ -2976,12 +3059,17 @@ msgstr "Dil ve biçimler"
 msgid "Default Settings"
 msgstr "Varsayılan ayarlar"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:225
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:337
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:217
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:238
+msgid "Save"
+msgstr "Kaydet"
+
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:267
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:379
 msgid "_Persistent Storage"
 msgstr "_Kalıcı depolama birimi"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:245
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:287
 msgid ""
 "You can save some of your files and configuration in an encrypted Persistent "
 "Storage on your Tails USB stick: your documents, browser bookmarks, Wi-Fi "
@@ -2991,33 +3079,33 @@ msgstr ""
 "şifrelenmiş kalıcı depolama birimine kaydedebilirsiniz: Belgeleriniz, "
 "tarayıcı yer imleriniz, Wi-Fi parolalarınız gibi bilgiler."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:272
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:314
 msgid "Create and configure a Persistent Storage after starting Tails"
 msgstr ""
 "Tails sistemini başlattıktan sonra kalıcı depolama biriminizi oluşturun ve "
 "yapılandırın"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:364
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:406
 msgid "Show Passphrase"
 msgstr "Parola görüntülensin"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:421
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:463
 msgid "Enter your passphrase"
 msgstr "Parola ifadenizi yazın"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:436
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:478
 msgid "Unlock Encryption"
 msgstr "Şifreleme kilidini aç"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:503
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:545
 msgid "Impossible to unlock the Persistent Storage."
 msgstr "Kalıcı depolama biriminin kilidi açılamadı."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:563
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:605
 msgid "Partitioning Errors"
 msgstr "Disk bölümleme sorunları"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:599
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:641
 msgid ""
 "Errors were detected in the partitioning of your Tails USB stick.\n"
 "\n"
@@ -3028,23 +3116,23 @@ msgstr ""
 "Tails kurulumunu yeniden yapmayı deneyin. Sorun sürerse yeni bir USB bellek "
 "üzerine kurun."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:631
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:673
 msgid "_Additional Settings"
 msgstr "_Ek ayarlar"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:714
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:756
 msgid "Add an additional setting"
 msgstr "Bir ek ayar ekle"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:761
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:803
 msgid "Shutdown"
 msgstr "Kapat"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:770
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:812
 msgid "_Start Tails"
 msgstr "Tails _başlat"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:799
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:841
 msgid ""
 "The default settings are safe in most situations. To add a custom setting, "
 "press the \"+\" button below."
@@ -3052,7 +3140,11 @@ msgstr ""
 "Çoğu durum için varsayılan ayarları kullanmak güvenlidir. Özel bir ayar "
 "eklemek için aşağıdaki \"+\" düğmesine tıklayın."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:95
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:877
+msgid "Network Configuration"
+msgstr "Ağ yapılandırması"
+
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:94
 msgid "Current _Passphrase"
 msgstr "Geçerli _parola"
 
@@ -3064,29 +3156,29 @@ msgstr "_Yeni parola"
 msgid "_Confirm New Passphrase"
 msgstr "Yeni parola _onayı"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:215
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:219
 msgid "_Show Passphrases"
 msgstr "Parolaları _görüntüle"
 
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:253
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:301
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:289
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:161
 msgid "The passphrases do not match"
 msgstr "Parola ile onayı aynı değil"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:317
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:315
 msgid "Ch_ange"
 msgstr "_Değiştir"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:21
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:20
 msgid "The Persistent Storage was successfully deleted."
 msgstr "Kalıcı depolama birimi silindi."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:32
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:36
 msgid "_Close"
 msgstr "_Kapat"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:30
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:31
 msgid "Oh no! Something has gone wrong."
 msgstr "Bir şeyler ters gitti."
 
@@ -3102,11 +3194,11 @@ msgstr ""
 "Bir hata bildirimi gönderebilir ya da sorunu anlamak için şu komutların "
 "çıktılarını inceleyebilirsiniz:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:74
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:78
 msgid "Send Error Report"
 msgstr "Hata bildirimi gönder"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:61
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:63
 msgid ""
 "Your Persistent Storage is unlocked.\n"
 "\n"
@@ -3122,7 +3214,7 @@ msgstr ""
 "<a href=\"doc/persistent_storage/backup\">Kalıcı depolama biriminizi nasıl "
 "yedekleyeceğinizi öğrenin.</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:89
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:91
 msgid ""
 "Turn on the features of the Persistent Storage for the data that you want to "
 "save to your Tails USB stick."
@@ -3130,161 +3222,170 @@ msgstr ""
 "Tails USB belleğinize kaydetmek istediğiniz veriler için kalıcı depolama "
 "birimi özelliklerini açar."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:106
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:108
 msgid "Personal Documents"
 msgstr "Kişisel belgeler"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:134
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:136
 msgid "Persistent Folder"
 msgstr "Kalıcı klasör"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:135
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:137
 msgid "A folder where you can save your documents."
 msgstr "Belgelerinizi kaydedebileceğiniz bir klasör."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:160
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:162
 msgid "Open Persistent Folder"
 msgstr "Kalıcı klasörü aç"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:173
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:175
 msgid "Activate Persistent Folder"
 msgstr "Kalıcı klasör kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:200
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:202
 msgid "System Settings"
 msgstr "Sistem ayarları"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:228
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:230
 msgid "Welcome Screen"
 msgstr "Karşılama ekranı"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:244
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:246
 msgid "Activate Welcome Screen"
 msgstr "Giriş ekranı kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:257
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:259
 msgid "Printers"
 msgstr "Yazıcılar"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:273
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:275
 msgid "Activate Printers"
 msgstr "Yazıcılar kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:300
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:302
 msgid "Network"
 msgstr "Ağ"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:328
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:330
 msgid "Network Connections"
 msgstr "Ağ bağlantıları"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:329
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:331
 msgid "Save Wi-Fi passwords and mobile broadband configuration."
 msgstr "Wi-Fi parolalarını ve mobil geniş bant yapılandırmasını kaydeder."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:345
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:347
 msgid "Activate Network Connections"
 msgstr "Ağ bağlantıları kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:358
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:360
 msgid "Tor Bridge"
 msgstr "Tor köprüsü"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:374
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:376
 msgid "Activate Tor Bridge"
 msgstr "Tor köprüsü kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:401
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:403
 msgid "Applications"
 msgstr "Uygulamalar"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:429
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:431
 msgid "Tor Browser Bookmarks"
 msgstr "Tor Browser yer imleri"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:445
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:447
 msgid "Activate Tor Browser Bookmarks"
 msgstr "Tor Browser yer imleri kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:458
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:460
 msgid "Electrum Bitcoin Wallet"
 msgstr "Electrum Bitcoin cüzdanı"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:474
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:476
 msgid "Activate Electrum Bitcoin Wallet"
 msgstr "Electrum Bitcoin cüzdanı kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:487
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:489
 msgid "Thunderbird Email Client"
 msgstr "Thunderbird e-posta istemcisi"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:503
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:505
 msgid "Activate Thunderbird Email Client"
 msgstr "Thunderbird e-posta istemcisi kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:516
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:518
 msgid "GnuPG"
 msgstr "GnuPG"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:517
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:519
 msgid "OpenPGP keys outside of Thunderbird, including in Kleopatra."
 msgstr "Thunderbird dışındaki OpenPGP anahtarları, Kleopatra ile."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:533
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:535
 msgid "Activate GnuPG"
 msgstr "GnuPG kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:546
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:548
 msgid "Pidgin Internet Messenger"
 msgstr "Pidgin Internet Messenger"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:562
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:564
 msgid "Activate Pidgin Internet Messenger"
 msgstr "Pidgin Internet Messenger kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:575
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:577
 msgid "SSH Client"
 msgstr "SSH istemcisi"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:591
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:593
 msgid "Activate SSH Client"
 msgstr "SSH istemcisi kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:618
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:620
 msgid "Advanced Settings"
 msgstr "Gelişmiş ayarlar"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:647
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:649
 msgid "Install additional software automatically when starting Tails."
 msgstr "Tails sistemi başlatılırken otomatik olarak ek yazılımlar kurar."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:672
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:674
 msgid "Configure Additional Software"
 msgstr "Ek yazılım yapılandırması"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:685
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:687
 msgid "Activate Additional Software"
 msgstr "Ek yazılım kullanımı"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:698
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:700
+msgid "Flatpak"
+msgstr ""
+
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:716
+#, fuzzy
+msgid "Activate Flatpak"
+msgstr "SSH istemcisi kullanılsın"
+
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:729
 msgid "Dotfiles"
 msgstr "Nokta dosyaları"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:699
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:730
 msgid "Symlink every file in the Dotfiles folder into the Home folder."
 msgstr ""
 "Dotfiles klasöründeki her dosyaya giriş klasöründe sembolik bağlantılar "
 "sağlar."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:732
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:763
 msgid "Activate Dotfiles"
 msgstr "Dotfiles kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:764
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:795
 msgid "Custom"
 msgstr "Özel"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:783
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:814
 msgid ""
 "To add or remove custom features, modify /live/persistence/"
 "TailsData_unlocked/persistence.conf."
@@ -3292,15 +3393,15 @@ msgstr ""
 "Özelleştirilmiş özellikler eklemek ya da kaldırmak için /live/persistence/"
 "TailsData_unlocked/persistence.conf dosyasını değiştirin."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:825
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:856
 msgid ""
 "<a href=\"doc/persistent_storage\">Learn more about the Persistent Storage.</"
 "a>"
 msgstr ""
-"<a href=\"doc/persistent_storage\">Kalıcı depolama birimi hakkında ayrıntılı "
-"bilgi alın</a>"
+"<a href=\"doc/persistent_storage\">Kalıcı depolama birimi ile ilgili "
+"ayrıntılı bilgi alın</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/locked_view.ui.in:52
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/locked_view.ui.in:53
 msgid ""
 "<b>Your Persistent Storage is locked.</b>\n"
 "\n"
@@ -3318,7 +3419,7 @@ msgstr ""
 "Kalıcı depolama biriminizi silmek için adres çubuğunun sağındaki <b>Sil</b> "
 "üzerine tıklayın."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:62
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:60
 msgid ""
 "Choose the passphrase that you will use to unlock the encryption of your "
 "Persistent Storage and all its data."
@@ -3326,34 +3427,34 @@ msgstr ""
 "Kalıcı depolama biriminizin ve içindeki tüm verilerin şifreleme kilidini "
 "açmak için kullanacağınız parolayı seçin."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:82
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:80
 msgid "We recommend a long passphrase of 5 to 7 random words."
 msgstr "5 ile 7 rastgele sözcükten oluşan uzun bir parola ifadesi öneriyoruz."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:94
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:92
 msgid " For example:"
 msgstr " Örneğin:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:186
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:175
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:46
 msgid "Passphrase:"
 msgstr "Parola:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:205
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:194
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:65
 msgid "Confirm:"
 msgstr "Parola onayı:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:325
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:317
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:185
 msgid "_Show Passphrase"
 msgstr "P_arolayı görüntüle"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:375
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:361
 msgid "_Back"
 msgstr "_Geri"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:391
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:378
 msgid "_Create Persistent Storage"
 msgstr "_Kalıcı depolama birimi oluştur"
 
@@ -3382,10 +3483,10 @@ msgstr ""
 "• Tarayıcı yer imleriniz\n"
 "• ve bunun gibi diğer bilgiler\n"
 "\n"
-"<a href=\"doc/persistent_storage\">Kalıcı depolama birimi hakkında ayrıntılı "
-"bilgi alın</a>"
+"<a href=\"doc/persistent_storage\">Kalıcı depolama birimi ile ilgili "
+"ayrıntılı bilgi alın</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:92
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:93
 msgid ""
 "Sorry, it is impossible to create a Persistent Storage on this device.\n"
 "\n"
@@ -3399,7 +3500,7 @@ msgstr ""
 "href=\"install\">Tails sistemini bir USB belleğe yüklemek</a> yönergelerini "
 "izleyin."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:137
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:141
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:232
 msgid "Co_ntinue"
 msgstr "_Sürdür"
@@ -3542,6 +3643,7 @@ msgid "Description"
 msgstr "Açıklama"
 
 #: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:537
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:694
 msgid "Technical Details"
 msgstr "Teknik bilgiler"
 
@@ -3557,10 +3659,6 @@ msgstr "bildirilen hata ile ilgili bilgiler"
 msgid "Debugging Information"
 msgstr "Hata ayıklama bilgileri"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:694
-msgid "Technical details to include"
-msgstr "Katılacak teknik ayrıntılar"
-
 #: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:730
 msgid "_Send"
 msgstr "_Gönder"
@@ -3571,44 +3669,52 @@ msgstr "TrueCrypt/VeraCrypt kapsayıcısı"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:82
 msgid "Configure a Tor bridge"
-msgstr "Bir Tor köprüsü yapılandırın"
+msgstr "Bir Tor köprüsü yapılandır"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:106
 msgid ""
 "Bridges are secret Tor relays. Use a bridge as your first Tor relay if "
-"accessing Tor is blocked from where you are."
+"accessing Tor is blocked from where you are.\n"
+"\n"
+"You can use <i>obfs4</i> and <i>WebTunnel</i> bridges in Tails.\n"
 msgstr ""
-"Köprüler gizli Tor aktarıcılarıdır. Bulunduğunuz yerde Tor ağı ile bağlantı "
-"kurulması engelleniyorsa ilk Tor aktarıcınız olarak bir köprü kullanın."
+"Köprüler gizli Tor aktarıcılarıdır. Bulunduğunuz yerde Tor ağına erişim "
+"engelleniyorsa, ilk Tor aktarıcınız olarak bir köprü kullanabilirsiniz.\n"
+"\n"
+"Tails ile <i>obfs4</i> ve <i>WebTunnel</i> köprülerini kullanabilirsiniz.\n"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:122
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:126
 msgid "<a href=\"doc/anonymous_internet/tor\">Learn more about Tor bridges</a>"
 msgstr ""
-"<a href=\"doc/anonymous_internet/tor\">Tor köprüleri hakkında ayrıntılı "
+"<a href=\"doc/anonymous_internet/tor\">Tor köprüleri ile ilgili ayrıntılı "
 "bilgi alın</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:157
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:161
 msgid "Use a _default bridge"
 msgstr "_Varsayılan köprülerden biri kullanılsın"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:180
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:184
 msgid "obfs4 (recommended)"
 msgstr "obfs4 (önerilir)"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:181
-msgid "meek"
-msgstr "meek"
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:185
+msgid "WebTunnel"
+msgstr "WebTunnel"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:204
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1518
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:208
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1821
 msgid "None"
 msgstr "Hiçbiri"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:240
-msgid "_Ask for a Tor bridge by email"
-msgstr "_E-posta ile Tor köprüsü isteyin"
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:242
+msgid "Ask for a bridge based on your _region"
+msgstr "Bulunduğunuz _bölgeye göre bir köprü isteyin"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:259
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:301
+msgid "_Ask for a bridge by email"
+msgstr "_E-posta ile bir köprü isteyin"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:320
 msgid ""
 "Send an empty email to <tt>bridges@torproject.org</tt> from a Gmail or "
 "Riseup email address with your phone and scan the QR code that is attached "
@@ -3616,63 +3722,126 @@ msgid ""
 msgstr ""
 "Telefonunuzu ve bir Gmail ya da Riseup e-posta adresi kullanarak "
 "<tt>bridges@torproject.org</tt> adresine boş bir e-posta gönderin. Otomatik "
-"olarak verilen yanıtın ekindeki QR kodunu tarayın."
+"olarak verilen yanıtın ekindeki kare kodu tarayın."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:272
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:333
 msgid "Scan _QR code"
-msgstr "_QR kodunu tara"
+msgstr "_Kare kodu tara"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:373
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:434
 msgid "_Enter a bridge that you already know"
 msgstr "_Bildiğim bir köprüyü yazacağım"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:399
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1040
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:460
 msgid "Bridge"
 msgstr "Köprü"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:412
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1053
-msgid "obfs4 ..."
-msgstr "obfs4..."
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:473
+msgid "obfs4 or webtunnel…"
+msgstr "obfs4 ya da webtunnel…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:485
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:546
 msgid "Save bridge to _Persistent Storage"
 msgstr "Köprüyü kalıcı _depolama birimine kaydet"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:510
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:571
 msgid "Save bridge to Persistent Storage"
 msgstr "Köprüyü kalıcı depolama birimine kaydet"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:650
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1158
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1556
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:711
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1462
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1859
 msgid "_Connect to Tor"
 msgstr "_Tor ağı ile bağlantı kurun"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:692
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:763
 msgid "Error connecting to Tor"
 msgstr "Tor bağlantısı kurulurken sorun çıktı"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:736
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:783
+msgid "This local network seems to be blocking access to Tor."
+msgstr "Bu yerel ağ Tor bağlantısı kurulmasını engelliyor gibi görünüyor."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:811
+msgid "Error connecting to Tor with this bridge"
+msgstr "Bu köprü ile Tor ağına bağlanırken bir sorun çıktı"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:827
+msgid ""
+"Either this Tor bridge is not working or your network is blocking access to "
+"it."
+msgstr ""
+"Bu Tor köprüsü çalışmıyor ya da ağınız bu Tor köprüsüne bağlanmanızı "
+"engelliyor."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:856
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:930
+msgid "Try configuring another bridge."
+msgstr "Başka bir köprü yapılandırmayı deneyin."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:884
+msgid "Error connecting to Tor with default bridges"
+msgstr "Varsayılan köprüler ile Tor ağına bağlanırken bir sorun çıktı"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:900
+msgid "Your network is blocking access to Tor and the default bridges."
+msgstr "Ağınız Tor ağına ve varsayılan köprülere bağlanmanızı engelliyor."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:916
+msgid "Bridge: <b>default bridges</b>"
+msgstr "Köprü: <b>Varsayılan köprüler</b>"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:958
+msgid "Error connecting to Tor with bridges"
+msgstr "Tor köprüleri ile Tor ağına bağlanırken bir sorun çıktı"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:974
+msgid "None of the bridges recommended for this region worked."
+msgstr "Bu bölge için önerilen Tor köprülerinin hiçbiri işe yaramadı."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:990
+msgid "Try another region or getting a bridge by mail."
+msgstr "Başka bir bölge deneyin ya da e-posta ile bir köprü edinin."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1018
+msgid "Error asking for a bridge"
+msgstr "Köprü istenirken sorun çıktı"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1034
+msgid "Tails failed to ask for a bridge based on your region."
+msgstr "Tails OS, bulunduğunuz bölgeden bir köprü isteğinde bulunamadı."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1050
+msgid ""
+"Please, <a href=\"support/talk\">report this error</a> and try asking for a "
+"bridge by email."
+msgstr ""
+"Lütfen <a href=\"support/talk\">bu sorunu bildirin</a> ve e-posta ile bir "
+"köprü istemeyi deneyin."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1087
+msgid "Open _details"
+msgstr "_Ayrıntıları aç"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1142
 msgid "• Wrong clock"
 msgstr "• Saat yanlış"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:756
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1162
 msgid "Your clock and time zone need to be correct to connect to Tor."
 msgstr ""
 "Tor bağlantısı kurmak için saat ve saat dilimi ayarlarınızın doğru olması "
 "gerekir."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:769
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1175
 msgid "Fix _Clock"
 msgstr "_Saati düzelt"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:807
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1213
 msgid "• Public network"
 msgstr "• Herkese açık ağ"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:827
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1233
 msgid ""
 "If you are in a shop, hotel, or airport, you might need to sign in to the "
 "local network using the Unsafe Browser."
@@ -3680,15 +3849,15 @@ msgstr ""
 "Mağaza, otel ya da hava alanı gibi bir yerdeyseniz, Unsafe Browser "
 "uygulamasını kullanarak yerel ağda oturum açmanız istenebilir."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:840
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1246
 msgid "Try _Signing in to the Network"
 msgstr "_Ağda oturum açmayı deneyin"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:879
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1285
 msgid "• Local proxy"
 msgstr "• Yerel vekil sunucu"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:899
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1305
 msgid ""
 "If you are on a corporate or university network, you might need to configure "
 "a local proxy."
@@ -3696,15 +3865,15 @@ msgstr ""
 "Kurum ya da üniversite gibi bir yerdeyseniz bir yerel vekil sunucu "
 "yapılandırmanız gerekebilir."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:912
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1335
 msgid "Configure a Local _Proxy"
 msgstr "Bir yerel _vekil sunucu yapılandır"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:951
-msgid "• Tor bridge by email"
-msgstr "• E-posta ile Tor köprüsü"
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1374
+msgid "• Tor bridge"
+msgstr "• Tor köprüsü"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:971
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1394
 msgid ""
 "Tor bridges are secret Tor relays. Use a bridge as your first Tor relay if "
 "connections to Tor are blocked, for example in some countries, by some "
@@ -3714,21 +3883,11 @@ msgstr ""
 "açık ağlarda veya bazı ebeveyn denetimi yapılan ağlarda Tor ile bağlantı "
 "kurulması engellenmişse, ilk Tor aktarıcısı olarak bir köprü kullanın."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:991
-msgid ""
-"To get a bridge, send an empty email to <tt>bridges@torproject.org</tt> from "
-"a Gmail or Riseup email address with your phone and scan the QR code that is "
-"attached to the automatic reply."
-msgstr ""
-"Bir köprü almak için, telefonunuzu ve bir Gmail ya da Riseup e-posta "
-"adresini kullanarak <tt>bridges@torproject.org</tt> adresine boş bir e-posta "
-"gönderin. Otomatik olarak verilen yanıtın ekindeki QR kodunu tarayın."
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1410
+msgid "Configure a Tor _Bridge"
+msgstr "Bir Tor _köprüsü yapılandır"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1014
-msgid "Scan QR Code"
-msgstr "QR kodunu tara"
-
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1145
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1449
 msgid ""
 "<a href=\"doc/anonymous_internet/tor/troubleshoot\">Troubleshooting "
 "connecting to Tor</a>"
@@ -3736,15 +3895,15 @@ msgstr ""
 "<a href=\"doc/anonymous_internet/tor/troubleshoot\">Tor bağlantı kurma "
 "sorunlarını çözmek</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1191
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1599
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1494
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1902
 msgid ""
 "Everything you do on the Internet from Tails goes through the Tor network."
 msgstr ""
 "İnternet üzerinde Tails sistemi ile yaptığınız her şey Tor ağından geçer."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1205
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1614
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1508
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1917
 msgid ""
 "Tor encrypts and anonymizes your connection by passing it through 3 relays.\n"
 "Tor relays are servers operated by different organizations and volunteers "
@@ -3754,11 +3913,11 @@ msgstr ""
 "Tor aktarıcıları, tüm dünyadan farklı kuruluşlar ve gönüllüler tarafından "
 "işletilen sunuculardır."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1241
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1544
 msgid "<b>Connect to Tor _automatically</b>"
 msgstr "<b>Tor bağlantısını _otomatik olarak kur</b>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1291
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1594
 msgid ""
 "We recommend connecting to Tor automatically if you are on a public Wi-Fi "
 "network or if many people in your country use Tor to circumvent censorship."
@@ -3767,7 +3926,7 @@ msgstr ""
 "sansürü atlatmak için Tor kullanıyorsa, Tor ile otomatik bağlantı kurmanızı "
 "öneririz."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1309
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1612
 msgid ""
 "Tails will try different ways of connecting to Tor until it succeeds.\n"
 "\n"
@@ -3779,11 +3938,11 @@ msgstr ""
 "İnternet bağlantınızı izleyen biri, bu girişimlerin bir Tails "
 "kullanıcısından geldiğini belirleyebilir."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1343
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1646
 msgid "Configure a Tor _bridge"
 msgstr "Bir Tor köprüsü _yapılandır"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1389
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1692
 msgid ""
 "Tor bridges are secret Tor relays. Use a bridge as your first Tor relay if "
 "connections to Tor are blocked, for example in some countries, by some "
@@ -3793,19 +3952,20 @@ msgid ""
 "Tails will autodetect whether you need a bridge to connect to Tor from your "
 "local network."
 msgstr ""
-"Tor köprüleri gizli Tor aktarıcılarıdır. Örneğin bazı ülkelerde, bazı halka "
-"açık ağlarda veya bazı ebeveyn denetimi yapılan ağlarda Tor ile bağlantı "
-"kurulması engellenmişse, ilk Tor aktarıcısı olarak bir köprü kullanın.\n"
+"Tor köprüleri gizli Tor aktarıcılarıdır. Örneğin bazı ülkelerde, herkese "
+"açık ağların bazılarında veya bazı ebeveyn denetimi yapılan ağlarda Tor ile "
+"bağlantı kurulması engellenmişse, ilk Tor aktarıcısı olarak bir köprü "
+"kullanın.\n"
 "\n"
 "Bir köprüye gerek duyduğunuzdan eminseniz bu seçeneği kullanın. Yoksa Tails, "
 "yerel ağınızdan Tor bağlantısı kurmak için bir köprü gerekip gerekmediğini "
-"otomatik olarak algılar.."
+"otomatik olarak algılar."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1431
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1734
 msgid "<b>_Hide to my local network that I'm connecting to Tor</b>"
 msgstr "<b>Tor bağlantısı kurduğum yerel ağımdan _gizlensin</b>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1481
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1784
 msgid ""
 "You might need to go unnoticed if using Tor could look suspicious to someone "
 "who monitors your Internet connection."
@@ -3813,7 +3973,7 @@ msgstr ""
 "Tor kullanmak, İnternet bağlantınızı izleyenlerin sizden şüphelenmesine "
 "neden olacaksa, fark edilmemeniz gerekebilir."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1499
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1802
 msgid ""
 "Tails will only connect to Tor after you configured a Tor bridge. Bridges "
 "are secret Tor relays that hide that you are connecting to Tor.\n"
@@ -3835,7 +3995,7 @@ msgstr ""
 "kullanıyorsanız veya Doğu Yarımküre'de bulunuyorsanız ek bir yapılandırma "
 "ayarlamanız gerekir."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1544
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1847
 msgid ""
 "<a href=\"doc/anonymous_internet/tor\">Learn more about how Tails connects "
 "to Tor</a>"
@@ -3843,11 +4003,11 @@ msgstr ""
 "<a href=\"doc/anonymous_internet/tor\">Tails Tor ile nasıl bağlantı kuruyor "
 "ayrıntılı bilgi alın</a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1634
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1937
 msgid "No Wi-Fi hardware detected"
-msgstr ""
+msgstr "Herhangi bir Wi-Fi donanımı bulunamadı"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1652
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1955
 msgid ""
 "Tails couldn't find any Wi-Fi interface on your computer. If your computer "
 "has a Wi-Fi interface, it might not work on Tails.\n"
@@ -3861,9 +4021,19 @@ msgid ""
 " • Buy a USB Wi-Fi adapter that works in Tails.\n"
 "                "
 msgstr ""
+"Tails bilgisayarınızda herhangi bir Wi-Fi donanımı bulamadı. "
+"Bilgisayarınızda bir Wi-Fi donanımı varsa, Tails ile çalışmayabilir.\n"
+"\n"
+"İnternet bağlantısı kurmak için şunları deneyebilirsiniz:\n"
+"\n"
+"• Wi-Fi yerine bir Ethernet kablosu kullanın. Kablolu ağ, Wi-Fi "
+"donanımlarına göre Tails ile çok daha güvenilir çalışır.\n"
+"• Telefonunuzun Wi-Fi veya mobil veri bağlantısını bir kablo kullanarak "
+"paylaşmak için USB tethering kullanın.\n"
+"• Tails ile çalışan bir USB Wi-Fi donanımı satın alın.\n"
+"                "
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1676
-#, fuzzy
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1979
 msgid ""
 "\n"
 "<a href=\"doc/anonymous_internet/no-wifi\">\n"
@@ -3871,100 +4041,102 @@ msgid ""
 "</a>\n"
 "                "
 msgstr ""
-"<a href=\"doc/anonymous_internet/tor\">Tails Tor ile nasıl bağlantı kuruyor "
-"ayrıntılı bilgi alın</a>"
+"\n"
+"<a href=\"doc/anonymous_internet/no-wifi\">\n"
+"Wi-Fi çalışmıyorsa sorunu çözmek için ayrıntılı bilgi alın.\n"
+"</a>\n"
+"                "
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1704
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2007
 msgid "Connect to a local network"
 msgstr "Bir yerel ağ bağlantısı kur"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1721
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2024
 msgid ""
 "You are not connected to a local network yet. To be able to connect to the "
-"Tor network, you first need to connect to a Wi-Fi, wire, or mobile network."
+"Tor network, you first need to connect to a Wi-Fi, wired, or mobile network."
 msgstr ""
 "Henüz bir yerel ağ ile bağlantı kurmamışsınız. Tor ağı ile bağlantı "
 "kurabilmek için öncelikle bir Wi-Fi, kablo ya da mobil ağı ile bağlantı "
 "kurmalısınız."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1735
-#, fuzzy
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2038
 msgid "Open Wi-Fi Settings"
 msgstr "Wi-Fi ayarlarını aç"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1784
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2087
 msgid "Testing Internet access…"
 msgstr "İnternet erişimi sınanıyor…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1824
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2127
 msgid "You have access to the Internet"
 msgstr "İnternet erişiminiz var"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1858
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2161
 msgid "Testing access to Tor…"
 msgstr "Tor erişimi sınanıyor…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1901
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2204
 msgid "You can connect to Tor"
 msgstr "Tor bağlantısı kurabilirsiniz"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1931
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2234
 msgid "Failed to connect to Tor without bridges."
 msgstr "Köprü kullanmadan Tor bağlantısı kurulamadı."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1947
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2250
 msgid "This local network is blocking access to Tor."
 msgstr "Bu yerel ağ Tor bağlantısı kurulmasını engelliyor."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1979
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2282
 msgid "Connecting to Tor…"
 msgstr "Tor bağlantıısı kuruluyor…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2084
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2387
 msgid "Start Tor Browser"
 msgstr "Tor Browser aç"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2143
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2446
 msgid "Configure a Local Proxy"
 msgstr "Bir yerel vekil sunucu yapılandır"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2169
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2472
 msgid "Proxy Type"
 msgstr "Vekil sunucu türü"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2186
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2489
 msgid "No proxy"
 msgstr "Vekil sunucu yok"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2187
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2490
 msgid "SOCKS 4"
 msgstr "SOCKS 4"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2188
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2491
 msgid "SOCKS 5"
 msgstr "SOCKS 5"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2189
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2492
 msgid "HTTP / HTTPS"
 msgstr "HTTP / HTTPS"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2208
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2511
 msgid "Address"
 msgstr "Adres"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2225
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2528
 msgid "Username"
 msgstr "Kullanıcı adı"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2242
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2545
 msgid "IP address or hostname"
 msgstr "IP adresi ya da sunucu adı"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2260
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2563
 msgid "Port"
 msgstr "Bağlantı noktası"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2384
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2687
 msgid "_Save Proxy Settings"
 msgstr "_Vekil sunucu ayarlarını kaydet"
 
@@ -4049,6 +4221,113 @@ msgstr "Aralık"
 #: ../config/chroot_local-includes/usr/share/tails/tca/time-dialog.ui.in:368
 msgid "Clock"
 msgstr "Saat"
+
+#~ msgid "Bridge address malformed"
+#~ msgstr "Köprü adresi hatalı"
+
+#~ msgid ""
+#~ "Setting a bridge is needed if you want to hide that you are using Tor"
+#~ msgstr "Tor kullandığınızı gizlemek istiyorsanız bir köprü ayarlamalısınız"
+
+#~ msgid ""
+#~ "To get a bridge, send an empty email to <tt>bridges@torproject.org</tt> "
+#~ "from a Gmail or Riseup email address with your phone and scan the QR code "
+#~ "that is attached to the automatic reply."
+#~ msgstr ""
+#~ "Bir köprü almak için, telefonunuzu ve bir Gmail ya da Riseup e-posta "
+#~ "adresini kullanarak <tt>bridges@torproject.org</tt> adresine boş bir e-"
+#~ "posta gönderin. Otomatik olarak verilen yanıtın ekindeki kare kodu "
+#~ "tarayın."
+
+#~ msgid "Scan QR Code"
+#~ msgstr "Kare kodu tara"
+
+#~ msgid "Documentation"
+#~ msgstr "Belgeler"
+
+#~ msgid ""
+#~ "Authentication is required to start a Root Console. Enter the "
+#~ "administration password that you set up in the Welcome Screen."
+#~ msgstr ""
+#~ "Bir Root konsolu açmak için kimlik doğrulaması gereklidir. Karşılama "
+#~ "ekranında ayarladığınız yönetim parolasını yazın."
+
+#~ msgid ""
+#~ "For better security, no administration password is set up in Tails by "
+#~ "default. To start a Root Console, restart Tails and set up an "
+#~ "administration password in the Welcome Screen."
+#~ msgstr ""
+#~ "Daha iyi güvenlik sağlamak için, Tails üzerinde varsayılan olarak "
+#~ "herhangi bir yönetim parolası ayarlanmaz. Bir Root konsolu açmak için "
+#~ "Tails sistemini yeniden başlatın ve karşılama ekranından bir yönetim "
+#~ "parolası ayarlayın."
+
+#~ msgid "Root Console"
+#~ msgstr "Root konsolu"
+
+#~ msgid "Opens a console as the root user"
+#~ msgstr "Root kullanıcısı ile bir konsol açar"
+
+#~ msgid "admin"
+#~ msgstr "yönetici"
+
+#~ msgid "To start a Root Console, you need to authenticate."
+#~ msgstr "Root konsolunu başlatmak için kimliği doğrulamalısınız."
+
+#~ msgid "_Network Connection"
+#~ msgstr "_Ağ bağlantısı"
+
+#~ msgid "Obsolete"
+#~ msgstr "Kullanımdan kaldırılmış"
+
+#~ msgid "You need to migrate your OpenPGP keys"
+#~ msgstr "OpenPGP anahtarlarınızı aktarmanız gerekli"
+
+#~ msgid ""
+#~ "<i>Thunderbird</i> 78 now replaces the <i>Enigmail</i> extension with "
+#~ "built-in support for OpenPGP encryption. To continue using your OpenPGP "
+#~ "keys in <i>Thunderbird</i>, follow our migration instructions."
+#~ msgstr ""
+#~ "<i>Thunderbird</i> 78 OpenPGP şifrelemesi desteği için <i>Enigmail</i> "
+#~ "uzantısını kullanıyor. OpenPGP anahtarlarınızı <i>Thunderbird</i> ile "
+#~ "kullanmayı sürdürmek için aktarma yönergelerimizi izleyin."
+
+#~ msgid "_Open Migration Instructions"
+#~ msgstr "_Aktarma yönergelerini aç"
+
+#~ msgid "_Migrate Later"
+#~ msgstr "_Sonra aktar"
+
+#~ msgid ""
+#~ "We replaced this additional setting in Tails 4.19 (June 2021) with a Tor "
+#~ "Connection assistant integrated in the desktop.\n"
+#~ "\n"
+#~ "You will be asked whether you want to use Tor bridges when connecting to "
+#~ "Tor after starting Tails.\n"
+#~ "\n"
+#~ "If you want to work offline, enable the Offline Mode in the additional "
+#~ "settings."
+#~ msgstr ""
+#~ "Tails 4.19 sürümündeki (Haziran 2021) bu ek ayarı masaüstü ile bütünleşik "
+#~ "bir Tor bağlantısı yardımcısı ile değiştirdik.\n"
+#~ "\n"
+#~ "Tails sistemini başlattıktan sonra Tor ağı ile bağlantı kurulurken Tor "
+#~ "köprülerini kullanmak isteyip istemediğiniz sorulacak.\n"
+#~ "\n"
+#~ "Çevrim dışı çalışmak istiyorsanız, ek ayarlardan çevrim dışı kip "
+#~ "seçeneğini açın."
+
+#~ msgid "Technical details to include"
+#~ msgstr "Katılacak teknik ayrıntılar"
+
+#~ msgid "Root Terminal"
+#~ msgstr "Root uçbirimi"
+
+#~ msgid "meek"
+#~ msgstr "meek"
+
+#~ msgid "obfs4 ..."
+#~ msgstr "obfs4..."
 
 #~ msgid "Open Network Monitor"
 #~ msgstr "Ağ izleyiciyi aç"
@@ -4545,9 +4824,6 @@ msgstr "Saat"
 #~ "Seçilen dosyalar <b>{vendor} {model}</b> aygıtında bulunan şifreli "
 #~ "{partition} ({size}) bölümüne depolanacak."
 
-#~ msgid "Save"
-#~ msgstr "Kaydet"
-
 #~ msgid "Saving..."
 #~ msgstr "Kaydediliyor..."
 
@@ -4588,9 +4864,6 @@ msgstr "Saat"
 
 #~ msgid "Software installed when starting Tails"
 #~ msgstr "Tails başlatılırken kurulan uygulamalar"
-
-#~ msgid "Printers configuration"
-#~ msgstr "Yazıcı ayarları"
 
 #~ msgid "Thunderbird emails, feeds, and OpenPGP keys"
 #~ msgstr "Thunderbird e-postalar, akışlar ve OpenPGP anahtarları"

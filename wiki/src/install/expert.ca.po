@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-04-05 11:23+0000\n"
-"PO-Revision-Date: 2025-06-03 00:30+0000\n"
+"POT-Creation-Date: 2026-04-01 00:15+0000\n"
+"PO-Revision-Date: 2026-04-06 12:18+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -126,12 +126,10 @@ msgstr ""
 "signatura de Tails."
 
 #. type: Bullet: '1. '
-msgid ""
-"Import the Tails signing key in your <span class=\"application\">GnuPG</"
-"span> keyring:"
-msgstr ""
-"Importeu la clau de signatura de Tails al vostre anell de claus <span "
-"class=\"application\">GnuPG</span>:"
+#, fuzzy
+#| msgid "Certify the Tails signing key with your own key:"
+msgid "Import the Tails signing key in your *GnuPG* keyring:"
+msgstr "Certifiqueu la clau de signatura de Tails amb la vostra pròpia clau:"
 
 #. type: Plain text
 #, no-wrap
@@ -268,9 +266,7 @@ msgstr "Baixeu la imatge USB:"
 #. type: Plain text
 #, no-wrap
 msgid "   <p class=\"command\">wget --continue [[!inline pages=\"inc/stable_amd64_img_url\" raw=\"yes\" sort=\"age\"]]</p>\n"
-msgstr ""
-"   <p class=\"command\">wget --continue [[!inline pages=\"inc/"
-"stable_amd64_img_url\" raw=\"yes\" sort=\"age\"]]</p>\n"
+msgstr "   <p class=\"command\">wget --continue [[!inline pages=\"inc/stable_amd64_img_url\" raw=\"yes\" sort=\"age\"]]</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -379,8 +375,23 @@ msgstr "Connecteu el llapis USB on voleu instal·lar Tails."
 
 #. type: Plain text
 #, no-wrap
-msgid "   <div class=\"caution\"><p>All the data on this USB stick will be lost.</p></div>\n"
-msgstr "   <div class=\"caution\"><p>Totes les dades d'aquest llapis USB es perdran.</p></div>\n"
+msgid "   <div class=\"caution\">\n"
+msgstr "   <div class=\"caution\">\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>All the data on this USB stick will be lost.</p>\n"
+msgstr "   <p>Totes les dades d'aquest llapis USB es perdran.</p>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>Some data might still be recovered using advanced forensics tools.</p>\n"
+msgstr "   <p>Algunes dades encara es podrien recuperar mitjançant eines forenses avançades.</p>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   </div>\n"
+msgstr "   </div>\n"
 
 #. type: Bullet: '1. '
 msgid "Execute again the same command:"
@@ -415,29 +426,25 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"   <div class=\"caution\">\n"
-"   <p>If you are unsure about the device name, you should stop proceeding or\n"
-"   <strong>you risk overwriting any hard disk on the system</strong>.</p>\n"
-"   </div>\n"
+msgid "   <p>You might overwrite any hard disk on the computer.</p>\n"
 msgstr ""
-"   <div class=\"caution\">\n"
-"   <p>Si no esteu segur del nom del dispositiu, millor no continueu o\n"
-"   <strong>correu el risc de sobreescriure qualsevol disc dur del sistema</strong>.</p>\n"
-"   </div>\n"
-
-#. type: Bullet: '1. '
-msgid ""
-"Execute the following commands to copy the USB image that you downloaded "
-"earlier to the USB stick."
-msgstr ""
-"Executeu les ordres següents per copiar la imatge USB que heu baixat "
-"anteriorment al llapis USB."
 
 #. type: Plain text
 #, no-wrap
-msgid "   Replace:\n"
-msgstr "   Substituïu:\n"
+msgid "   <p>If you are not sure about the device, stop proceeding.</p>\n"
+msgstr ""
+
+#. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "Execute the following commands to copy the USB image that you downloaded "
+#| "earlier to the USB stick."
+msgid ""
+"Execute the following commands to copy the USB image that you downloaded "
+"earlier to the USB stick. Replace:"
+msgstr ""
+"Executeu les ordres següents per copiar la imatge USB que heu baixat "
+"anteriorment al llapis USB."
 
 #. type: Bullet: '   - '
 msgid ""
@@ -494,14 +501,10 @@ msgstr ""
 "   d'afegir <code>sudo</code> al principi de l'ordre:</p>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "   <p class=\"command-example\">sudo dd if=<span class=\"command-placeholder\">tails.img</span> of=<span class=\"command-placeholder\">device</span> bs=16M oflag=direct status=progress</p>\n"
+#, fuzzy, no-wrap
+#| msgid "   <p class=\"command-example\">sudo dd if=<span class=\"command-placeholder\">tails.img</span> of=<span class=\"command-placeholder\">device</span> bs=16M oflag=direct status=progress</p>\n"
+msgid "   <p class=\"command-template\">sudo dd if=<span class=\"command-placeholder\">tails.img</span> of=<span class=\"command-placeholder\">device</span> bs=16M oflag=direct status=progress</p>\n"
 msgstr "   <p class=\"command-example\">dd if=<span class=\"command-placeholder\">tails.img</span> of=<span class=\"command-placeholder\">dispositiu</span> bs=16M oflag=direct status=progress</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "   </div>\n"
-msgstr "   </div>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -517,6 +520,29 @@ msgstr "[[!inline pages=\"install/inc/steps/restart_first_time.inline.ca\" raw=\
 #, no-wrap
 msgid "[[!inline pages=\"install/inc/steps/welcome.inline\" raw=\"yes\" sort=\"age\"]]\n"
 msgstr "[[!inline pages=\"install/inc/steps/welcome.inline.ca\" raw=\"yes\" sort=\"age\"]]\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "   <div class=\"caution\">\n"
+#~ "   <p>If you are unsure about the device name, you should stop proceeding or\n"
+#~ "   <strong>you risk overwriting any hard disk on the system</strong>.</p>\n"
+#~ "   </div>\n"
+#~ msgstr ""
+#~ "   <div class=\"caution\">\n"
+#~ "   <p>Si no esteu segur del nom del dispositiu, millor no continueu o\n"
+#~ "   <strong>correu el risc de sobreescriure qualsevol disc dur del sistema</strong>.</p>\n"
+#~ "   </div>\n"
+
+#, no-wrap
+#~ msgid "   Replace:\n"
+#~ msgstr "   Substituïu:\n"
+
+#~ msgid ""
+#~ "Import the Tails signing key in your <span class=\"application\">GnuPG</"
+#~ "span> keyring:"
+#~ msgstr ""
+#~ "Importeu la clau de signatura de Tails al vostre anell de claus <span "
+#~ "class=\"application\">GnuPG</span>:"
 
 #, no-wrap
 #~ msgid ""

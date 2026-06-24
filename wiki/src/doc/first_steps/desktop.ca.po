@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-06-03 00:29+0000\n"
+"POT-Creation-Date: 2026-03-27 10:22+0000\n"
+"PO-Revision-Date: 2026-04-06 12:18+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -44,52 +44,67 @@ msgid "<h1 id=\"top-navigation-bar\">Top navigation bar</h1>\n"
 msgstr "<h1 id=\"top-navigation-bar\">Barra de navegació superior</h1>\n"
 
 #. type: Plain text
-msgid ""
-"In the upper left corner of the screen there is one button and three menus:"
-msgstr ""
-"A la cantonada superior esquerra de la pantalla hi ha un botó i tres menús:"
-
-#. type: Bullet: '- '
-msgid "The <b>Activities</b> button"
-msgstr "El botó <b>Activitats</b>"
-
-#. type: Bullet: '- '
-msgid "The <span class=\"guimenu\">Applications</span> menu"
-msgstr "El menú <span class=\"guimenu\">Aplicacions</span>"
-
-#. type: Bullet: '- '
-msgid "The <span class=\"guimenu\">Places</span> menu"
-msgstr "El menú <span class=\"guimenu\">Llocs</span>"
+msgid "In the upper-left corner of the screen, there are 2 elements:"
+msgstr "A la cantonada superior esquerra de la pantalla hi ha dos elements:"
 
 #. type: Plain text
 #, no-wrap
-msgid "<h2 id=\"activities\">Activities overview</h2>\n"
+msgid "[[!img upper-left.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img upper-left.png class=\"screenshot\" alt=\"\"]]\n"
+
+#. type: Bullet: '- '
+#, fuzzy
+msgid ""
+"The Activities button [[!img lib/activities.png class=\"symbolic\" "
+"link=\"no\" alt=\"\"]]"
+msgstr ""
+"Premeu la tecla [[!img lib/start.png class=\"symbolic\" link=\"no\" "
+"alt=\"\"]] del teclat."
+
+#. type: Bullet: '- '
+#, fuzzy
+msgid "The Apps menu"
+msgstr "El menú **Aplicacions**"
+
+#. type: Plain text
+#, fuzzy, no-wrap
+msgid "<h2 id=\"activities\">Activities button</h2>\n"
 msgstr "<h2 id=\"activities\">Visió general de les activitats</h2>\n"
 
 #. type: Plain text
-msgid "To access your windows and applications you can either:"
-msgstr "Per accedir a les vostres finestres i aplicacions podeu:"
+msgid ""
+"The shape of the Activities button represents your workspaces, the grouping "
+"of windows on your desktop. For example, below is the shape of the "
+"Activities button if you have 3 workspaces and the second workspace is the "
+"one that it displayed right now."
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "[[!img lib/workspaces.png class=\"symbolic\" link=\"no\" alt=\"\"]]\n"
+msgstr "[[!img lib/workspaces.png class=\"symbolic\" link=\"no\" alt=\"\"]]\n"
+
+#. type: Plain text
+#, fuzzy
+msgid "To open the Activities Overview, you can either:"
+msgstr "Per obrir el navegador de *Fitxers*, podeu fer-ho:"
 
 #. type: Bullet: '- '
-msgid "Click on the <b>Activities</b> button."
+#, fuzzy
+msgid "Click on the Activities button."
 msgstr "Fer clic al botó <b>Activitats</b>."
 
 #. type: Bullet: '- '
 #, fuzzy
-#| msgid "- Throw your mouse pointer to the top-left hot corner."
-msgid "Throw your mouse pointer to the top-left hot corner."
-msgstr "- Llençar el punter del ratolí a la cantonada superior esquerra."
+msgid "Throw your mouse pointer to the upper-left corner of the screen."
+msgstr "Llençar el punter del ratolí a la cantonada superior esquerra."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- Press the [[!img lib/start.png class=\"symbolic\" link=\"no\" "
-#| "alt=\"Super\"]] key on your keyboard."
 msgid ""
 "Press the [[!img lib/start.png class=\"symbolic\" link=\"no\" "
 "alt=\"Super\"]] key on your keyboard."
 msgstr ""
-"- Premeu la tecla [[!img lib/start.png class=\"symbolic\" link=\"no\" "
+"Premeu la tecla [[!img lib/start.png class=\"symbolic\" link=\"no\" "
 "alt=\"\"]] del teclat."
 
 #. type: Plain text
@@ -102,23 +117,23 @@ msgstr ""
 "carpetes."
 
 #. type: Plain text
-#, no-wrap
-msgid "<h2 id=\"applications\">Applications menu</h2>\n"
+#, fuzzy, no-wrap
+msgid "<h2 id=\"applications\">Apps menu</h2>\n"
 msgstr "<h2 id=\"applications\">Menú d'aplicacions</h2>\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy
 msgid ""
-"The <span class=\"guimenu\">Applications</span> menu provides shortcuts to the\n"
-"[[included software|about/features]] and to GNOME configuration utilities.\n"
+"The **Apps** menu provides launchers for the [[included software|about/"
+"features]] and GNOME utilities."
 msgstr ""
-"El menú <span class=\"guimenu\">Aplicacions</span> ofereix dreceres a\n"
-"[[programari inclòs|about/features]] i a les utilitats de configuració de GNOME.\n"
+"El menú **Aplicacions** ofereix dreceres a [[programari inclòs|about/"
+"features]] i a les utilitats de configuració de GNOME."
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img applications.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img applications.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img applications.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img applications.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -245,13 +260,12 @@ msgid "<h3 id=\"favorites\">Favorites submenu</h3>\n"
 msgstr "<h3 id=\"favorites\">Submenú de Preferits</h3>\n"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"In the <span class=\"guisubmenu\">Favorites</span> submenu, a few\n"
-"shortcuts allow you to launch the most frequently used applications:\n"
+"In the **Favorites** submenu, a few shortcuts allow you to launch the most "
+"frequently used applications:"
 msgstr ""
-"Al submenú <span class=\"guisubmenu\">Preferits</span>, algunes\n"
-"de les dreceres us permeten llançar les aplicacions més utilitzades:\n"
+"Al submenú **Preferits**, algunes de les dreceres us permeten llançar les "
+"aplicacions més utilitzades:"
 
 #. type: Plain text
 #, no-wrap
@@ -398,68 +412,45 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
-msgstr "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
+msgid "  [[!img lib/apps/secrets.png link=\"no\" alt=\"\"]]\n"
+msgstr "  [[!img lib/apps/secrets.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "  <p><b><i>KeePassXC</i></b> allows you to store and manage secure\n"
+#| "  passwords.</p>\n"
 msgid ""
-"  <p><b><i>KeePassXC</i></b> allows you to store and manage secure\n"
+"  <p>The <b><i>Secrets</i></b> password manager allows you to store and manage secure\n"
 "  passwords.</p>\n"
 msgstr ""
 "  <p>El <b><i>KeePassXC</i></b> us permet emmagatzemar i gestionar contrasenyes\n"
 "  de manera segura.</p>\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "  <p>See [[managing passwords with\n"
+#| "  <i>KeePassXC</i>|encryption_and_privacy/manage_passwords]].</p>\n"
 msgid ""
-"  <p>See [[managing passwords with\n"
-"  <i>KeePassXC</i>|encryption_and_privacy/manage_passwords]].</p>\n"
+"  <p>See [[managing passwords using the\n"
+"  <i>Secrets</i>|encryption_and_privacy/manage_passwords]] password manager.</p>\n"
 msgstr ""
 "  <p>Consulteu com [[gestionar contrasenyes amb\n"
 "  <i>KeePassXC</i>|encryption_and_privacy/manage_passwords]].</p>\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img lib/apps/kleopatra.png link=\"no\" alt=\"\"]]\n"
-msgstr "  [[!img lib/apps/kleopatra.png link=\"no\" alt=\"\"]]\n"
+msgid "  [[!img lib/apps/files.png link=\"no\" alt=\"\"]]\n"
+msgstr "  [[!img lib/apps/files.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"  <p><b><i>Kleopatra</i></b> allows you to encrypt text and files using\n"
-"  <i>GnuPG</i>.</p>\n"
+"  <p>The <b><i>Files</i></b> browser allows you to browse and organize your\n"
+"  files, create folders, and [[connect to SSH or SFTP\n"
+"  servers|desktop#files]].</p>\n"
 msgstr ""
-"  <p>El <b><i>Kleopatra</i></b> us permet encriptar text i fitxers utilitzant\n"
-"  <i>GnuPG</i>.</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"  <p>See [[encrypting text and files using <i>GnuPG</i> and\n"
-"  <i>Kleopatra</i>|encryption_and_privacy/kleopatra]].</p>\n"
-msgstr ""
-"  <p>Consulteu com [[encriptar text i fitxers amb <i>GnuPG</i> i\n"
-"  <i>Kleopatra</i>|encryption_and_privacy/kleopatra]].</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<h2 id=\"places\">Places menu</h2>\n"
-msgstr "<h2 id=\"places\">Menú de llocs</h2>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"The <span class=\"guimenu\">Places</span> menu provides direct access to different\n"
-"folders and storage media.\n"
-msgstr ""
-"El menú <span class=\"guimenu\">Llocs</span> ofereix accés directe a diferents\n"
-"carpetes i suports d'emmagatzematge.\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "[[!img places.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img places.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -482,8 +473,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img tor_status.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img tor_status.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img tor_status.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img tor_status.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 msgid ""
@@ -494,8 +485,8 @@ msgstr ""
 "anonymous_internet/tor/circuits]]"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h2 id=\"accessibility\">Accessibility</h2>\n"
+#, fuzzy, no-wrap
+msgid "<h2 id=\"accessibility\">Accessibility menu</h2>\n"
 msgstr "<h2 id=\"accessibility\">Accessibilitat</h2>\n"
 
 #. type: Plain text
@@ -509,8 +500,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img accessibility.png link=\"no\" alt=\"\"]]\n"
-msgstr "[[!img accessibility.png link=\"no\" alt=\"\"]]\n"
+msgid "[[!img accessibility.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img accessibility.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 msgid "[[See our documentation on accessibility.|accessibility]]"
@@ -532,8 +523,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img keyboard.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img keyboard.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img keyboard.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img keyboard.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -552,8 +543,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img system-with-wired.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img system-with-wired.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img system-with-wired.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img system-with-wired.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -579,7 +570,8 @@ msgid "<h3 id=\"screen-locker\">Screen locker</h3>\n"
 msgstr "<h3 id=\"screen-locker\">Bloqueig de pantalla</h3>\n"
 
 #. type: Plain text
-msgid "Click on **Lock screen** to lock your screen with a password."
+#, fuzzy
+msgid "Select the **Lock Screen** button to lock your screen with a password."
 msgstr ""
 "Feu clic a **Pantalla de bloqueig** per bloquejar la pantalla amb una "
 "contrasenya."
@@ -596,11 +588,15 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
+msgid "  <div class=\"tip\">\n"
+msgstr "  <div class=\"tip\">\n"
+
+#. type: Plain text
+#, fuzzy, no-wrap
 msgid ""
-"  <div class=\"tip\">\n"
 "  <p>Your screen will automatically lock after some time if you have set up an\n"
 "  administration password. To disable this behavior, execute the following\n"
-"  command in a terminal:</p>\n"
+"  command in a console.</p>\n"
 msgstr ""
 "  <div class=\"tip\">\n"
 "  <p>La pantalla es bloquejarà automàticament després d'un temps si heu configurat una\n"
@@ -622,8 +618,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img screen_locker.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "  [[!img screen_locker.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "  [[!img screen_locker.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img screen_locker.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -692,32 +688,26 @@ msgid "From the system menu, you can switch between:"
 msgstr "Al menú del sistema, podeu triar entre:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- The default *light* mode with colder colors and more brightness"
 msgid "The default *light* mode with colder colors and more brightness"
-msgstr "- El mode *clar* predeterminat amb colors més freds i més brillantor"
+msgstr "El mode *clar* predeterminat amb colors més freds i més brillantor"
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img light.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "  [[!img light.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "  [[!img light.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img light.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- A *dark* mode"
 msgid "A *dark* mode"
-msgstr "- El mode *fosc*"
+msgstr "El mode *fosc*"
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img dark.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "  [[!img dark.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "  [[!img dark.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img dark.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- A *night light* mode with warmer colors and less brightness"
 msgid "A *night light* mode with warmer colors and less brightness"
-msgstr "- Un mode de *llum nocturna* amb colors més càlids i menys brillantor"
+msgstr "Un mode de *llum nocturna* amb colors més càlids i menys brillantor"
 
 #. type: Plain text
 #, no-wrap
@@ -725,10 +715,8 @@ msgid "  [[!img night.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
 msgstr "  [[!img night.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- A combination of both the *dark* mode and *night light* mode"
 msgid "A combination of both the *dark* mode and *night light* mode"
-msgstr "- Una combinació del mode *fosc* i el mode *llum nocturna*"
+msgstr "Una combinació del mode *fosc* i el mode *llum nocturna*"
 
 #. type: Plain text
 #, no-wrap
@@ -736,59 +724,58 @@ msgid "  [[!img dark_night.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
 msgstr "  [[!img dark_night.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "<h1 id=\"shortcuts\">Desktop shortcuts</h1>\n"
+#, no-wrap
+msgid "<div class=\"note\">\n"
+msgstr "<div class=\"note\">\n"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"<p>Night Light is unavailable when running Tails in a [[virtual\n"
+"machine|doc/advanced_topics/virtualization]].</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
 msgid "<h1 id=\"shortcuts\">Keyboard shortcuts</h1>\n"
-msgstr "<h1 id=\"shortcuts\">Dreceres d'escriptori</h1>\n"
+msgstr "<h1 id=\"shortcuts\">Dreceres de teclat</h1>\n"
 
 #. type: Plain text
 msgid ""
 "To learn about all keyboard shortcuts in GNOME visit [GNOME Help: Useful "
-"keyboard shortcuts](https://help.gnome.org/users/gnome-help/stable/shell-"
-"keyboard-shortcuts.html.en)  or use the *Settings* application in Tails:"
+"keyboard shortcuts](https://help.gnome.org/gnome-help/shell-keyboard-"
+"shortcuts.html)  or use the *Settings* utility in Tails:"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Choose **Applications&nbsp;▸ Settings**."
+#, fuzzy
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Settings**."
 msgstr ""
+"- Trieu <span class=\"menuchoice\">\n"
+"    **Aplicacions**&nbsp;▸\n"
+"    **Accessoris**&nbsp;▸\n"
+"    **Fitxers**</span>.\n"
 
 #. type: Bullet: '1. '
 msgid ""
-"In the *Settings* application, choose **Keyboard&nbsp;▸ Keyboard "
+"In the *Settings* utility, choose **Keyboard&nbsp;▸ Keyboard "
 "Shortcuts&nbsp;▸ View and Customize Shortcuts**."
 msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "<h1 id=\"files\">The <span class=\"application\">Files</span> browser</h1>\n"
-msgstr "das <span class=\"guimenu\">Anwendungen</span>-Menü"
+msgid "<h1 id=\"files\">The <i>Files</i> browser</h1>\n"
+msgstr "das **Anwendungen**-Menü"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy
 msgid ""
-"To open the <span class=\"application\">Files</span> browser, you can\n"
-"either:\n"
-msgstr "Per obrir el navegador de <span class=\"application\">Fitxers</span>, podeu fer-ho:\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"- Choose <span class=\"menuchoice\">\n"
-"    <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"    <span class=\"guisubmenu\">Accessories</span>&nbsp;▸\n"
-"    <span class=\"guimenuitem\">Files</span></span>.\n"
+"To open the *Files* browser, choose **Apps&nbsp;▸ Accessories&nbsp;▸ Files**."
 msgstr ""
 "- Trieu <span class=\"menuchoice\">\n"
-"    <span class=\"guimenu\">Aplicacions</span>&nbsp;▸\n"
-"    <span class=\"guisubmenu\">Accessoris</span>&nbsp;▸\n"
-"    <span class=\"guimenuitem\">Fitxers</span></span>.\n"
-
-#. type: Bullet: '- '
-msgid ""
-"Open one of the shortcuts from the <span class=\"guimenu\">Places</span> "
-"menu."
-msgstr ""
-"Obriu una de les dreceres del menú <span class=\"guimenu\">Llocs</span>."
+"    **Aplicacions**&nbsp;▸\n"
+"    **Accessoris**&nbsp;▸\n"
+"    **Fitxers**</span>.\n"
 
 #. type: Plain text
 #, no-wrap
@@ -802,17 +789,16 @@ msgstr ""
 "remot:"
 
 #. type: Bullet: '1. '
-msgid ""
-"Choose <span class=\"guilabel\">Other Locations</span> in the sidebar of the "
-"<span class=\"application\">Files</span> browser."
+#, fuzzy
+msgid "Choose **Network** in the sidebar of the *Files* browser."
 msgstr ""
-"Trieu <span class=\"guilabel\">Altres ubicacions</span> a la barra lateral "
-"del navegador de <span class=\"application\">Fitxers</span>."
+"Trieu **Altres ubicacions** a la barra lateral del navegador de *Fitxers*."
 
 #. type: Bullet: '1. '
+#, fuzzy
 msgid ""
-"Specify an SFTP server in <span class=\"guilabel\">Connect to Server</span> "
-"at the bottom of the right pane. For example:"
+"Specify an SSH or SFTP server in the **Server address** field at the bottom "
+"of the right pane. For example:"
 msgstr ""
 "Especifiqueu un servidor SFTP a <span class=\"guilabel\">Connecta al "
 "servidor</span> a la part inferior del panell dret. Per exemple:"
@@ -823,20 +809,67 @@ msgid "       ssh://user@example.com/\n"
 msgstr "       ssh://user@example.com/\n"
 
 #. type: Bullet: '1. '
-msgid "Click <span class=\"bold\">Connect</span>."
-msgstr "Feu clic a <span class=\"bold\">Connecta</span>."
+msgid "Click **Connect**."
+msgstr "Feu clic a **Connecta**."
+
+#, no-wrap
+#~ msgid "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
+#~ msgstr "  [[!img lib/apps/keepassxc.png link=\"no\" alt=\"\"]]\n"
+
+#~ msgid "The <b>Activities</b> button"
+#~ msgstr "El botó <b>Activitats</b>"
+
+#~ msgid "The **Places** menu"
+#~ msgstr "El menú **Llocs**"
+
+#~ msgid "To access your windows and applications you can either:"
+#~ msgstr "Per accedir a les vostres finestres i aplicacions podeu:"
+
+#, no-wrap
+#~ msgid "  [[!img lib/apps/kleopatra.png link=\"no\" alt=\"\"]]\n"
+#~ msgstr "  [[!img lib/apps/kleopatra.png link=\"no\" alt=\"\"]]\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "  <p><b><i>Kleopatra</i></b> allows you to encrypt text and files using\n"
+#~ "  <i>GnuPG</i>.</p>\n"
+#~ msgstr ""
+#~ "  <p>El <b><i>Kleopatra</i></b> us permet encriptar text i fitxers utilitzant\n"
+#~ "  <i>GnuPG</i>.</p>\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "  <p>See [[encrypting text and files using <i>GnuPG</i> and\n"
+#~ "  <i>Kleopatra</i>|encryption_and_privacy/kleopatra]].</p>\n"
+#~ msgstr ""
+#~ "  <p>Consulteu com [[encriptar text i fitxers amb <i>GnuPG</i> i\n"
+#~ "  <i>Kleopatra</i>|encryption_and_privacy/kleopatra]].</p>\n"
+
+#, no-wrap
+#~ msgid "<h2 id=\"places\">Places menu</h2>\n"
+#~ msgstr "<h2 id=\"places\">Menú de llocs</h2>\n"
+
+#~ msgid ""
+#~ "The **Places** menu provides direct access to different folders and "
+#~ "storage media."
+#~ msgstr ""
+#~ "El menú **Llocs** ofereix accés directe a diferents carpetes i suports "
+#~ "d'emmagatzematge."
+
+#~ msgid "Open one of the shortcuts from the **Places** menu."
+#~ msgstr "Obriu una de les dreceres del menú **Llocs**."
 
 #, no-wrap
 #~ msgid ""
 #~ "<!-- XXX: Opting to use #files instead of #nautilus because #files is linked\n"
 #~ "          to from wiki/src/doc/advanced_topics/internal_hard_disk.mdwn\n"
 #~ "-->\n"
-#~ "<h1 id=\"files\">The <span class=\"application\">Files</span> browser</h1>\n"
+#~ "<h1 id=\"files\">The <i>Files</i> browser</h1>\n"
 #~ msgstr ""
 #~ "<!-- XXX: Opting to use #files instead of #nautilus because #files is linked\n"
 #~ "          to from wiki/src/doc/advanced_topics/internal_hard_disk.mdwn\n"
 #~ "-->\n"
-#~ "<h1 id=\"files\">El navegador de <span class=\"application\">Fitxers</span></h1>\n"
+#~ "<h1 id=\"files\">El navegador de <i>Fitxers</i></h1>\n"
 
 #, no-wrap
 #~ msgid ""
@@ -857,18 +890,18 @@ msgstr "Feu clic a <span class=\"bold\">Connecta</span>."
 #, no-wrap
 #~ msgid ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">Help</span>: to access the <span class=\"application\">GNOME Desktop Help</span> choose\n"
+#~ "  **Help**: to access the *GNOME Desktop Help* choose\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">Utilities</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">Help</span></span>\n"
+#~ "    **Utilities**&nbsp;▸\n"
+#~ "    **Help**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 #~ msgstr ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">Ajuda</span>: per accedir a l'<span class=\"application\">Ajuda de l'Escriptori de GNOME</span> trieu\n"
+#~ "  **Ajuda**: per accedir a l'*Ajuda de l'Escriptori de GNOME* trieu\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">Utilitats</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">Ajuda</span></span>\n"
+#~ "    **Utilitats**&nbsp;▸\n"
+#~ "    **Ajuda**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 
@@ -879,20 +912,20 @@ msgstr "Feu clic a <span class=\"bold\">Connecta</span>."
 #, no-wrap
 #~ msgid ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">About Tails</span>:\n"
+#~ "  **About Tails**:\n"
 #~ "  to know the version of Tails that you are currently running, choose\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">About Tails</span></span>\n"
+#~ "    **Tails**&nbsp;▸\n"
+#~ "    **About Tails**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 #~ msgstr ""
 #~ "<div class=\"text\">\n"
-#~ "  <span class=\"guimenuitem\">Quant a Tails</span>:\n"
+#~ "  **Quant a Tails**:\n"
 #~ "  per conèixer la versió de Tails que esteu executant actualment, trieu\n"
 #~ "  <span class=\"menuchoice\">\n"
-#~ "    <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "    <span class=\"guimenuitem\">Quant a Tails</span></span>\n"
+#~ "    **Tails**&nbsp;▸\n"
+#~ "    **Quant a Tails**</span>\n"
 #~ "  </div>\n"
 #~ "</div>\n"
 
@@ -1127,8 +1160,8 @@ msgstr "Feu clic a <span class=\"bold\">Connecta</span>."
 #~ msgstr "<a id=\"nautilus\"></a>\n"
 
 #, fuzzy
-#~ msgid "The <span class=\"application\">Files</span> browser"
-#~ msgstr "das <span class=\"guimenu\">Anwendungen</span>-Menü"
+#~ msgid "The *Files* browser"
+#~ msgstr "das **Anwendungen**-Menü"
 
 #, fuzzy
 #~ msgid "Emptying the trash"
@@ -1194,12 +1227,10 @@ msgstr "Feu clic a <span class=\"bold\">Connecta</span>."
 #, fuzzy
 #~ msgid ""
 #~ "Open the file browser, either from the <span class=\"guimenu\">Places</"
-#~ "span> menu or the <span class=\"guilabel\">Home</span> icon on the "
-#~ "desktop."
+#~ "span> menu or the **Home** icon on the desktop."
 #~ msgstr ""
 #~ "Öffnen Sie den Dateimanager, entweder vom <span class=\"guimenu\">Orte</"
-#~ "span>-Menü oder über das <span class=\"guilabel\">home</span>-Symbol auf "
-#~ "dem Desktop."
+#~ "span>-Menü oder über das **home**-Symbol auf dem Desktop."
 
 #~ msgid ""
 #~ "<p>Apply this technique to the <span class=\"filename\">Persistent</"

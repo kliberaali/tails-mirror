@@ -25,11 +25,11 @@ To compare the to-be-released source code with previous version's one:
 
          git diff --find-renames "${OLD_IMAGE_COMMIT:?}".."${CANDIDATE_IMAGE_COMMIT:?}" -- '*' ':!config/binary_rootfs/squashfs.sort' ':!po' ':!wiki'
 
-Changes to IDF and UDFs
+Changes to image description file and UDFs
 ------------------------
 
 The purpose of this check is to monitor if, during the _last_ development cycle,
-in particular outside of the release process, an attacker modified the IDF or
+in particular outside of the release process, an attacker modified the image description file or
 UDFs in order to serve malicious images.
 
     git log --pretty=medium --shortstat ${PREVIOUS_VERSION}..${VERSION} -- wiki/src/install/v2/Tails/amd64/stable/latest.json wiki/src/upgrade/v2/
@@ -37,9 +37,13 @@ UDFs in order to serve malicious images.
 You should expect the only changes to have happened during the release process
 of `${PREVIOUS_VERSION}` (i.e.: shortly after the tag).
 
-In a typical scenario, exactly 4 commits are present:
- - Remove UDFs for versions we'll never release
- - Update IDF for download verification
+In a typical scenario, exactly 5 commits are present:
+
+ - Remove UDFs for versions we'll never release (note that this commit
+   will not be present if `${PREVIOUS_VERSION}` was an emergency
+   release or RC/alpha/beta)
+ - Merge branch 'web/release-PREVIOUS_VERSION' into 'master'
+ - Update image description file for download verification
  - Add incremental upgrades on the test channel for Tails `${PREVIOUS_VERSION}`
  - Update upgrade-description files.
 
@@ -49,9 +53,11 @@ Packages
 --------
 
 Compare the list of bundled packages and versions with the one shipped last
-time. The new `.packages` file should have been attached to the
-call for testing email sent by the Release Manager after the images
-have been built.
+time.
+
+For this check, use the new `.packages` file that was attached to the "You can
+now start testing Tails" email sent by the Release Manager. **Do not** use
+a `.packages` file downloaded from Jenkins or with `git-annex`.
 
     /usr/bin/diff -u \
             ${MASTER_CHECKOUT:?}/wiki/src/torrents/files/tails-amd64-${PREVIOUS_VERSION:?}.packages \
@@ -115,6 +121,25 @@ Else, if it failed:
 1. report failures to the QA pad
 2. optionally: triage the failure (otherwise the RM will do that)
 
+Image description file
+======================
+
+⚠ Wait until the Release Manager removes this warning.
+
+Only perform this test for a final, stable release.
+
+1. Set environment variables:
+
+   * `IMAGES_DIR`: the directory where the images you are testing live
+   * `VERSION`: the version you're trying to reproduce
+
+2. `cd` into a Tails Git clone
+
+3. Check that the hashes and sizes in the image description file
+   match what you are testing:
+
+       ./bin/verify-images-match-image-description-file "${IMAGES_DIR:?}" "${VERSION:?}"
+
 Tor Browser
 ===========
 
@@ -133,8 +158,13 @@ Miscellaneous functionality
 Security and fingerprinting
 ---------------------------
 
-1. [Download](https://torbrowser-archive.tails.net/?C=M&O=D) the version of Tor
-   Browser included in the Tails release you are testing.
+1. Download the version of Tor Browser included in the Tails release you are
+   testing.
+
+   It must be available from at least 1 of these URLs:
+
+    - <https://torbrowser-archive.tails.net/?C=M&O=D>
+    - <https://archive.torproject.org/tor-package-archive/torbrowser/?C=M;O=D>
 
 2. Start that Tor Browser on a non-Tails Linux.
 
@@ -173,9 +203,11 @@ Only perform this test if one of these conditions is met:
 
  - We're testing a release candidate, such as Tails 7.42~rc1.
 
- - The release under testing upgrades to a major Thunderbird version.
-   For example, the last Tails release shipped Thunderbird 87.9, and the one
-   you're testing includes Thunderbird 88.1.
+ - The Thunderbird package in the Debian release Tails is currently based on has
+   been updated to a major Thunderbird version since our latest final release.
+
+   For example, it had Thunderbird 87.9 back when the last Tails release
+   shipped, and it now has 88.1.
 
 To check that the EHLO/HELO SMTP message is not leaking anything
 at the application level:
@@ -190,15 +222,24 @@ at the application level:
    initiated; one after; the assumption here is that Thunderbird will
    send the same both times).
 
-3. Run `sudo tcpdump -n -i lo -w dump.pcap` while sending an email to
-   capture the packets before Tor encrypts it, then close
-   tcpdump. Note that the packet containing EHLO/HELO will be sent
-   really early, so even if the email failed (e.g. because the mail
-   server doesn't support plaintext SMTP on port 587) we are ok.
+3. To capture the packets before Tor encrypts them, run this command:
 
-4. Check the dump for the HELO/EHLO message and
+           sudo apt update && \
+           sudo apt install tcpdump && \
+           tcpdump -n -i lo -w dump.pcap
+
+4. Send an email with Thunderbird
+
+   Note: the packet containing EHLO/HELO will be sent really early, so it's OK
+   if the email failed (e.g. because the mail server doesn't support plaintext
+   SMTP on port 587).
+
+5. Kill the `tcpdump` process.
+
+6. Check the dump for the HELO/EHLO message and
    verify that it only contains `127.0.0.1`:
-   `sudo tcpdump -A -r dump.pcap | grep EHLO`
+
+           sudo tcpdump -A -r dump.pcap | grep EHLO
 
 WhisperBack
 ===========
@@ -258,19 +299,6 @@ USB drive.
    * Tor Browser can browse websites
 
    * the Unsafe Browser starts
-
-Torrents
-========
-
-⚠ Wait until the Release Manager removes this warning.
-
-Download the images with the Torrent files provided by the Release Manager:
-
-* ISO
-
-* USB image
-
-Wait until the downloads complete before calling this done.
 
 Real (non-VM) hardware
 ======================

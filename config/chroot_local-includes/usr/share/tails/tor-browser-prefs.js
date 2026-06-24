@@ -1,6 +1,6 @@
 // Tails-specific configuration below
 
-// Since the slider notification will be shown everytime at each Tails
+// Since the slider notification will be shown every time at each Tails
 // boot, which is bad (nagging) UX, we disable it.
 pref("extensions.torbutton.show_slider_notification", false);
 
@@ -9,7 +9,6 @@ pref("privacy.spoof_english", 2);
 
 // Tails-specific Torbutton preferences
 pref("extensions.torbutton.lastUpdateCheck", "9999999999.999");
-pref("extensions.torbutton.control_port", 951);
 
 // Skip migration of prefs from Tor Browser 5 or older
 pref("extensions.torbutton.pref_fixup_version", 1);
@@ -61,3 +60,7 @@ pref("browser.toolbars.bookmarks.visibility", "never");
 // (https://gitlab.torproject.org/tpo/applications/tor-browser/-/issues/43693)
 // which we work around through this pref.
 pref("privacy.resistFingerprinting.letterboxing.rememberSize", true);
+
+// Let Tor Browser know that it is running inside Tails, which
+// e.g. enables a more appropriate about:tor page.
+pref("torbrowser.running_in_tails", true);

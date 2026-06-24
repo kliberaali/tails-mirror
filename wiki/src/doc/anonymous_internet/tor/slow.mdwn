@@ -6,12 +6,14 @@ reasons that make Tor slow.
 Tor circuits lengthen the connections
 =====================================
 
-Tor provides anonymity by building circuits with three relays. So
+Tor provides anonymity by building circuits with 3 relays. So,
 instead of connecting directly to the destination server, a connection
 is made between each relay of the circuit and this takes more time.
 
 Furthermore, Tor tries to build circuits with relays in different
 countries which make connection travel more and appear slower.
+
+[[!img tor/tor.png link="no" class="svg" alt="A Tor connection goes through 3 relays with the last one establishing the actual connection to the final destination"]]
 
 Quality of the relays
 =====================
@@ -21,7 +23,7 @@ relays are not of the same quality. Some are big and fast, while some
 others are smaller and slower. As a whole, the network could be faster
 if it had more capacity. To improve the capacity of the Tor network, you
 can either run a Tor relay yourself or [help existing
-relays](https://www.torservers.net/partners.html).
+relays](https://torservers.net/members/).
 
 Misuse of the Tor network
 =========================

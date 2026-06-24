@@ -11,7 +11,8 @@ AllCops:
     - 'bin/doc-impacted-by'
     # Not our code
     - 'lib/ruby/vendor/**/*'
-  TargetRubyVersion: 3.1
+    - '.ruby-lsp/**/*'
+  TargetRubyVersion: 3.2
 
 Layout/HashAlignment:
   EnforcedHashRocketStyle: table

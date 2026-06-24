@@ -5,7 +5,7 @@ Feature: Tails persistence
 
   Scenario: Tails Persistent Storage behave tests
     Given I have started Tails from DVD and logged in with an administration password and the network is connected
-    And I update APT using apt
+    And I update the APT lists using apt
     And I install "python3-behave" using apt
     Then the Tails Persistent Storage behave tests pass
 
@@ -76,7 +76,7 @@ Feature: Tails persistence
     And I take note of which tps features are available
     When I write some files expected to persist
     And I shutdown Tails and wait for the computer to power off
-    # XXX: The next step succeeds (and the --debug output confirms that it's actually looking for the files) but will fail in a subsequent scenario restoring the same snapshot. This exactly what we want, but why does it work? What is guestfs's behaviour when qcow2 internal snapshots are involved?
+    # XXX: The next step succeeds (and the --debug output confirms that it's actually looking for the files) but will fail in a subsequent scenario restoring the same snapshot. This exactly what we want, but why does it work? What is guestfs's behaviour when qcow2 internal snapshots are involved? (tails/tails#10330)
     Then only the expected files are present on the persistence partition on USB drive "__internal"
 
   Scenario: Creating and using a persistent NetworkManager connection
@@ -104,14 +104,21 @@ Feature: Tails persistence
     When I enable persistence
     Then no persistent Greeter options were restored
     When I set all Greeter options to non-default values
-    And I log in to a new session in German (de) after having activated the Persistent Storage
-    Then all Greeter options are set to non-default values
+    Then the Welcome Screen's language is set to English
+    And the Welcome Screen's formats is set to United States
+    # We need to set a format explicitly, or it won't be restored later
+    When I set the formats to "Belgien - Deutsch"
+    When I log in to a new session in German (de) after having activated the Persistent Storage
+    Then all Persistent Greeter options are set to non-default values
     When I cold reboot the computer
     And the computer reboots Tails
+    Then the Welcome Screen's language is set to English
+    And the Welcome Screen's formats is set to United States
     Given I enable persistence
     Then persistent Greeter options were restored
+    And the Welcome Screen's formats is set to Belgium
     When I log in to a new session after having activated the Persistent Storage
-    Then all Greeter options are set to non-default values
+    Then all Persistent Greeter options are set to non-default values
 
   Scenario: Changing the Persistent Storage passphrase
     Given I have started Tails without network from a USB drive with a persistent partition enabled and logged in

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-04-23 19:06+0000\n"
+"POT-Creation-Date: 2025-12-08 13:08+0100\n"
 "PO-Revision-Date: 2024-05-12 13:25+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -24,7 +24,8 @@ msgstr ""
 
 #. type: Content of: <div>
 msgid "[[!inline pages=\"inc/stable_amd64_version\" raw=\"yes\" sort=\"age\"]]"
-msgstr "[[!inline pages=\"inc/stable_amd64_version\" raw=\"yes\" sort=\"age\"]]"
+msgstr ""
+"[[!inline pages=\"inc/stable_amd64_version\" raw=\"yes\" sort=\"age\"]]"
 
 #. type: Content of: <h1>
 msgid "Verify your download"
@@ -47,16 +48,6 @@ msgstr ""
 msgid ""
 "Verify your download to make sure that it is safe and was not corrupted "
 "during download."
-msgstr ""
-
-#. type: Content of: <div><p>
-msgid ""
-"Your BitTorrent client will automatically verify your download when it "
-"completes."
-msgstr ""
-
-#. type: Content of: <div><p>
-msgid "The verification below is optional for a BitTorrent download."
 msgstr ""
 
 #. type: Content of: <div><div><p>
@@ -84,8 +75,8 @@ msgid ""
 "<span class=\"usb upgrade download-only-img\"><a href=\"[[!inline "
 "pages=\"inc/stable_amd64_img_sig_url\" raw=\"yes\" sort=\"age\"]]\">OpenPGP "
 "signature</a>.</span> <span class=\"dvd download-only-iso\"><a href=\"[[!"
-"inline pages=\"inc/stable_amd64_iso_sig_url\" raw=\"yes\" "
-"sort=\"age\"]]\">OpenPGP signature</a>.</span>"
+"inline pages=\"inc/stable_amd64_iso_sig_url\" raw=\"yes\" sort=\"age\"]]"
+"\">OpenPGP signature</a>.</span>"
 msgstr ""
 "Laden Sie die <a href='[[!inline pages=\"inc/stable_amd64_iso_sig_url\" "
 "raw=\"yes\"]]'> Tails [[!inline pages=\"inc/stable_amd64_version\" "
@@ -143,9 +134,8 @@ msgstr ""
 
 #. type: Content of: <div><div><div><p>
 msgid ""
-"If you don't know how to use the OpenPGP signature, click instead on the "
-"button <b>Select your download&hellip;</b> to verify your download with "
-"JavaScript."
+"If you don't know how to use the OpenPGP signature, select instead the "
+"button <b>Select your download</b> to verify your download with JavaScript."
 msgstr ""
 
 #. type: Content of: <div><div><div><p>
@@ -332,25 +322,23 @@ msgstr ""
 #~ msgid "<a href=\"#tails\">In Tails</a>"
 #~ msgstr "<a href=\"#tails\">In Tails</a>"
 
-#~ msgid "In Windows with <span class=\"application\">Gpg4win</span>"
-#~ msgstr "在 Windows 下使用 <span class=\"application\">Gpg4win</span>"
+#~ msgid "In Windows with <i>Gpg4win</i>"
+#~ msgstr "在 Windows 下使用 <i>Gpg4win</i>"
 
 #~ msgid "If the following warning appears:"
 #~ msgstr "如果出現以下警告訊息："
 
 #, fuzzy
 #~ msgid ""
-#~ "Open <span class=\"application\">Finder</span> and navigate to the folder "
-#~ "where you saved the image and the signature."
-#~ msgstr ""
-#~ "閧啟<span class=\"application\">Finder</span> 並找到存放 ISO 映像檔和簽名"
-#~ "的位置。"
+#~ "Open <i>Finder</i> and navigate to the folder where you saved the image "
+#~ "and the signature."
+#~ msgstr "閧啟<i>Finder</i> 並找到存放 ISO 映像檔和簽名的位置。"
 
 #, fuzzy
 #~ msgid ""
 #~ "Control-click on the image and choose <span class=\"guimenuchoice\"> "
-#~ "<span class=\"guisubmenu\">Services</span> ▸ <span "
-#~ "class=\"guimenuitem\">OpenPGP: Verify Signature of File</span></span>."
+#~ "<b>Services</b> ▸ <span class=\"guimenuitem\">OpenPGP: Verify Signature "
+#~ "of File</span></span>."
 #~ msgstr ""
 #~ "滑鼠右鍵點擊簽名 signature 並選取 <span class=\"guimenuitem\">Open With "
 #~ "Verify Signature</span>."
@@ -371,7 +359,7 @@ msgstr ""
 #, fuzzy
 #~ msgid ""
 #~ "Right-click (on Mac, click with two fingers) on the signature and choose "
-#~ "<span class=\"guimenuitem\">Open With Verify Signature</span>."
+#~ "<b>Open With Verify Signature</b>."
 #~ msgstr ""
 #~ "滑鼠右鍵點擊簽名 signature 並選取 <span class=\"guimenuitem\">Open With "
 #~ "Verify Signature</span>."
@@ -388,9 +376,7 @@ msgstr ""
 #~ "To import the Tails signing key into <span class=\"application\">GnuPGP</"
 #~ "span>, open a terminal and navigate to the folder where you saved the "
 #~ "Tails signing key."
-#~ msgstr ""
-#~ "閧啟<span class=\"application\">Finder</span> 並找到存放 ISO 映像檔和簽名"
-#~ "的位置。"
+#~ msgstr "閧啟<i>Finder</i> 並找到存放 ISO 映像檔和簽名的位置。"
 
 #~ msgid "Execute:"
 #~ msgstr "執行："

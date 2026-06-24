@@ -1,0 +1,20 @@
+---
+build-target: amd64
+channel: stable
+initial-install-version: '7.0'
+product-name: Tails
+upgrades:
+- details-url: https://tails.net/news/version_7.9/
+  type: major
+  upgrade-paths:
+  - target-files:
+    - sha256: beab66cb6f118d05aaf7b976401e1724018d87132b5af190b7a7108130843f0c
+      size: 1954443264
+      url: https://download.tails.net/tails/stable/tails-amd64-7.9/tails-amd64-7.9.iso
+    type: full
+  - target-files:
+    - sha256: 873ed75385e9b971bb17b09ed759223098ef19ce71a5f77cabac3e9d3775a77d
+      size: 1011634176
+      url: https://download.tails.net/tails/stable/iuk/v2/Tails_amd64_7.0_to_7.9.iuk
+    type: incremental
+  version: '7.9'

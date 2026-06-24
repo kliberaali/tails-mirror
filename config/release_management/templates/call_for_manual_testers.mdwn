@@ -17,12 +17,12 @@ Please "tag" tests that you are doing so we don't duplicate work.
 
 Please test by {{end}}.
 
-I expect feedback on the pad but if you have questions, I'll try to be on XMPP.
+I expect feedback on the pad but if you have questions, I'll try to be on Matrix.
 
 Meanwhile, you can get an idea of what will be in Tails {{version}} in:
 
 {% if dist == 'stable' %}
-    https://nightly.tails.boum.org/build_Tails_ISO_stable/
+    https://nightly.tails.boum.org/build_Tails_ISO_{{release_branch}}/
 {% elif dist == 'alpha' %}
 **FIXME**:
 

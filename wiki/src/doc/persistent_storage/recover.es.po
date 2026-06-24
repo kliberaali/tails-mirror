@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-11-22 18:45+0000\n"
+"POT-Creation-Date: 2025-12-09 23:58+0000\n"
+"PO-Revision-Date: 2026-04-06 12:18+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: es\n"
@@ -15,19 +15,23 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "[[!meta title=\"Recovering the Persistent Storage of a broken Tails\"]]\n"
+#, no-wrap
 msgid "[[!meta title=\"Recovering data from the Persistent Storage when Tails doesn't start\"]]\n"
-msgstr "[[!meta title=\"Recuperar el Almacenamiento Persistente de un Tails que no funciona\"]]\n"
+msgstr ""
+"[[!meta title="
+"\"Recuperar datos del Almacenamiento Persistente de un Tails que no arranca\""
+"]]\n"
 
 #. type: Plain text
 msgid ""
 "If your Tails becomes broken, for example, if it no longer starts, follow "
 "these instructions to recover data from your Persistent Storage."
 msgstr ""
+"Si tu Tails se daña, por ejemplo si ya no se inicia, sigue estas "
+"instrucciones para recuperar datos de tu Almacenamiento Persistente."
 
 #. type: Plain text
 #, no-wrap
@@ -110,9 +114,15 @@ msgid "<h1 id=\"upgrade\">Doing a manual upgrade</h1>\n"
 msgstr ""
 
 #. type: Plain text
+#, no-wrap
+msgid "<!-- Indented to deduplicate with same sentence earlier. -->\n"
+msgstr "<!-- Indented to deduplicate with same sentence earlier. -->\n"
+
+#. type: Plain text
+#, no-wrap
 msgid ""
-"Doing a manual upgrade of your broken Tails might allow you to start your "
-"USB stick again and use your Persistent Storage like before."
+"   Doing a manual upgrade of your broken Tails might allow you to start your USB\n"
+"   stick again and use your Persistent Storage like before.\n"
 msgstr ""
 
 #. type: Plain text
@@ -138,13 +148,6 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"rsync\">Unlocking from another Tails and copying using <span class=\"code\">rsync</span></h1>\n"
-msgstr ""
-
-#. type: Plain text
-msgid ""
-"If doing a manual upgrade doesn't work, you might be able to unlock your "
-"Persistent Storage from another Tails USB stick and copy its content using "
-"`rsync` on the command line."
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -198,9 +201,10 @@ msgstr "   </div>\n"
 
 #. type: Bullet: '1. '
 msgid ""
-"Choose **Applications**&nbsp;▸ **Accessories**&nbsp;▸ **Files** to open the "
-"*Files* browser."
+"Choose **Apps&nbsp;▸ Accessories&nbsp;▸ Files** to open the *Files* browser."
 msgstr ""
+"Elige **Aplicaciones&nbsp;▸ Accesorios&nbsp;▸ Archivos** para abrir el "
+"navegador de *Archivos*."
 
 #. type: Bullet: '1. '
 msgid "Plug in the USB stick that has your broken Tails on it."
@@ -234,32 +238,9 @@ msgid ""
 "   using forensics tools|recover#image]].</p>\n"
 msgstr ""
 
-#. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "1. Choose\n"
-#| "   <span class=\"menuchoice\">\n"
-#| "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#| "     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-#| "     <span class=\"guimenuitem\">Root Terminal</span>\n"
-#| "   </span>\n"
-#| "   to open a terminal with administration rights.\n"
-msgid ""
-"1. Choose\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Root Terminal</span>\n"
-"   </span>\n"
-"   to open a terminal with administration rights.\n"
-msgstr ""
-"1. Elige\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Aplicaciones</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Herramientas del Sistema</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Terminal de Root</span>\n"
-"   </span>\n"
-"   para abrir una terminal con derechos de administración.\n"
+#. type: Bullet: '1. '
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Console**."
+msgstr "Elige **Aplicaciones&nbsp;▸ Herramientas del Sistema&nbsp;▸ Consola**."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -269,8 +250,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
-msgstr "   <p class=\"command-root\">rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
+msgid "   <p class=\"command\">sudo rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
+msgstr "   <p class=\"command\">sudo rsync -PaSHAXv --del /media/amnesia/TailsData/ /live/persistence/TailsData_unlocked</p>\n"
 
 #. type: Bullet: '1. '
 #, fuzzy
@@ -296,8 +277,8 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   You can now eject the <span class=\"guilabel\">TailsData</span> volume in the\n"
-"   <span class=\"application\">Files</span> browser and unplug the USB stick that\n"
+"   You can now eject the **TailsData** volume in the\n"
+"   *Files* browser and unplug the USB stick that\n"
 "   has your broken Tails on it.\n"
 msgstr ""
 
@@ -305,24 +286,17 @@ msgstr ""
 msgid ""
 "You can also explore the content of the Persistent Storage on your broken "
 "Tails from the *Files* browser. To do so, execute the following command from "
-"the *Root Terminal*:"
+"the *Console*."
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">nautilus</p>\n"
-msgstr "   <p class=\"command-root\">nautilus</p>\n"
+msgid "   <p class=\"command\">nautilus admin:/media/amnesia/TailsData/</p>\n"
+msgstr "   <p class=\"command\">nautilus admin:/media/amnesia/TailsData/</p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"image\">Recovering from a partition image using forensics tools</h1>\n"
-msgstr ""
-
-#. type: Plain text
-msgid ""
-"If unlocking your Persistent Storage from another Tails USB stick fails, you "
-"might be able to recover some or most of your data from a partition image "
-"using advanced forensics tools."
 msgstr ""
 
 #. type: Plain text
@@ -360,26 +334,3 @@ msgstr ""
 #, no-wrap
 #~ msgid "<!-- XXX: These instructions should be kept in sync with backup.mdwn -->\n"
 #~ msgstr "<!-- XXX: These instructions should be kept in sync with backup.mdwn -->\n"
-
-#, fuzzy, no-wrap
-#~| msgid ""
-#~| "1. Choose\n"
-#~| "   <span class=\"menuchoice\">\n"
-#~| "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~| "     <span class=\"guisubmenu\">Accessories</span>&nbsp;▸\n"
-#~| "     <span class=\"guimenuitem\">Files</span></span>\n"
-#~| "   to open the <span class=\"application\">Files</span> browser.\n"
-#~ msgid ""
-#~ "1. Choose\n"
-#~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Accessories</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Files</span></span>\n"
-#~ "   to open the <span class=\"application\">Files</span> browser.\n"
-#~ msgstr ""
-#~ "1. Elige\n"
-#~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Aplicaciones</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Accesorios</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Archivos</span></span>\n"
-#~ "   para abrir el navegador de <span class=\"application\">Archivos</span>.\n"

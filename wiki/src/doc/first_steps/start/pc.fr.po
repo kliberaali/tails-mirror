@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-04-30 17:39+0000\n"
+"POT-Creation-Date: 2026-03-30 09:38+0000\n"
+"PO-Revision-Date: 2026-04-01 22:22+0000\n"
 "Last-Translator: Chre <tor@renaudineau.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: fr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -47,12 +47,12 @@ msgstr "[[!toc levels=2]]\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "<h1 id=\"windows-restart\">Starting from Windows 8 or 10</h1>\n"
-msgstr "<h1 id=\"windows-restart\">Démarrer depuis Windows 8 ou 10</h1>\n"
+msgid "<h1 id=\"windows-restart\">Starting from Windows</h1>\n"
+msgstr "<h1 id=\"windows-restart\">Démarrer depuis Windows</h1>\n"
 
 #. type: Plain text
 msgid "From Windows or the sign-in screen of Windows:"
-msgstr "Depuis Windows ou depuis l'écran de connexion de Windows :"
+msgstr "Depuis Windows ou depuis l'écran de connexion de Windows :"
 
 #. type: Plain text
 #, no-wrap
@@ -94,10 +94,8 @@ msgstr ""
 "Pour démarrer sur Tails automatiquement lorsque la clé USB est branchée :"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Open the BIOS or UEFI settings of the computer."
 msgid "Open the BIOS or UEFI settings of the computer."
-msgstr "- Allez dans les réglages BIOS ou UEFI de l'ordinateur."
+msgstr "Allez dans les réglages BIOS ou UEFI de l'ordinateur."
 
 #. type: Plain text
 #, no-wrap
@@ -120,15 +118,13 @@ msgstr ""
 "USB avant de démarrer à partir du disque dur interne."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Restart the computer."
 msgid "Restart the computer."
-msgstr "- Redémarrez l'ordinateur."
+msgstr "Redémarrez l'ordinateur."
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"not-at-all\">Troubleshooting Tails not starting at all</h1>\n"
-msgstr "<h1 id=\"not-at-all\">Résolution de problèmes : Tails ne démarre pas du tout</h1>\n"
+msgstr "<h1 id=\"not-at-all\">Résolution de problèmes : Tails ne démarre pas du tout</h1>\n"
 
 #. type: Plain text
 msgid ""
@@ -136,7 +132,7 @@ msgid ""
 "Boot Loader does not display:"
 msgstr ""
 "Utilisez cette partie si l'ordinateur ne démarre pas depuis la clé USB et si "
-"le chargeur d'amorçage ne s'affiche pas :"
+"le chargeur d'amorçage ne s'affiche pas :"
 
 #. type: Plain text
 #, no-wrap
@@ -150,7 +146,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "<h2 id=\"verify\">Verify your Tails USB stick</h2>\n"
-msgstr "<h2 id=\"verify\">Vérifiez votre clé USB Tails</h2>\n"
+msgstr "<h2 id=\"verify\">Vérifier votre clé USB Tails</h2>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -185,7 +181,8 @@ msgstr "</div>\n"
 #. type: Plain text
 #, no-wrap
 msgid "<h2 id=\"known-issues\">Check our list of known issues</h2>\n"
-msgstr "<h2 id=\"known-issues\">Consultez notre liste des problèmes connus</h2>\n"
+msgstr ""
+"<h2 id=\"known-issues\">Consulter notre liste des problèmes connus</h2>\n"
 
 #. type: Plain text
 msgid ""
@@ -224,14 +221,14 @@ msgid ""
 "operating system.</p>\n"
 msgstr ""
 "<p>Notez les modifications que vous appliquez aux paramètres du BIOS ou de l'UEFI. De cette façon, vous\n"
-"pourrez rétablir les anciens paramètres s'ils empêchent l'ordinateur de démarrer sur son \n"
+"pourrez rétablir les anciens paramètres s'ils empêchent l'ordinateur de démarrer sur son\n"
 "système d'exploitation habituel.</p>\n"
 
 #. type: Plain text
 msgid "In the BIOS or UEFI settings, try to apply the following changes:"
 msgstr ""
 "Dans les paramètres du BIOS ou de l'UEFI, essayez d'appliquer les "
-"modifications suivantes :"
+"modifications suivantes :"
 
 #. type: Bullet: '- '
 msgid ""
@@ -239,21 +236,18 @@ msgid ""
 "This option might be called **Boot Device List** or something similar, "
 "depending on the computer."
 msgstr ""
-"Assurez-vous qu'elle est bien activée dans les options de votre BIOS ou de "
-"votre UEFI. Cette option peut s'appeler **liste des périphériques de "
-"démarrage (Boot Device List)** ou un nom approchant selon l'ordinateur."
+"Assurez-vous que la touche du menu de démarrage (Boot Menu) est bien activée "
+"dans les options de votre BIOS ou de votre UEFI. Cette option peut s'appeler "
+"**liste des périphériques de démarrage (Boot Device List)** ou un nom "
+"approchant selon l'ordinateur."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Disable **Fast Boot**."
 msgid "Disable **Fast Boot**."
-msgstr "- Désactiver le **démarrage rapide (Fast Boot)**."
+msgstr "Désactivez le **démarrage rapide (Fast Boot)**."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Enable **CSM Boot**."
 msgid "Enable **CSM Boot**."
-msgstr "- Activer l'option de **démarrage « CSM » (CSM Boot)**."
+msgstr "Activez l'option de **démarrage « CSM » (CSM Boot)**."
 
 #. type: Bullet: '- '
 msgid ""
@@ -261,10 +255,10 @@ msgid ""
 "anymore on its regular operating system if you disable UEFI completely or if "
 "you only enable Legacy boot."
 msgstr ""
-"Activer le mode **Legacy Boot**, en plus de l'UEFI. L'ordinateur pourrait ne "
+"Activez le mode **Legacy Boot**, en plus de l'UEFI. L'ordinateur pourrait ne "
 "plus démarrer du tout sur le système d'exploitation habituel si vous "
-"désactivez complètement l'UEFI ou que vous activez uniquement le mode "
-"« Legacy »."
+"désactivez complètement l'UEFI ou que vous activez uniquement le mode « "
+"Legacy »."
 
 #. type: Bullet: '- '
 msgid ""
@@ -284,6 +278,10 @@ msgstr "<h1 id=\"not-entirely\">Résolution de problèmes : Tails ne démarre pa
 msgid "[[!inline pages=\"doc/first_steps/start/not_entirely.inline\" raw=\"yes\" sort=\"age\"]]\n"
 msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"yes\" sort=\"age\"]]\n"
 
+#, no-wrap
+#~ msgid "<h1 id=\"windows-restart\">Starting from Windows 8 or 10</h1>\n"
+#~ msgstr "<h1 id=\"windows-restart\">Démarrer depuis Windows 8 ou 10</h1>\n"
+
 #~ msgid "<h2 id=\"help-desk\">Report the problem to our help desk</h2>\n"
 #~ msgstr ""
 #~ "<h2 id=\"help-desk\">Signaler le problème à notre équipe d'assistance</"
@@ -297,11 +295,6 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ "sort=\"age\"]]\n"
 
 #, fuzzy
-#~| msgid ""
-#~| "   <div class=\"bug\">\n"
-#~| "   <p>If none of these options work, we are sorry but you might not be\n"
-#~| "   able to use Tails on this computer.</p>\n"
-#~| "   </div>\n"
 #~ msgid ""
 #~ "If none of these options work, we are sorry but you might not be able to "
 #~ "use Tails on this computer. Feel free to report the problem to our help "
@@ -325,9 +318,6 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ "modèle de l'ordinateur :"
 
 #, fuzzy
-#~| msgid ""
-#~| "On most computers, our basic instructions to get to the boot menu work "
-#~| "fine."
 #~ msgid ""
 #~ "On most computers, our basic instructions to get to the Boot Menu work "
 #~ "fine."
@@ -350,10 +340,6 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ "démarrer Tails. Mais c'est très difficile de le savoir sans essayer."
 
 #, fuzzy
-#~| msgid ""
-#~| "[[!img install/inc/screenshots/boot_loader_menu.png link=\"no\" "
-#~| "alt=\"Black screen with Tails artwork. Boot Loader Menu with two options "
-#~| "'Tails' and 'Tails (Troubleshooting Mode)'.\"]]"
 #~ msgid ""
 #~ "[[!img install/inc/screenshots/syslinux.png link=\"no\" alt=\"Black "
 #~ "screen ('SYSLINUX') with Tails logo and 2 options: 'Tails' and 'Tails "
@@ -364,10 +350,6 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ "deux options 'Tails' et 'Tails (Troubleshooting Mode)'.\"]]"
 
 #, fuzzy
-#~| msgid ""
-#~| "After you reach the <span class=\"application\">Boot Loader Menu</span>, "
-#~| "you can skip the rest of this section and <a href=\"#greeter\">wait "
-#~| "until <span class=\"application\">Tails Greeter</span> appears</a>."
 #~ msgid ""
 #~ "After you reach the Boot Loader, either <em>GRUB</em> or <em>SYSLINUX</"
 #~ "em>, you can skip the rest of this section and <a href=\"#welcome-"
@@ -379,16 +361,10 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ "class=\"application\">Tails Greeter</span> apparaisse</a>."
 
 #, fuzzy
-#~| msgid "Getting to the boot menu"
 #~ msgid "Getting to the Boot Menu"
 #~ msgstr "Obtenir le menu de démarrage"
 
 #, fuzzy
-#~| msgid ""
-#~| "On most computers, you can press a <em>boot menu key</em> to display a "
-#~| "list of possible devices to start from. The following instructions "
-#~| "explain how to display the boot menu and start on the USB stick. The "
-#~| "following screenshot is an example of a boot menu:"
 #~ msgid ""
 #~ "On most computers, you can press a <em>Boot Menu key</em> to display a "
 #~ "list of possible devices to start from. The following instructions "
@@ -405,10 +381,6 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ msgstr "Éteignez l'ordinateur tout en laissant la clé USB branchée."
 
 #, fuzzy
-#~| msgid ""
-#~| "   1. Identify the potential boot menu keys for the computer depending "
-#~| "on\n"
-#~| "   the computer manufacturer in the following list:\n"
 #~ msgid ""
 #~ "Identify the possible Boot Menu keys for the computer depending on the "
 #~ "computer manufacturer in the following list:"
@@ -475,9 +447,6 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ msgstr "Toshiba"
 
 #, fuzzy
-#~| msgid ""
-#~| "      Immediately press several times the first potential boot menu key "
-#~| "identified in step 3.\n"
 #~ msgid ""
 #~ "Switch on the computer and immediately press several times the first "
 #~ "possible Boot Menu key identified in step 2."
@@ -486,13 +455,6 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ "touches possibles identifiée à l'étape 3.\n"
 
 #, fuzzy
-#~| msgid ""
-#~| "            a. If the computer starts on another operating system or "
-#~| "returns an\n"
-#~| "               error message, then shut down the computer again and "
-#~| "repeat step\n"
-#~| "               4 for all the potential boot menu keys identified in step "
-#~| "3.\n"
 #~ msgid ""
 #~ "If the computer starts on another operating system or returns an error "
 #~ "message, shut down the computer again and repeat step 3 for all the "
@@ -505,24 +467,15 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ "               touches possibles identifiées à l'étape 3.\n"
 
 #, fuzzy
-#~| msgid ""
-#~| "      a. If a boot menu with a list of devices appears, select your USB "
-#~| "stick\n"
-#~| "         and press <span class=\"keycap\">Enter</span>.\n"
 #~ msgid ""
 #~ "If a Boot Menu with a list of devices appears, select your USB stick and "
-#~ "press <span class=\"keycap\">Enter</span>."
+#~ "press **Enter**."
 #~ msgstr ""
 #~ "      a. Si un menu avec une liste de périphériques apparaît, choisir "
 #~ "votre clé USB\n"
-#~ "         et appuyer sur <span class=\"keycap\">Entrée</span>.\n"
+#~ "         et appuyer sur **Entrée**.\n"
 
 #, fuzzy
-#~| msgid ""
-#~| "   If none of the potential boot menu keys identified in step 3 work or "
-#~| "if\n"
-#~| "   the USB stick does not appear in the list, then try the second\n"
-#~| "   troubleshooting technique described below.\n"
 #~ msgid ""
 #~ "If none of the possible Boot Menu keys from the previous technique work, "
 #~ "or if the USB stick does not appear in the Boot Menu, you might need to "
@@ -543,7 +496,6 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ "d’amorçage</span> de Tails :"
 
 #, fuzzy
-#~| msgid "Which program did you use to install your USB stick:"
 #~ msgid "What program did you use to install your USB stick?"
 #~ msgstr "Quel programme avez-vous utilisé pour installer votre clé USB :"
 
@@ -707,11 +659,11 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ msgid ""
 #~ "            a. If a boot menu with a list of devices appears, select your "
 #~ "USB stick\n"
-#~ "               and press <span class=\"keycap\">Enter</span>.\n"
+#~ "               and press **Enter**.\n"
 #~ msgstr ""
 #~ "            a. Si un menu avec une liste de périphériques apparaît, "
 #~ "choisir votre clé USB\n"
-#~ "               et appuyer sur <span class=\"keycap\">Entrée</span>.\n"
+#~ "               et appuyer sur **Entrée**.\n"
 
 #~ msgid ""
 #~ "   Similar problems might have been reported already for your model of "
@@ -801,14 +753,14 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ "d'assistance|support/talk]], en incluant\n"
 #~ "    les informations suivantes :\n"
 
-#~ msgid "<span class=\"application\">Etcher</span>,"
-#~ msgstr "<span class=\"application\">Etcher</span>,"
+#~ msgid "*Etcher*,"
+#~ msgstr "*Etcher*,"
 
-#~ msgid "<span class=\"application\">GNOME Disks</span>,"
-#~ msgstr "<span class=\"application\">GNOME Disks</span>,"
+#~ msgid "*GNOME Disks*,"
+#~ msgstr "*GNOME Disks*,"
 
-#~ msgid "<span class=\"application\">Tails Installer</span>, or"
-#~ msgstr "l'<span class=\"application\">Installeur de Tails</span> ou"
+#~ msgid "*Tails Installer*, or"
+#~ msgstr "l'*Installeur de Tails* ou"
 
 #~ msgid "<span class=\"command\">dd</span> on the command line?"
 #~ msgstr "<span class=\"command\">dd</span> en ligne de commande ?"
@@ -895,13 +847,13 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 
 #~ msgid ""
 #~ "   <p class=\"mac-dvd\">Immediately press-and-hold the\n"
-#~ "   <span class=\"keycap\">Option</span> key (<span class=\"keycap\">Alt</"
-#~ "span> key) until a list of possible startup\n"
+#~ "   **Option** key (<span class=\"keycap\">Alt</span> key) until a list of "
+#~ "possible startup\n"
 #~ "   disks appears.</p>\n"
 #~ msgstr ""
 #~ "   <p class=\"mac-dvd\">Presser et garder appuyé immédiatement la touche\n"
-#~ "   <span class=\"keycap\">Option</span> (touche <span "
-#~ "class=\"keycap\">Alt</span>) jusqu'à ce qu'une liste de disques\n"
+#~ "   **Option** (touche <span class=\"keycap\">Alt</span>) jusqu'à ce "
+#~ "qu'une liste de disques\n"
 #~ "   de démarrage apparaisse.</p>\n"
 
 #~ msgid ""
@@ -915,14 +867,13 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 
 #~ msgid ""
 #~ "   <p class=\"mac-dvd\">Choose the DVD and press\n"
-#~ "   <span class=\"keycap\">Enter</span>. The DVD\n"
-#~ "   might be labeled <span class=\"guilabel\">Windows</span> like in the "
-#~ "following screenshot:</p>\n"
+#~ "   **Enter**. The DVD\n"
+#~ "   might be labeled **Windows** like in the following screenshot:</p>\n"
 #~ msgstr ""
 #~ "   <p class=\"mac-dvd\">Choisir le DVD et appuyer sur\n"
-#~ "   <span class=\"keycap\">Entrée</span>. Le DVD\n"
-#~ "   devrait être nommé <span class=\"guilabel\">Windows</span> comme sur "
-#~ "la capture d'écran suivante :</p>\n"
+#~ "   **Entrée**. Le DVD\n"
+#~ "   devrait être nommé **Windows** comme sur la capture d'écran suivante :"
+#~ "</p>\n"
 
 #~ msgid ""
 #~ "   [[!img install/inc/screenshots/mac_startup_dvd.png class=\"mac-dvd\" "
@@ -937,16 +888,14 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.fr\" raw=\"y
 #~ "   <div class=\"bug mac\">\n"
 #~ "   <p>If only your Macintosh hard drive appears, you can try\n"
 #~ "   reinstalling an intermediary Tails from [[Windows using\n"
-#~ "   <span class=\"application\">Universal USB Installer</span>|win/usb]].</"
-#~ "p>\n"
+#~ "   *Universal USB Installer*|win/usb]].</p>\n"
 #~ "   </div>\n"
 #~ msgstr ""
 #~ "   <div class=\"bug mac\">\n"
 #~ "   <p>Si votre disque dur Macintosh est le seul à apparaître, vous pouvez "
 #~ "essayer\n"
 #~ "   de réinstaller un Tails intermédiaire depuis [[Windows en utilisant\n"
-#~ "   <span class=\"application\">Universal USB Installer</span>|win/usb]].</"
-#~ "p>\n"
+#~ "   *Universal USB Installer*|win/usb]].</p>\n"
 #~ "   </div>\n"
 
 #~ msgid ""

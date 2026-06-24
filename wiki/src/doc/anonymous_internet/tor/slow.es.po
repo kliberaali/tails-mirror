@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2020-04-12 16:10+0200\n"
+"POT-Creation-Date: 2025-12-10 00:33+0000\n"
 "PO-Revision-Date: 2024-01-02 10:22+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: Spanish <http://translate.tails.net/projects/tails/"
@@ -38,7 +38,7 @@ msgstr "Los circuitos de Tor alargan las conexiones"
 
 #. type: Plain text
 msgid ""
-"Tor provides anonymity by building circuits with three relays. So instead of "
+"Tor provides anonymity by building circuits with 3 relays. So, instead of "
 "connecting directly to the destination server, a connection is made between "
 "each relay of the circuit and this takes more time."
 msgstr ""
@@ -51,6 +51,11 @@ msgstr ""
 "Además, Tor intenta construir circuitos con repetidores en diferentes países "
 "que hacen que la conexión viaje más y parezca más lenta."
 
+#. type: Plain text
+#, no-wrap
+msgid "[[!img tor/tor.png link=\"no\" class=\"svg\" alt=\"A Tor connection goes through 3 relays with the last one establishing the actual connection to the final destination\"]]\n"
+msgstr ""
+
 #. type: Title =
 #, no-wrap
 msgid "Quality of the relays"
@@ -62,8 +67,8 @@ msgid ""
 "are not of the same quality. Some are big and fast, while some others are "
 "smaller and slower. As a whole, the network could be faster if it had more "
 "capacity. To improve the capacity of the Tor network, you can either run a "
-"Tor relay yourself or [help existing relays](https://www.torservers.net/"
-"partners.html)."
+"Tor relay yourself or [help existing relays](https://torservers.net/"
+"members/)."
 msgstr ""
 
 #. type: Title =

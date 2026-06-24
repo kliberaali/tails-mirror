@@ -3,7 +3,7 @@ When /^I start Tails' custom backup tool$/ do
 end
 
 Then /^the backup tool displays "([^"]+)"$/ do |expected|
-  try_for(30) do
+  try_for(60) do
     Dogtail::Application.new('zenity')
                         .children(roleName: 'label')
                         .any? { |n| n.text.include?(expected) }
@@ -11,7 +11,7 @@ Then /^the backup tool displays "([^"]+)"$/ do |expected|
 end
 
 When /^I click "([^"]+)" in the backup tool$/ do |node|
-  Dogtail::Application.new('zenity').child(node).click
+  zenity_dialog_click_button('Back Up Persistent Storage', node)
 end
 
 When /^I enter my persistent storage passphrase into the polkit prompt$/ do
@@ -31,8 +31,9 @@ Then /^the USB drive "([^"]+)" contains the same files as my persistent storage$
                              "cryptsetup luksOpen #{backup_dev} #{luks_mapping}")
     begin
       $vm.execute_successfully("mount '#{luks_dev}' #{backup_dir}")
-      # `S.gpg-agent*` matches socket files which diff cannot handle
-      c = $vm.execute("diff --brief --recursive --exclude='S.gpg-agent*' " \
+      # Below we exclude socket files which diff cannot handle
+      c = $vm.execute('diff --brief --recursive ' \
+                      "--exclude='S.gpg-agent*' --exclude='S.scdaemon' " \
                       "#{source_dir} #{backup_dir}")
       raise "The backup differs:\n#{c.stdout}" if c.failure?
     ensure

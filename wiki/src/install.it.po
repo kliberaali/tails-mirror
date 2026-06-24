@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: italian\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-04-23 19:06+0000\n"
-"PO-Revision-Date: 2024-12-09 11:10+0000\n"
+"POT-Creation-Date: 2026-03-09 12:03+0000\n"
+"PO-Revision-Date: 2025-12-06 23:29+0000\n"
 "Last-Translator: la_r_go* <largo@tracciabi.li>\n"
 "Language-Team: ita <transitails@inventati.org>\n"
 "Language: it\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Content of: <div>
 msgid "[[!meta title=\"Install Tails\"]]"
@@ -75,8 +75,8 @@ msgstr ""
 "[[ [[!img install/inc/icons/expert.png link=\"no\" class=\"svg\" alt=\"\"]]"
 
 #. type: Content of: <div><div><div><p>
-msgid "Terminal"
-msgstr "Terminal"
+msgid "Console"
+msgstr "Console"
 
 #. type: Content of: <div><div><div><p>
 msgid "Debian or Ubuntu using the command line and GnuPG"
@@ -87,10 +87,8 @@ msgid "|install/expert]]"
 msgstr "|install/expert]]"
 
 #. type: Content of: <div><p>
-#, fuzzy
-#| msgid "[[Download only (for USB sticks)|install/download]]"
 msgid "[[Download Tails only (for USB sticks)|install/download]]"
-msgstr "[[Download solo (per chiavette USB)|install/download]]"
+msgstr "[[Download Tails solo (per chiavette USB)|install/download]]"
 
 #. type: Content of: <div><p>
 msgid ""
@@ -98,9 +96,9 @@ msgid ""
 "raw=\"yes\" sort=\"age\"]] from [[!inline pages=\"inc/stable_amd64_date\" "
 "raw=\"yes\" sort=\"age\"]]|latest]]"
 msgstr ""
-"Ultima versione: [[Tails [[!inline pages=\"inc/stable_amd64_version\" raw="
-"\"yes\" sort=\"age\"]] from [[!inline pages=\"inc/stable_amd64_date\" raw="
-"\"yes\" sort=\"age\"]]|latest]]"
+"Ultima versione: [[Tails [[!inline pages=\"inc/stable_amd64_version\" "
+"raw=\"yes\" sort=\"age\"]] from [[!inline pages=\"inc/stable_amd64_date\" "
+"raw=\"yes\" sort=\"age\"]]|latest]]"
 
 #. type: Content of: <div><p>
 msgid ""
@@ -112,13 +110,11 @@ msgstr ""
 
 #. type: Content of: <div><ul><li>
 msgid "[[Install by cloning from another Tails on PC|install/clone/pc]]"
-msgstr ""
-"[[Installa tramite clonazione da un altro Tails sul PC|install/clone/pc]]"
+msgstr "[[Installa clonando da un altro Tails su PC|install/clone/pc]]"
 
 #. type: Content of: <div><ul><li>
 msgid "[[Install by cloning from another Tails on Mac|install/clone/mac]]"
-msgstr ""
-"[[Installa tramite clonazione da un altro Tails su Mac|install/clone/mac]]"
+msgstr "[[Installa clonando da un altro Tails su Mac|install/clone/mac]]"
 
 #. type: Content of: <div><p>
 msgid ""
@@ -133,27 +129,33 @@ msgstr ""
 "distribuzioni Linux come Tails."
 
 #. type: Content of: outside any tag (error?)
+#, fuzzy
+#| msgid ""
+#| "[[Detailed system requirements and recommended hardware.|doc/about/"
+#| "requirements]]"
 msgid ""
-"[[Detailed system requirements and recommended hardware.|doc/about/"
-"requirements]]"
+"[[System requirements and recommended USB sticks|doc/about/requirements]]"
 msgstr ""
+"[[Requisiti di sistema nel dettaglio e hardware consigliato.|doc/about/"
+"requirements]]"
 
 #. type: Content of: <h1>
 msgid "Other options"
 msgstr "Altre opzioni"
 
 #. type: Content of: <ul><li>
-#, fuzzy
-#| msgid "[[Burn a Tails DVD|install/dvd]]"
 msgid "[[Burning a Tails DVD|install/dvd]]"
 msgstr "[[Masterizzare un DVD Tails|install/dvd]]"
 
 #. type: Content of: <ul><li>
-#, fuzzy
-#| msgid "[[Run Tails in a virtual machine|install/vm]]"
 msgid ""
 "[[Running Tails in a virtual machine|doc/advanced_topics/virtualization]]"
-msgstr "[[Eseguire Tails in una macchina virtuale|install/vm]]"
+msgstr ""
+"[[Eseguire Tails in una macchina virtuale|doc/advanced_topics/"
+"virtualization]]"
+
+#~ msgid "Terminal"
+#~ msgstr "Terminal"
 
 #~ msgid "Thank you for your interest in Tails."
 #~ msgstr "Grazie del tuo interesse per Tails."

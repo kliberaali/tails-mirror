@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-05-02 21:29+0000\n"
+"POT-Creation-Date: 2026-03-31 22:07+0000\n"
 "PO-Revision-Date: 2024-04-30 13:48+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -79,7 +79,7 @@ msgstr "<div class=\"note\">\n"
 #. type: Plain text
 #, fuzzy, no-wrap
 #| msgid "<p>The following instructions have been tested on Debian 10 (Buster).</p>\n"
-msgid "<p>The following instructions have been tested on Debian 12 (Bookworm).</p>\n"
+msgid "<p>The following instructions have been tested on Debian 13 (Trixie).</p>\n"
 msgstr "<p>Рекомендации в этом разделе были протестированы в Debian 10 (Buster).</p>\n"
 
 #. type: Title =
@@ -150,22 +150,16 @@ msgid "Installation"
 msgstr "Установка"
 
 #. type: Plain text
-msgid "To install *virt-manager* in Debian, execute the following command:"
-msgstr "Для установки *virt-manager* в Debian выполните следующую команду:"
+#, fuzzy
+#| msgid "To install *virt-manager* in Ubuntu, execute the following command:"
+msgid ""
+"To install *virt-manager* in Debian or Ubuntu, execute the following command:"
+msgstr "Для установки *virt-manager* в Ubuntu выполните следующую команду:"
 
 #. type: Plain text
 #, no-wrap
 msgid "<p class=\"command\">sudo apt install virt-manager libvirt-daemon-system</p>\n"
 msgstr "<p class=\"command\">sudo apt install virt-manager libvirt-daemon-system</p>\n"
-
-#. type: Plain text
-msgid "To install *virt-manager* in Ubuntu, execute the following command:"
-msgstr "Для установки *virt-manager* в Ubuntu выполните следующую команду:"
-
-#. type: Plain text
-#, no-wrap
-msgid "<p class=\"command\">sudo apt install virt-manager libvirt-bin qemu-kvm</p>\n"
-msgstr "<p class=\"command\">sudo apt install virt-manager libvirt-bin qemu-kvm</p>\n"
 
 #. type: Title =
 #, no-wrap
@@ -203,13 +197,12 @@ msgstr ""
 #| "class=\"guimenu\">File</span>&nbsp;▸ <span class=\"guimenuitem\">New "
 #| "Virtual Machine</span></span>."
 msgid ""
-"To create a new virtual machine, choose <span class=\"menuchoice\"> <span "
-"class=\"guimenu\">File</span>&nbsp;▸ <span class=\"guimenuitem\">New Virtual "
-"Machine</span></span>."
+"To create a new virtual machine, choose <b>File&nbsp;▸ New Virtual Machine</"
+"b>."
 msgstr ""
 "Для создания новой виртуальной машины выберите в меню <span "
-"class=\"menuchoice\"> <span class=\"guimenu\">Файл</span>&nbsp;▸ <span "
-"class=\"guimenuitem\">Создать виртуальную машину</span></span>."
+"class=\"menuchoice\"> **Файл**&nbsp;▸ <span class=\"guimenuitem\">Создать "
+"виртуальную машину</span></span>."
 
 #. type: Bullet: '1. '
 msgid "In *step 1*, choose **Local install media (ISO image or CDROM)**."
@@ -224,28 +217,30 @@ msgstr "На *шаге 5*:"
 #. type: Bullet: '   1. '
 #, fuzzy
 #| msgid ""
-#| "**Use ISO image**, then **Browse...**, and **Browse Local** to browse for "
-#| "the ISO image that you want to start from"
+#| "In *step 2*, choose **Browse...**, and **Browse Local** to browse for the "
+#| "USB image that you want to start from."
 msgid ""
-"**Choose ISO image**, then **Browse...**, and **Browse Local** to browse for "
+"Select the **Browse** button and then the **Browse Local** button to choose "
 "the ISO image that you want to start from."
 msgstr ""
-"В первой строке **Choose ISO or CDROM install media** через кнопку **Обзор** "
-"выберите файл с нужным ISO-образом"
+"На *шаге 2* выберите по кнопкам **Обзор...** и **Выбрать файл** нужный файл "
+"с USB-образом."
 
 #. type: Bullet: '   2. '
 msgid ""
 "Unselect **Automatically detected from the installation media / source**."
 msgstr ""
 
-#. type: Bullet: '   1. '
+#. type: Bullet: '   3. '
 msgid ""
-"Specify **Debian 11** in the field **Choose the operating system you are "
+"Enter **Debian 13** in the field **Choose the operating system you are "
 "installing**."
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "In *step 3*, allocate at least 2048 MB of RAM."
+#, fuzzy
+#| msgid "In *step 3*, allocate at least 2048 MB of RAM."
+msgid "In *step 3*, allocate at least 3072 MB of memory."
 msgstr "На *шаге 3* выделите не менее 2048 Мб оперативной памяти."
 
 #. type: Bullet: '1. '
@@ -271,9 +266,9 @@ msgstr "Нажмите **Готово** для запуска виртуальн
 #. type: Plain text
 #, no-wrap
 msgid ""
-"If you get the error message \"<span class=\"guilabel\">Error starting\n"
-"domain: Requested operation is not valid: network 'default' is not\n"
-"active</span>\", then try to start the default virtual network:\n"
+"If you get the error message\n"
+"\"<b>Error starting domain: Requested operation is not valid: network 'default' is not active</b>\",\n"
+"then try to start the default virtual network:\n"
 msgstr ""
 "Если увидите сообщение об ошибке \"<span class=\"guilabel\">Error starting\n"
 "domain: Requested operation is not valid: network 'default' is not\n"
@@ -283,14 +278,14 @@ msgstr ""
 #, fuzzy, no-wrap
 #| msgid ""
 #| "<ol>\n"
-#| "<li>Click on <span class=\"guilabel\">localhost (QEMU)</span>.</li>\n"
+#| "<li>Click on **localhost (QEMU)**.</li>\n"
 #| "<li>Choose <span class=\"menuchoice\">\n"
-#| "    <span class=\"guimenu\">Edit</span>&nbsp;▸\n"
-#| "    <span class=\"guimenuitem\">Connection details</span></span> to\n"
+#| "    **Edit**&nbsp;▸\n"
+#| "    **Connection details**</span> to\n"
 #| "    administer the connection to your local\n"
-#| "    <span class=\"application\">QEMU</span> system.</li>\n"
-#| "<li>Click on <span class=\"guilabel\">Virtual Networks</span> tab, then\n"
-#| "    select the <span class=\"guilabel\">default</span> virtual network in\n"
+#| "    *QEMU* system.</li>\n"
+#| "<li>Click on **Virtual Networks** tab, then\n"
+#| "    select the **default** virtual network in\n"
 #| "    the left pane.</li>\n"
 #| "<li>Click on the [[!img lib/media-playback-start.png alt=\"Start Network\"\n"
 #| "    link=no class=symbolic]] icon on the bottom of the left pane to\n"
@@ -298,29 +293,27 @@ msgstr ""
 #| "</ol>\n"
 msgid ""
 "<ol>\n"
-"<li>Click on <span class=\"guilabel\">QEMU/KVM - Not Connected</span>.</li>\n"
-"<li>Choose <span class=\"menuchoice\">\n"
-"    <span class=\"guimenu\">Edit</span>&nbsp;▸\n"
-"    <span class=\"guimenuitem\">Connection details</span></span> to\n"
-"    administer the connection to your local\n"
-"    <span class=\"application\">QEMU</span> system.</li>\n"
-"<li>Click on <span class=\"guilabel\">Virtual Networks</span> tab, then\n"
-"    select the <span class=\"guilabel\">default</span> virtual network in\n"
+"<li>Click on <b>QEMU/KVM - Not Connected</b>.</li>\n"
+"<li>Choose <b>Edit&nbsp;▸ Connection details</b>\n"
+"    to administer the connection to your local\n"
+"    <i>QEMU</i> system.</li>\n"
+"<li>Click on <b>Virtual Networks</b> tab, then\n"
+"    select the <b>default</b> virtual network in\n"
 "    the left pane.</li>\n"
 "<li>Click on the [[!img lib/media-playback-start.png alt=\"Start Network\"\n"
-"    link=no class=symbolic]] icon on the bottom of the left pane to\n"
+"    link=\"no\" class=\"symbolic\"]] icon on the bottom of the left pane to\n"
 "    start the default virtual network.</li>\n"
 "</ol>\n"
 msgstr ""
 "<ol>\n"
-"<li>Нажмите на <span class=\"guilabel\">QEMU</span>.</li>\n"
+"<li>Нажмите на **QEMU**.</li>\n"
 "<<li>Выберите в меню <span class=\"menychoice\">\n"
-"<span class=\"guimenu\">Правка</span>&nbsp;▸\n"
-"<span class=\"guimenuitem\">Свойства подключения</span></span> для\n"
+"**Правка**&nbsp;▸\n"
+"**Свойства подключения**</span> для\n"
 "администрирования подключения к локальной системе\n"
-"<span class=\"application\">QEMU</span>.</li>\n"
-"<li>Перейдите на вкладку <span class=\"guilabel\">Виртуальные сети</span>. \n"
-"В левой панели выберите виртуальную сеть <span class=\"guilabel\">default</span>.</li>\n"
+"*QEMU*.</li>\n"
+"<li>Перейдите на вкладку **Виртуальные сети**. \n"
+"В левой панели выберите виртуальную сеть **default**.</li>\n"
 "<li>Нажмите на значок [[!img lib/media-playback-start.png alt=\"Запустить сеть\"\n"
 "link=no class=symbolic]] в нижней части левой панели для\n"
 "запуска виртуальной сети по умолчанию.</li>\n"
@@ -407,11 +400,23 @@ msgstr "На *шаге 1* выберите **Импорт образа диск�
 #| "In *step 2*, choose **Browse...**, and **Browse Local** to browse for the "
 #| "USB image that you want to start from."
 msgid ""
-"Choose **Browse...**, and **Browse Local** to browse for the USB image that "
-"you want to start from."
+"Select the **Browse** button and then the **Browse Local** button to choose "
+"the USB image that you want to start from."
 msgstr ""
 "На *шаге 2* выберите по кнопкам **Обзор...** и **Выбрать файл** нужный файл "
 "с USB-образом."
+
+#. type: Bullet: '   1. '
+msgid ""
+"Specify **Debian 13** in the field **Choose the operating system you are "
+"installing**."
+msgstr ""
+
+#. type: Bullet: '1. '
+#, fuzzy
+#| msgid "In *step 3*, allocate at least 2048 MB of RAM."
+msgid "In *step 3*, allocate at least 3072 MB of RAM."
+msgstr "На *шаге 3* выделите не менее 2048 Мб оперативной памяти."
 
 #. type: Bullet: '1. '
 msgid "In *step 4*:"
@@ -449,7 +454,7 @@ msgstr ""
 "значение **USB**."
 
 #. type: Bullet: '   1. '
-msgid "Enable **Removable**."
+msgid "Select **Removable**."
 msgstr ""
 
 #. type: Bullet: '   1. '
@@ -525,15 +530,15 @@ msgstr "Подключите USB-флешку, с которой хотите з
 #, fuzzy
 #| msgid ""
 #| "Choose <span class=\"menuchoice\"> <span class=\"guimenu\">View</"
-#| "span>&nbsp;▸ <span class=\"guimenuitem\">Details</span></span> to edit "
-#| "the configuration of the virtual machine."
+#| "span>&nbsp;▸ **Details**</span> to edit the configuration of the virtual "
+#| "machine."
 msgid ""
 "Choose **View**&nbsp;▸ **Details** to edit the configuration of the virtual "
 "machine."
 msgstr ""
-"Выберите <span class=\"menuchoice\"> <span class=\"guimenu\">Вид</span>&nbsp;"
-"° <span class=\"guimenuitem\">Подробности</span></span>, чтобы изменить "
-"настройки виртуальной машины."
+"Выберите <span class=\"menuchoice\"> Вид&nbsp;° <span "
+"class=\"guimenuitem\">Подробности</span></span>, чтобы изменить настройки "
+"виртуальной машины."
 
 #. type: Bullet: '  1. '
 msgid "Click on the **Add Hardware** button on the bottom of the left pane."
@@ -565,9 +570,13 @@ msgid "<a id=\"disconnect\"></a>\n"
 msgstr "<a id=\"disconnect\"></a>\n"
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "You can also disconnect the original ISO image and start directly from "
+#| "the USB stick once Tails is already installed on it. To do so:"
 msgid ""
-"You can also disconnect the original ISO image and start directly from the "
-"USB stick once Tails is already installed on it. To do so:"
+"You can also remove the original ISO image and start directly from the USB "
+"stick once Tails is already installed on it. To do so:"
 msgstr ""
 "Вы также можете отключить исходный ISO-образ и стартовать прямо с флешки, "
 "если на ней уже есть Tails. Для этого:"
@@ -584,9 +593,9 @@ msgstr ""
 
 #. type: Bullet: '  1. '
 #, fuzzy
-#| msgid "Click on the **Add Hardware** button on the bottom of the left pane."
-msgid "Click on the **Disconnect** button in the right pane."
-msgstr "Нажмите кнопку **Добавить оборудование** слева внизу."
+#| msgid "Select **Storage** in the left pane."
+msgid "Select **Remove** in the right pane."
+msgstr "Wählen Sie im linken Fensterbereich **Storage** aus."
 
 #. type: Bullet: '  1. '
 msgid "To enable the USB stick as a boot option:"
@@ -700,6 +709,33 @@ msgid ""
 "display and video device."
 msgstr ""
 
+#~ msgid "To install *virt-manager* in Debian, execute the following command:"
+#~ msgstr "Для установки *virt-manager* в Debian выполните следующую команду:"
+
+#, no-wrap
+#~ msgid "<p class=\"command\">sudo apt install virt-manager libvirt-bin qemu-kvm</p>\n"
+#~ msgstr "<p class=\"command\">sudo apt install virt-manager libvirt-bin qemu-kvm</p>\n"
+
+#~ msgid "In *step 3*, allocate at least 2048 MB of RAM."
+#~ msgstr "На *шаге 3* выделите не менее 2048 Мб оперативной памяти."
+
+#, fuzzy
+#~| msgid ""
+#~| "**Use ISO image**, then **Browse...**, and **Browse Local** to browse "
+#~| "for the ISO image that you want to start from"
+#~ msgid ""
+#~ "**Choose ISO image**, then **Browse...**, and **Browse Local** to browse "
+#~ "for the ISO image that you want to start from."
+#~ msgstr ""
+#~ "В первой строке **Choose ISO or CDROM install media** через кнопку "
+#~ "**Обзор** выберите файл с нужным ISO-образом"
+
+#, fuzzy
+#~| msgid ""
+#~| "Click on the **Add Hardware** button on the bottom of the left pane."
+#~ msgid "Click on the **Disconnect** button in the right pane."
+#~ msgstr "Нажмите кнопку **Добавить оборудование** слева внизу."
+
 #, fuzzy, no-wrap
 #~| msgid ""
 #~| "<p>Please, [[let us know|about/contact#tails-dev]] if they do not apply\n"
@@ -717,8 +753,8 @@ msgstr ""
 #, fuzzy
 #~| msgid ""
 #~| "To create a new virtual machine, choose <span class=\"menuchoice\"> "
-#~| "<span class=\"guimenu\">File</span>&nbsp;▸ <span "
-#~| "class=\"guimenuitem\">New Virtual Machine</span></span>."
+#~| "**File**&nbsp;▸ <span class=\"guimenuitem\">New Virtual Machine</span></"
+#~| "span>."
 #~ msgid ""
 #~ "To start the virtual machine choose <span class=\"menuchoice\"> <span "
 #~ "class=\"guimenu\">View</span>&nbsp;▸ <span class=\"guimenuitem\">Console</"
@@ -727,8 +763,8 @@ msgstr ""
 #~ "class=\"guimenuitem\">Run</span></span>."
 #~ msgstr ""
 #~ "Для создания новой виртуальной машины выберите в меню <span "
-#~ "class=\"menuchoice\"> <span class=\"guimenu\">Файл</span>&nbsp;▸ <span "
-#~ "class=\"guimenuitem\">Создать виртуальную машину</span></span>."
+#~ "class=\"menuchoice\"> **Файл**&nbsp;▸ <span class=\"guimenuitem\">Создать "
+#~ "виртуальную машину</span></span>."
 
 #~ msgid ""
 #~ "Double-click on **localhost (QEMU)** to connect to the *QEMU* system of "
@@ -748,11 +784,11 @@ msgstr ""
 #~ "     1. Click **Apply**.\n"
 #~ "  1. To start the virtual machine choose\n"
 #~ "     <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">View</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Console</span></span> and then\n"
+#~ "     **View**&nbsp;▸\n"
+#~ "     **Console**</span> and then\n"
 #~ "     <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Virtual Machine</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Run</span></span>.\n"
+#~ "     **Virtual Machine**&nbsp;▸\n"
+#~ "     **Run**</span>.\n"
 #~ msgstr ""
 #~ "  1. В настройках виртуальной машины слева выберите **IDE CDROM 1** (SATA CDROM 1).\n"
 #~ "  1. Нажмите кнопку **Отключить** в правой панели.\n"
@@ -762,11 +798,11 @@ msgstr ""
 #~ "     1. Нажмите **Применить**.\n"
 #~ "  1. Чтобы запустить виртуальную машину, выберите\n"
 #~ "     < <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Вид</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Консоль</span></span>, затем\n"
+#~ "     **Вид**&nbsp;▸\n"
+#~ "     **Консоль**</span>, затем\n"
 #~ "     <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Виртуальная машина</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Запустить</span></span>.\n"
+#~ "     **Виртуальная машина**&nbsp;▸\n"
+#~ "     **Запустить**</span>.\n"
 
 #~ msgid "In *step 2*, choose:"
 #~ msgstr "На втором шаге:"
@@ -852,9 +888,6 @@ msgstr ""
 #~ msgstr ""
 #~ "Tun Sie anschließend folgendes, um einen virtuellen USB-Speicher zu "
 #~ "erstellen:"
-
-#~ msgid "Select **Storage** in the left pane."
-#~ msgstr "Wählen Sie im linken Fensterbereich **Storage** aus."
 
 #~ msgid ""
 #~ "In the right pane, change the **Bus type** to USB and click **Finish**."

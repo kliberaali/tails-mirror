@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-04-02 23:56+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"POT-Creation-Date: 2026-03-31 22:07+0000\n"
+"PO-Revision-Date: 2026-04-27 10:18+0000\n"
+"Last-Translator: Chre <tor@renaudineau.org>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -24,37 +24,26 @@ msgid "[[!meta title=\"Frequently asked questions\"]]\n"
 msgstr "[[!meta title=\"Foire aux questions\"]]\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- For hardware compatibility issues, refer to our [[known issues|support/"
-#| "known_issues]]."
 msgid ""
 "For hardware compatibility issues, refer to our [[known issues|support/"
 "known_issues]]."
 msgstr ""
-"- Pour des problèmes de compatibilité matérielle, consultez notre [[liste "
-"des problèmes connus|support/known_issues]]."
+"Pour des problèmes de compatibilité matérielle, consultez notre [[liste des "
+"problèmes connus|support/known_issues]]."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- To learn what you can do with Tails, refer to our [[documentation|doc]]."
 msgid ""
 "To learn what you can do with Tails, refer to our [[documentation|doc]]."
 msgstr ""
-"- Pour apprendre ce que vous pouvez faire avec Tails, consultez notre "
+"Pour apprendre ce que vous pouvez faire avec Tails, consultez notre "
 "[[documentation|doc]]."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- For questions related to Tor, see also to the [Tor support pages]"
-#| "(https://support.torproject.org/)."
 msgid ""
 "For questions related to Tor, see also to the [Tor support pages](https://"
 "support.torproject.org/)."
 msgstr ""
-"- Pour des questions concernant Tor, consultez également les [pages "
+"Pour des questions concernant Tor, consultez également les [pages "
 "d'assistance de Tor](https://support.torproject.org/fr/)."
 
 #. type: Plain text
@@ -91,8 +80,8 @@ msgstr ""
 
 #. type: Plain text
 msgid ""
-"See also our explanation about [[why does Tails use Tor|doc/"
-"anonymous_internet/tor/why#relationship]]."
+"See also our explanation about [[why Tails uses Tor|doc/anonymous_internet/"
+"tor/why#relationship]]."
 msgstr ""
 "Voir également notre explication de [[pourquoi Tails utilise Tor|doc/"
 "anonymous_internet/tor/why#relationship]]."
@@ -138,33 +127,28 @@ msgid "First, see the answer to the [[previous question|faq#debian]]."
 msgstr "Tout d'abord, voir la réponse à la [[question précédente|faq#debian]]."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- The rapid development cycle of Ubuntu would be too fast for Tails."
 msgid "The rapid development cycle of Ubuntu would be too fast for Tails."
-msgstr "- Le cycle de développement d'Ubuntu serait trop rapide pour Tails."
+msgstr "Le cycle de développement d'Ubuntu serait trop rapide pour Tails."
 
 #. type: Bullet: '- '
 msgid ""
-"Ubuntu adds features in ways that we find dangerous for privacy. For example "
-"Ubuntu One ([partly discontinued](http://blog.canonical.com/2014/04/02/"
-"shutting-down-ubuntu-one-file-services/))  and the [Amazon ads and data "
-"leaks](https://www.eff.org/deeplinks/2012/10/privacy-ubuntu-1210-amazon-ads-"
-"and-data-leaks)."
-msgstr ""
-"Ubuntu ajoute des fonctionnalités de telle façon que nous les trouvons "
-"dangereuses pour la vie privée. Par exemple Ubuntu One ([partiellement "
-"abandonné](http://blog.canonical.com/2014/04/02/shutting-down-ubuntu-one-"
-"file-services/)) ainsi que les [pubs Amazon et les fuites de données]"
+"Ubuntu adds features in ways that we find dangerous for privacy. For an "
+"example, see [EFF: Privacy in Ubuntu 12.10, Amazon Ads and Data Leaks]"
 "(https://www.eff.org/deeplinks/2012/10/privacy-ubuntu-1210-amazon-ads-and-"
 "data-leaks)."
+msgstr ""
+"Ubuntu ajoute des fonctionnalités que nous trouvons dangereuses pour la vie "
+"privée. Pour un exemple, voir [EFF : Vie privée dans Ubuntu 12.10, pubs "
+"Amazon et fuites de données](https://www.eff.org/deeplinks/2012/10/privacy-"
+"ubuntu-1210-amazon-ads-and-data-leaks) (en anglais)."
 
 #. type: Bullet: '- '
 msgid ""
-"Ubuntu is led by a company that takes most of the important decisions and "
-"has the power to make them happen."
+"Ubuntu is led by [[!wikipedia Canonical (company) desc=\"Canonical\"]], a "
+"for-profit corporation that takes most of the important decisions."
 msgstr ""
-"Ubuntu est dirigé par une entreprise qui prend les décisions les plus "
-"importantes et qui a le pouvoir de les faire advenir."
+"Ubuntu est géré par [[!wikipedia_fr Canonical]], une entreprise à but "
+"lucratif qui prend la plupart des décisions importantes."
 
 #. type: Bullet: '- '
 msgid ""
@@ -190,26 +174,6 @@ msgstr ""
 "n'est généralement pas le cas en dehors du nombre limité de paquets "
 "qu'Ubuntu prend officiellement en charge."
 
-#. type: Bullet: '- '
-msgid ""
-"We are actively working on improving [[AppArmor support|contribute/design/"
-"application_isolation]] in Tails; a security framework that is already used "
-"in a few Ubuntu applications."
-msgstr ""
-"Nous travaillons activement à l'amélioration de la [[prise en charge "
-"d'AppArmor|blueprint/Mandatory_Access_Control]] dans Tails ; une mesure de "
-"sécurité qui est déjà utilisée dans certaines applications d'Ubuntu."
-
-#. type: Bullet: '- '
-msgid ""
-"We are also working on adding compiler hardening options to more Debian "
-"packages included in Tails; another security feature that Ubuntu already "
-"provides."
-msgstr ""
-"Nous travaillons également à l'ajout d'options de durcissement lors de la "
-"compilation pour plus de paquets Debian inclus dans Tails ; une autre mesure "
-"de sécurité qu'Ubuntu fournit déjà."
-
 #. type: Plain text
 #, no-wrap
 msgid "<h2 id=\"gnome\">Why does Tails ship the GNOME Desktop?</h2>\n"
@@ -217,48 +181,47 @@ msgstr "<h2 id=\"gnome\">Pourquoi Tails intègre-t-il le bureau GNOME ?</h2>\n"
 
 #. type: Plain text
 msgid ""
-"We had users ask for LXDE, XFCE, MATE, KDE, and so on, but we are not going "
-"to change desktop. According to us, the main drawback of GNOME is that it "
-"requires quite a lot of resources to work properly, but it has many "
-"advantages.  The GNOME Desktop is:"
+"People have asked for Tails with LXDE, XFCE, MATE, KDE, and so on, but we "
+"are not going to use a different desktop."
 msgstr ""
-"Des personnes nous ont demandé de livrer LXDE, XFCE, MATE, KDE et autres, "
-"mais nous ne changerons pas de bureau. Pour nous, l'inconvénient majeur de "
-"GNOME est qu'il nécessite beaucoup de ressources pour fonctionner "
-"correctement, mais il a beaucoup d'avantages. Le bureau GNOME est :"
+"On nous a demandé des versions de Tails avec LXDE, XFCE, MATE, KDE, etc., "
+"mais nous n'allons pas utiliser un autre environnement de bureau."
 
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Well integrated, especially for new Linux users."
-msgid "Well integrated, especially for new Linux users."
-msgstr "- Bien intégré, spécialement pour les personnes découvrant Linux."
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Very well translated and documented."
-msgid "Very well translated and documented."
-msgstr "- Très bien traduit et documenté."
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Doing relatively good regarding accessibility features."
-msgid "Doing relatively good regarding accessibility features."
-msgstr ""
-"- Se comporte plutôt bien concernant les fonctionnalités d’accessibilité."
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Actively developed."
-msgid "Actively developed."
-msgstr "- Activement développé."
-
-#. type: Bullet: '- '
+#. type: Plain text
 msgid ""
-"Well maintained in [[Debian|faq#debian]], where it is the default desktop "
-"environment."
+"The main drawback of GNOME is that it requires quite a lot of resources, but "
+"GNOME has many advantages, especially for users who are new to Linux."
 msgstr ""
-"Bien maintenu dans [[Debian|faq#debian]], où il est l'environnement de "
-"bureau par défaut."
+"Le principal inconvénient de GNOME est qu'il nécessite beaucoup de "
+"ressources, mais GNOME présente de nombreux avantages, en particulier pour "
+"les personnes débutant sous Linux."
+
+#. type: Plain text
+msgid "The GNOME desktop is:"
+msgstr "Le bureau GNOME est :"
+
+#. type: Bullet: '- '
+msgid "Well integrated"
+msgstr "Bien intégré"
+
+#. type: Bullet: '- '
+msgid "Very well translated"
+msgstr "Très bien traduit"
+
+#. type: Bullet: '- '
+#, fuzzy
+#| msgid "Doing relatively good regarding accessibility features."
+msgid "Doing relatively well in terms of accessibility features"
+msgstr ""
+"Se comporte plutôt bien concernant les fonctionnalités d’accessibilité."
+
+#. type: Bullet: '- '
+msgid "Actively developed"
+msgstr "Activement développé"
+
+#. type: Bullet: '- '
+msgid "Well maintained in Debian, where it is the default desktop"
+msgstr "Bien maintenu dans Debian, où il est le bureau par défaut"
 
 #. type: Plain text
 msgid ""
@@ -271,12 +234,10 @@ msgstr ""
 
 #. type: Plain text
 msgid ""
-"We are not proposing several desktop environments to choose from because we "
-"want to [[limit the amount of software included in Tails|faq#new-software]]."
+"That's also why we are not going to provide more than one desktop option."
 msgstr ""
-"Nous ne proposons pas de choisir entre différents environnements de bureau "
-"car nous voulons [[limiter le nombre de logiciels inclus dans Tails|faq#new-"
-"software]]."
+"C'est aussi pour cette raison que nous ne proposerons pas plus d'une option "
+"d'environnement de bureau."
 
 #. type: Plain text
 #, no-wrap
@@ -289,7 +250,7 @@ msgid "<h2 id=\"dedicated-stick\">Do I need a USB stick dedicated to Tails?</h2>
 msgstr "<h2 id=\"dedicated-stick\">Ai-je besoin d'une clé USB dédiée à Tails ?</h2>\n"
 
 #. type: Plain text
-msgid "Yes. Tails requires a USB stick dedicated to only running Tails."
+msgid "Yes. Tails requires a USB stick dedicated to running Tails only."
 msgstr ""
 "Oui. Tails nécessite une clé USB dédiée uniquement à l'exécution de Tails."
 
@@ -454,9 +415,14 @@ msgid "<h2 id=\"integrity\">Can I verify the integrity of a Tails USB stick or D
 msgstr "<h2 id=\"integrity\">Puis-je vérifier l'intégrité d'une clé USB ou d'un DVD Tails ?</h2>\n"
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "It is impossible to verify the integrity of a Tails USB stick or DVD "
+#| "while running Tails from it. It would be like asking to someone whether "
+#| "they are lying: a true liar would always pretend to tell the truth."
 msgid ""
 "It is impossible to verify the integrity of a Tails USB stick or DVD while "
-"running Tails from it. It would be like asking to someone whether they are "
+"running Tails from it. It would be like asking someone whether they are "
 "lying: a true liar would always pretend to tell the truth."
 msgstr ""
 "Il est impossible de vérifier l'intégrité d'une clé USB ou d'un DVD Tails, "
@@ -464,19 +430,14 @@ msgstr ""
 "quelqu'un s'il ment : un vrai menteur prétendra toujours dire la vérité."
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "If you worry that your Tails might be corrupted, do a [[manual upgrade|"
-#| "upgrade]] from a trusted operating system to upgrade it to a trusted "
-#| "version of Tails."
 msgid ""
 "If you worry that your Tails might be corrupted, do a [[manual upgrade|doc/"
 "upgrade]] from a trusted operating system to upgrade it to a trusted version "
 "of Tails."
 msgstr ""
 "Si vous craignez que votre Tails puisse être corrompu, effectuez une [[mise "
-"à jour manuelle|upgrade]] à partir d'un système d'exploitation de confiance "
-"pour le mettre à jour vers une version fiable de Tails."
+"à jour manuelle|doc/upgrade]] à partir d'un système d'exploitation de "
+"confiance pour le mettre à jour vers une version fiable de Tails."
 
 #. type: Plain text
 #, no-wrap
@@ -509,8 +470,8 @@ msgstr "<!-- We might move some of this content to the Tor Browser documentation
 
 #. type: Plain text
 #, no-wrap
-msgid "<h2 id=\"javascript\">Why is JavaScript enabled by default in <span class=\"application\">Tor Browser</span>?</h2>\n"
-msgstr "<h2 id=\"javascript\">Pourquoi est-ce que JavaScript est autorisé par défaut dans le <span class=\"application\">Navigateur Tor</span> ?</h2>\n"
+msgid "<h2 id=\"javascript\">Why is JavaScript enabled by default in <i>Tor Browser</i>?</h2>\n"
+msgstr "<h2 id=\"javascript\">Pourquoi est-ce que JavaScript est autorisé par défaut dans le <i>Navigateur Tor</i> ?</h2>\n"
 
 #. type: Plain text
 msgid ""
@@ -558,13 +519,16 @@ msgstr "<p>Nous avons pour projet de permettre le stockage du niveau de sécurit
 
 #. type: Plain text
 #, no-wrap
-msgid "<h2 id=\"add-ons\">Can I install other add-ons in <span class=\"application\">Tor Browser</span>?</h2>\n"
-msgstr "<h2 id=\"add-ons\">Puis-je installer d'autres extensions dans le <span class=\"application\">Navigateur Tor</span> ?</h2>\n"
+msgid "<h2 id=\"add-ons\">Can I install other add-ons in <i>Tor Browser</i>?</h2>\n"
+msgstr "<h2 id=\"add-ons\">Puis-je installer d'autres extensions dans le <i>Navigateur Tor</i> ?</h2>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "Installing add-ons in <span class=\"application\">Tor Browser</span> might break the security built in Tails.\n"
-msgstr "Installer des extensions dans le <span class=\"application\">Navigateur Tor</span> pourrait briser la sécurité de Tails.\n"
+msgid ""
+"Installing add-ons in *Tor Browser* might break the security built into "
+"Tails."
+msgstr ""
+"Installer des extensions dans le *Navigateur Tor* pourrait briser la "
+"sécurité de Tails."
 
 #. type: Plain text
 msgid ""
@@ -597,27 +561,38 @@ msgstr ""
 "par un attaquant.\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "3. They can have bugs breaking the security offered by other add-ons\n"
+#| "and break your anonymity.\n"
 msgid ""
-"3. They can have bugs breaking the security offered by other add-ons\n"
+"3. They can have bugs that break the security offered by other add-ons\n"
 "and break your anonymity.\n"
 msgstr ""
 "3. Elles peuvent avoir des bugs brisant la sécurité offerte par d'autres extensions\n"
 "et briser votre anonymat.\n"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "4. They can break your anonymity by making your browsing behaviour\n"
+#| "distinguishable amongst other Tails users.\n"
 msgid ""
 "4. They can break your anonymity by making your browsing behaviour\n"
-"distinguishable amongst other Tails users.\n"
+"distinguishable from other Tails users.\n"
 msgstr ""
 "4. Elles peuvent briser votre anonymat en rendant votre comportement\n"
 "de navigation distinct des autres utilisateurs de Tails.\n"
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "Unless proven otherwise, no add-on, apart from the ones already included "
+#| "in Tails, have been seriously audited and should be considered safe to "
+#| "use in this context."
 msgid ""
 "Unless proven otherwise, no add-on, apart from the ones already included in "
-"Tails, have been seriously audited and should be considered safe to use in "
+"Tails, has been seriously audited and should be considered safe to use in "
 "this context."
 msgstr ""
 "À moins de prouver le contraire, aucune extension, hormis celles déjà "
@@ -630,13 +605,13 @@ msgstr ""
 msgid ""
 "<div class=\"next\">\n"
 "  <ul>\n"
-"    <li>[[Browsing the web with <span class=\"application\">Tor Browser</span>|doc/anonymous_internet/Tor_browser]]</li>\n"
+"    <li>[[Browsing the web with <i>Tor Browser</i>|doc/anonymous_internet/Tor_browser]]</li>\n"
 "  </ul>\n"
 "</div>\n"
 msgstr ""
 "<div class=\"next\">\n"
 "  <ul>\n"
-"    <li>[[Naviguer avec le <span class=\"application\">Navigateur Tor</span>|doc/anonymous_internet/Tor_browser]]</li>\n"
+"    <li>[[Naviguer avec le <i>Navigateur Tor</i>|doc/anonymous_internet/Tor_browser]]</li>\n"
 "  </ul>\n"
 "</div>\n"
 
@@ -655,16 +630,19 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "<h2 id=\"update-add-ons\">Should I manually update add-ons included in <span class=\"application\">Tor Browser</span>?</h2>\n"
-msgstr "<h2 id=\"update-add-ons\">Puis-je mettre à jour manuellement les extensions dans le <span class=\"application\">Navigateur Tor</span> ?</h2>\n"
+msgid "<h2 id=\"update-add-ons\">Should I manually update add-ons included in <i>Tor Browser</i>?</h2>\n"
+msgstr "<h2 id=\"update-add-ons\">Dois-je mettre à jour manuellement les extensions dans le <i>Navigateur Tor</i> ?</h2>\n"
 
 #. type: Plain text
 msgid "No."
 msgstr "Non."
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "Updating add-ons in *Tor Browser* might break the security built in Tails."
 msgid ""
-"Updating add-ons in *Tor Browser* might break the security built in Tails."
+"Updating add-ons in *Tor Browser* might break the security built into Tails."
 msgstr ""
 "Mettre à jour les extensions dans le *Navigateur Tor* pourrait briser la "
 "sécurité de Tails."
@@ -686,41 +664,35 @@ msgstr ""
 "identifier."
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy
+#| msgid ""
+#| "As explained in our documentation about [[the fingerprint of *Tor "
+#| "Browser* in Tails|doc/anonymous_internet/Tor_Browser#fingerprint]], Tails "
+#| "provides anonymity by making it difficult to distinguish a particular "
+#| "user amongst all the users of *Tor Browser* (either in Tails or on other "
+#| "operating systems)."
 msgid ""
-"As explained in our documentation about\n"
-"[[the fingerprint of *Tor Browser* in Tails|doc/anonymous_internet/Tor_Browser#fingerprint]], Tails provides anonymity by\n"
-"making it difficult to distinguish a particular user amongst all the users of\n"
-"<span class=\"application\">Tor Browser</span> (either in Tails or on other operating systems).\n"
+"As explained in our documentation about [[the fingerprint of *Tor Browser* "
+"in Tails|doc/anonymous_internet/Tor_Browser#fingerprint]], Tails provides "
+"anonymity by making it difficult to distinguish you from other users of *Tor "
+"Browser* (either in Tails or on other operating systems)."
 msgstr ""
-"Comme expliqué dans notre documentation à propos\n"
-"de [[l'empreinte du *Navigateur Tor* dans Tails|doc/anonymous_internet/Tor_Browser#fingerprint]], Tails assure l'anonymat en\n"
-"rendant difficile de distinguer une personne en particulier parmi toutes celles qui utilisent le\n"
-"<span class=\"application\">Navigateur Tor</span> (que ce soit dans Tails ou dans un autre système d'exploitation).\n"
+"Comme expliqué dans notre documentation à propos de [[l'empreinte du "
+"*Navigateur Tor* dans Tails|doc/anonymous_internet/"
+"Tor_Browser#fingerprint]], Tails assure l'anonymat en rendant difficile de "
+"distinguer une personne en particulier parmi toutes celles qui utilisent le "
+"*Navigateur Tor* (que ce soit dans Tails ou dans un autre système "
+"d'exploitation)."
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"So, the information retrieved by such fingerprinting websites is not harmful for\n"
-"anonymity in itself, as long as it is the same for all users of <span class=\"application\">Tor Browser</span>.\n"
+"So, the information retrieved by such fingerprinting websites is not harmful "
+"for anonymity in itself, as long as it is the same for all users of *Tor "
+"Browser*."
 msgstr ""
-"Donc, les informations récupérées par de tels sites web d'analyse d'empreinte ne sont\n"
-"pas dangereuses pour l'anonymat en soi, tant que ce sont les mêmes pour tous les utilisateurs du <span class=\"application\">Navigateur Tor</span>.\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"For example, the user-agent string of <span class=\"application\">Tor Browser</span> includes\n"
-"<em>Windows NT</em> but this value preserves your anonymity even if\n"
-"you run Windows NT. On the other hand, changing this value makes you distinguishable from\n"
-"other users of <span class=\"application\">Tor Browser</span> and, as a\n"
-"consequence, weakens your anonymity.\n"
-msgstr ""
-"Par exemple, la chaîne user-agent du <span class=\"application\">Navigateur Tor</span> contient\n"
-"<em>Windows NT</em> mais cette valeur préserve votre anonymat même si\n"
-"vous utilisez Windows NT. En revanche, changer cette valeur vous distingue des\n"
-"autres personnes utilisant le <span class=\"application\">Navigateur Tor</span> et, en\n"
-"conséquence, affaiblit votre anonymat.\n"
+"Donc, les informations récupérées par de tels sites web d'analyse "
+"d'empreinte ne sont pas dangereuses pour l'anonymat en soi, tant que ce sont "
+"les mêmes pour toutes les personnes utilisant le *Navigateur Tor*."
 
 #. type: Plain text
 msgid ""
@@ -753,6 +725,11 @@ msgstr ""
 "connaître et l'origine et la destination de la connexion."
 
 #. type: Plain text
+#, no-wrap
+msgid "[[!img doc/anonymous_internet/tor/tor.png link=\"no\" class=\"svg\" alt=\"A Tor connection goes through 3 relays with the last one establishing the actual connection to the final destination\"]]\n"
+msgstr ""
+
+#. type: Plain text
 msgid ""
 "Unlike Tor, VPNs don't provide strong anonymity because the VPN provider can "
 "see both where you are connecting from and where you are connecting to."
@@ -760,6 +737,11 @@ msgstr ""
 "À la différence de Tor, les VPN ne fournissent pas un fort anonymat car les "
 "personnes administrant les VPN peuvent connaître d'où vous vous connectez et "
 "où vous vous connectez."
+
+#. type: Plain text
+#, no-wrap
+msgid "[[!img doc/anonymous_internet/tor/vpn.png link=\"no\" class=\"svg\" alt=\"A VPN connection goes through a single relay\"]]\n"
+msgstr ""
 
 #. type: Plain text
 msgid ""
@@ -770,67 +752,37 @@ msgstr ""
 "certaines situations où un anonymat fort n'est pas nécessaire, par exemple :"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- To access websites that block Tor or can only be accessed from a given "
-#| "country"
 msgid ""
 "To access websites that block Tor or can only be accessed from a given "
 "country"
 msgstr ""
-"- Pour accéder à des sites web qui bloquent Tor ou qui sont seulement "
+"Pour accéder à des sites web qui bloquent Tor ou qui sont seulement "
 "accessibles depuis un pays donné"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- To use videoconferencing tools like *Jitsi* or *Zoom*"
 msgid "To use videoconferencing tools like *Jitsi* or *Zoom*"
-msgstr "- Pour utiliser des outils de visioconférence comme *Jitsi* ou *Zoom*"
+msgstr "Pour utiliser des outils de visioconférence comme *Jitsi* ou *Zoom*"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- To access private VPN services like intranets or share folders"
 msgid "To access private VPN services like intranets or share folders"
 msgstr ""
-"- Pour accéder à des services VPN privés comme des intranets ou des dossiers "
+"Pour accéder à des services VPN privés comme des intranets ou des dossiers "
 "partagés"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- To browse the Internet at higher speeds than Tor"
 msgid "To browse the Internet at higher speeds than Tor"
-msgstr ""
-"- Pour naviguer sur Internet à des vitesses supérieures à celles de Tor"
+msgstr "Pour naviguer sur Internet à des vitesses supérieures à celles de Tor"
 
 #. type: Plain text
-msgid "We are now considering adding VPN support to Tails, either:"
-msgstr ""
-"Nous envisageons désormais d'ajouter la prise en charge des VPN à Tails :"
-
-#. type: Bullet: '- '
+#, no-wrap
 msgid ""
-"By adding another browser that would use a VPN instead of Tor.  ([[!"
-"tails_ticket 19465]] or [[!tails_ticket 19942]])"
+"In the future, we want to add another browser in Tails that would use a VPN\n"
+"instead of Tor. See our [[!tails_blueprint desc=\"blueprint on VPN support\"\n"
+"VPN-support]].\n"
 msgstr ""
-"Soit en ajoutant un autre navigateur qui utiliserait un VPN à la place de "
-"Tor.  ([[!tails_ticket 19465]] ou [[!tails_ticket 19942]])"
-
-#. type: Bullet: '- '
-msgid ""
-"By giving the option to use a VPN instead of Tor for the whole system and "
-"still having Tor Browser to use Tor only ([[!tails_ticket 19901]])"
-msgstr ""
-"Soit en donnant la possibilité d'utiliser un VPN à la place de Tor pour "
-"l'ensemble du système et en conservant le Navigateur Tor pour utiliser "
-"uniquement Tor ([[!tails_ticket 19901]])"
-
-#. type: Plain text
-msgid ""
-"For more information, see our [[!tails_blueprint desc=\"blueprint on VPN "
-"support\" VPN-support]]."
-msgstr ""
-"Pour plus d'informations, voir notre [[!tails_blueprint desc=\"ébauche sur "
-"la prise en charge de VPN\" VPN-support]]."
+"À l'avenir, nous voulons ajouter un autre navigateur dans Tails qui utiliserait un VPN\n"
+"au lieu de Tor. Voir notre [[!tails_blueprint desc=\"blueprint sur la prise en charge de VPN\"\n"
+"VPN-support]].\n"
 
 #. type: Plain text
 #, no-wrap
@@ -870,12 +822,17 @@ msgid "<h2 id=\"htp\">Why does Tails automatically connect to websites when star
 msgstr "<h2 id=\"htp\">Pourquoi Tails se connecte-t-il automatiquement à des sites web au démarrage ?</h2>\n"
 
 #. type: Plain text
-msgid "The clock of the computer needs to be set at the correct time to both:"
+#, fuzzy
+#| msgid ""
+#| "The clock of the computer needs to be set at the correct time to both:"
+msgid "The clock of the computer needs to be set at the correct time for both:"
 msgstr ""
 "L'horloge de l'ordinateur a besoin d'être à la bonne heure pour à la fois :"
 
 #. type: Bullet: '1. '
-msgid "Be able to connect to the Tor network in the first place"
+#, fuzzy
+#| msgid "Be able to connect to the Tor network in the first place"
+msgid "Being able to connect to the Tor network."
 msgstr "Être capable de se connecter au réseau Tor en premier lieu"
 
 #. type: Plain text
@@ -890,15 +847,21 @@ msgstr ""
 "   [[manuellement|doc/anonymous_internet/tor/troubleshoot#clock]].\n"
 
 #. type: Bullet: '2. '
-msgid "Protect your anonymity while using Tor"
+#, fuzzy
+#| msgid "Protect your anonymity while using Tor"
+msgid "Protecting your anonymity while using Tor."
 msgstr "Protéger votre anonymat lors de l'utilisation de Tor"
 
 #. type: Plain text
-#, no-wrap
+#, fuzzy, no-wrap
+#| msgid ""
+#| "   The computer clock is fixed a second time, precisely, to prevent a website\n"
+#| "   from identifying you by analyzing minor differences of your computer clock\n"
+#| "   with the correct time.\n"
 msgid ""
 "   The computer clock is fixed a second time, precisely, to prevent a website\n"
-"   from identifying you by analyzing minor differences of your computer clock\n"
-"   with the correct time.\n"
+"   from identifying you by analyzing minor differences between your computer clock\n"
+"   and the correct time.\n"
 msgstr ""
 "   L'horloge de l'ordinateur est corrigée une deuxième fois, précisément, pour éviter qu'un site web\n"
 "   vous identifie en analysant les petites différences de l'horloge de votre l'ordinateur\n"
@@ -999,34 +962,34 @@ msgstr ""
 
 #. type: Plain text
 msgid ""
-"First of all, make sure that this software is already available in Debian, "
-"as this is a requirement to be included in Tails. Adding to Tails software "
-"which is not in Debian imply an additional workload that could compromise "
-"the sustainability of the project. On top of that, being in Debian brings "
-"many advantages:"
+"First, make sure that this software is already available in Debian, as this "
+"is a requirement to be included in Tails."
 msgstr ""
-"Tout d'abord, vérifiez que ce logiciel est déjà disponible dans Debian, car "
-"c'est une condition nécessaire pour être inclus dans Tails. Ajouter à Tails "
-"un logiciel qui n'est pas dans Debian implique une somme de travail "
-"supplémentaire qui pourrait compromettre la durabilité du projet. De plus, "
-"être dans Debian ajoute de nombreux avantages :"
+"Tout d'abord, assurez-vous que le logiciel est déjà disponible pour Debian, "
+"c'est un pré-requis pour qu'il soit inclus dans Tails."
+
+#. type: Plain text
+msgid ""
+"Adding to Tails software that is not in Debian implies extra work that could "
+"compromise the sustainability of the project."
+msgstr ""
+"Ajouter un logiciel dans Tails qui n'est pas dans Debian implique du travail "
+"supplémentaire qui pourrait compromettre la viabilité du projet."
+
+#. type: Plain text
+msgid "Being in Debian brings many advantages:"
+msgstr "Être dans Debian apporte de nombreux avantages :"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- It is included in the Debian process for security updates and new "
-#| "versions."
 msgid ""
 "It is included in the Debian process for security updates and new versions."
 msgstr ""
-"- Être inclus dans le processus de mises à jour de sécurité et de nouvelles "
+"Être inclus dans le processus de mises à jour de sécurité et de nouvelles "
 "versions de Debian."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- It is authenticated using OpenPGP signatures."
 msgid "It is authenticated using OpenPGP signatures."
-msgstr "- Être authentifié via des signatures OpenPGP."
+msgstr "Être authentifié via des signatures OpenPGP."
 
 #. type: Bullet: '- '
 msgid ""
@@ -1037,10 +1000,15 @@ msgstr ""
 "dérivés, incluant Ubuntu."
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "To check whether a software is in Debian, search for it on <https://"
+#| "packages.debian.org/>. If it is not yet available in Debian, you should "
+#| "ask its developers why it is not the case yet."
 msgid ""
-"To check whether a software is in Debian, search for it on <https://"
-"packages.debian.org/>. If it is not yet available in Debian, you should ask "
-"its developers why it is not the case yet."
+"To check whether some software is in Debian, search for it on <https://"
+"packages.debian.org/>. If it is not yet available in Debian, ask its "
+"developers why it is not the case yet."
 msgstr ""
 "Pour vérifier si un logiciel est dans Debian, cherchez-le sur <https://"
 "packages.debian.org/>. S'il n'est pas encore inclus dans Debian, vous "
@@ -1067,25 +1035,19 @@ msgstr ""
 "l'être :"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- We try to limit the growth of the images and automatic upgrades."
 msgid "We try to limit the growth of the images and automatic upgrades."
 msgstr ""
-"- Nous essayons de limiter la taille des images et des mises à jour "
+"Nous essayons de limiter la taille des images et des mises à jour "
 "automatiques."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- More software implies more security issues."
 msgid "More software implies more security issues."
-msgstr "- Plus de logiciels implique plus de problèmes de sécurité."
+msgstr "Plus de logiciels implique plus de problèmes de sécurité."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- We avoid proposing several options to accomplish the same task."
 msgid "We avoid proposing several options to accomplish the same task."
 msgstr ""
-"- Nous évitons de proposer plusieurs options pour accomplir la même tâche."
+"Nous évitons de proposer plusieurs options pour accomplir la même tâche."
 
 #. type: Bullet: '- '
 msgid ""
@@ -1112,28 +1074,20 @@ msgstr ""
 "Voici quelques logiciels que l'on nous demande souvent d'inclure dans Tails :"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **monero**: not in Debian ([[!tails_ticket 17823]])"
 msgid "**monero**: not in Debian ([[!tails_ticket 17823]])"
-msgstr "- **monero** : pas dans Debian ([[!tails_ticket 17823]])"
+msgstr "**monero** : pas dans Debian ([[!tails_ticket 17823]])"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **bitmessage**: not in Debian"
 msgid "**bitmessage**: not in Debian"
-msgstr "- **bitmessage** : pas dans Debian"
+msgstr "**bitmessage** : pas dans Debian"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **retroshare**: not in Debian"
 msgid "**retroshare**: not in Debian"
-msgstr "- **retroshare** : pas dans Debian"
+msgstr "**retroshare** : pas dans Debian"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **rar/unrar**: not [[Free Software|doc/about/license]]"
 msgid "**rar/unrar**: not [[Free Software|doc/about/license]]"
-msgstr "- **rar/unrar** : pas un [[logiciel libre|doc/about/license]]"
+msgstr "**rar/unrar** : pas un [[logiciel libre|doc/about/license]]"
 
 #. type: Plain text
 #, no-wrap
@@ -1175,10 +1129,8 @@ msgid "Current alternatives:"
 msgstr "Alternatives actuelles :"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **Signal**"
 msgid "**Signal**"
-msgstr "- **Signal**"
+msgstr "**Signal**"
 
 #. type: Plain text
 #, no-wrap
@@ -1203,10 +1155,8 @@ msgstr ""
 "  `signal-cli`](https://0xacab.org/about.privacy/messengers-on-tails-os/-/wikis/Signal/Registration-and-Provisioning-via-signal-cli) (en anglais).\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **WhatsApp**"
 msgid "**WhatsApp**"
-msgstr "- **WhatsApp**"
+msgstr "**WhatsApp**"
 
 #. type: Plain text
 #, no-wrap
@@ -1220,10 +1170,8 @@ msgstr ""
 "  futur.\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **Telegram Web**"
 msgid "**Telegram Web**"
-msgstr "- **Telegram Web**"
+msgstr "**Telegram Web**"
 
 #. type: Plain text
 #, no-wrap
@@ -1267,13 +1215,11 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"  The Tor Project is working on [supporting UDP traffic over\n"
-"  Tor](https://gitlab.torproject.org/tpo/core/torspec/-/issues/73), which\n"
-"  should remove this limitation.\n"
+"  To remove this limitation, the Tor Project is working on [supporting UDP traffic over\n"
+"  Tor](https://spec.torproject.org/proposals/339-udp-over-tor.html).\n"
 msgstr ""
-"  Le Projet Tor travaille sur le [support du trafic UDP à travers\n"
-"  Tor](https://gitlab.torproject.org/tpo/core/torspec/-/issues/73), ce qui\n"
-"  devrait enlever cette limitation.\n"
+"  Pour enlever cette limitation, le Projet Tor travaille sur le [support du trafic UDP à travers\n"
+"  Tor](https://spec.torproject.org/proposals/339-udp-over-tor.html).\n"
 
 #. type: Bullet: '- '
 msgid ""
@@ -1320,7 +1266,9 @@ msgstr ""
 "le fasse à l'avenir."
 
 #. type: Plain text
-msgid "The problem with using BitTorrent over Tor is double:"
+#, fuzzy
+#| msgid "The problem with using BitTorrent over Tor is double:"
+msgid "There are 2 problems with using BitTorrent over Tor:"
 msgstr "Le problème de l'utilisation de BitTorrent via Tor est double :"
 
 #. type: Bullet: '- '
@@ -1338,45 +1286,6 @@ msgid ""
 msgstr ""
 "Cela nuit au réseau, voir : <https://blog.torproject.org/why-tor-slow-and-"
 "what-were-going-do-about-it>."
-
-#. type: Plain text
-#, no-wrap
-msgid "<h2 id=\"youtube\">Can I download videos from websites?</h2>\n"
-msgstr "<h2 id=\"youtube\">Puis-je télécharger des vidéos depuis des sites web ?</h2>\n"
-
-#. type: Plain text
-msgid ""
-"You can install `youtube-dl` as [[Additional Software|doc/persistent_storage/"
-"additional_software]]. *youtube-dl* allows downloading videos from more than "
-"[700 websites](https://github.com/rg3/youtube-dl/blob/master/docs/"
-"supportedsites.md)."
-msgstr ""
-"Vous pouvez installer `youtube-dl` comme [[logiciel supplémentaire|doc/"
-"persistent_storage/additional_software]]. *youtube-dl* permet de télécharger "
-"des vidéos depuis plus de [700 sites web](https://github.com/rg3/youtube-dl/"
-"blob/master/docs/supportedsites.md)."
-
-#. type: Plain text
-msgid ""
-"For example, to download a YouTube video, execute the following command in a "
-"terminal:"
-msgstr ""
-"Par exemple, pour télécharger une vidéo YouTube, exécutez la commande "
-"suivante dans un terminal :"
-
-#. type: Plain text
-#, no-wrap
-msgid "<p class=\"command\">torsocks youtube-dl \"https://www.youtube.com/watch?v=JWII85UlzKw\"</p>\n"
-msgstr "<p class=\"command\">torsocks youtube-dl \"https://www.youtube.com/watch?v=Mnrn3y-Qbyk\"</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"For more information, refer to the official\n"
-"[<span class=\"application\">youtube-dl</span> website](https://ytdl-org.github.io/youtube-dl/index.html).\n"
-msgstr ""
-"Pour plus d'information, consultez le [site web\n"
-"officiel de <span class=\"application\">youtube-dl</span>](https://ytdl-org.github.io/youtube-dl/index.html) (en anglais).\n"
 
 #. type: Plain text
 #, no-wrap
@@ -1410,13 +1319,13 @@ msgstr "<h2 id=\"antivirus\">Tails a-t-il besoin d'un antivirus ?</h2>\n"
 #. type: Plain text
 msgid ""
 "No, as other Linux systems, Tails doesn't require an antivirus to protect "
-"itself from most malwares, such as viruses, trojans, and worms. There are "
+"itself from most malware, such as viruses, trojans, and worms. There are "
 "various reasons why Linux operating systems generally don't need antivirus "
-"softwares, including the permission design of Linux systems."
+"software, including the permission design of Linux systems."
 msgstr ""
-"Non, comme d'autres systèmes Linux, Tails ne nécessite pas d'antivirus pour "
-"se protéger de la plupart des logiciels malveillants, comme les virus, les "
-"chevaux de Troie et les vers. Il y a plusieurs raisons au fait que les "
+"Non, comme les autres systèmes Linux, Tails ne nécessite pas d'antivirus "
+"pour se protéger de la plupart des logiciels malveillants, comme les virus, "
+"les chevaux de Troie et les vers. Il y a plusieurs raisons au fait que les "
 "systèmes d'exploitation Linux ne nécessitent généralement pas d'antivirus, "
 "notamment la conception des permissions dans les systèmes Linux."
 
@@ -1434,8 +1343,8 @@ msgid "<h2 id=\"old-software\">Why does Tails include old versions of software?<
 msgstr "<h2 id=\"older-version\">Pourquoi Tails inclut-il d'anciennes versions de certains logiciels ?</h2>\n"
 
 #. type: Plain text
-msgid "The Tails 6 series is based on Debian 12 (Bookworm)."
-msgstr "La série Tails 6 est basée sur Debian 12 (Bookworm)."
+msgid "The Tails 7 series is based on Debian 13 (Trixie)."
+msgstr "La série Tails 7 est basée sur Debian 13 (Trixie)."
 
 #. type: Plain text
 msgid ""
@@ -1467,6 +1376,137 @@ msgid ""
 msgstr ""
 "Vous pouvez voir quelle version d'un paquet logiciel est disponible dans "
 "chaque version de Debian sur <https://packages.debian.org/>."
+
+#~ msgid "We are now considering adding VPN support to Tails, either:"
+#~ msgstr ""
+#~ "Nous envisageons désormais d'ajouter la prise en charge des VPN à Tails :"
+
+#~ msgid ""
+#~ "By adding another browser that would use a VPN instead of Tor.  ([[!"
+#~ "tails_ticket 19465]] or [[!tails_ticket 19942]])"
+#~ msgstr ""
+#~ "Soit en ajoutant un autre navigateur qui utiliserait un VPN à la place de "
+#~ "Tor.  ([[!tails_ticket 19465]] ou [[!tails_ticket 19942]])"
+
+#~ msgid ""
+#~ "By giving the option to use a VPN instead of Tor for the whole system and "
+#~ "still having Tor Browser to use Tor only ([[!tails_ticket 19901]])"
+#~ msgstr ""
+#~ "Soit en donnant la possibilité d'utiliser un VPN à la place de Tor pour "
+#~ "l'ensemble du système et en conservant le Navigateur Tor pour utiliser "
+#~ "uniquement Tor ([[!tails_ticket 19901]])"
+
+#~ msgid ""
+#~ "Ubuntu is led by a company that takes most of the important decisions and "
+#~ "has the power to make them happen."
+#~ msgstr ""
+#~ "Ubuntu est dirigé par une entreprise qui prend les décisions les plus "
+#~ "importantes et qui a le pouvoir de les faire advenir."
+
+#~ msgid ""
+#~ "We are actively working on improving [[AppArmor support|contribute/design/"
+#~ "application_isolation]] in Tails; a security framework that is already "
+#~ "used in a few Ubuntu applications."
+#~ msgstr ""
+#~ "Nous travaillons activement à l'amélioration de la [[prise en charge "
+#~ "d'AppArmor|blueprint/Mandatory_Access_Control]] dans Tails ; une mesure "
+#~ "de sécurité qui est déjà utilisée dans certaines applications d'Ubuntu."
+
+#~ msgid ""
+#~ "We are also working on adding compiler hardening options to more Debian "
+#~ "packages included in Tails; another security feature that Ubuntu already "
+#~ "provides."
+#~ msgstr ""
+#~ "Nous travaillons également à l'ajout d'options de durcissement lors de la "
+#~ "compilation pour plus de paquets Debian inclus dans Tails ; une autre "
+#~ "mesure de sécurité qu'Ubuntu fournit déjà."
+
+#~ msgid ""
+#~ "We had users ask for LXDE, XFCE, MATE, KDE, and so on, but we are not "
+#~ "going to change desktop. According to us, the main drawback of GNOME is "
+#~ "that it requires quite a lot of resources to work properly, but it has "
+#~ "many advantages.  The GNOME Desktop is:"
+#~ msgstr ""
+#~ "Des personnes nous ont demandé de livrer LXDE, XFCE, MATE, KDE et autres, "
+#~ "mais nous ne changerons pas de bureau. Pour nous, l'inconvénient majeur "
+#~ "de GNOME est qu'il nécessite beaucoup de ressources pour fonctionner "
+#~ "correctement, mais il a beaucoup d'avantages. Le bureau GNOME est :"
+
+#~ msgid "Well integrated, especially for new Linux users."
+#~ msgstr "Bien intégré, spécialement pour les personnes découvrant Linux."
+
+#~ msgid ""
+#~ "We are not proposing several desktop environments to choose from because "
+#~ "we want to [[limit the amount of software included in Tails|faq#new-"
+#~ "software]]."
+#~ msgstr ""
+#~ "Nous ne proposons pas de choisir entre différents environnements de "
+#~ "bureau car nous voulons [[limiter le nombre de logiciels inclus dans "
+#~ "Tails|faq#new-software]]."
+
+#, no-wrap
+#~ msgid ""
+#~ "For example, the user-agent string of *Tor Browser* includes\n"
+#~ "<em>Windows NT</em> but this value preserves your anonymity even if\n"
+#~ "you run Windows NT. On the other hand, changing this value makes you distinguishable from\n"
+#~ "other users of *Tor Browser* and, as a\n"
+#~ "consequence, weakens your anonymity.\n"
+#~ msgstr ""
+#~ "Par exemple, la chaîne user-agent du *Navigateur Tor* contient\n"
+#~ "<em>Windows NT</em> mais cette valeur préserve votre anonymat même si\n"
+#~ "vous utilisez Windows NT. En revanche, changer cette valeur vous distingue des\n"
+#~ "autres personnes utilisant le *Navigateur Tor* et, en\n"
+#~ "conséquence, affaiblit votre anonymat.\n"
+
+#~ msgid ""
+#~ "First of all, make sure that this software is already available in "
+#~ "Debian, as this is a requirement to be included in Tails. Adding to Tails "
+#~ "software which is not in Debian imply an additional workload that could "
+#~ "compromise the sustainability of the project. On top of that, being in "
+#~ "Debian brings many advantages:"
+#~ msgstr ""
+#~ "Tout d'abord, vérifiez que ce logiciel est déjà disponible dans Debian, "
+#~ "car c'est une condition nécessaire pour être inclus dans Tails. Ajouter à "
+#~ "Tails un logiciel qui n'est pas dans Debian implique une somme de travail "
+#~ "supplémentaire qui pourrait compromettre la durabilité du projet. De "
+#~ "plus, être dans Debian ajoute de nombreux avantages :"
+
+#, no-wrap
+#~ msgid "<h2 id=\"youtube\">Can I download videos from websites?</h2>\n"
+#~ msgstr "<h2 id=\"youtube\">Puis-je télécharger des vidéos depuis des sites web ?</h2>\n"
+
+#~ msgid ""
+#~ "You can install `youtube-dl` as [[Additional Software|doc/"
+#~ "persistent_storage/additional_software]]. *youtube-dl* allows downloading "
+#~ "videos from more than [700 websites](https://github.com/rg3/youtube-dl/"
+#~ "blob/master/docs/supportedsites.md)."
+#~ msgstr ""
+#~ "Vous pouvez installer `youtube-dl` comme [[logiciel supplémentaire|doc/"
+#~ "persistent_storage/additional_software]]. *youtube-dl* permet de "
+#~ "télécharger des vidéos depuis plus de [700 sites web](https://github.com/"
+#~ "rg3/youtube-dl/blob/master/docs/supportedsites.md)."
+
+#~ msgid ""
+#~ "For example, to download a YouTube video, execute the following command "
+#~ "in a terminal:"
+#~ msgstr ""
+#~ "Par exemple, pour télécharger une vidéo YouTube, exécutez la commande "
+#~ "suivante dans un terminal :"
+
+#, no-wrap
+#~ msgid "<p class=\"command\">torsocks youtube-dl \"https://www.youtube.com/watch?v=JWII85UlzKw\"</p>\n"
+#~ msgstr "<p class=\"command\">torsocks youtube-dl \"https://www.youtube.com/watch?v=Mnrn3y-Qbyk\"</p>\n"
+
+#~ msgid ""
+#~ "For more information, refer to the official [*youtube-dl* website]"
+#~ "(https://ytdl-org.github.io/youtube-dl/index.html)."
+#~ msgstr ""
+#~ "Pour plus d'information, consultez le [site web officiel de *youtube-dl*]"
+#~ "(https://ytdl-org.github.io/youtube-dl/index.html) (en anglais)."
+
+#, no-wrap
+#~ msgid "Installing add-ons in <span class=\"application\">Tor Browser</span> might break the security built in Tails.\n"
+#~ msgstr "Installer des extensions dans le <span class=\"application\">Navigateur Tor</span> pourrait briser la sécurité de Tails.\n"
 
 #, no-wrap
 #~ msgid ""

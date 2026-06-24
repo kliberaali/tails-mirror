@@ -6,9 +6,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-11-16 12:26+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"POT-Creation-Date: 2026-01-22 08:55+0000\n"
+"PO-Revision-Date: 2026-03-14 10:41+0000\n"
+"Last-Translator: Cleverson Candido <optimuspraimu@gmail.com>\n"
 "Language-Team: Spanish <https://translate.tails.net/projects/tails/"
 "first_stepsindex/es/>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -25,8 +25,10 @@ msgstr "[[!meta title=\"¿Cómo puedo confiar en Tails?\"]]\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!meta stylesheet=\"donate/testimonials.inline\" rel=\"stylesheet\" title=\"\"]]\n"
-msgstr "[[!meta stylesheet=\"donate/testimonials.inline\" rel=\"stylesheet\" title=\"\"]]\n"
+msgid "[[!meta stylesheet=\"doc/about/trust/testimonials.inline\" rel=\"stylesheet\" title=\"\"]]\n"
+msgstr ""
+"[[!meta stylesheet=\"doc/about/trust/testimonials.inline\" rel=\"stylesheet\""
+" title=\"\"]]\n"
 
 #. type: Plain text
 #, fuzzy
@@ -52,10 +54,8 @@ msgid "We think that Tails is a trustworthy project because:"
 msgstr "Creemos que Tails es un proyecto confiable porque:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **Our work is public**"
 msgid "**Our work is public**"
-msgstr "- **Nuestro trabajo es público**"
+msgstr "**Nuestro trabajo es público**"
 
 #. type: Bullet: '  - '
 msgid ""
@@ -65,6 +65,12 @@ msgstr ""
 "Tails es [[Software gratuito|about/license]] y los investigadores de "
 "seguridad pueden examinar nuestro [[!tails_gitlab tails/tails desc=\"código "
 "fuente\"]]."
+
+#. type: Bullet: '  - '
+msgid ""
+"Tails is [[audited by independent security researchers|security#audits]] and "
+"we publish the results of these audits."
+msgstr ""
 
 #. type: Bullet: '  - '
 msgid ""
@@ -88,10 +94,8 @@ msgstr ""
 "diseño|contribute/design]]."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **Tails is based on Tor and Debian**"
 msgid "**Tails is based on Tor and Debian**"
-msgstr "- **Tails está basado en Tor y Debian**"
+msgstr "**Tails está basado en Tor y Debian**"
 
 #. type: Plain text
 #, fuzzy, no-wrap
@@ -110,6 +114,8 @@ msgid ""
 "[Debian](https://debian.org/) is the Linux distribution with the most "
 "derivatives, including Ubuntu."
 msgstr ""
+"[Debian](https://debian.org/) es la distribución Linux con más derivados, "
+"incluido Ubuntu."
 
 #. type: Plain text
 #, no-wrap
@@ -131,6 +137,7 @@ msgstr ""
 #. type: Bullet: '  * '
 msgid "[Tor](https://torproject.org/) is the best anonymity network available."
 msgstr ""
+"[Tor](https://torproject.org/es/) es la mejor red de anonimato disponible."
 
 #. type: Plain text
 #, no-wrap
@@ -154,10 +161,8 @@ msgid ""
 msgstr "[Tor](https://torproject.org/) es la mejor red de anonimato disponible. Tor se ha asociado con las principales instituciones de investigación y ha sido objeto de una intensa investigación académica. Tor ha recibido premios de instituciones como la [EFF](https://www.eff.org/awards/pioneer/2012) y la [Free Software Foundation](https://www.fsf.org/news/2010-free-software-awards-announced). Incluso la NSA calificó a Tor como \"[el Rey del Anonimato en Internet de alta seguridad y baja latencia](https://www.theguardian.com/world/interactive/2013/oct/04/tor-high-secure-internet-anonymity).\""
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **Our downloads are verifiable**"
 msgid "**Our downloads are verifiable**"
-msgstr "- **Nuestras descargas son verificables**"
+msgstr "**Nuestras descargas son verificables**"
 
 #. type: Plain text
 #, no-wrap
@@ -167,16 +172,6 @@ msgid ""
 msgstr ""
 "  Asegurarnos de que nuestros usuarios realmente estén descargando una versión no modificada de\n"
 "  nuestro trabajo también es fundamental para la confianza y la seguridad:\n"
-
-#. type: Bullet: '  * '
-msgid ""
-"Our downloads are [[reproducible|contribute/build/reproducible]] to make "
-"sure that the process of building the downloads from our source code was not "
-"altered by our own infrastructure."
-msgstr ""
-"Nuestras descargas son [[reproducibles|contribute/build/reproducible]] para "
-"asegurarnos de que el proceso de construcción de las descargas a partir de "
-"nuestro código fuente no ha sido alterado por nuestra propia infraestructura."
 
 #. type: Bullet: '  * '
 msgid ""
@@ -190,28 +185,40 @@ msgstr ""
 
 #. type: Bullet: '  * '
 msgid ""
+"Our downloads are [[reproducible|contribute/build/reproducible]] to make "
+"sure that the process of building the downloads from our source code was not "
+"altered by our own infrastructure."
+msgstr ""
+"Nuestras descargas son [[reproducibles|contribute/build/reproducible]] para "
+"asegurarnos de que el proceso de construcción de las descargas a partir de "
+"nuestro código fuente no ha sido alterado por nuestra propia infraestructura."
+
+#. type: Bullet: '  * '
+msgid ""
 "However, Tails, like Debian, includes closed source binary firmware in order "
 "to work on as much hardware as possible."
 msgstr ""
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- **Tails is recommended by renown and diverse people and organizations**"
 msgid "**Tails is recommended by renown and diverse people and organizations**"
 msgstr ""
-"- **Tails es recomendado por personas y organizaciones reconocidas y "
-"diversas**"
+"**Tails es recomendado por personas y organizaciones reconocidas y diversas**"
 
 #. type: Plain text
 #, no-wrap
-msgid "  See also our list of [[sponsors]].\n"
-msgstr "  Mira nuestra lista de [[patrocinadores|sponsors]].\n"
+msgid "  See also our list of [[supporters|https://www.torproject.org/about/supporters/]].\n"
+msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!inline pages=\"donate/testimonials.inline\" raw=\"yes\" sort=\"age\"]]\n"
-msgstr "[[!inline pages=\"donate/testimonials.inline.es\" raw=\"yes\" sort=\"age\"]]\n"
+msgid "[[!inline pages=\"doc/about/trust/testimonials.inline\" raw=\"yes\" sort=\"age\"]]\n"
+msgstr ""
+"[[!inline pages=\"doc/about/trust/testimonials.inline.es\" raw=\"yes\" sort="
+"\"age\"]]\n"
+
+#, no-wrap
+#~ msgid "  See also our list of [[sponsors]].\n"
+#~ msgstr "  Mira nuestra lista de [[patrocinadores|sponsors]].\n"
 
 #~ msgid ""
 #~ "[Debian](https://debian.org/) is one of the oldest Linux distributions "

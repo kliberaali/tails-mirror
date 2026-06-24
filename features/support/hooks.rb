@@ -32,6 +32,10 @@ AfterConfiguration do |config|
     # Features not using snapshots but using large amounts of scratch
     # space for other reasons:
     'features/untrusted_partitions.feature',
+    # flatpak.feature uses its own tree of snapshots which are
+    # temporary, so running them early will minimize its impact on
+    # peak space usage
+    'features/flatpak.feature',
     # Features using temporary snapshots:
     'features/root_access_control.feature',
     'features/time_syncing.feature',
@@ -91,6 +95,10 @@ AfterConfiguration do |config|
     # BTW, upstream renamed the module to skiptrace five years ago but
     # hasn't done any release since then.
     require 'bindex'
+  end
+
+  unless KEEP_SNAPSHOTS
+    FileUtils.rm_f('/var/lib/libvirt/qemu/nvram/TailsToaster_VARS.fd')
   end
 end
 
@@ -304,6 +312,7 @@ Before('@product') do |scenario|
             else
               Screen.new
             end
+  @real_tor = config_bool('DISABLE_CHUTNEY')
   # English will be assumed if this is not overridden
   $language = ''
   $lang_code = ''
@@ -366,6 +375,15 @@ After('@product') do |scenario|
       record_scenario_skipped(scenario)
     elsif [ChutneyBootstrapFailure, TorBootstrapFailure, TimeSyncingError].any? \
           { |c| scenario.exception.is_a?(c) }
+      if scenario.exception.is_a?(ChutneyBootstrapFailure)
+        # If Chutney fails to bootstrap all tests using the network
+        # will fail, so let's signal to Cucumber that we want to quit
+        # early. We do it using the same mechanism that is used by
+        # Cucumber's --fail-fast option (see the fail_fast formatter,
+        # /usr/lib/ruby/vendor_ruby/cucumber/formatter/fail_fast.rb)
+        # to quit before running the next scenario.
+        Cucumber.wants_to_quit = true
+      end
       if File.exist?("#{$config['TMPDIR']}/chutney-data")
         chutney_artifact_dir = "#{ARTIFACTS_DIR}/chutney-data"
         chutney_scenario_symlink = "#{ARTIFACTS_DIR}/" + sanitize_filename(

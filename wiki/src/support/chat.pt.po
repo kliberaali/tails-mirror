@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-07-30 20:59+0000\n"
+"POT-Creation-Date: 2026-02-04 23:28+0000\n"
 "PO-Revision-Date: 2021-02-03 17:43+0000\n"
 "Last-Translator: LucasPB <lucasperonicobarbotin@protonmail.com>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,44 +18,30 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
 "X-Generator: Weblate 3.11.3\n"
 
-#. type: Plain text
-#, no-wrap
-msgid "[[!meta title=\"Chat\"]]\n"
+#. type: Content of: outside any tag (error?)
+#, fuzzy
+#| msgid "[[!meta title=\"Chat\"]]\n"
+msgid "[[!meta title=\"Tor users chat room\"]]"
 msgstr "[[!meta title=\"Bate papo\"]]\n"
 
-#. type: Plain text
-msgid "Join our XMPP chat room to ask questions about Tails."
-msgstr ""
-
-#. type: Plain text
+#. type: Content of: <p>
 msgid ""
-"To do so, you need an XMPP account. You can sign up for an XMPP account at "
-"[Disroot](https://disroot.org/services/xmpp)  or any other XMPP account "
-"provider."
+"Join the [[Tor users chat room on IRC|https://support.torproject.org/get-in-"
+"touch/chat-with-us/]] to ask questions about Tails."
 msgstr ""
 
-#. type: Plain text
 #, fuzzy
-#| msgid ""
-#| "To join it, use your preferred instant messaging client, e.g.  [[Pidgin|"
-#| "http://www.pidgin.im/]], which runs on Windows, GNU/Linux and macOS."
-msgid ""
-"Then configure your preferred instant messaging client, for example [[Pidgin|"
-"http://www.pidgin.im/]], which runs on Windows, GNU/Linux, and macOS, to "
-"connect to:"
-msgstr ""
-"Para entrar nela, use seu cliente de mensagens instantâneas preferido, como "
-"por exemplo o [[Pidgin|http://www.pidgin.im/]], que roda em Windows, GNU/"
-"Linux e macOS."
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"<ul>\n"
-"  <li>Room: <code>tails</code></li>\n"
-"  <li>Server: <code>chat.disroot.org</code></li>\n"
-"</ul>\n"
-msgstr ""
+#~| msgid ""
+#~| "To join it, use your preferred instant messaging client, e.g.  [[Pidgin|"
+#~| "http://www.pidgin.im/]], which runs on Windows, GNU/Linux and macOS."
+#~ msgid ""
+#~ "Then configure your preferred instant messaging client, for example "
+#~ "[[Pidgin|http://www.pidgin.im/]], which runs on Windows, GNU/Linux, and "
+#~ "macOS, to connect to:"
+#~ msgstr ""
+#~ "Para entrar nela, use seu cliente de mensagens instantâneas preferido, "
+#~ "como por exemplo o [[Pidgin|http://www.pidgin.im/]], que roda em Windows, "
+#~ "GNU/Linux e macOS."
 
 #, fuzzy
 #~| msgid "channel: `#tails`"

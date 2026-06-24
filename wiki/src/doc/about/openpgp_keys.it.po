@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-11-02 15:10+0000\n"
+"POT-Creation-Date: 2025-10-13 10:59+0200\n"
+"PO-Revision-Date: 2025-11-02 18:19+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: ita <transitails@inventati.org>\n"
 "Language: it\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -35,12 +35,8 @@ msgstr "<div class=\"caution\">\n"
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"<p>Make sure to verify the keys that you download, because there are\n"
-"several fake and maybe malicious Tails keys on the key servers.</p>\n"
+msgid "<p>Make sure to verify the keys that you download.</p>\n"
 msgstr ""
-"<p>Assicurati di verificare le chiavi che scarichi, poiché ci sono\n"
-"diverse chiavi Tails false e potenzialmente dannose sui server di chiavi.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -197,31 +193,21 @@ msgstr "Dettagli della chiave"
 #. type: Plain text
 #, no-wrap
 msgid ""
-"    pub   rsa4096/0xDBB802B258ACD84F 2015-01-18 [C] [expires: 2026-01-13]\n"
-"          Key fingerprint = A490 D0F4 D311 A415 3E2B  B7CA DBB8 02B2 58AC D84F\n"
-"    uid           [  full  ] Tails developers (offline long-term identity key) <tails@boum.org>\n"
-"    uid           [  full  ] Tails developers <tails@boum.org>\n"
-"    sub   rsa4096/0xD21DAD38AF281C0B 2017-08-28 [S] [expires: 2025-01-25]\n"
-"    sub   ed25519/0x90B2B4BD7AED235F 2017-08-28 [S] [expires: 2025-01-25]\n"
-"    sub   rsa4096/0x7BFBD2B902EE13D0 2021-10-14 [S] [expires: 2025-01-25]\n"
-"    sub   rsa4096/0xE5DBA2E186D5BAFC 2023-10-03 [S] [expires: 2025-01-25]\n"
-"    sub   ed25519/0x8E9567D327792707 2024-05-23 [S] [expires: 2026-01-13]\n"
-"    sub   ed25519/0xFE2C600D5BB759B5 2024-05-23 [S] [expires: 2026-01-13]\n"
-"    sub   ed25519/0xC69FF0E4C08F8209 2024-05-23 [S] [expires: 2026-01-13]\n"
-"    sub   ed25519/0xBC8BD3DAC9CD2979 2024-05-23 [S] [expires: 2026-01-13]\n"
+"    pub   rsa4096/0xDBB802B258ACD84F 2015-01-18 [SC] [expires: 2027-01-13]\n"
+"          A490D0F4D311A4153E2BB7CADBB802B258ACD84F\n"
+"    uid                   [ultimate] Tails developers <tails@boum.org>\n"
+"    uid                   [ultimate] Tails developers (offline long-term identity key) <tails@boum.org>\n"
+"    sub   ed25519/0x8E9567D327792707 2024-05-23 [S] [expires: 2027-01-13]\n"
+"    sub   ed25519/0xC69FF0E4C08F8209 2024-05-23 [S] [expires: 2027-01-13]\n"
+"    sub   ed25519/0xBC8BD3DAC9CD2979 2024-05-23 [S] [expires: 2027-01-13]\n"
 msgstr ""
-"    pub   rsa4096/0xDBB802B258ACD84F 2015-01-18 [C] [expires: 2026-01-13]\n"
-"          Key fingerprint = A490 D0F4 D311 A415 3E2B  B7CA DBB8 02B2 58AC D84F\n"
-"    uid           [  full  ] Tails developers (offline long-term identity key) <tails@boum.org>\n"
-"    uid           [  full  ] Tails developers <tails@boum.org>\n"
-"    sub   rsa4096/0xD21DAD38AF281C0B 2017-08-28 [S] [expires: 2025-01-25]\n"
-"    sub   ed25519/0x90B2B4BD7AED235F 2017-08-28 [S] [expires: 2025-01-25]\n"
-"    sub   rsa4096/0x7BFBD2B902EE13D0 2021-10-14 [S] [expires: 2025-01-25]\n"
-"    sub   rsa4096/0xE5DBA2E186D5BAFC 2023-10-03 [S] [expires: 2025-01-25]\n"
-"    sub   ed25519/0x8E9567D327792707 2024-05-23 [S] [expires: 2026-01-13]\n"
-"    sub   ed25519/0xFE2C600D5BB759B5 2024-05-23 [S] [expires: 2026-01-13]\n"
-"    sub   ed25519/0xC69FF0E4C08F8209 2024-05-23 [S] [expires: 2026-01-13]\n"
-"    sub   ed25519/0xBC8BD3DAC9CD2979 2024-05-23 [S] [expires: 2026-01-13]\n"
+"    pub   rsa4096/0xDBB802B258ACD84F 2015-01-18 [SC] [expires: 2027-01-13]\n"
+"          A490D0F4D311A4153E2BB7CADBB802B258ACD84F\n"
+"    uid                   [ultimate] Tails developers <tails@boum.org>\n"
+"    uid                   [ultimate] Tails developers (offline long-term identity key) <tails@boum.org>\n"
+"    sub   ed25519/0x8E9567D327792707 2024-05-23 [S] [expires: 2027-01-13]\n"
+"    sub   ed25519/0xC69FF0E4C08F8209 2024-05-23 [S] [expires: 2027-01-13]\n"
+"    sub   ed25519/0xBC8BD3DAC9CD2979 2024-05-23 [S] [expires: 2027-01-13]\n"
 
 #. type: Title -
 #, no-wrap
@@ -260,8 +246,8 @@ msgstr "Cifratura"
 #. type: Bullet: '- '
 #, fuzzy
 #| msgid ""
-#| "Use this key to encrypt private support requests sent to [[support@tails."
-#| "net|about/contact#support]]."
+#| "Use this key to encrypt private support requests sent to "
+#| "[[support@tails.net|about/contact#support]]."
 msgid ""
 "Use this key to encrypt private support requests sent to [[support@tails.net|"
 "doc/about/contact#support]]."
@@ -294,23 +280,15 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"    pub   rsa4096 2013-07-24 [SC] [expires: 2025-11-07]\n"
+"    pub   rsa4096 2013-07-24 [SC] [expires: 2027-10-08]\n"
 "          1F56EDD30741048035DAC1C5EC57B56EF0C43132\n"
-"    uid           [  full  ] Tails bug squad <tails-bugs@boum.org>\n"
-"    uid           [  full  ] Tails bug squad (schleuder list) <tails-bugs-owner@boum.org>\n"
-"    uid           [  full  ] Tails private user support <tails-support-private@boum.org>\n"
-"    uid           [  full  ] Tails bug squad (schleuder list) <tails-bugs-request@boum.org>\n"
 "    uid           [ unknown] Tails user support <support@tails.net>\n"
-"    sub   rsa4096 2013-07-24 [E] [expires: 2025-11-07]\n"
+"    sub   rsa4096 2013-07-24 [E] [expires: 2027-10-08]\n"
 msgstr ""
-"    pub   rsa4096 2013-07-24 [SC] [expires: 2025-11-07]\n"
+"    pub   rsa4096 2013-07-24 [SC] [expires: 2027-10-08]\n"
 "          1F56EDD30741048035DAC1C5EC57B56EF0C43132\n"
-"    uid           [  full  ] Tails bug squad <tails-bugs@boum.org>\n"
-"    uid           [  full  ] Tails bug squad (schleuder list) <tails-bugs-owner@boum.org>\n"
-"    uid           [  full  ] Tails private user support <tails-support-private@boum.org>\n"
-"    uid           [  full  ] Tails bug squad (schleuder list) <tails-bugs-request@boum.org>\n"
 "    uid           [ unknown] Tails user support <support@tails.net>\n"
-"    sub   rsa4096 2013-07-24 [E] [expires: 2025-11-07]\n"
+"    sub   rsa4096 2013-07-24 [E] [expires: 2027-10-08]\n"
 
 #. type: Plain text
 msgid "There are multiple ways to get this OpenPGP public key:"
@@ -327,149 +305,6 @@ msgstr "- Scaricarla da questo sito: [[!tails_website tails-bugs.key]]."
 #| msgid "- Fetch it from your favourite key server."
 msgid "Fetch it from your favourite key server."
 msgstr "- Ottenerla dal tuo server di chiavi preferito."
-
-#. type: Plain text
-#, no-wrap
-msgid "<a id=\"press\"></a>\n"
-msgstr "<a id=\"press\"></a>\n"
-
-#. type: Title =
-#, no-wrap
-msgid "Press team key"
-msgstr "Chiave del Press team"
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "Use this key to encrypt private emails sent to [[press@tails.net|about/"
-#| "contact#tails-press]]."
-msgid ""
-"Use this key to encrypt private emails sent to [[press@tails.net|doc/about/"
-"contact#tails-press]]."
-msgstr ""
-"Usa questa chiave per cifrare le email private inviate a [[press@tails.net|"
-"about/contact#tails-press]]."
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"    pub   rsa4096 2024-04-30 [SC]\n"
-"          C54B2D6C229607035EECE4D83114691BD78DF1ED\n"
-"    uid           [ unknown] press@tails.net <press@tails.net>\n"
-"    uid           [ unknown] press@tails.net <press-request@tails.net>\n"
-"    uid           [ unknown] press@tails.net <press-owner@tails.net>\n"
-"    sub   rsa4096 2024-04-30 [E]\n"
-msgstr ""
-"    pub   rsa4096 2024-04-30 [SC]\n"
-"          C54B2D6C229607035EECE4D83114691BD78DF1ED\n"
-"    uid           [ unknown] press@tails.net <press@tails.net>\n"
-"    uid           [ unknown] press@tails.net <press-request@tails.net>\n"
-"    uid           [ unknown] press@tails.net <press-owner@tails.net>\n"
-"    sub   rsa4096 2024-04-30 [E]\n"
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- Download it from this website: [[!tails_website press-tails-net.key]]."
-msgid "Download it from this website: [[!tails_website press-tails-net.key]]."
-msgstr "- Scaricarla dal sito web: [[!tails_website press-tails-net.key]]."
-
-#. type: Plain text
-#, no-wrap
-msgid "<a id=\"board\"></a>\n"
-msgstr "<a id=\"board\"></a>\n"
-
-#. type: Title =
-#, fuzzy, no-wrap
-#| msgid "Primary key"
-msgid "Board key"
-msgstr "Chiave primaria"
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "Use this key to encrypt private emails sent to [[tails-press@boum.org|"
-#| "about/contact#tails-press]]."
-msgid ""
-"Use this key to encrypt private emails sent to the [[Board|about/"
-"contact#board]]."
-msgstr ""
-"Usa questa chiave per cifrare le email private inviate a [[tails-"
-"press@boum.org|about/contact#tails-press]]."
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"    pub   rsa4096 2024-04-30 [SC]\n"
-"          2DC4FED9D88C30D95A92675788E24FE2064F1511\n"
-"    uid           [ unknown] board@tails.net <board@tails.net>\n"
-"    uid           [ unknown] board@tails.net <board-request@tails.net>\n"
-"    uid           [ unknown] board@tails.net <board-owner@tails.net>\n"
-"    sub   rsa4096 2024-04-30 [E]\n"
-msgstr ""
-"    pub   rsa4096 2024-04-30 [SC]\n"
-"          2DC4FED9D88C30D95A92675788E24FE2064F1511\n"
-"    uid           [ unknown] board@tails.net <board@tails.net>\n"
-"    uid           [ unknown] board@tails.net <board-request@tails.net>\n"
-"    uid           [ unknown] board@tails.net <board-owner@tails.net>\n"
-"    sub   rsa4096 2024-04-30 [E]\n"
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- Download it from this website: [[!tails_website board-tails-net.key]]."
-msgid "Download it from this website: [[!tails_website board-tails-net.key]]."
-msgstr "- Scaricarla dal sito web: [[!tails_website board-tails-net.key]]."
-
-#. type: Plain text
-#, no-wrap
-msgid "<a id=\"fundraising\"></a>\n"
-msgstr "<a id=\"fundraising\"></a>\n"
-
-#. type: Title =
-#, fuzzy, no-wrap
-#| msgid "Accounting team key"
-msgid "Fundraising team key"
-msgstr "Chiave dell'account del team"
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "Use this key to encrypt private emails sent to [[fundraising@tails.net|"
-#| "about/contact#tails-fundraising]]."
-msgid ""
-"Use this key to encrypt private emails sent to [[fundraising@tails.net|doc/"
-"about/contact#tails-fundraising]]."
-msgstr ""
-"Usa questa chiave per cifrare le email private inviate a "
-"[[fundraising@tails.net|about/contact#tails-fundraising]]."
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"    pub   rsa4096 2024-04-30 [SC]\n"
-"          DA1C7908D1C0DC9EAA5915BC3A5B5685A641297B\n"
-"    uid           [ unknown] fundraising@tails.net <fundraising@tails.net>\n"
-"    uid           [ unknown] fundraising@tails.net <fundraising-request@tails.net>\n"
-"    uid           [ unknown] fundraising@tails.net <fundraising-owner@tails.net>\n"
-"    sub   rsa4096 2024-04-30 [E]\n"
-msgstr ""
-"    pub   rsa4096 2024-04-30 [SC]\n"
-"          DA1C7908D1C0DC9EAA5915BC3A5B5685A641297B\n"
-"    uid           [ unknown] fundraising@tails.net <fundraising@tails.net>\n"
-"    uid           [ unknown] fundraising@tails.net <fundraising-request@tails.net>\n"
-"    uid           [ unknown] fundraising@tails.net <fundraising-owner@tails.net>\n"
-"    sub   rsa4096 2024-04-30 [E]\n"
-
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- Download it from this website: [[!tails_website fundraising-tails-"
-#| "net.key]]."
-msgid ""
-"Download it from this website: [[!tails_website fundraising-tails-net.key]]."
-msgstr ""
-"- Scaricarla da questo sito: [[!tails_website fundraising-tails-net.key]]."
 
 #. type: Plain text
 #, no-wrap
@@ -615,6 +450,193 @@ msgstr ""
 msgid ""
 "Download it from this website: [[!tails_website weblate-tails-net.key]]."
 msgstr "- Scaricarla dal sito web: [[!tails_website weblate-tails-net.key]]."
+
+#, no-wrap
+#~ msgid ""
+#~ "    pub   rsa4096 2013-07-24 [SC] [expires: 2025-11-07]\n"
+#~ "          1F56EDD30741048035DAC1C5EC57B56EF0C43132\n"
+#~ "    uid           [  full  ] Tails bug squad <tails-bugs@boum.org>\n"
+#~ "    uid           [  full  ] Tails bug squad (schleuder list) <tails-bugs-owner@boum.org>\n"
+#~ "    uid           [  full  ] Tails private user support <tails-support-private@boum.org>\n"
+#~ "    uid           [  full  ] Tails bug squad (schleuder list) <tails-bugs-request@boum.org>\n"
+#~ "    uid           [ unknown] Tails user support <support@tails.net>\n"
+#~ "    sub   rsa4096 2013-07-24 [E] [expires: 2025-11-07]\n"
+#~ msgstr ""
+#~ "    pub   rsa4096 2013-07-24 [SC] [expires: 2025-11-07]\n"
+#~ "          1F56EDD30741048035DAC1C5EC57B56EF0C43132\n"
+#~ "    uid           [  full  ] Tails bug squad <tails-bugs@boum.org>\n"
+#~ "    uid           [  full  ] Tails bug squad (schleuder list) <tails-bugs-owner@boum.org>\n"
+#~ "    uid           [  full  ] Tails private user support <tails-support-private@boum.org>\n"
+#~ "    uid           [  full  ] Tails bug squad (schleuder list) <tails-bugs-request@boum.org>\n"
+#~ "    uid           [ unknown] Tails user support <support@tails.net>\n"
+#~ "    sub   rsa4096 2013-07-24 [E] [expires: 2025-11-07]\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "<p>Make sure to verify the keys that you download, because there are\n"
+#~ "several fake and maybe malicious Tails keys on the key servers.</p>\n"
+#~ msgstr ""
+#~ "<p>Assicurati di verificare le chiavi che scarichi, poiché ci sono\n"
+#~ "diverse chiavi Tails false e potenzialmente dannose sui server di chiavi.</p>\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "    pub   rsa4096/0xDBB802B258ACD84F 2015-01-18 [C] [expires: 2026-01-13]\n"
+#~ "          Key fingerprint = A490 D0F4 D311 A415 3E2B  B7CA DBB8 02B2 58AC D84F\n"
+#~ "    uid           [  full  ] Tails developers (offline long-term identity key) <tails@boum.org>\n"
+#~ "    uid           [  full  ] Tails developers <tails@boum.org>\n"
+#~ "    sub   rsa4096/0xD21DAD38AF281C0B 2017-08-28 [S] [expires: 2025-01-25]\n"
+#~ "    sub   ed25519/0x90B2B4BD7AED235F 2017-08-28 [S] [expires: 2025-01-25]\n"
+#~ "    sub   rsa4096/0x7BFBD2B902EE13D0 2021-10-14 [S] [expires: 2025-01-25]\n"
+#~ "    sub   rsa4096/0xE5DBA2E186D5BAFC 2023-10-03 [S] [expires: 2025-01-25]\n"
+#~ "    sub   ed25519/0x8E9567D327792707 2024-05-23 [S] [expires: 2026-01-13]\n"
+#~ "    sub   ed25519/0xFE2C600D5BB759B5 2024-05-23 [S] [expires: 2026-01-13]\n"
+#~ "    sub   ed25519/0xC69FF0E4C08F8209 2024-05-23 [S] [expires: 2026-01-13]\n"
+#~ "    sub   ed25519/0xBC8BD3DAC9CD2979 2024-05-23 [S] [expires: 2026-01-13]\n"
+#~ msgstr ""
+#~ "    pub   rsa4096/0xDBB802B258ACD84F 2015-01-18 [C] [expires: 2026-01-13]\n"
+#~ "          Key fingerprint = A490 D0F4 D311 A415 3E2B  B7CA DBB8 02B2 58AC D84F\n"
+#~ "    uid           [  full  ] Tails developers (offline long-term identity key) <tails@boum.org>\n"
+#~ "    uid           [  full  ] Tails developers <tails@boum.org>\n"
+#~ "    sub   rsa4096/0xD21DAD38AF281C0B 2017-08-28 [S] [expires: 2025-01-25]\n"
+#~ "    sub   ed25519/0x90B2B4BD7AED235F 2017-08-28 [S] [expires: 2025-01-25]\n"
+#~ "    sub   rsa4096/0x7BFBD2B902EE13D0 2021-10-14 [S] [expires: 2025-01-25]\n"
+#~ "    sub   rsa4096/0xE5DBA2E186D5BAFC 2023-10-03 [S] [expires: 2025-01-25]\n"
+#~ "    sub   ed25519/0x8E9567D327792707 2024-05-23 [S] [expires: 2026-01-13]\n"
+#~ "    sub   ed25519/0xFE2C600D5BB759B5 2024-05-23 [S] [expires: 2026-01-13]\n"
+#~ "    sub   ed25519/0xC69FF0E4C08F8209 2024-05-23 [S] [expires: 2026-01-13]\n"
+#~ "    sub   ed25519/0xBC8BD3DAC9CD2979 2024-05-23 [S] [expires: 2026-01-13]\n"
+
+#, no-wrap
+#~ msgid "<a id=\"press\"></a>\n"
+#~ msgstr "<a id=\"press\"></a>\n"
+
+#, no-wrap
+#~ msgid "Press team key"
+#~ msgstr "Chiave del Press team"
+
+#, fuzzy
+#~| msgid ""
+#~| "Use this key to encrypt private emails sent to [[press@tails.net|about/"
+#~| "contact#tails-press]]."
+#~ msgid ""
+#~ "Use this key to encrypt private emails sent to [[press@tails.net|doc/"
+#~ "about/contact#tails-press]]."
+#~ msgstr ""
+#~ "Usa questa chiave per cifrare le email private inviate a "
+#~ "[[press@tails.net|about/contact#tails-press]]."
+
+#, no-wrap
+#~ msgid ""
+#~ "    pub   rsa4096 2024-04-30 [SC]\n"
+#~ "          C54B2D6C229607035EECE4D83114691BD78DF1ED\n"
+#~ "    uid           [ unknown] press@tails.net <press@tails.net>\n"
+#~ "    uid           [ unknown] press@tails.net <press-request@tails.net>\n"
+#~ "    uid           [ unknown] press@tails.net <press-owner@tails.net>\n"
+#~ "    sub   rsa4096 2024-04-30 [E]\n"
+#~ msgstr ""
+#~ "    pub   rsa4096 2024-04-30 [SC]\n"
+#~ "          C54B2D6C229607035EECE4D83114691BD78DF1ED\n"
+#~ "    uid           [ unknown] press@tails.net <press@tails.net>\n"
+#~ "    uid           [ unknown] press@tails.net <press-request@tails.net>\n"
+#~ "    uid           [ unknown] press@tails.net <press-owner@tails.net>\n"
+#~ "    sub   rsa4096 2024-04-30 [E]\n"
+
+#, fuzzy
+#~| msgid ""
+#~| "- Download it from this website: [[!tails_website press-tails-net.key]]."
+#~ msgid ""
+#~ "Download it from this website: [[!tails_website press-tails-net.key]]."
+#~ msgstr "- Scaricarla dal sito web: [[!tails_website press-tails-net.key]]."
+
+#, no-wrap
+#~ msgid "<a id=\"board\"></a>\n"
+#~ msgstr "<a id=\"board\"></a>\n"
+
+#, fuzzy, no-wrap
+#~| msgid "Primary key"
+#~ msgid "Board key"
+#~ msgstr "Chiave primaria"
+
+#, fuzzy
+#~| msgid ""
+#~| "Use this key to encrypt private emails sent to [[tails-press@boum.org|"
+#~| "about/contact#tails-press]]."
+#~ msgid ""
+#~ "Use this key to encrypt private emails sent to the [[Board|about/"
+#~ "contact#board]]."
+#~ msgstr ""
+#~ "Usa questa chiave per cifrare le email private inviate a [[tails-"
+#~ "press@boum.org|about/contact#tails-press]]."
+
+#, no-wrap
+#~ msgid ""
+#~ "    pub   rsa4096 2024-04-30 [SC]\n"
+#~ "          2DC4FED9D88C30D95A92675788E24FE2064F1511\n"
+#~ "    uid           [ unknown] board@tails.net <board@tails.net>\n"
+#~ "    uid           [ unknown] board@tails.net <board-request@tails.net>\n"
+#~ "    uid           [ unknown] board@tails.net <board-owner@tails.net>\n"
+#~ "    sub   rsa4096 2024-04-30 [E]\n"
+#~ msgstr ""
+#~ "    pub   rsa4096 2024-04-30 [SC]\n"
+#~ "          2DC4FED9D88C30D95A92675788E24FE2064F1511\n"
+#~ "    uid           [ unknown] board@tails.net <board@tails.net>\n"
+#~ "    uid           [ unknown] board@tails.net <board-request@tails.net>\n"
+#~ "    uid           [ unknown] board@tails.net <board-owner@tails.net>\n"
+#~ "    sub   rsa4096 2024-04-30 [E]\n"
+
+#, fuzzy
+#~| msgid ""
+#~| "- Download it from this website: [[!tails_website board-tails-net.key]]."
+#~ msgid ""
+#~ "Download it from this website: [[!tails_website board-tails-net.key]]."
+#~ msgstr "- Scaricarla dal sito web: [[!tails_website board-tails-net.key]]."
+
+#, no-wrap
+#~ msgid "<a id=\"fundraising\"></a>\n"
+#~ msgstr "<a id=\"fundraising\"></a>\n"
+
+#, fuzzy, no-wrap
+#~| msgid "Accounting team key"
+#~ msgid "Fundraising team key"
+#~ msgstr "Chiave dell'account del team"
+
+#, fuzzy
+#~| msgid ""
+#~| "Use this key to encrypt private emails sent to [[fundraising@tails.net|"
+#~| "about/contact#tails-fundraising]]."
+#~ msgid ""
+#~ "Use this key to encrypt private emails sent to [[fundraising@tails.net|"
+#~ "doc/about/contact#tails-fundraising]]."
+#~ msgstr ""
+#~ "Usa questa chiave per cifrare le email private inviate a "
+#~ "[[fundraising@tails.net|about/contact#tails-fundraising]]."
+
+#, no-wrap
+#~ msgid ""
+#~ "    pub   rsa4096 2024-04-30 [SC]\n"
+#~ "          DA1C7908D1C0DC9EAA5915BC3A5B5685A641297B\n"
+#~ "    uid           [ unknown] fundraising@tails.net <fundraising@tails.net>\n"
+#~ "    uid           [ unknown] fundraising@tails.net <fundraising-request@tails.net>\n"
+#~ "    uid           [ unknown] fundraising@tails.net <fundraising-owner@tails.net>\n"
+#~ "    sub   rsa4096 2024-04-30 [E]\n"
+#~ msgstr ""
+#~ "    pub   rsa4096 2024-04-30 [SC]\n"
+#~ "          DA1C7908D1C0DC9EAA5915BC3A5B5685A641297B\n"
+#~ "    uid           [ unknown] fundraising@tails.net <fundraising@tails.net>\n"
+#~ "    uid           [ unknown] fundraising@tails.net <fundraising-request@tails.net>\n"
+#~ "    uid           [ unknown] fundraising@tails.net <fundraising-owner@tails.net>\n"
+#~ "    sub   rsa4096 2024-04-30 [E]\n"
+
+#, fuzzy
+#~| msgid ""
+#~| "- Download it from this website: [[!tails_website fundraising-tails-"
+#~| "net.key]]."
+#~ msgid ""
+#~ "Download it from this website: [[!tails_website fundraising-tails-"
+#~ "net.key]]."
+#~ msgstr ""
+#~ "- Scaricarla da questo sito: [[!tails_website fundraising-tails-net.key]]."
 
 #, no-wrap
 #~ msgid "<a id=\"accounting\"></a>\n"
@@ -1027,20 +1049,3 @@ msgstr "- Scaricarla dal sito web: [[!tails_website weblate-tails-net.key]]."
 #~ "nostra chiave della mailing-list dice che il contenuto firmato era "
 #~ "originariamente firmato con OpenPGP dagli sviluppatori del nucleo di "
 #~ "Tails."
-
-#~ msgid ""
-#~ "    pub   4096R/0xDBB802B258ACD84F 2015-01-18 [expires: 2016-01-11]\n"
-#~ "          Key fingerprint = A490 D0F4 D311 A415 3E2B  B7CA DBB8 02B2 58AC "
-#~ "D84F\n"
-#~ "    uid                 [  full  ] Tails developers (offline long-term "
-#~ "identity key) <tails@boum.org>\n"
-#~ "    sub   4096R/0x98FEC6BC752A3DB6 2015-01-18 [expires: 2016-01-11]\n"
-#~ "    sub   4096R/0x3C83DCB52F699C56 2015-01-18 [expires: 2016-01-11]\n"
-#~ msgstr ""
-#~ "    pub   4096R/0xDBB802B258ACD84F 2015-01-18 [expires: 2016-01-11]\n"
-#~ "          Key fingerprint = A490 D0F4 D311 A415 3E2B  B7CA DBB8 02B2 58AC "
-#~ "D84F\n"
-#~ "    uid                 [  full  ] Tails developers (offline long-term "
-#~ "identity key) <tails@boum.org>\n"
-#~ "    sub   4096R/0x98FEC6BC752A3DB6 2015-01-18 [expires: 2016-01-11]\n"
-#~ "    sub   4096R/0x3C83DCB52F699C56 2015-01-18 [expires: 2016-01-11]\n"

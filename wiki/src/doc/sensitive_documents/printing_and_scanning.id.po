@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-01-07 18:09+0000\n"
+"POT-Creation-Date: 2026-03-31 22:08+0000\n"
 "PO-Revision-Date: 2018-11-13 01:46+0000\n"
 "Last-Translator: emmapeel <emma.peel@riseup.net>\n"
 "Language-Team: \n"
@@ -29,14 +29,9 @@ msgid "Printing"
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"To configure a printer or manage your printing jobs choose\n"
-"<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"  <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-"  <span class=\"guimenuitem\">Settings</span></span>&nbsp;▸\n"
-"  <span class=\"bold\">Printers</span></span>.\n"
+"To configure a printer or manage your printing jobs, choose **Apps&nbsp;▸ "
+"System Tools&nbsp;▸ Settings&nbsp;▸ Printers**."
 msgstr ""
 
 #. type: Plain text
@@ -56,6 +51,25 @@ msgid ""
 "</div>\n"
 msgstr ""
 
+#. type: Plain text
+msgid "Printing PDFs"
+msgstr ""
+
+#. type: Plain text
+msgid ""
+"Before printing PDFs, you can use [*BookletImposer*](https://"
+"kjo.herbesfolles.org/bookletimposer/) to:"
+msgstr ""
+
+#. type: Bullet: '* '
+msgid ""
+"Reduce the number of pages in a PDF by putting several pages on every sheet."
+msgstr ""
+
+#. type: Bullet: '* '
+msgid "Produce a PDF booklet that can be folded after printing."
+msgstr ""
+
 #. type: Title =
 #, no-wrap
 msgid "Scanning"
@@ -63,12 +77,12 @@ msgstr ""
 
 #. type: Plain text
 msgid ""
-"Tails includes the [*Document Scanner*](https://gitlab.gnome.org/GNOME/"
-"simple-scan)  utility to scan documents and photos."
+"Tails includes the [*Document Scanner*](https://apps.gnome.org//"
+"SimpleScan/)  utility to scan documents and photos."
 msgstr ""
 
 #. type: Plain text
 msgid ""
-"To start *Document Scanner*, choose **Applications**&nbsp;▸ "
-"**Utilities**&nbsp;▸ **Document Scanner**."
+"To open *Document Scanner*, choose **Apps&nbsp;▸ Utilities&nbsp;▸ Document "
+"Scanner**."
 msgstr ""

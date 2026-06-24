@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
+"POT-Creation-Date: 2026-03-18 09:16+0000\n"
 "PO-Revision-Date: 2024-10-21 14:03+0000\n"
 "Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
 "Language-Team: \n"
@@ -55,7 +55,7 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!meta script=\"install/inc/js/forge.sha256.min\"]]\n"
+msgid "[[!meta script=\"install/inc/js/forge.min\"]]\n"
 msgstr ""
 
 #. type: Plain text
@@ -82,19 +82,19 @@ msgid "Upgrade your Tails USB stick and keep your Persistent Storage."
 msgstr ""
 
 #. type: Bullet: '  * '
-msgid "[[Upgrade from your Tails|upgrade/tails]]"
+msgid "[[Upgrade from your Tails|doc/upgrade/tails]]"
 msgstr ""
 
 #. type: Bullet: '  * '
-msgid "[[Upgrade from Windows|upgrade/windows]]"
+msgid "[[Upgrade from Windows|doc/upgrade/windows]]"
 msgstr ""
 
 #. type: Bullet: '  * '
-msgid "[[Upgrade from macOS|upgrade/mac]]"
+msgid "[[Upgrade from macOS|doc/upgrade/mac]]"
 msgstr ""
 
 #. type: Bullet: '  * '
-msgid "[[Upgrade from Linux|upgrade/linux]]"
+msgid "[[Upgrade from Linux|doc/upgrade/linux]]"
 msgstr ""
 
 #. type: Bullet: '- '

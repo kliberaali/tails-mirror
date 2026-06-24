@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-17 17:02-0600\n"
-"PO-Revision-Date: 2022-12-21 11:07+0000\n"
+"POT-Creation-Date: 2026-04-01 00:15+0000\n"
+"PO-Revision-Date: 2025-12-08 11:29+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ru\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 4.9.1\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -106,15 +106,12 @@ msgid "Make sure that your USB stick is unplugged."
 msgstr "Убедитесь, что ваша флешка не подключена."
 
 #. type: Bullet: '1. '
-msgid ""
-"Open the **Terminal** utility from **Applications**&nbsp;▸ **Utilities**."
+msgid "Open the **Terminal** utility from **Applications&nbsp;▸ Utilities**."
 msgstr ""
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid "Execute the following command:"
 msgid "Execute the following command."
-msgstr "Выполните следующую команду:"
+msgstr "Выполните следующую команду."
 
 #. type: Plain text
 #, no-wrap
@@ -193,16 +190,23 @@ msgstr "Обратите внимание на *имя устройства* в�
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"   <div class=\"caution\">\n"
-"   <p>If you are unsure about the device name, you should stop proceeding or\n"
-"   <strong>you risk overwriting any hard disk on the system</strong>.</p>\n"
-"   </div>\n"
+msgid "   <div class=\"caution\">\n"
 msgstr ""
-"   <div class=\"caution\">\n"
-"   <p>Если вы не уверены насчёт имени устройства, лучше прервать процесс. Иначе\n"
-"   <strong>вы рискуете перезаписать какой-нибудь из жёстких дисков в системе</strong>.</p>\n"
-"   </div>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>You might overwrite any hard disk on the computer.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>If you are not sure about the device, stop proceeding.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   </div>\n"
+msgstr "   </div>\n"
 
 #. type: Bullet: '1. '
 #, fuzzy
@@ -224,16 +228,15 @@ msgid "   <p class=\"command-template\">diskutil unmountDisk <span class=\"comma
 msgstr "   <p class=\"pre command\">diskutil unmountDisk <span class=\"command-placeholder\">device</span></p>\n"
 
 #. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "Execute the following commands to copy the USB image that you downloaded "
+#| "earlier to the USB stick."
 msgid ""
 "Execute the following commands to copy the USB image that you downloaded "
-"earlier to the USB stick."
+"earlier to the USB stick. Replace:"
 msgstr ""
 "Чтобы записать скачанный ранее образ на флешку, выполните следующие команды:"
-
-#. type: Plain text
-#, no-wrap
-msgid "   Replace:\n"
-msgstr "   Замените:\n"
 
 #. type: Bullet: '   - '
 msgid ""
@@ -249,12 +252,11 @@ msgid ""
 "     <div class=\"tip\">\n"
 "     <p>If you are unsure about the path to the USB image, you can insert the\n"
 "     correct path by dragging and dropping the icon of the USB image from\n"
-"     <span class=\"application\">Finder</span> onto <span class=\"application\">\n"
-"     Terminal</span>.</p>\n"
+"     <i>Finder</i> onto <i>Terminal</i>.</p>\n"
 "     </div>\n"
 msgstr ""
 "     <div class=\"tip\">\n"
-"     <p>Если вы не уверены относительно пути к USB-образу, можете вставить правильный путь, перетащив и бросив значок USB-образа из <span class=\"application\">Finder</span> в <span class=\"application\">Терминал</span>.</p>\n"
+"     <p>Если вы не уверены относительно пути к USB-образу, можете вставить правильный путь, перетащив и бросив значок USB-образа из <i>Finder</i> в <i>Терминал</i>.</p>\n"
 "     </div>\n"
 
 #. type: Bullet: '   - '
@@ -340,11 +342,6 @@ msgid "   <p class=\"command-template\">dd if=<span class=\"command-placeholder\
 msgstr "   <p class=\"pre command\">dd if=<span class=\"command-placeholder\">tails.img</span> of=<span class=\"command-placeholder\">device</span> bs=16M && sync</p>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "   </div>\n"
-msgstr "   </div>\n"
-
-#. type: Plain text
 #, fuzzy, no-wrap
 #| msgid "   The installation is complete once the command prompt reappeared.\n"
 msgid "   The installation is complete when the command prompt reappears.\n"
@@ -375,9 +372,7 @@ msgstr ""
 #| msgid ""
 #| "Open the <span class=\"application\">Etcher</span> download (DMG disk "
 #| "image)."
-msgid ""
-"Open the <span class=\"application\">balenaEtcher</span> download (DMG disk "
-"image)."
+msgid "Open the *balenaEtcher* download (DMG disk image)."
 msgstr ""
 "Откройте приложение <span class=\"application\">Etcher</span> (образ диска "
 "DMG)."
@@ -385,7 +380,7 @@ msgstr ""
 #. type: Plain text
 #, fuzzy, no-wrap
 #| msgid "   [[!img install/inc/screenshots/install_etcher_in_mac.png link=\"no\" alt=\"\"]]\n"
-msgid "   [[!img install/inc/screenshots/install_etcher_in_mac.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img install/inc/screenshots/install_etcher_in_mac.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "   [[!img install/inc/screenshots/install_etcher_in_mac.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
@@ -395,9 +390,8 @@ msgstr "   [[!img install/inc/screenshots/install_etcher_in_mac.png link=\"no\" 
 #| "class=\"application\">Etcher</span> icon onto the <span "
 #| "class=\"guilabel\">Applications</span> icon."
 msgid ""
-"To install <span class=\"application\">balenaEtcher</span>, drag the <span "
-"class=\"application\">balenaEtcher</span> icon onto the <span "
-"class=\"guilabel\">Applications</span> icon."
+"To install *balenaEtcher*, drag the *balenaEtcher* icon onto the "
+"**Applications** icon."
 msgstr ""
 "Для установки <span class=\"application\">Etcher</span> перетащите значок "
 "<span class=\"application\">Etcher</span> на значок <span "
@@ -408,9 +402,7 @@ msgstr ""
 #| msgid ""
 #| "Close the installation window of <span class=\"application\">Etcher</"
 #| "span>."
-msgid ""
-"Close the installation window of <span class=\"application\">balenaEtcher</"
-"span>."
+msgid "Close the installation window of *balenaEtcher*."
 msgstr "Закройте установочное окно <span class=\"application\">Etcher</span>."
 
 #. type: Plain text
@@ -442,9 +434,8 @@ msgstr ""
 #| "span> and choose <span class=\"application\">Etcher</span> in <span "
 #| "class=\"guilabel\">Applications</span>.  </p>"
 msgid ""
-"<p class=\"mac upgrade-mac\"> Open <span class=\"application\">Finder</span> "
-"and choose <span class=\"application\">balenaEtcher</span> in <span "
-"class=\"guilabel\">Applications</span>.  </p>"
+"<p class=\"mac upgrade-mac\"> Open <i>Finder</i> and choose <i>balenaEtcher</"
+"i> in <b>Applications</b>.  </p>"
 msgstr ""
 "<p class=\"mac upgrade-mac\"> Откройте <span class=\"application\">Finder</"
 "span> и выберите <span class=\"application\">Etcher</span> в <span "
@@ -457,19 +448,18 @@ msgstr ""
 #| "   <span class=\"application\">Etcher</span>.\n"
 msgid ""
 "   At the security warning, confirm that you want to open\n"
-"   <span class=\"application\">balenaEtcher</span>.\n"
+"   *balenaEtcher*.\n"
 msgstr "   На предупреждение безопасности следует подтвердить, что вы хотите запустить <span class=\"application\">Etcher</span>.\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "   <span class=\"application\">Etcher</span> starts.\n"
-msgid "   <span class=\"application\">balenaEtcher</span> starts.\n"
-msgstr "   Запускается <span class=\"application\">Etcher</span>.\n"
+#, no-wrap
+msgid "   *balenaEtcher* starts.\n"
+msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
 #| msgid "   [[!img install/inc/screenshots/etcher_in_mac.png class=\"mac upgrade-mac\" link=\"no\" alt=\"\"]]\n"
-msgid "   [[!img install/inc/screenshots/etcher_in_mac.png class=\"mac upgrade-mac screenshot\" link=\"no\" alt=\"\"]]\n"
+msgid "   [[!img install/inc/screenshots/etcher_in_mac.png class=\"mac upgrade-mac screenshot\" alt=\"\"]]\n"
 msgstr "   [[!img install/inc/screenshots/etcher_in_mac.png class=\"mac upgrade-mac\" link=\"no\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
@@ -487,9 +477,15 @@ msgstr ""
 "Tails</span>."
 
 #. type: Plain text
-#, no-wrap
-msgid "   <div class=\"caution\"><p>All the data on this USB stick will be lost.</p></div>\n"
+#, fuzzy, no-wrap
+#| msgid "   <div class=\"caution\"><p>All the data on this USB stick will be lost.</p></div>\n"
+msgid "   <p>All the data on this USB stick will be lost.</p>\n"
 msgstr "   <div class=\"caution\"><p>Все данные на этой флешке будут потеряны.</p></div>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>Some data might still be recovered using advanced forensics tools.</p>\n"
+msgstr ""
 
 #. type: Plain text
 #, no-wrap
@@ -550,8 +546,8 @@ msgid "Click the **Select target** button to select your USB stick."
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Click <span class=\"bold\">Flash</span>."
-msgstr "Нажмите <span class=\"bold\">Flash</span>."
+msgid "Click **Flash**."
+msgstr ""
 
 #. type: Plain text
 #, no-wrap
@@ -569,7 +565,7 @@ msgstr "   Установка занимает несколько минут.\n"
 #| "   After installing Tails, <span class=\"application\">Etcher</span> verifies the\n"
 #| "   installation.\n"
 msgid ""
-"   After installing Tails, <span class=\"application\">balenaEtcher</span> verifies the\n"
+"   After installing Tails, *balenaEtcher* verifies the\n"
 "   installation.\n"
 msgstr "   После установки Tails <span class=\"application\">Etcher</span> проверит установку.\n"
 
@@ -583,7 +579,7 @@ msgstr "   После установки Tails <span class=\"application\">Etche
 #| "   </div>\n"
 msgid ""
 "   <div class=\"bug\">\n"
-"   <p>If the verification of <span class=\"application\">balenaEtcher</span>\n"
+"   <p>If the verification of <i>balenaEtcher</i>\n"
 "   fails, try to install again or try using a different USB\n"
 "   stick.</p>\n"
 "   </div>\n"
@@ -594,21 +590,50 @@ msgstr ""
 
 #. type: Bullet: '1. '
 #, fuzzy
-#| msgid "Close <span class=\"application\">Etcher</span>."
-msgid "Close <span class=\"application\">balenaEtcher</span>."
-msgstr "Закройте <span class=\"application\">Etcher</span>."
+#| msgid "Install Etcher"
+msgid "Close *balenaEtcher*."
+msgstr "Установка Etcher"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
 "   <p class=\"mac upgrade-mac\">\n"
 "   If a notification about the USB stick not being readable appears,\n"
-"   click <span class=\"bold\">Eject</span> to eject the USB stick.\n"
+"   click <b>Eject</b> to eject the USB stick.\n"
 "   </p>\n"
 msgstr ""
 "   <p class=\"mac upgrade-mac\">\n"
 "   Если появится сообщение о том, что флешка не читается, нажмите <span class=\"bold\">Eject</span> для извлечения флешки.\n"
 "   </p>\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "   <div class=\"caution\">\n"
+#~ "   <p>If you are unsure about the device name, you should stop proceeding or\n"
+#~ "   <strong>you risk overwriting any hard disk on the system</strong>.</p>\n"
+#~ "   </div>\n"
+#~ msgstr ""
+#~ "   <div class=\"caution\">\n"
+#~ "   <p>Если вы не уверены насчёт имени устройства, лучше прервать процесс. Иначе\n"
+#~ "   <strong>вы рискуете перезаписать какой-нибудь из жёстких дисков в системе</strong>.</p>\n"
+#~ "   </div>\n"
+
+#, no-wrap
+#~ msgid "   Replace:\n"
+#~ msgstr "   Замените:\n"
+
+#, fuzzy, no-wrap
+#~| msgid "   <span class=\"application\">Etcher</span> starts.\n"
+#~ msgid "   <span class=\"application\">balenaEtcher</span> starts.\n"
+#~ msgstr "   Запускается <span class=\"application\">Etcher</span>.\n"
+
+#~ msgid "Click <span class=\"bold\">Flash</span>."
+#~ msgstr "Нажмите <span class=\"bold\">Flash</span>."
+
+#, fuzzy
+#~| msgid "Close <span class=\"application\">Etcher</span>."
+#~ msgid "Close <span class=\"application\">balenaEtcher</span>."
+#~ msgstr "Закройте <span class=\"application\">Etcher</span>."
 
 #, fuzzy, no-wrap
 #~| msgid ""
@@ -758,11 +783,6 @@ msgstr ""
 #~ msgstr ""
 #~ "<h1 class=\"step usb\">Установка Tails с помощью <span class=\"application\">Etcher</span></h1>\n"
 #~ "<h1 class=\"step upgrade\">Установка промежуточной копии Tails с помощью <span class=\"application\">Etcher</span></h1>\n"
-
-#, fuzzy, no-wrap
-#~| msgid "Install Etcher"
-#~ msgid "Install balenaEtcher"
-#~ msgstr "Установка Etcher"
 
 #, no-wrap
 #~ msgid "Install <span class=\"upgrade\"> the intermediary</span> Tails"

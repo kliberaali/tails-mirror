@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-17 19:39-0600\n"
-"PO-Revision-Date: 2025-04-04 18:56+0000\n"
+"POT-Creation-Date: 2026-04-01 00:15+0000\n"
+"PO-Revision-Date: 2026-05-01 15:18+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: es\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -84,10 +84,9 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "   </div>\n"
+#, no-wrap
 msgid "</div>\n"
-msgstr "   </div>\n"
+msgstr "</div>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -104,15 +103,12 @@ msgid "Make sure that your USB stick is unplugged."
 msgstr "Asegúrate de que tu memoria USB está desenchufada."
 
 #. type: Bullet: '1. '
-msgid ""
-"Open the **Terminal** utility from **Applications**&nbsp;▸ **Utilities**."
+msgid "Open the **Terminal** utility from **Applications&nbsp;▸ Utilities**."
 msgstr ""
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid "Execute the following command:"
 msgid "Execute the following command."
-msgstr "Ejecuta el siguiente comando:"
+msgstr "Ejecuta el siguiente comando."
 
 #. type: Plain text
 #, no-wrap
@@ -191,16 +187,23 @@ msgstr "Toma nota del *nombre de dispositivo* de tu memoria USB.  En este ejempl
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"   <div class=\"caution\">\n"
-"   <p>If you are unsure about the device name, you should stop proceeding or\n"
-"   <strong>you risk overwriting any hard disk on the system</strong>.</p>\n"
-"   </div>\n"
+msgid "   <div class=\"caution\">\n"
+msgstr "   <div class=\"caution\">\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>You might overwrite any hard disk on the computer.</p>\n"
 msgstr ""
-"   <div class=\"caution\">\n"
-"   <p>Si no estás seguro del nombre del dispositivo deberías parar ahora o\n"
-"   <strong>te arriesgas a sobrescribir cualquier otro disco duro del sistema</strong>.</p>\n"
-"   </div>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>If you are not sure about the device, stop proceeding.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   </div>\n"
+msgstr "   </div>\n"
 
 #. type: Bullet: '1. '
 #, fuzzy
@@ -221,17 +224,16 @@ msgid "   <p class=\"command-template\">diskutil unmountDisk <span class=\"comma
 msgstr "   <p class=\"command-template\">diskutil unmountDisk <span class=\"command-placeholder\">dispositivo</span></p>\n"
 
 #. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "Execute the following commands to copy the USB image that you downloaded "
+#| "earlier to the USB stick."
 msgid ""
 "Execute the following commands to copy the USB image that you downloaded "
-"earlier to the USB stick."
+"earlier to the USB stick. Replace:"
 msgstr ""
 "Ejecuta los siguientes comandos para copiar la imagen USB que descargaste "
 "previamente a la memoria USB."
-
-#. type: Plain text
-#, no-wrap
-msgid "   Replace:\n"
-msgstr "   Reemplaza:\n"
 
 #. type: Bullet: '   - '
 msgid ""
@@ -247,15 +249,13 @@ msgid ""
 "     <div class=\"tip\">\n"
 "     <p>If you are unsure about the path to the USB image, you can insert the\n"
 "     correct path by dragging and dropping the icon of the USB image from\n"
-"     <span class=\"application\">Finder</span> onto <span class=\"application\">\n"
-"     Terminal</span>.</p>\n"
+"     <i>Finder</i> onto <i>Terminal</i>.</p>\n"
 "     </div>\n"
 msgstr ""
 "     <div class=\"tip\">\n"
 "       <p>Si no estás seguro de la ruta de la imagen USB, puedes insertar la\n"
 "       ruta correcta al arrastrar el ícono de la imagen USB desde el\n"
-"       <span class=\"application\">Finder</span> hasta la <span class=\"application\">\n"
-"       Terminal</span>.</p>\n"
+"       <i>Finder</i> hasta la <i>Terminal</i>.</p>\n"
 "       </div>\n"
 
 #. type: Bullet: '   - '
@@ -342,11 +342,6 @@ msgid "   <p class=\"command-template\">dd if=<span class=\"command-placeholder\
 msgstr "   <p class=\"pre command\">dd if=<span class=\"command-placeholder\">tails.img</span> of=<span class=\"command-placeholder\">device</span> bs=16M && sync</p>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "   </div>\n"
-msgstr "   </div>\n"
-
-#. type: Plain text
 #, fuzzy, no-wrap
 #| msgid "   The installation is complete once the command prompt reappeared.\n"
 msgid "   The installation is complete when the command prompt reappears.\n"
@@ -367,32 +362,35 @@ msgid "   Save your download to your usual *Downloads* folder and not to the USB
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid ""
-"Open the <span class=\"application\">balenaEtcher</span> download (DMG disk "
-"image)."
+#, fuzzy
+#| msgid ""
+#| "Open the <span class=\"application\">balenaEtcher</span> download (DMG "
+#| "disk image)."
+msgid "Open the *balenaEtcher* download (DMG disk image)."
 msgstr ""
 "Abre la descarga de <span class=\"application\">balenaEtcher</span> (imagen "
 "de disco DMG)."
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img install/inc/screenshots/install_etcher_in_mac.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "   [[!img install/inc/screenshots/install_etcher_in_mac.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img install/inc/screenshots/install_etcher_in_mac.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img install/inc/screenshots/install_etcher_in_mac.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
 msgid ""
-"To install <span class=\"application\">balenaEtcher</span>, drag the <span "
-"class=\"application\">balenaEtcher</span> icon onto the <span "
-"class=\"guilabel\">Applications</span> icon."
+"To install *balenaEtcher*, drag the *balenaEtcher* icon onto the "
+"**Applications** icon."
 msgstr ""
 "Para instalar <span class=\"application\">balenaEtcher</span>, arrastra el "
 "icono de <span class=\"application\">balenaEtcher</span> hasta el icono de "
 "<span class=\"guilabel\">Aplicaciones</span>."
 
 #. type: Bullet: '1. '
-msgid ""
-"Close the installation window of <span class=\"application\">balenaEtcher</"
-"span>."
+#, fuzzy
+#| msgid ""
+#| "Close the installation window of <span "
+#| "class=\"application\">balenaEtcher</span>."
+msgid "Close the installation window of *balenaEtcher*."
 msgstr ""
 "Cierra la ventana de instalación de <span "
 "class=\"application\">balenaEtcher</span>."
@@ -423,9 +421,8 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid ""
-"<p class=\"mac upgrade-mac\"> Open <span class=\"application\">Finder</span> "
-"and choose <span class=\"application\">balenaEtcher</span> in <span "
-"class=\"guilabel\">Applications</span>.  </p>"
+"<p class=\"mac upgrade-mac\"> Open <i>Finder</i> and choose <i>balenaEtcher</"
+"i> in <b>Applications</b>.  </p>"
 msgstr ""
 "<p class=\"mac upgrade-mac\"> Abre <span class=\"application\">Finder</span> "
 "y elige <span class=\"application\">balenaEtcher</span> en <span "
@@ -435,20 +432,20 @@ msgstr ""
 #, no-wrap
 msgid ""
 "   At the security warning, confirm that you want to open\n"
-"   <span class=\"application\">balenaEtcher</span>.\n"
+"   *balenaEtcher*.\n"
 msgstr ""
 "   En la advertencia de seguridad, confirma que deseas abrir\n"
 "   <span class=\"application\">balenaEtcher</span>.\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "   <span class=\"application\">balenaEtcher</span> starts.\n"
-msgstr "   <span class=\"application\">balenaEtcher</span> inicia.\n"
+msgid "   *balenaEtcher* starts.\n"
+msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img install/inc/screenshots/etcher_in_mac.png class=\"mac upgrade-mac screenshot\" link=\"no\" alt=\"\"]]\n"
-msgstr "   [[!img install/inc/screenshots/etcher_in_mac.png class=\"mac upgrade-mac screenshot\" link=\"no\" alt=\"\"]]\n"
+msgid "   [[!img install/inc/screenshots/etcher_in_mac.png class=\"mac upgrade-mac screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img install/inc/screenshots/etcher_in_mac.png class=\"mac upgrade-mac screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -459,9 +456,15 @@ msgstr ""
 "</span> <span class=\"upgrade\">el Tails intermedio.</span>"
 
 #. type: Plain text
-#, no-wrap
-msgid "   <div class=\"caution\"><p>All the data on this USB stick will be lost.</p></div>\n"
+#, fuzzy, no-wrap
+#| msgid "   <div class=\"caution\"><p>All the data on this USB stick will be lost.</p></div>\n"
+msgid "   <p>All the data on this USB stick will be lost.</p>\n"
 msgstr "   <div class=\"caution\"><p>Se perderá toda la información en esta memoria USB.</p></div>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>Some data might still be recovered using advanced forensics tools.</p>\n"
+msgstr ""
 
 #. type: Plain text
 #, no-wrap
@@ -512,8 +515,10 @@ msgstr ""
 "Haz clic en el botón **Seleccionar destino** para seleccionar tu memoria USB."
 
 #. type: Bullet: '1. '
-msgid "Click <span class=\"bold\">Flash</span>."
-msgstr "Haz click en <span class=\"bold\">Flash</span>."
+#, fuzzy
+#| msgid "Click the **Flash from file** button."
+msgid "Click **Flash**."
+msgstr "Haz click en el botón **Flash from file**."
 
 #. type: Plain text
 #, no-wrap
@@ -528,7 +533,7 @@ msgstr "   La instalación dura algunos minutos.\n"
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   After installing Tails, <span class=\"application\">balenaEtcher</span> verifies the\n"
+"   After installing Tails, *balenaEtcher* verifies the\n"
 "   installation.\n"
 msgstr ""
 "   Después de instalar Tails, <span class=\"application\">balenaEtcher</span> verifica la\n"
@@ -538,7 +543,7 @@ msgstr ""
 #, no-wrap
 msgid ""
 "   <div class=\"bug\">\n"
-"   <p>If the verification of <span class=\"application\">balenaEtcher</span>\n"
+"   <p>If the verification of <i>balenaEtcher</i>\n"
 "   fails, try to install again or try using a different USB\n"
 "   stick.</p>\n"
 "   </div>\n"
@@ -550,17 +555,44 @@ msgstr ""
 "   </div>\n"
 
 #. type: Bullet: '1. '
-msgid "Close <span class=\"application\">balenaEtcher</span>."
-msgstr "Cierra <span class=\"application\">balenaEtcher</span>."
+#, fuzzy
+msgid "Close *balenaEtcher*."
+msgstr "Instalar Etcher"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
 "   <p class=\"mac upgrade-mac\">\n"
 "   If a notification about the USB stick not being readable appears,\n"
-"   click <span class=\"bold\">Eject</span> to eject the USB stick.\n"
+"   click <b>Eject</b> to eject the USB stick.\n"
 "   </p>\n"
 msgstr ""
+
+#, no-wrap
+#~ msgid ""
+#~ "   <div class=\"caution\">\n"
+#~ "   <p>If you are unsure about the device name, you should stop proceeding or\n"
+#~ "   <strong>you risk overwriting any hard disk on the system</strong>.</p>\n"
+#~ "   </div>\n"
+#~ msgstr ""
+#~ "   <div class=\"caution\">\n"
+#~ "   <p>Si no estás seguro del nombre del dispositivo deberías parar ahora o\n"
+#~ "   <strong>te arriesgas a sobrescribir cualquier otro disco duro del sistema</strong>.</p>\n"
+#~ "   </div>\n"
+
+#, no-wrap
+#~ msgid "   Replace:\n"
+#~ msgstr "   Reemplaza:\n"
+
+#, no-wrap
+#~ msgid "   <span class=\"application\">balenaEtcher</span> starts.\n"
+#~ msgstr "   <span class=\"application\">balenaEtcher</span> inicia.\n"
+
+#~ msgid "Click <span class=\"bold\">Flash</span>."
+#~ msgstr "Haz click en <span class=\"bold\">Flash</span>."
+
+#~ msgid "Close <span class=\"application\">balenaEtcher</span>."
+#~ msgstr "Cierra <span class=\"application\">balenaEtcher</span>."
 
 #, fuzzy, no-wrap
 #~| msgid ""
@@ -703,10 +735,6 @@ msgstr ""
 #~ msgstr ""
 #~ "<h1 class=\"step usb\">Instalar Tails usando <span class=\"application\">balenaEtcher</span></h1>\n"
 #~ "<h1 class=\"step upgrade\">Instalar un Tails intermedio usando <span class=\"application\">balenaEtcher</span></h1>\n"
-
-#, fuzzy, no-wrap
-#~ msgid "Install balenaEtcher"
-#~ msgstr "Instalar Etcher"
 
 #, no-wrap
 #~ msgid "Install <span class=\"upgrade\"> the intermediary</span> Tails"

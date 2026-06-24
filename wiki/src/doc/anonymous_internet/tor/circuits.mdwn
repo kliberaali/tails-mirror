@@ -1,6 +1,6 @@
 [[!meta title="Managing the circuits of Tor"]]
 
-<span class="application">Onion Circuits</span> displays information about
+*Onion Circuits* displays information about
 the current Tor circuits and connections.
 
 To open **Onion Circuits**, click on the
@@ -25,7 +25,7 @@ the connection appears in the list below the circuit it uses.
 
 Click on a circuit to display the technical details about each relay in the right pane.
 
-[[!img onion-circuits.png link=no]]
+[[!img onion-circuits.png class="screenshot" alt=""]]
 
 Each Tor circuit is made of 3 Tor relays. In the example above, the connection
 to **tails.net** goes through the 3 relays **drk**, **kicka**, and
@@ -41,7 +41,7 @@ to **tails.net** goes through the 3 relays **drk**, **kicka**, and
 
    - Tor uses only 2 different relays as your entry guards, as a way of
      [protecting against *end-to-end correlation*
-     attacks](https://support.torproject.org/about/entry-guards/).
+     attacks](https://support.torproject.org/about-tor/how-tor-works/entry-guards/).
 
    - Your entry guards change every time you restart Tails.
 
@@ -52,7 +52,7 @@ to **tails.net** goes through the 3 relays **drk**, **kicka**, and
 
 3. The third relay, here **Quetzalcoatl**, is called the *exit node*.
 
-[[!img doc/anonymous_internet/tor/tor.png link="no" alt="Schematics of a connection to Tor with the client, the 3 relays, and the destination server."]]
+[[!img doc/anonymous_internet/tor/tor.png link="no" class="svg" alt="Schematics of a connection to Tor with the client, the 3 relays, and the destination server."]]
 
 <h1 id="change">Closing and replacing a Tor circuit</h1>
 

@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails l10n\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-04-05 11:23+0000\n"
+"POT-Creation-Date: 2026-04-01 00:15+0000\n"
 "PO-Revision-Date: 2024-05-20 18:01+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Tails Chinese translators <jxt@twngo.xyz>\n"
@@ -25,16 +25,12 @@ msgstr "[[!meta title=\"自Debian, Ubuntu, 或 Mint 環境底下使指令列與 
 #. type: Plain text
 #, no-wrap
 msgid "[[!meta stylesheet=\"inc/stylesheets/overview\" rel=\"stylesheet\" title=\"\"]]\n"
-msgstr ""
-"[[!meta stylesheet=\"inc/stylesheets/overview\" rel=\"stylesheet\" title=\"\""
-"]]\n"
+msgstr "[[!meta stylesheet=\"inc/stylesheets/overview\" rel=\"stylesheet\" title=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!meta stylesheet=\"inc/stylesheets/download\" rel=\"stylesheet\" title=\"\"]]\n"
-msgstr ""
-"[[!meta stylesheet=\"inc/stylesheets/download\" rel=\"stylesheet\" title=\"\""
-"]]\n"
+msgstr "[[!meta stylesheet=\"inc/stylesheets/download\" rel=\"stylesheet\" title=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -118,8 +114,7 @@ msgid ""
 "OpenPGP Keys</a> by <em>Riseup</em>.</p>\n"
 msgstr ""
 "<p>要了解如何建立自己的 OpenPGP-密鑰，請見 \n"
-"<a href=\"https://riseup.net/zh/security/message-security/openpgp/gpg-keys\">"
-"管理\n"
+"<a href=\"https://riseup.net/zh/security/message-security/openpgp/gpg-keys\">管理\n"
 "OpenPGP 密鑰</a> (英文) 版 <em>Riseup</em></p>\n"
 
 #. type: Plain text
@@ -129,11 +124,9 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid ""
-"Import the Tails signing key in your <span class=\"application\">GnuPG</"
-"span> keyring:"
-msgstr ""
-"把Tails 簽名金鑰滙入到你的<span class=\"application\">GnuPG</span>-金鑰圈中。"
+#, fuzzy
+msgid "Import the Tails signing key in your *GnuPG* keyring:"
+msgstr "用自己的金鑰來證明 Tails  簽名金鑰。"
 
 #. type: Plain text
 #, no-wrap
@@ -339,7 +332,7 @@ msgstr ""
 #. type: Plain text
 #, fuzzy, no-wrap
 msgid "<h1 id=\"install\" class=\"step\">Install Tails using <code>dd</code></h1>\n"
-msgstr "安裝 <span class=\"application\">Tails Installer</span>\n"
+msgstr "安裝 *Tails Installer*\n"
 
 #. type: Plain text
 #, no-wrap
@@ -358,7 +351,7 @@ msgstr ""
 #. type: Plain text
 #, fuzzy, no-wrap
 msgid "   <p class=\"command\">ls -1 /dev/sd?</p>\n"
-msgstr "安裝 <span class=\"application\">Tails Installer</span>\n"
+msgstr "安裝 *Tails Installer*\n"
 
 #. type: Plain text
 #, no-wrap
@@ -375,9 +368,24 @@ msgid "Plug in the USB stick on which you want to install Tails."
 msgstr ""
 
 #. type: Plain text
+#, fuzzy, no-wrap
+msgid "   <div class=\"caution\">\n"
+msgstr "   <div class=\"note\">\n"
+
+#. type: Plain text
 #, no-wrap
-msgid "   <div class=\"caution\"><p>All the data on this USB stick will be lost.</p></div>\n"
+msgid "   <p>All the data on this USB stick will be lost.</p>\n"
 msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>Some data might still be recovered using advanced forensics tools.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   </div>\n"
+msgstr "   </div>\n"
 
 #. type: Bullet: '1. '
 msgid "Execute again the same command:"
@@ -408,22 +416,19 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"   <div class=\"caution\">\n"
-"   <p>If you are unsure about the device name, you should stop proceeding or\n"
-"   <strong>you risk overwriting any hard disk on the system</strong>.</p>\n"
-"   </div>\n"
-msgstr ""
-
-#. type: Bullet: '1. '
-msgid ""
-"Execute the following commands to copy the USB image that you downloaded "
-"earlier to the USB stick."
+msgid "   <p>You might overwrite any hard disk on the computer.</p>\n"
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   Replace:\n"
+msgid "   <p>If you are not sure about the device, stop proceeding.</p>\n"
+msgstr ""
+
+#
+#. type: Bullet: '1. '
+msgid ""
+"Execute the following commands to copy the USB image that you downloaded "
+"earlier to the USB stick. Replace:"
 msgstr ""
 
 #. type: Bullet: '   - '
@@ -474,13 +479,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-example\">sudo dd if=<span class=\"command-placeholder\">tails.img</span> of=<span class=\"command-placeholder\">device</span> bs=16M oflag=direct status=progress</p>\n"
+msgid "   <p class=\"command-template\">sudo dd if=<span class=\"command-placeholder\">tails.img</span> of=<span class=\"command-placeholder\">device</span> bs=16M oflag=direct status=progress</p>\n"
 msgstr ""
-
-#. type: Plain text
-#, no-wrap
-msgid "   </div>\n"
-msgstr "   </div>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -496,6 +496,11 @@ msgstr "[[!inline pages=\"install/inc/steps/restart_first_time.inline.zh_TW\" ra
 #, no-wrap
 msgid "[[!inline pages=\"install/inc/steps/welcome.inline\" raw=\"yes\" sort=\"age\"]]\n"
 msgstr "[[!inline pages=\"install/inc/steps/welcome.inline.zh_TW\" raw=\"yes\" sort=\"age\"]]\n"
+
+#~ msgid ""
+#~ "Import the Tails signing key in your <span class=\"application\">GnuPG</"
+#~ "span> keyring:"
+#~ msgstr "把Tails 簽名金鑰滙入到你的*GnuPG*-金鑰圈中。"
 
 #, no-wrap
 #~ msgid ""

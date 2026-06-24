@@ -12,7 +12,7 @@ set -x
 if [ -n "${SOURCE_DATE_EPOCH}" ]; then
     CURRENT_EPOCH="$(date --utc +%s)"
     if [ "${SOURCE_DATE_EPOCH}" -gt "${CURRENT_EPOCH}" ]; then
-        fatal "SOURCE_DATE_EPOCH is set before the current time. Exiting."
+        fatal "SOURCE_DATE_EPOCH is set after the current time. Exiting."
     fi
 else
     fatal "SOURCE_DATE_EPOCH is not set. Exiting."
@@ -28,8 +28,7 @@ fi
 
 # get git branch or tag so we can set the basename appropriately.
 GIT_BRANCH="$(git_current_branch)"
-GIT_BASE_BRANCH_COMMIT="$(git rev-parse --verify "$(git_base_branch_head)")"
-GIT_BASE_BRANCH_SHORT_ID="$(git rev-parse --verify --short=10 "$(git_base_branch_head)")"
+GIT_BASE_BRANCH_SHORT_ID="$(echo "$BASE_BRANCH_GIT_COMMIT" | head --bytes=10)"
 if [ -n "${GIT_BRANCH}" ]; then
     CLEAN_GIT_BRANCH=$(echo "$GIT_BRANCH" | sed 's,/,_,g')
     BASE_BRANCH_PART=''
@@ -75,7 +74,7 @@ export LB_BOOTSTRAP_INCLUDE="gnupg"
 RUN_LB_CONFIG="lb config noauto"
 
 # init config/ with defaults for the target distribution
-$RUN_LB_CONFIG --distribution bookworm "${@}"
+$RUN_LB_CONFIG --distribution trixie "${@}"
 
 # set up everything for time-based snapshots:
 if [ -n "${APT_SNAPSHOTS_SERIALS:-}" ]; then
@@ -109,12 +108,6 @@ perl -pi \
     config/chroot_sources/*.chroot ||
     fatal "APT mirror substitution failed with exit code $?"
 
-# Adjust live-build to handle the new security suite name
-# introduced in Debian Bullseye.
-# shellcheck disable=SC2016
-sed -i 's@${LB_DISTRIBUTION}/updates@${LB_DISTRIBUTION}-security@' \
-    /usr/share/live/build/scripts/build/lb_chroot_sources
-
 if [ -n "${KERNEL_VERSION}" ]; then
     kernel_package="linux-image-${KERNEL_VERSION}"
 else
@@ -127,6 +120,7 @@ $RUN_LB_CONFIG \
     --apt-recommends false \
     --architecture amd64 \
     --backports false \
+    --volatile true \
     --binary-images iso \
     --binary-indices false \
     --cache false \
@@ -136,7 +130,7 @@ $RUN_LB_CONFIG \
     --checksums none \
     --bootappend-live "${CMDLINE_APPEND}" \
     --bootstrap debootstrap \
-    --bootstrap-config bookworm \
+    --bootstrap-config trixie \
     --archive-areas "main contrib non-free non-free-firmware" \
     --includes none \
     --iso-application="Tails" \
@@ -149,6 +143,8 @@ $RUN_LB_CONFIG \
     --mirror-chroot "$DEBIAN_MIRROR" \
     --mirror-binary-security "$DEBIAN_SECURITY_MIRROR" \
     --mirror-chroot-security "$DEBIAN_SECURITY_MIRROR" \
+    --mirror-binary-volatile "$DEBIAN_MIRROR" \
+    --mirror-chroot-volatile "$DEBIAN_MIRROR" \
     --packages-lists none \
     --tasks none \
     --linux-packages="$kernel_package" \
@@ -160,13 +156,6 @@ $RUN_LB_CONFIG \
 
 install -d config/chroot_local-includes/etc/amnesia/
 install -d config/chroot_local-includes/etc/tails/
-
-# environment
-TAILS_WIKI_SUPPORTED_LANGUAGES="$(ikiwiki-supported-languages ikiwiki.setup)"
-[ -n "$TAILS_WIKI_SUPPORTED_LANGUAGES" ] ||
-    fatal "\$TAILS_WIKI_SUPPORTED_LANGUAGES is empty"
-echo "TAILS_WIKI_SUPPORTED_LANGUAGES='${TAILS_WIKI_SUPPORTED_LANGUAGES}'" \
-    >>config/chroot_local-includes/etc/tails/environment
 
 # os-release
 cat >>config/chroot_local-includes/etc/os-release <<EOF
@@ -190,7 +179,7 @@ EOF
     if [ "$GIT_BRANCH" != "$(base_branch)" ]; then
         cat >>config/chroot_local-includes/etc/os-release <<EOF
 TAILS_GIT_BASE_BRANCH="$(base_branch)"
-TAILS_GIT_BASE_COMMIT="$GIT_BASE_BRANCH_COMMIT"
+TAILS_GIT_BASE_COMMIT="$BASE_BRANCH_GIT_COMMIT"
 EOF
     fi
 else
@@ -226,5 +215,8 @@ patch \
     data/debootstrap/scripts/debian-common.patch
 sed -i "s,%%topdir%%,$(pwd)," /usr/share/debootstrap/scripts/debian-common
 
-# Make the python library available in Tails
+# Ensure /tmp has correct permissions (in auto/build we will
+# `mkdir -p` some of its subdirectories, so if it does not exist yet
+# by then, it'll be created with the default umask, which will prevent
+# users such as _apt from using it during the build process)
 install -d -m 2777 config/chroot_local-includes/tmp/

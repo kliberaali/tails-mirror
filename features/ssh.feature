@@ -12,7 +12,7 @@ Feature: Logging in via SSH
     Given I monitor the network connections of SSH
     And I have the SSH key pair for an SSH server
     When I connect to an SSH server on the Internet
-    Then I have sucessfully logged into the SSH server
+    Then I have successfully logged into the SSH server
     And I see that SSH is properly stream isolated
 
   @check_tor_leaks
@@ -21,9 +21,3 @@ Feature: Logging in via SSH
     And an SSH server is running on the LAN
     When I connect to an SSH server on the LAN
     Then I am prompted to verify the SSH fingerprint for the SSH server
-
-  @check_tor_leaks @not_release_blocker
-  Scenario: Connecting to an SFTP server on the Internet using the GNOME "Connect to Server" feature
-    Given I have the SSH key pair for an SFTP server
-    When I connect to an SFTP server on the Internet
-    Then I successfully connect to the SFTP server

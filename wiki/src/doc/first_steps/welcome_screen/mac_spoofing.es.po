@@ -6,8 +6,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-05-27 21:54+0000\n"
-"PO-Revision-Date: 2024-11-22 18:42+0000\n"
+"POT-Creation-Date: 2025-09-17 11:40+0200\n"
+"PO-Revision-Date: 2025-10-12 01:19+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: Spanish <http://translate.tails.net/projects/tails/"
 "mac_spoofing/es/>\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -94,10 +94,9 @@ msgid ""
 msgstr ""
 
 #. type: Title =
-#, fuzzy, no-wrap
-#| msgid "What is MAC address spoofing?"
+#, no-wrap
 msgid "What is MAC address anonymization?"
-msgstr "¿Qué es el spoofing de direcciones MAC?"
+msgstr "¿Qué es la anonimización de direcciones MAC?"
 
 #. type: Plain text
 #, fuzzy
@@ -121,13 +120,6 @@ msgstr ""
 "punto, quién eres, dentro de la red local."
 
 #. type: Plain text
-#, fuzzy
-#| msgid ""
-#| "MAC address spoofing is enabled by default in Tails because it is usually "
-#| "beneficial. But in some situations it might also lead to connectivity "
-#| "problems or make your network activity look suspicious. This "
-#| "documentation explains whether to use MAC spoofing or not, depending on "
-#| "your situation."
 msgid ""
 "MAC address anonymization is enabled by default in Tails because it is "
 "usually beneficial. But in some situations it might also lead to "
@@ -135,11 +127,11 @@ msgid ""
 "documentation explains whether to use MAC address anonymization or not, "
 "depending on your situation."
 msgstr ""
-"El spoofing de la dirección MAC está habilitado de forma predeterminada en "
-"Tails porque generalmente es beneficioso. Sin embargo, en algunas "
-"situaciones también podría dar lugar a problemas de conectividad o hacer que "
-"tu actividad en la red parezca sospechosa. Esta documentación explica si se "
-"debe utilizar la suplantación MAC o no, dependiendo de su situación."
+"La anonimización de direcciones MAC está activada por defecto en Tails "
+"porque suele ser beneficiosa. Pero en algunas situaciones también puede "
+"provocar problemas de conectividad o hacer que tu actividad en la red "
+"parezca sospechosa. Esta documentación explica cuándo debes usar la "
+"anonimización de direcciones MAC y cuándo no, dependiendo de tu situación."
 
 #. type: Plain text
 #, no-wrap
@@ -159,10 +151,9 @@ msgid "</div>\n"
 msgstr "</div>\n"
 
 #. type: Title =
-#, fuzzy, no-wrap
-#| msgid "When to keep MAC address spoofing enabled"
+#, no-wrap
 msgid "When to keep MAC address anonymization enabled"
-msgstr "Cuándo mantener el spoofing de la dirección MAC habilitado"
+msgstr "Cuándo mantener activada la anonimización de direcciones MAC"
 
 #. type: Plain text
 #, fuzzy, no-wrap
@@ -181,12 +172,6 @@ msgid "Here are a few examples:"
 msgstr "Aquí hay un par de ejemplos:"
 
 #. type: Bullet: '* '
-#, fuzzy
-#| msgid ""
-#| "**Using your own computer on an public network without registration**, "
-#| "for example a free Wi-Fi service in a restaurant where you don't need to "
-#| "register with your identity. In this case, MAC address spoofing hides the "
-#| "fact that your computer is connected to this network."
 msgid ""
 "**Using your own computer on an public network without registration**, for "
 "example a free Wi-Fi service in a restaurant where you don't need to "
@@ -195,8 +180,9 @@ msgid ""
 msgstr ""
 "**Usando tu propia computadora en una red pública sin autenticación**, por "
 "ejemplo un servicio de Wi-Fi gratuito en un restaurante donde no te tienes "
-"que registrar con tu identidad. En este caso, el spoofing de la dirección "
-"MAC oculta el hecho de que tu computadora está conectada a esta red."
+"que registrar con tu identidad. En este caso, la anonimización de la "
+"dirección MAC oculta el hecho de que tu computadora está conectada a esta "
+"red."
 
 #. type: Bullet: '* '
 #, fuzzy
@@ -405,8 +391,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img additional.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "   [[!img additional.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img additional.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img additional.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '2. '
 #, fuzzy
@@ -420,12 +406,8 @@ msgstr ""
 
 #. type: Bullet: '3. '
 #, fuzzy
-#| msgid ""
-#| "Select the <span class=\"guilabel\">Don't spoof MAC addresses</span> "
-#| "option."
-msgid ""
-"Select the <span class=\"guilabel\">Don't anonymize MAC addresses</span> "
-"option."
+#| msgid "Select the **Don't spoof MAC addresses** option."
+msgid "Select the **Don't anonymize MAC addresses** option."
 msgstr ""
 "Selecciona la opción <span class=\"guilabel\">No suplantar las direcciones "
 "MAC</span>."
@@ -508,11 +490,11 @@ msgstr ""
 #~ "Tails**.\n"
 
 #~ msgid ""
-#~ "When the <span class=\"guilabel\">Additional Settings</span> dialog "
-#~ "appears, click on <span class=\"guilabel\">MAC Address Spoofing</span>."
+#~ "When the **Additional Settings** dialog appears, click on **MAC Address "
+#~ "Spoofing**."
 #~ msgstr ""
-#~ "En la sección <span class=\"guilabel\">Opciones Adicionales</span>, haz "
-#~ "click en <span class=\"guilabel\">MAC Address Spoofing</span>."
+#~ "En la sección **Opciones Adicionales**, haz click en **MAC Address "
+#~ "Spoofing**."
 
 #~ msgid ""
 #~ "When the Welcome Screen appears, click on the <span class=\"bold\">[[!img "

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-04-30 09:56+0000\n"
+"POT-Creation-Date: 2026-05-20 11:21+0200\n"
+"PO-Revision-Date: 2026-05-21 15:22+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: ita <transitails@inventati.org>\n"
 "Language: it\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -24,9 +24,10 @@ msgid "[[!meta title=\"Emailing and reading news with Thunderbird\"]]\n"
 msgstr "[[!meta title=\"Inviare email e leggere notizie con Thunderbird\"]]\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "Tails includes <span class=\"application\">Thunderbird</span> for:\n"
-msgstr "Tails include <span class=\"application\">Thunderbird</span> per:\n"
+msgid ""
+"We recommend using [[*Thunderbird*|https://www.thunderbird.net/]] in Tails "
+"for:"
+msgstr ""
 
 #. type: Bullet: '- '
 #, fuzzy
@@ -35,59 +36,12 @@ msgid "Reading and writing emails"
 msgstr "- Leggere e scrivere email"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- Reading [[!wikipedia RSS]] and [[!wikipedia Atom_(Web_standard) "
-#| "desc=\"Atom\"]] feeds for news and blogs"
 msgid ""
 "Reading [[!wikipedia RSS]] and [[!wikipedia Atom_(Web_standard) "
 "desc=\"Atom\"]] feeds for news and blogs"
 msgstr ""
-"- Leggere feed [[!wikipedia_it RSS]] e [[!wikipedia_it Atom]] da siti "
+"Leggere feed [[!wikipedia_it RSS]] e [[!wikipedia_it Atom]] da siti "
 "d'informazione e blog"
-
-#. type: Plain text
-#, no-wrap
-msgid "[[!toc levels=2]]\n"
-msgstr "[[!toc levels=2]]\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"To start <span class=\"application\">Thunderbird</span> choose\n"
-"<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"  <span class=\"guisubmenu\">Internet</span>&nbsp;▸\n"
-"  <span class=\"guimenuitem\">Thunderbird</span></span>.\n"
-msgstr ""
-"Per avviare <span class=\"application\">Thunderbird</span> seleziona\n"
-"<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Applicazioni</span>&nbsp;▸\n"
-"  <span class=\"guisubmenu\">Internet</span>&nbsp;▸\n"
-"  <span class=\"guimenuitem\">Thunderbird</span></span>.\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<div class=\"tip\">\n"
-msgstr "<div class=\"tip\">\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"<p>To store your\n"
-"emails, feeds, and settings across different working sessions,\n"
-"turn on the [[Thunderbird Email Client|persistent_storage/configure#thunderbird]]\n"
-"feature of the Persistent Storage.</p>\n"
-msgstr ""
-"<p>Per archiviare le tue\n"
-"email, feed e impostazioni nelle diverse sessioni di lavoro,\n"
-"attiva la [[Thunderbird Email Client|persistent_storage/configure#thunderbird]]\n"
-"funzionalità dell'Archivio Persistente.</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "</div>\n"
-msgstr "</div>\n"
 
 #. type: Plain text
 msgid ""
@@ -108,22 +62,80 @@ msgid ""
 "<p>The <a href=\"https://support.mozilla.org/en-US/kb/instant-messaging-and-chat\">chat\n"
 "features of <i>Thunderbird</i></a> don't work in Tails.</p>\n"
 msgstr ""
+"<p>Le funzionalità di <a href=\"https://support.mozilla.org/it/kb/messaggistica-istantanea-chat\">messaggistica istantanea e chat\n"
+"di <i>Thunderbird</i></a> non funzionano su Tails.</p>\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "<h1 id=\"account\">Configuring an email account</h1>\n"
-msgstr "<h1 id=\"account\">Configura una casella di posta</h1>\n"
+msgid "</div>\n"
+msgstr "</div>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "[[!toc startlevel=2]]\n"
+msgstr "[[!toc startlevel=2]]\n"
+
+#. type: Title ##
+#, no-wrap
+msgid "Installing *Thunderbird* as additional software"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "*Thunderbird* is no longer included by default since Tails 7.8 (May 2026).\n"
+msgstr ""
+
+#. type: Plain text
+msgid ""
+"You can install *Thunderbird* as [[additional software|persistent_storage/"
+"additional_software]]."
+msgstr ""
+
+#. type: Plain text
+msgid ""
+"A new version of *Thunderbird* is released in Debian shortly after each "
+"Tails release, because both *Tails* and *Thunderbird* follow the [[release "
+"calendar of *Firefox*|https://whattrainisitnow.com/calendar/]]. As a "
+"consequence, until Tails 7.5 (February 2026), the version of *Thunderbird* "
+"in Tails was almost always outdated, with known security vulnerabilities."
+msgstr ""
+
+#. type: Plain text
+msgid ""
+"By installing *Thunderbird* as additional software, the latest version of "
+"*Thunderbird* is installed automatically from your Persistent Storage each "
+"time you start Tails."
+msgstr ""
+
+#. type: Plain text
+msgid "To install *Thunderbird* as additional software:"
+msgstr ""
 
 #. type: Bullet: '1. '
 msgid ""
-"When starting <span class=\"application\">Thunderbird</span> for the first "
-"time, an assistant appears to guide you through the process of configuring "
-"<span class=\"application\">Thunderbird</span> to access your email account."
+"Choose **Apps&nbsp;▸ Tails&nbsp;▸ Persistent Storage** to open the "
+"Persistent Storage settings."
 msgstr ""
-"Quando si avvia <span class=\"application\">Thunderbird</span> per la prima "
-"volta, compare un assistente per guidarti attraverso il processo di "
-"configurazione di <span class=\"application\">Thunderbird</span> per "
-"accedere al tuo account di posta elettronica."
+
+#. type: Bullet: '   1. '
+msgid "Create a Persistent Storage if you don't have one already."
+msgstr ""
+
+#. type: Bullet: '   1. '
+msgid "Make sure that the **Additional Software** feature is turned on."
+msgstr ""
+
+#. type: Bullet: '   1. '
+msgid "Turn on the **Thunderbird Email Client** feature."
+msgstr ""
+
+#. type: Bullet: '   1. '
+msgid "Close the Persistent Storage settings."
+msgstr ""
+
+#. type: Bullet: '1. '
+msgid "Restart Tails."
+msgstr ""
 
 #. type: Plain text
 #, no-wrap
@@ -133,28 +145,108 @@ msgstr "   <div class=\"tip\">\n"
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   <p>To start this assistant again in the future from the main window of\n"
-"   <span class=\"application\">Thunderbird</span>, choose\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">[[!img lib/open-menu.png alt=\"Menu\" class=symbolic link=no]]</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Account Settings</span>\n"
-"   </span> and then, from the <span class=\"guilabel\">Account Settings</span>\n"
-"   dialog, choose <span class=\"guilabel\">Account Actions</span>&nbsp;▸\n"
-"   <span class=\"guilabel\">Add Mail Account&hellip;</span>.</p>\n"
+"   <p>To reopen this page after restarting Tails, choose <b>Apps&nbsp;▸\n"
+"   Tails&nbsp;▸ Tails Documentation</b> and go to <b>Documentation&nbsp;▸\n"
+"   Uncensored and anonymous Internet&nbsp;▸ Emailing and reading news with\n"
+"   Thunderbird</b>.</p>\n"
 msgstr ""
-"   <p>Per avviare nuovamente questo assistente in futuro dalla finestra principale di\n"
-"   <span class=\"application\">Thunderbird</span>, scegli\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">[[!img lib/open-menu.png alt=\"Menu\" class=symbolic link=no]]</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Impostazioni Account</span>\n"
-"   </span> e poi, da <span class=\"guilabel\">Impostazioni Account</span>\n"
-"   dialogo, scegli <span class=\"guilabel\">Account Actions</span>&nbsp;▸\n"
-"   <span class=\"guilabel\">Aggiungi Mail Account&hellip;</span>.</p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "   </div>\n"
 msgstr "   </div>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"   Tails detects that you have both the **Thunderbird Email Client** and **Additional\n"
+"   Software** features of the Persistent Storage turned on and automatically\n"
+"   adds *Thunderbird* to your list of additional software.\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"   Tails also tries to install as additional software the language package\n"
+"   that corresponds to the language of this Tails session, if it exists. To\n"
+"   use *Thunderbird* in another language, see [[using *Thunderbird* in\n"
+"   another language|thunderbird#language]].\n"
+msgstr ""
+
+#. type: Bullet: '1. '
+msgid "[[Connect to the Tor network.|doc/anonymous_internet/tor]]"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"   *Thunderbird* is downloaded and installed in the background after you\n"
+"   connected to the Tor network.\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"   This first installation can take several minutes. During this time, no\n"
+"   *Thunderbird* launcher is available in the **Apps** menu.\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"   <p>If you are comfortable with the command line and [[set up an\n"
+"   administration\n"
+"   password|doc/first_steps/welcome_screen/administration_password]] when\n"
+"   starting Tails, you can execute the following command to track the progress\n"
+"   of the download and installation:</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p class=\"command\">sudo journalctl -f -u tails-additional-software-upgrade.service</p>\n"
+msgstr ""
+"   <p class=\"command\">sudo journalctl -f -u tails-additional-software-"
+"upgrade.service</p>\n"
+
+#. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "To start *Thunderbird* choose **Applications&nbsp;▸ Internet&nbsp;▸ "
+#| "Thunderbird**."
+msgid ""
+"After *Thunderbird* is installed, choose **Apps&nbsp;▸ Internet&nbsp;▸ "
+"Thunderbird** to open *Thunderbird*."
+msgstr ""
+"Per avviare *Thunderbird* seleziona **Applicazioni&nbsp;▸ Internet&nbsp;▸ "
+"Thunderbird**."
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"   *Thunderbird* will be reinstalled automatically every time you start Tails.\n"
+"   Future installations will be much faster since *Thunderbird* is already\n"
+"   downloaded to your Persistent Storage.\n"
+msgstr ""
+
+#. type: Plain text
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"account\">Configuring an email account</h1>\n"
+msgid "<h2 id=\"account\">Configuring an email account</h2>\n"
+msgstr "<h1 id=\"account\">Configura una casella di posta</h1>\n"
+
+#. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "When starting *Thunderbird* for the first time, an assistant appears to "
+#| "guide you through the process of configuring *Thunderbird* to access your "
+#| "email account."
+msgid ""
+"When opening *Thunderbird* for the first time, an assistant appears to help "
+"you configure and access your email account."
+msgstr ""
+"Quando si avvia *Thunderbird* per la prima volta, compare un assistente per "
+"guidarti attraverso il processo di configurazione di *Thunderbird* per "
+"accedere al tuo account di posta elettronica."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -162,8 +254,8 @@ msgid ""
 msgstr "Scrivi il tuo nome, indirizzo email e password nei relativi campi."
 
 #. type: Bullet: '1. '
-msgid "Click <span class=\"guilabel\">Continue</span>."
-msgstr "Clicca <span class=\"guilabel\">Continua</span>."
+msgid "Click **Continue**."
+msgstr "Clicca **Continua**."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -186,25 +278,24 @@ msgstr ""
 #. type: Bullet: '1. '
 msgid ""
 "If the automatic configuration succeeds, you might have to specify which "
-"protocol to use to connect to your email provider, either <span "
-"class=\"guilabel\">IMAP</span> or <span class=\"guilabel\">POP</span>."
+"protocol to use to connect to your email provider, either **IMAP** or "
+"**POP**."
 msgstr ""
 "Se la configurazione automatica ha successo, potrebbe essere necessario "
 "specificare quale protocollo utilizzare per connetterti al tuo provider di "
-"posta elettronica <span class=\"guilabel\">IMAP</span> or <span "
-"class=\"guilabel\">POP</span>."
+"posta elettronica **IMAP** or <span class=\"guilabel\">POP</span>."
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"      - With <span class=\"guilabel\">IMAP</span>,\n"
-"        <span class=\"application\">Thunderbird</span> constantly synchronizes\n"
+"      - With **IMAP**,\n"
+"        *Thunderbird* constantly synchronizes\n"
 "        with the server and displays the emails and folders that are\n"
 "\tcurrently stored on the server. IMAP is better suited if you access\n"
 "        your emails from different operating systems.\n"
 msgstr ""
-"      - Con <span class=\"guilabel\">IMAP</span>,\n"
-"        <span class=\"application\">Thunderbird</span> si sincronizza costantemente\n"
+"      - Con **IMAP**,\n"
+"        *Thunderbird* si sincronizza costantemente\n"
 "        con il server e mostra le email e le cartelle che sono\n"
 "\tal momento memorizzate sul server. IMAP è più adatto se accedi\n"
 "        alle tue email da sistemi operativi differenti.\n"
@@ -212,14 +303,14 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"      - With <span class=\"guilabel\">POP</span>,\n"
-"        <span class=\"application\">Thunderbird</span> downloads the emails that\n"
+"      - With **POP**,\n"
+"        *Thunderbird* downloads the emails that\n"
 "        are in the inbox on the server and possibly deletes them from the\n"
 "\tserver. POP is better suited if you access your emails from Tails only\n"
 "        and store them in the Persistent Storage.\n"
 msgstr ""
-"      - Con <span class=\"guilabel\">POP</span>,\n"
-"        <span class=\"application\">Thunderbird</span> scarica le email che\n"
+"      - Con **POP**,\n"
+"        *Thunderbird* scarica le email che\n"
 "        sono nella posta in arrivo sul server ed eventualmente le cancella dal\n"
 "\tserver. POP è più adatto se accedi alle tue email solo da Tails\n"
 "        e le conservi nell'Archivio Persistente.\n"
@@ -248,7 +339,7 @@ msgstr "<h2>Gmail</h2>\n"
 #. type: Plain text
 #, no-wrap
 msgid "<p>You can use your Gmail account with <i>Thunderbird</i> in Tails.</p>\n"
-msgstr ""
+msgstr "<p>Puoi usare la tua casella di posta Gmail con <i>Thunderbird</i> in Tails.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -264,17 +355,31 @@ msgid ""
 "  </li>\n"
 "</ol>\n"
 msgstr ""
+"<ol>\n"
+"     <li>\n"
+"          <p>Assicurati di aver attivato l'Autenticazione a 2-Fattori nel tuo account Gmail.</p>\n"
+"          <p>Vedi <a href=\"https://support.google.com/accounts/answer/185839\">Google Account Aiuto:\n"
+"Autenticazione a 2-Fattori</a>.</p>\n"
+"     </li>\n"
+"     <li>\n"
+"          <p>Configura il nuovo account come IMAP quando <i>Thunderbird</i> ti chiede di\n"
+"          scegliere tra POP o IMAP.</p>\n"
+"     </li>\n"
+"</ol>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"news\">Reading RSS and Atom news feeds</h1>\n"
-msgstr ""
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"news\">Reading RSS and Atom news feeds</h1>\n"
+msgid "<h2 id=\"news\">Reading RSS and Atom news feeds</h2>\n"
+msgstr "<h1 id=\"news\">Leggere feed RSS ed Atom</h1>\n"
 
 #. type: Plain text
 msgid ""
 "On top of reading emails, you can read news feeds that use the RSS and Atom "
 "standards in *Thunderbird*."
 msgstr ""
+"Oltre a leggere le email, puoi leggere su *Thunderbird* le notizie che "
+"sfruttano gli standard RSS ed Atom."
 
 #. type: Plain text
 msgid "To create a feed account:"
@@ -286,16 +391,17 @@ msgstr ""
 #| "Choose **[[!img lib/open-menu.png alt=\"Menu\" class=\"symbolic\" "
 #| "link=\"no\"]]&nbsp;▸ Account Settings**."
 msgid ""
-"Choose **[[!img lib/open-menu.png alt=\"Menu\" class=symbolic link=no]]</"
-"span>&nbsp;▸ Account Settings** from the main window of *Thunderbird*."
+"Choose **[[!img lib/open-menu.png link=\"no\" class=\"symbolic\" "
+"alt=\"Menu\"]]&nbsp;▸ Account Settings** from the main window of "
+"*Thunderbird*."
 msgstr ""
 "Seleziona **[[!img lib/open-menu.png alt=\"Menu\" class=\"symbolic\" "
 "link=\"no\"]]&nbsp;▸ Impostazioni Account**."
 
 #. type: Bullet: '1. '
 msgid ""
-"In the **Account Settings** tab, choose **Account Actions&nbsp;▸ Add Feed "
-"Account**."
+"In the **Account Settings** tab, select the **New Account** button, and then "
+"**Feed Account**."
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -337,19 +443,20 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   If a site has no feed icon, right-click on the home or news page of the site\n"
-"   and choose **View Page Source** in the shortcut menu. In the source of the\n"
+"   If a site has no feed icon, right-click on the home or news page of the site in *Tor Browser*\n"
+"   and select **View Page Source** in the shortcut menu. In the source of the\n"
 "   page look for a link of type *application/rss+xml* or\n"
-"   *application/atom+xml*. No all sites have a news feed.\n"
+"   *application/atom+xml*. Not all sites have a news feed.\n"
 msgstr ""
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "- Reading [[!wikipedia RSS]] and [[!wikipedia Atom_(Web_standard) desc=\"Atom\"]] feeds for news and blogs"
+#, no-wrap
 msgid ""
 "   [[!wikipedia RSS]] and [[!wikipedia Atom (web standard) desc=\"Atom\"]] are\n"
 "   similar standards and their differences don't really matter to readers.\n"
-msgstr "- Leggere feed [[!wikipedia_it RSS]] e [[!wikipedia_it Atom]] da siti d'informazione e blog"
+msgstr ""
+"   [[!wikipedia_it RSS]] e [[!wikipedia_it Atom]] sono\n"
+"   standard simili e le loro differenze non cambiano l'esperienza utente.\n"
 
 #. type: Bullet: '1. '
 msgid "Click **Add**."
@@ -372,40 +479,23 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
-msgid "<div class=\"note\">\n"
-msgstr "<div class=\"note\">\n"
-
-#. type: Plain text
 #, fuzzy, no-wrap
-#| msgid ""
-#| "<p>Emails and feeds in HTML format are displayed in plain text by\n"
-#| "default and can become harder to read.</p>\n"
-msgid ""
-"<p>For added security, emails and feeds in HTML format are displayed in plain\n"
-"text and can become harder to read.</p>\n"
-msgstr ""
-"<p>Le email e i feed in formato HTML vengono visualizzati in testo semplice per\n"
-"impostazione predefinita e possono risultare più difficili da leggere.</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"privacy\">Enhanced privacy</h1>\n"
+#| msgid "<h1 id=\"privacy\">Enhanced privacy</h1>\n"
+msgid "<h2 id=\"privacy\">Enhanced privacy</h2>\n"
 msgstr "<h1 id=\"privacy\">Migliore protezione della privacy</h1>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<span class=\"application\">Thunderbird</span> in Tails is configured\n"
+"*Thunderbird* in Tails is configured\n"
 "for additional privacy and anonymity.\n"
 msgstr ""
-"<span class=\"application\">Thunderbird</span> in Tails è configurato\n"
+"*Thunderbird* in Tails è configurato\n"
 "per fornire privacy e anonimato aggiuntivi.\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "For example, <span class=\"application\">Thunderbird</span> in Tails:\n"
-msgstr "Per esempio, <span class=\"application\">Thunderbird</span> in Tails:\n"
+msgid "For example, *Thunderbird* in Tails:"
+msgstr "Per esempio, *Thunderbird* in Tails:"
 
 #. type: Bullet: '- '
 msgid ""
@@ -467,19 +557,13 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"language\">Using Thunderbird in your language</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"language\">Using Thunderbird in your language</h1>\n"
+msgid "<h2 id=\"language\">Using Thunderbird in another language</h2>\n"
 msgstr "<h1 id=\"language\">Uso di Thunderbird nella tua lingua</h1>\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "To use <span class=\"application\">Thunderbird</span> in your language, you can\n"
-#| "install the <span class=\"command\">thunderbird-l10n-<span class=\"command-placeholder\">lang</span></span>\n"
-#| "package using the [[Additional Software|doc/first_steps/additional_software]]\n"
-#| "feature. Replace <span class=\"command-placeholder\">lang</span> with the code\n"
-#| "for your language. For example, <span class=\"command\">es</span> for Spanish or\n"
-#| "<span class=\"command\">de</span> for German.\n"
+#, no-wrap
 msgid ""
 "To use *Thunderbird* in another language, you can\n"
 "install the <code>thunderbird-l10n-<span class=\"command-placeholder\">lang</span></code>\n"
@@ -487,19 +571,26 @@ msgid ""
 "feature. Replace <span class=\"command-placeholder\">lang</span> with the code\n"
 "for your language. For example, `vi` for Vietnamese.\n"
 msgstr ""
-"Per usare <span class=\"application\">Thunderbird</span> nella tua lingua, puoi\n"
-"installare il pacchetto <span class=\"command\">thunderbird-l10n-<span class=\"command-placeholder\">lang</span></span>\n"
-"utilizzando la funzionalità [[Software aggiuntivo|doc/first_steps/additional_software]].\n"
+"Per usare *Thunderbird* in un'altra lingua, puoi\n"
+"installare il pacchetto <code>thunderbird-l10n-<span class=\"command-placeholder\">lang</span></code>\n"
+"utilizzando la funzionalità [[Software aggiuntivo|persistent_storage/additional_software]].\n"
 "Sostituisci <span class=\"command-placeholder\">lang</span> con il codice\n"
-"della tua lingua. Ad esempio, <span class=\"command\">es</span> per lo spagnolo o\n"
-"<span class=\"command\">de</span> per il tedesco.\n"
+"della tua lingua. Ad esempio, `vi` per vietnamita.\n"
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "Tails already includes language packages for Arabic, German, Spanish, "
+#| "Farsi, French, Hindi, Bahasa Indonesia, Italian, Portuguese, Russian, "
+#| "Turkish, and Simplified Chinese."
 msgid ""
-"Tails already includes language packages for Arabic, German, Spanish, Farsi, "
-"French, Hindi, Bahasa Indonesia, Italian, Portuguese, Russian, Turkish, and "
-"Simplified Chinese."
+"Tails automatically installs the language packages for Arabic, German, "
+"Spanish, Farsi, French, Hindi, Bahasa Indonesia, Italian, Portuguese, "
+"Russian, Turkish, and Simplified Chinese."
 msgstr ""
+"Tails include già pacchetti linguistici per arabo, tedesco, spagnolo, farsi, "
+"francese, hindi, bahasa Indonesia, italiano, portoghese, russo, turco e "
+"cinese semplificato."
 
 #. type: Plain text
 msgid ""
@@ -507,10 +598,14 @@ msgid ""
 "packages.debian.org/search?keywords=thunderbird-"
 "l10n&searchon=names&suite=stable&section=all)"
 msgstr ""
+"[Elenco delle lingue disponibili in *Thunderbird*](https://"
+"packages.debian.org/search?keywords=thunderbird-"
+"l10n&searchon=names&suite=stable&section=all)"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"openpgp\">OpenPGP encryption</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"openpgp\">OpenPGP encryption</h1>\n"
+msgid "<h2 id=\"openpgp\">OpenPGP encryption</h2>\n"
 msgstr "<h1 id=\"openpgp\">OpenPGP encryption</h1>\n"
 
 #. type: Plain text
@@ -541,29 +636,17 @@ msgstr ""
 "memorizzate in<i>Thunderbird</i></p>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid ""
-"<p>Since Tails 4.13 (November 2020), <em>Thunderbird</em> 78 replaces the\n"
-"<em>Enigmail</em> extension with built-in support for OpenPGP encryption. If\n"
-"you used <em>Enigmail</em> before Tails 4.13, follow our [[migration\n"
-"instructions|openpgp_migration]].</p>\n"
-msgstr ""
-"<p>Da Tails 4.13 (novembre 2020), <em>Thunderbird</em> 78 sostituisce l'estensione\n"
-"<em>Enigmail</em> con un supporto integrato per la crittografia OpenPGP. Se\n"
-"hai usato <em>Enigmail</em> prima di Tails 4.13, segui le nostre [[istruzioni\n"
-"per la migrazione|openpgp_migration]].</p>\n"
-
-#. type: Plain text
 msgid ""
 "See also the official [OpenPGP in Thunderbird - HOWTO and FAQ](https://"
 "support.mozilla.org/kb/openpgp-thunderbird-howto-and-faq)."
 msgstr ""
-"Vedi anche la guida ufficiale [OpenPGP in Thunderbird - HOWTO and FAQ]"
-"(https://support.mozilla.org/kb/openpgp-thunderbird-howto-and-faq)."
+"Vedi anche la guida ufficiale [OpenPGP in Thunderbird](https://"
+"support.mozilla.org/it/kb/openpgp-thunderbird)."
 
 #. type: Plain text
-#, no-wrap
-msgid "<h2 id=\"primary-password\">Setting up a Primary Password (recommended)</h2>\n"
+#, fuzzy, no-wrap
+#| msgid "<h2 id=\"primary-password\">Setting up a Primary Password (recommended)</h2>\n"
+msgid "<h3 id=\"primary-password\">Setting up a Primary Password (recommended)</h3>\n"
 msgstr "<h2 id=\"primary-password\">Impostazione di una Password Principale (consigliato)</h2>\n"
 
 #. type: Plain text
@@ -609,20 +692,17 @@ msgstr ""
 "Primaria**."
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid ""
-#| "In the **Change Primary Password** dialog, enter your Primary Password "
-#| "and click **Ok**."
 msgid ""
 "In the **Primary Password** dialog, enter your Primary Password and click "
 "**OK**."
 msgstr ""
-"Nella finestra di dialogo **Cambia Password Primaria**, inserisci la tua "
-"Password Primaria e clicca **Ok**."
+"Nella finestra di dialogo **Password Principale**, inserisci la tua Password "
+"Principale e clicca **Ok**."
 
 #. type: Plain text
-#, no-wrap
-msgid "<h2 id=\"import-private\">Importing an existing private key</h2>\n"
+#, fuzzy, no-wrap
+#| msgid "<h2 id=\"import-private\">Importing an existing private key</h2>\n"
+msgid "<h3 id=\"import-private\">Importing an existing private key</h3>\n"
 msgstr "<h2 id=\"import-private\">Importare una chiave privata esistente</h2>\n"
 
 #. type: Plain text
@@ -649,8 +729,8 @@ msgid "From the desktop:"
 msgstr "Dal desktop:"
 
 #. type: Bullet: '1. '
-msgid "Choose **Applications&nbsp;▸ Accessories&nbsp;▸ Kleopatra**."
-msgstr "Scegli **Applicazioni&nbsp;▸ Accessori&nbsp;▸ Kleopatra**."
+msgid "Choose **Apps&nbsp;▸ Accessories&nbsp;▸ Kleopatra**."
+msgstr "Scegli **App&nbsp;▸ Accessori&nbsp;▸ Kleopatra**."
 
 #. type: Bullet: '1. '
 msgid "Select the private key that you want to migrate to *Thunderbird*."
@@ -663,7 +743,7 @@ msgstr "Seleziona la chiave privata che vuoi far migrare su *Thunderbird*."
 #| "your *Home* directory."
 msgid ""
 "Choose **File&nbsp;▸ Backup Secret Keys…** and save this private key to your "
-"*Home* directory."
+"*Home* folder."
 msgstr ""
 "Scegli **File&nbsp;▸ Export Secret Keys...** e salva la chiave privata nella "
 "directory *Home*."
@@ -707,23 +787,19 @@ msgstr "Nel riquadro a destra fai clic sul tasto **Aggiungi chiave...**."
 #| "In the **Create a Personal OpenPGP Key** dialog, choose **Import an "
 #| "existing OpenPGP Key** and click **Continue**."
 msgid ""
-"In the **Add a Personal OpenPGP Key** dialog, choose **Import an existing "
-"OpenPGP Key** and click **Continue**."
+"In the dialog that appears, select the option **Import an existing OpenPGP "
+"Key** and **Continue**."
 msgstr ""
 "Nella finestra di dialogo **Crea una Chiave OpenPGP Personale** seleziona "
 "**Importa una Chiave OpenPGP esistente** e fai clic su **Continua**."
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid ""
-#| "Click the **Select File to Import…** button and choose the private key "
-#| "that your exported from *Kleopatra* utility."
 msgid ""
 "Click the **Select File to Import…** button and choose the private key that "
 "your exported from *Kleopatra*."
 msgstr ""
-"Fai clic su **Seleziona file da importare...** e scegli la chiave privata "
-"che hai esportato dall'utilità *Kleopatra*."
+"Clicca sul tasto **Seleziona file da importare...** e scegli la chiave "
+"privata che hai esportato da *Kleopatra*."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -758,8 +834,9 @@ msgstr ""
 "questo account."
 
 #. type: Plain text
-#, no-wrap
-msgid "<h2 id=\"generate-private\">Generating a new OpenPGP private key</h2>\n"
+#, fuzzy, no-wrap
+#| msgid "<h2 id=\"generate-private\">Generating a new OpenPGP private key</h2>\n"
+msgid "<h3 id=\"generate-private\">Generating a new OpenPGP private key</h3>\n"
 msgstr "<h2 id=\"generate-private\">Crea una nuova chiave privata OpenPGP</h2>\n"
 
 #. type: Bullet: '1. '
@@ -771,15 +848,11 @@ msgstr ""
 "nuova chiave privata OpenPGP  e scegli **Crittografia End-to-End**."
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid ""
-#| "In the **Create a Personal OpenPGP Key** dialog, choose **Create a new "
-#| "OpenPGP Key**."
 msgid ""
 "In the **Add a Personal OpenPGP Key** dialog, choose **Create a new OpenPGP "
 "Key**."
 msgstr ""
-"Nella finestra di dialogo **Crea una Chiave Personale OpenPGP ** scegli "
+"Nella finestra di dialogo **Aggiungi una Chiave Personale OpenPGP ** scegli "
 "**Crea una nuova chiave OpenPGP**."
 
 #. type: Bullet: '1. '
@@ -791,8 +864,9 @@ msgstr ""
 "pulsante **Genera chiave**, quindi fai clic su **Conferma**."
 
 #. type: Plain text
-#, no-wrap
-msgid "<h2 id=\"encrypting\">Encrypting an email</h2>\n"
+#, fuzzy, no-wrap
+#| msgid "<h2 id=\"encrypting\">Encrypting an email</h2>\n"
+msgid "<h3 id=\"encrypting\">Encrypting an email</h3>\n"
 msgstr "<h2 id=\"encrypting\">Crittare una email</h2>\n"
 
 #. type: Plain text
@@ -844,6 +918,74 @@ msgid "To send an unencrypted email, turn off the **Encrypt** toggle button."
 msgstr ""
 "- Per inviare un'e-mail non crittata, disattiva il tasto **Crittografia**."
 
+#~ msgid "Tails includes *Thunderbird* for:"
+#~ msgstr "Tails include *Thunderbird* per:"
+
+#, no-wrap
+#~ msgid "<div class=\"tip\">\n"
+#~ msgstr "<div class=\"tip\">\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "<p>To store your\n"
+#~ "emails, feeds, and settings across different working sessions,\n"
+#~ "turn on the [[Thunderbird Email Client|persistent_storage/configure#thunderbird]]\n"
+#~ "feature of the Persistent Storage.</p>\n"
+#~ msgstr ""
+#~ "<p>Per archiviare le tue\n"
+#~ "email, feed e impostazioni nelle diverse sessioni di lavoro,\n"
+#~ "attiva la [[Thunderbird Email Client|persistent_storage/configure#thunderbird]]\n"
+#~ "funzionalità dell'Archivio Persistente.</p>\n"
+
+#, no-wrap
+#~ msgid "<div class=\"note\">\n"
+#~ msgstr "<div class=\"note\">\n"
+
+#, fuzzy, no-wrap
+#~| msgid ""
+#~| "<p>Emails and feeds in HTML format are displayed in plain text by\n"
+#~| "default and can become harder to read.</p>\n"
+#~ msgid ""
+#~ "<p>For added security, emails and feeds in HTML format are displayed in plain\n"
+#~ "text and can become harder to read.</p>\n"
+#~ msgstr ""
+#~ "<p>Le email e i feed in formato HTML vengono visualizzati in testo semplice per\n"
+#~ "impostazione predefinita e possono risultare più difficili da leggere.</p>\n"
+
+#, fuzzy, no-wrap
+#~| msgid ""
+#~| "   <p>To start this assistant again in the future from the main window of\n"
+#~| "   <i>Thunderbird</i>, choose\n"
+#~| "   <b>[[!img lib/open-menu.png alt=\"Menu\" class=symbolic link=no]]&nbsp;▸ Account Settings</b>\n"
+#~| "   and then, from the <b>Account Settings</b>\n"
+#~| "   dialog, choose <b>Account Actions</b>&nbsp;▸\n"
+#~| "   <b>Add Mail Account&hellip;</b>.</p>\n"
+#~ msgid ""
+#~ "   <p>To open this assistant again in the future from the main window of\n"
+#~ "   <i>Thunderbird</i>, choose\n"
+#~ "   <b>[[!img lib/open-menu.png link=\"no\" class=\"symbolic\" alt=\"Menu\"]]&nbsp;▸ Account Settings</b>\n"
+#~ "   and then, from the <b>Account Settings</b>\n"
+#~ "   dialog, choose <b>Account Actions</b>&nbsp;▸\n"
+#~ "   <b>Add Mail Account</b>.</p>\n"
+#~ msgstr ""
+#~ "   <p>Per avviare nuovamente questo assistente in futuro dalla finestra principale di\n"
+#~ "   <i>Thunderbird</i>, scegli\n"
+#~ "   <b>[[!img lib/open-menu.png alt=\"Menu\" class=symbolic link=no]]&nbsp;▸ Impostazioni Account</b>\n"
+#~ "   e poi, da <b>Impostazioni Account</b>\n"
+#~ "   dialogo, scegli <b>Account Actions&nbsp;▸ Aggiungi Mail Account&hellip;</b>.</p>\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "<p>Since Tails 4.13 (November 2020), <em>Thunderbird</em> 78 replaces the\n"
+#~ "<em>Enigmail</em> extension with built-in support for OpenPGP encryption. If\n"
+#~ "you used <em>Enigmail</em> before Tails 4.13, follow our [[migration\n"
+#~ "instructions|openpgp_migration]].</p>\n"
+#~ msgstr ""
+#~ "<p>Da Tails 4.13 (novembre 2020), <em>Thunderbird</em> 78 sostituisce l'estensione\n"
+#~ "<em>Enigmail</em> con un supporto integrato per la crittografia OpenPGP. Se\n"
+#~ "hai usato <em>Enigmail</em> prima di Tails 4.13, segui le nostre [[istruzioni\n"
+#~ "per la migrazione|openpgp_migration]].</p>\n"
+
 #, no-wrap
 #~ msgid "   <h2>Configuring a Gmail account</h2>\n"
 #~ msgstr "   <h2>Configurare un account con Gmail</h2>\n"
@@ -852,19 +994,19 @@ msgstr ""
 #~ msgid ""
 #~ "   <p>If you are using Gmail, you need to first configure your account to\n"
 #~ "   allow access from other email clients, such as\n"
-#~ "   <span class=\"application\">Thunderbird</span>.</p>\n"
+#~ "   *Thunderbird*.</p>\n"
 #~ msgstr ""
 #~ "   <p>Se usi Gmail, prima devi configurare il tuo account per\n"
 #~ "   consentire l'accesso da altri client di posta elettronica, come\n"
-#~ "   <span class=\"application\">Thunderbird</span>.</p>\n"
+#~ "   *Thunderbird*.</p>\n"
 
 #, no-wrap
 #~ msgid ""
 #~ "   <p>To configure your Gmail account to allow access from\n"
-#~ "   <span class=\"application\">Thunderbird</span>, you need to:</p>\n"
+#~ "   *Thunderbird*, you need to:</p>\n"
 #~ msgstr ""
 #~ "   <p>Per configurare il tuo account Gmail e consentire l'accesso da\n"
-#~ "   <span class=\"application\">Thunderbird</span>, è necessario:</p>\n"
+#~ "   *Thunderbird*, è necessario:</p>\n"
 
 #, no-wrap
 #~ msgid ""
@@ -1040,17 +1182,17 @@ msgstr ""
 #~ msgid ""
 #~ "These enhancements are inherited\n"
 #~ "from the former\n"
-#~ "<span class=\"application\">[TorBirdy](https://trac.torproject.org/projects/tor/wiki/torbirdy)</span>\n"
+#~ "*[TorBirdy](https://trac.torproject.org/projects/tor/wiki/torbirdy)*\n"
 #~ "extension.\n"
 #~ "To learn more about the security properties provided by this configuration,\n"
-#~ "you can read the [<span class=\"application\">TorBirdy</span> design document](https://trac.torproject.org/projects/tor/raw-attachment/wiki/doc/TorifyHOWTO/EMail/Thunderbird/Thunderbird%2BTor.pdf).\n"
+#~ "you can read the [*TorBirdy* design document](https://trac.torproject.org/projects/tor/raw-attachment/wiki/doc/TorifyHOWTO/EMail/Thunderbird/Thunderbird%2BTor.pdf).\n"
 #~ msgstr ""
 #~ "Queste migliorie derivano\n"
 #~ "dalla precedente\n"
 #~ "estensione\n"
-#~ "<span class=\"application\">[TorBirdy](https://trac.torproject.org/projects/tor/wiki/torbirdy)</span>.\n"
+#~ "*[TorBirdy](https://trac.torproject.org/projects/tor/wiki/torbirdy)*.\n"
 #~ "Per saperne di più sulle caratteristiche di sicurezza fornite da questa configurazione,\n"
-#~ "puoi leggere il [documento di progettazione di <span class=\"application\">TorBirdy</span>](https://trac.torproject.org/projects/tor/raw-attachment/wiki/doc/TorifyHOWTO/EMail/Thunderbird/Thunderbird%2BTor.pdf) (in inglese).\n"
+#~ "puoi leggere il [documento di progettazione di *TorBirdy*](https://trac.torproject.org/projects/tor/raw-attachment/wiki/doc/TorifyHOWTO/EMail/Thunderbird/Thunderbird%2BTor.pdf) (in inglese).\n"
 
 #~ msgid ""
 #~ "[[!inline pages=\"doc/anonymous_internet/thunderbird/"

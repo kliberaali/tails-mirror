@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-02-20 00:23+0000\n"
-"PO-Revision-Date: 2025-04-04 18:56+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"POT-Creation-Date: 2026-04-10 19:22+0000\n"
+"PO-Revision-Date: 2025-10-06 22:19+0000\n"
+"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Content of: outside any tag (error?)
 msgid "[[!meta robots=\"noindex\"]]"
@@ -86,7 +86,9 @@ msgid "[[!img install/inc/icons/windows.png link=\"no\" alt=\"\"]]"
 msgstr "[[!img install/inc/icons/windows.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><div><p>
-msgid "Windows 7"
+#, fuzzy
+#| msgid "Windows 7"
+msgid "Windows 8"
 msgstr "Windows 7"
 
 #. type: Content of: <div><div><p>
@@ -164,8 +166,10 @@ msgid "Intel processor"
 msgstr "Processador Intel"
 
 #. type: Content of: <div><div><p>
-msgid "not Apple M1 or M2"
-msgstr "no Apple M1 o M2"
+#, fuzzy
+#| msgid "Intel processor"
+msgid "not Apple processor"
+msgstr "Processador Intel"
 
 #. type: Content of: <div><div><p>
 msgid ""
@@ -223,10 +227,41 @@ msgstr "Mitja hora per instal·lar"
 msgid "½ hour to upgrade"
 msgstr "Mitja hora per actualitzar"
 
-#. type: Content of: <p>
+#. type: Content of: <div><p>
 msgid ""
-"[[!toggle id=\"requirements\" text=\"Detailed system requirements and "
-"recommended hardware.\"]]"
+"To learn about the processor in your Mac, choose <b>Apple menu &nbsp;▸ About "
+"This Mac</b> and check the <b>Processor</b> or <b>Chip</b> information."
+msgstr ""
+
+#. type: Content of: <div><p>
+msgid "If your Mac has an Apple chip, Tails won't work."
+msgstr ""
+
+#. type: Content of: <div><p>
+msgid ""
+"Making Tails work on Apple chips represents a massive engineering challenge."
+msgstr ""
+
+#. type: Content of: <div><p>
+msgid ""
+"The <a href=\"https://asahilinux.org/\">Asahi Linux</a> project is working "
+"on support for Apple chips in Linux. Support for <a href=\"https://"
+"wiki.debian.org/InstallingDebianOn/Apple/M1\">Apple chips in Debian</a> is "
+"following along, but it is not complete yet."
+msgstr ""
+
+#. type: Content of: <div><p>
+msgid "You can track our own experiments on [[!tails_ticket 10972]]."
+msgstr ""
+
+#. type: Content of: <p>
+#, fuzzy
+#| msgid ""
+#| "[[!toggle id=\"requirements\" text=\"Detailed system requirements and "
+#| "recommended hardware.\"]]"
+msgid ""
+"[[!toggle id=\"requirements\" text=\"System requirements and recommended USB "
+"sticks\"]]"
 msgstr ""
 "[[!toggle id=\"requirements\" text=\"Requisits detallats del sistema i "
 "maquinari recomanat.\"]]"
@@ -326,10 +361,8 @@ msgstr ""
 "install-rufus.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><a><p>
-#, fuzzy
-#| msgid "Download <i>balenaEtcher</i>"
 msgid "Download <i>Rufus</i>"
-msgstr "Baixar <i>balenaEtcher</i>"
+msgstr "Baixar el <i>Rufus</i>"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -514,6 +547,9 @@ msgstr "Us donem la benvinguda a Tails!"
 #. type: Content of: <div>
 msgid "</a>"
 msgstr "</a>"
+
+#~ msgid "not Apple M1 or M2"
+#~ msgstr "no Apple M1 o M2"
 
 #~ msgid ""
 #~ "</a> <a href=\"#install\" class=\"upgrade-mac upgrade-windows\"> [[!img "

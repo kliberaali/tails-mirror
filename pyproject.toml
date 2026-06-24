@@ -1,3 +1,9 @@
+[tool.codespell]
+ignore-words-list = 'aNULL,bootup,debbug,discreet,FileTest,fpr,GIR,isnt,Musil,nd,NotIn,parm,otherways,Shotcut,Thi,TorK,trough'
+uri-ignore-words-list = 'bund,ned'
+skip = 'Changelog,changelog,./po/*,forge.js,./config/binary_rootfs/squashfs.sort,./config/chroot_local-includes/etc/apparmor.d/disable/usr.bin.man,./submodules/*,./tmp/*,./wiki/src/torrents/files/*,wordlist_*.txt,*.key,*.gpg,*.pgp,*.po,*.pot,*.svg'
+exclude-file = 'config/ci/codespell/exclude-lines'
+
 [tool.mypy]
 exclude = [
     # symlink
@@ -29,7 +35,7 @@ ignore_missing_imports = true
 # overriding could better be made "global" please say so by creating an issue and proposing to change our
 # Python style guidelines.
 
-target-version = "py311"
+target-version = "py312"
 extend-exclude = [
     "submodules/chutney",
     "submodules/live-build",
@@ -127,7 +133,7 @@ extend-ignore = [
     "S603",
     # We don't record the author of a TODO, for better or worse
     "TD002",
-    # Accept commonly used "TODO:Bookworm"
+    # Accept commonly used "TODO:Trixie"
     "TD007",
 ]
 

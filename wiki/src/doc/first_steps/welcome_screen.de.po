@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-05-06 23:46+0000\n"
-"PO-Revision-Date: 2024-10-17 09:09+0000\n"
-"Last-Translator: Benjamin Held <Benjamin.Held@protonmail.com>\n"
+"POT-Creation-Date: 2025-09-17 11:40+0200\n"
+"PO-Revision-Date: 2026-03-26 15:22+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: \n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -42,15 +42,11 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "[[!img welcome_screen.png class=\"screenshot\" alt=\"Welcome to Tails!\"]]\n"
-msgstr ""
-"[[!img welcome_screen.png class=\"screenshot\" alt=\"Willkommen bei Tails!\""
-"]]\n"
+msgstr "[[!img welcome_screen.png class=\"screenshot\" alt=\"Willkommen bei Tails!\"]]\n"
 
 #. type: Plain text
-#, no-wrap
-msgid ""
-"To start Tails without options, click on the\n"
-"<span class=\"bold\">Start Tails</span> button.\n"
+#, fuzzy
+msgid "To start Tails without options, click on the **Start Tails** button."
 msgstr ""
 "Um Tails ohne Optionen zu starten, klicken Sie auf die Schaltfläche\n"
 "<span class=\"bold\">Tails starten</span>.\n"
@@ -67,10 +63,8 @@ msgid ""
 "turn on the [[Welcome Screen|persistent_storage/configure#welcome_screen]]\n"
 "feature of the Persistent Storage.</p>\n"
 msgstr ""
-"<p>Um die Einstellungen des Begrüßungsbildschirms über verschiedene Tails-"
-"Sitzungen hinweg zu speichern, \n"
-"aktivieren Sie die [[Begrüßungsbildschirm|persistent_storage/"
-"configure#welcome_screen]]-Funktion des persistenten Speichers.</p>\n"
+"<p>Um die Einstellungen des Begrüßungsbildschirms über verschiedene Tails-Sitzungen hinweg zu speichern, \n"
+"aktivieren Sie die [[Begrüßungsbildschirm|persistent_storage/configure#welcome_screen]]-Funktion des persistenten Speichers.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -78,8 +72,7 @@ msgid ""
 "<p>With this feature turned on, unlock your Persistent Storage to\n"
 "restore your settings in the Welcome Screen.</p>\n"
 msgstr ""
-"<p>Wenn diese Funktion aktiviert ist, entsperren Sie Ihren persistenten "
-"Speicher, \n"
+"<p>Wenn diese Funktion aktiviert ist, entsperren Sie Ihren persistenten Speicher, \n"
 "um Ihre Einstellungen im Begrüßungsbildschirm wiederherzustellen.</p>\n"
 
 #. type: Plain text
@@ -112,11 +105,9 @@ msgstr ""
 "aktivieren"
 
 #. type: Plain text
-#, no-wrap
-msgid "[[!img lib/accessibility.png alt=\"accessiblity menu\" class=\"symbolic\" link=\"no\"]]\n"
-msgstr ""
-"[[!img lib/accessibility.png alt=\"Barrierefreiheitsmenü\" class=\"symbolic\""
-" link=\"no\"]]\n"
+#, fuzzy, no-wrap
+msgid "[[!img lib/accessibility.png alt=\"accessibility menu\" class=\"symbolic\" link=\"no\"]]\n"
+msgstr "[[!img lib/accessibility.png alt=\"Barrierefreiheitsmenü\" class=\"symbolic\" link=\"no\"]]\n"
 
 #. type: Plain text
 msgid "icon that looks like a person."
@@ -142,13 +133,13 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img locale.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img locale.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img locale.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img locale.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '* '
 msgid ""
-"The <span class=\"guilabel\">Language</span> option allows you to change the "
-"main language of the interface."
+"The **Language** option allows you to change the main language of the "
+"interface."
 msgstr ""
 "Die Option <span class=\"guilabel\">Sprache</span> erlaubt es Ihnen, die "
 "Hauptsprache der Oberfläche zu ändern."
@@ -164,9 +155,9 @@ msgstr ""
 
 #. type: Bullet: '* '
 msgid ""
-"The <span class=\"guilabel\">Keyboard Layout</span> option allows you to "
-"change the layout of the keyboard. For example to switch to an *AZERTY* "
-"keyboard which is common in France."
+"The **Keyboard Layout** option allows you to change the layout of the "
+"keyboard. For example to switch to an *AZERTY* keyboard which is common in "
+"France."
 msgstr ""
 "Die Option <span class=\"guilabel\">Tastaturbelegung</span> erlaubt es "
 "Ihnen, die Belegung Ihrer Tastatur zu ändern. Zum Beispiel um zu einer "
@@ -182,15 +173,15 @@ msgstr ""
 "  zwischen verschiedenen Tastaturbelegungen zu wechseln.\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "  [[!img desktop/keyboard.png link=\"no\" alt=\"Keyboard Menu\"]]\n"
+#, fuzzy, no-wrap
+msgid "  [[!img desktop/keyboard.png class=\"screenshot\" alt=\"Keyboard Menu\"]]\n"
 msgstr "  [[!img desktop/keyboard.png link=\"no\" alt=\"Tastaturmenü\"]]\n"
 
 #. type: Bullet: '* '
 msgid ""
-"The <span class=\"guilabel\">Formats</span> option allows you to change the "
-"date and time format, first day of the week, measurement units, and default "
-"paper size according to the standards in use in a country."
+"The **Formats** option allows you to change the date and time format, first "
+"day of the week, measurement units, and default paper size according to the "
+"standards in use in a country."
 msgstr ""
 "Die Option <span class=\"guilabel\">Formate</span> erlaubt es Ihnen, das "
 "Datums- und Zeitformat, den ersten Wochentag, Maßeinheiten und die "
@@ -219,8 +210,7 @@ msgid ""
 msgstr ""
 "  <table>\n"
 "  <tr><th></th><th>USA</th><th>Vereinigtes Königreich</th></tr>\n"
-"  <tr><td>Datum & Uhrzeit</td><td>3/17/2017 3:56 PM</td><td>17/03/2017 "
-"15:56</td></tr>\n"
+"  <tr><td>Datum & Uhrzeit</td><td>3/17/2017 3:56 PM</td><td>17/03/2017 15:56</td></tr>\n"
 "  <tr><td>Erster Wochentag</td><td>Sonntag</td><td>Montag</td></tr>\n"
 "  <tr><td>Einheitensystem</td><td>Imperial</td><td>Metric</td></tr>\n"
 "  <tr><td>Papierformat</td><td>Letter</td><td>A4</td></tr>\n"
@@ -269,10 +259,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img create_persistent_storage.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr ""
-"  [[!img create_persistent_storage.png link=\"no\" class=\"screenshot\" alt="
-"\"\"]]\n"
+msgid "  [[!img create_persistent_storage.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img create_persistent_storage.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '- '
 msgid ""
@@ -286,17 +274,15 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img unlock_persistent_storage.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr ""
-"  [[!img unlock_persistent_storage.png link=\"no\" class=\"screenshot\" alt="
-"\"\"]]\n"
+msgid "  [[!img unlock_persistent_storage.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img unlock_persistent_storage.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 msgid ""
 "See also our [[documentation on the Persistent Storage|persistent_storage]]."
 msgstr ""
-"Siehe auch unsere [[Dokumentation zum persistenten "
-"Speicher|persistent_storage]]."
+"Siehe auch unsere [[Dokumentation zum persistenten Speicher|"
+"persistent_storage]]."
 
 #. type: Plain text
 #, no-wrap
@@ -320,8 +306,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img additional.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img additional.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img additional.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img additional.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Title -
 #, no-wrap
@@ -329,15 +315,15 @@ msgid "Administration Password"
 msgstr "Administrationspasswort"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"Set an <span class=\"guilabel\">Administration Password</span> to be\n"
-"able to perform administrative tasks like installing additional\n"
-"software or accessing the internal hard disks of the computer.\n"
+"Set an **Administration Password** to be able to perform administrative "
+"tasks like installing additional software or accessing the internal hard "
+"disks of the computer."
 msgstr ""
-"Richten Sie ein <span class=\"guilabel\">Administrationspasswort</span> ein, \n"
-"um in der Lage zu sein, administrative Aufgaben wie die Installation von zusätzlicher \n"
-"Software oder den Zugriff auf die internen Laufwerke des Computers, durchzuführen.\n"
+"Richten Sie ein <span class=\"guilabel\">Administrationspasswort</span> "
+"ein,  um in der Lage zu sein, administrative Aufgaben wie die Installation "
+"von zusätzlicher  Software oder den Zugriff auf die internen Laufwerke des "
+"Computers, durchzuführen."
 
 #. type: Plain text
 msgid ""
@@ -353,13 +339,13 @@ msgid "MAC Address Anonymization"
 msgstr "Anonymisierung der MAC-Adresse"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"Disable <span class=\"guilabel\">MAC Address Anonymization</span> to prevent\n"
-"connectivity problems with your network interfaces.\n"
+"Disable **MAC Address Anonymization** to prevent connectivity problems with "
+"your network interfaces."
 msgstr ""
-"Deaktivieren Sie die <span class=\"guilabel\">Anonymisierung der MAC-Adresse</span>, \n"
-"um Verbindungsprobleme mit Ihren Netzwerkschnittstellen zu verhindern.\n"
+"Deaktivieren Sie die <span class=\"guilabel\">Anonymisierung der MAC-"
+"Adresse</span>,  um Verbindungsprobleme mit Ihren Netzwerkschnittstellen zu "
+"verhindern."
 
 #. type: Plain text
 msgid "See our documentation about [[MAC address anonymization|mac_spoofing]]."
@@ -405,35 +391,26 @@ msgstr "Tastaturkürzel"
 #, no-wrap
 msgid ""
 "<table>\n"
-"<tr><td><span class=\"keycap\">Alt+L</span></td><td><span class=\"guilabel\">Language</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+K</span></td><td><span class=\"guilabel\">Keyboard Layout</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+F</span></td><td><span class=\"guilabel\">Formats</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+P</span></td><td><span class=\"guilabel\">Persistent Storage</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+A</span></td><td><span class=\"guilabel\">Additional Settings</td></tr>\n"
-"<tr><td><span class=\"keycap\">Ctrl+Shift+A</span></td><td><span class=\"guilabel\">Administration Password</td></tr>\n"
-"<tr><td><span class=\"keycap\">Ctrl+Shift+M</span></td><td><span class=\"guilabel\">MAC Address Anonymization</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+S</td><td><span class=\"guilabel\">Start Tails</td></tr>\n"
+"<tr><td><b>Alt+L</b></td><td><b>Language</b></td></tr>\n"
+"<tr><td><b>Alt+K</b></td><td><b>Keyboard Layout</b></td></tr>\n"
+"<tr><td><b>Alt+F</b></td><td><b>Formats</b></td></tr>\n"
+"<tr><td><b>Alt+P</b></td><td><b>Persistent Storage</b></td></tr>\n"
+"<tr><td><b>Alt+A</b></td><td><b>Additional Settings</b></td></tr>\n"
+"<tr><td><b>Ctrl+Shift+A</b></td><td><b>Administration Password</b></td></tr>\n"
+"<tr><td><b>Ctrl+Shift+M</b></td><td><b>MAC Address Anonymization</b></td></tr>\n"
+"<tr><td><b>Alt+S</b></td><td><b>Start Tails</b></td></tr>\n"
 "</table>\n"
 msgstr ""
 "<table>\n"
-"<tr><td><span class=\"keycap\">Alt+L</span></td><td><span class=\"guilabel\""
-">Sprache</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+K</span></td><td><span class=\"guilabel\""
-">Tastaturbelegung</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+F</span></td><td><span class=\"guilabel\""
-">Formate</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+P</span></td><td><span class=\"guilabel\""
-">Verschlüsselte beständige Datenpartition</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+A</span></td><td><span class=\"guilabel\""
-">Zusätzliche Einstellungen</td></tr>\n"
-"<tr><td><span class=\"keycap\">Strg+Shift+A</span></td><td><span class="
-"\"guilabel\">Administrationspasswort</td></tr>\n"
-"<tr><td><span class=\"keycap\">Strg+Shift+M</span></td><td><span class="
-"\"guilabel\">Manipulation der MAC-Adresse</td></tr>\n"
-"<tr><td><span class=\"keycap\">Strg+Shift+N</span></td><td><span class="
-"\"guilabel\">Netzwerkverbindung</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+S</td><td><span class=\"guilabel\">Tails "
-"starten</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+L</span></td><td><span class=\"guilabel\">Sprache</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+K</span></td><td><span class=\"guilabel\">Tastaturbelegung</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+F</span></td><td><span class=\"guilabel\">Formate</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+P</span></td><td><span class=\"guilabel\">Verschlüsselte beständige Datenpartition</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+A</span></td><td><span class=\"guilabel\">Zusätzliche Einstellungen</td></tr>\n"
+"<tr><td><span class=\"keycap\">Strg+Shift+A</span></td><td><span class=\"guilabel\">Administrationspasswort</td></tr>\n"
+"<tr><td><span class=\"keycap\">Strg+Shift+M</span></td><td><span class=\"guilabel\">Manipulation der MAC-Adresse</td></tr>\n"
+"<tr><td><span class=\"keycap\">Strg+Shift+N</span></td><td><span class=\"guilabel\">Netzwerkverbindung</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+S</td><td><span class=\"guilabel\">Tails starten</td></tr>\n"
 "</table>\n"
 
 #, no-wrap
@@ -457,9 +434,6 @@ msgstr ""
 #~ " im <span class=\"application\">Tails Greeter</span>.\n"
 
 #, fuzzy
-#~| msgid ""
-#~| "Change the <span class=\"guilabel\">Network Configuration</span> to "
-#~| "either:"
 #~ msgid ""
 #~ "Change the <span class=\"guilabel\">Network Connection</span> to either:\n"
 #~ msgstr ""
@@ -467,12 +441,10 @@ msgstr ""
 #~ "entweder zu:"
 
 #, fuzzy
-#~| msgid "Connect directly to the Tor network (default)."
 #~ msgid "- Connect directly to the Tor network (default)."
 #~ msgstr "Direkt mit dem Tor-Netzwerk verbinden (Vorgabe)."
 
 #, fuzzy
-#~| msgid "Configure a Tor bridge or local proxy:"
 #~ msgid "- Configure a Tor bridge or local proxy:"
 #~ msgstr "Tor-Bridge oder lokalen Proxy (Vermittlungsserver) konfigurieren:"
 
@@ -490,9 +462,6 @@ msgstr ""
 #~ "benötigen."
 
 #, fuzzy
-#~| msgid ""
-#~| "    After starting Tails and connecting to a network, an assistant will\n"
-#~| "    guide you through the configuration of Tor.\n"
 #~ msgid ""
 #~ "  After starting Tails and connecting to a network, an assistant will\n"
 #~ "  guide you through the configuration of Tor.\n"
@@ -501,7 +470,6 @@ msgstr ""
 #~ "    ein Assistent durch die Konfiguration von Tor führen.\n"
 
 #, fuzzy
-#~| msgid "    [[See our documentation about Tor bridges.|bridge_mode]]\n"
 #~ msgid "  See our documentation about [[Tor bridges|bridge_mode]].\n"
 #~ msgstr ""
 #~ "    [[Lesen Sie unsere Dokumentation zu Tor-Bridges.|bridge_mode]]\n"

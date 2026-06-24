@@ -2,24 +2,49 @@ def browser
   Dogtail::Application.new('Firefox')
 end
 
-def desktop_portal
-  Dogtail::Application.new('xdg-desktop-portal-gtk')
+def desktop_portal_save_as(filename: nil, directory: nil, bookmark: false)
+  dialog = nil
+  try_for(30) do
+    dialog = Dogtail::Application.new('org.gnome.Nautilus').child(roleName: 'frame')
+    true
+  end
+  # Enter the output filename in the initially focused text entry
+  dialog.child('File Name', roleName: 'text').text = filename unless filename.nil?
+  unless directory.nil?
+    if bookmark
+      dialog.child('Sidebar', roleName: 'list')
+            .child(directory, roleName: 'list item')
+            .click
+    else
+      # Enter the output directory in its text entry
+      @screen.press('ctrl', 'l')
+      # The keyboard shortcut focuses the text entry we want to input
+      # the directory path into, but there's an annoying issue if we also
+      # inputted a filename in the other text entry earlier; if we did the
+      # other text entry is still focused for a short time, and it loses
+      # its "File Name" name and thus becomes very similar to the text
+      # entry we now want to interact with, making it difficult to
+      # distinguish the two. We do know that the entry we want is
+      # positioned pretty high up in the dialog, so we distinguish them
+      # like that.
+      try_for(10) { dialog.focused_child.position.last < 50 }
+      dialog.focused_child.text = directory
+      @screen.press('enter')
+    end
+  end
+  dialog.child('Save', roleName: 'button').click
 end
 
-def desktop_portal_save_as_dialog
-  desktop_portal.child(roleName: 'file chooser')
-end
-
-def save_page_as
+def browser_save_page_as(*args, **opts)
   browser.child(
     description: 'Open application menu',
-    roleName:    'push button'
+    roleName:    'button'
   ).press
   browser.child(
     name:     'Save page as\u2026',
-    roleName: 'push button'
+    roleName: 'button'
   ).press
-  desktop_portal_save_as_dialog
+  desktop_portal_save_as(*args, **opts)
 end
 
 def browser_url_entry
@@ -36,8 +61,20 @@ def browser_url_entry
   end
 end
 
-def get_current_browser_url
-  browser_url_entry.text
+# Get the URL that is currently opened in Tor Browser. If
+# as_displayed is true, returns the URL as displayed by the Tor
+# Browser. The most important effect is that https:// is omitted.
+# Else (the default) it will return the actual URL
+def get_current_browser_url(as_displayed: false)
+  address = browser_url_entry.text
+  if address.empty? || address.start_with?('about:')
+    return address
+  end
+
+  if !as_displayed && !address['://']
+    address = "https://#{address}"
+  end
+  address
 end
 
 def set_browser_url(url)
@@ -47,7 +84,7 @@ def set_browser_url(url)
     # Just matching against any entry could be racy if some other
     # entry had focus when calling this step, but address bar is
     # probably the only entry inside a tool bar.
-    focused.roleName == 'entry' && focused.parent.parent.roleName == 'tool bar'
+    focused.roleName == 'entry' && focused.parent.parent.parent.roleName == 'tool bar'
   end
   # We're retrying to workaround #19237.
   #
@@ -57,11 +94,11 @@ def set_browser_url(url)
   retry_action(10) do
     @screen.press('ctrl', 'a')
     _, selection_length = browser_url_entry.get_text_selection_range
-    assert_equal(get_current_browser_url.length, selection_length)
+    assert_equal(get_current_browser_url(as_displayed: true).length, selection_length)
     @screen.press('backspace')
     assert_true(get_current_browser_url.empty?)
     @screen.paste(url)
-    assert_equal(get_current_browser_url, url)
+    assert_equal(get_current_browser_url(as_displayed: true), url)
   end
 end
 
@@ -101,7 +138,7 @@ def tor_browser_application_info(defaults)
     'echo ${TBB_INSTALL}/firefox.real', libs: 'tor-browser'
   ).stdout.chomp
   cmd_regex = "#{binary} .* -profile " \
-              "/home/#{user}/\.tor-browser/profile\.default"
+              "/home/#{user}/\.tor-browser/profile\.default( .*)?"
   defaults.merge(
     {
       user:,
@@ -121,7 +158,7 @@ def unsafe_browser_application_info(defaults)
     'echo ${TBB_INSTALL}/firefox.unsafe-browser', libs: 'tor-browser'
   ).stdout.chomp
   cmd_regex = "#{binary} .* " \
-              "--profile /home/#{user}/\.unsafe-browser/profile\.default"
+              "--profile /home/#{user}/\.unsafe-browser/profile\.default( .*)?"
   defaults.merge(
     {
       user:,
@@ -158,7 +195,15 @@ When /^I open a new tab in the (.*)$/ do |browser_name|
   info = xul_application_info(browser_name)
   retry_action(2) do
     @screen.click(info[:new_tab_button_image])
-    @screen.wait(info[:address_bar_image], 15)
+    # The cursor will likely be on the newly opened tab which will
+    # open a pop-up that may obscure the address bar, which would
+    # cause a failure below.
+    @screen.hide_cursor
+    # We lower the sensitivity here because in Tor Browser 15.0, in
+    # some languages (Italian and Spanish), antialiasing of the
+    # address bar text we're looking for differs depending on which
+    # text is displayed *before* the text we're looking for.
+    @screen.wait(info[:address_bar_image], 15, sensitivity: 0.8)
   end
 end
 
@@ -183,17 +228,28 @@ When /^I open the address "([^"]*)" in the (.* Browser)( without waiting)?$/ do 
     open_address.call
     unless non_blocking
       try_for(120, delay: 3) do
-        !browser.child?('Stop', roleName: 'push button', retry: false) &&
-          browser.child?('Reload', roleName: 'push button', retry: false)
+        !browser.child?('Stop', roleName: 'button', retry: false) &&
+          browser.child?('Reload', roleName: 'button', retry: false)
       end
     end
+  end
+end
+
+def tor_browser_name
+  tbb_version_json = JSON.parse(
+    $vm.file_content('/usr/local/lib/tor-browser/tbb_version.json')
+  )
+  if tbb_version_json['channel'] == 'alpha'
+    'Tor Browser Alpha'
+  else
+    'Tor Browser'
   end
 end
 
 def page_has_loaded_in_the_tor_browser(page_titles)
   page_titles = [page_titles] if page_titles.instance_of?(String)
   assert_equal(Array, page_titles.class)
-  browser_name = 'Tor Browser'
+  browser_name = tor_browser_name
   if $language == 'German'
     reload_action = 'Neu laden'
     separator = '–'
@@ -211,7 +267,7 @@ def page_has_loaded_in_the_tor_browser(page_titles)
         .map  { |page_title| "#{page_title} #{separator} #{browser_name}" }
         .any? { |page_title| page_title == frame.name }
     end &&
-      @torbrowser.child(reload_action, roleName: 'push button')
+      @torbrowser.child(reload_action, roleName: 'button')
   end
 end
 
@@ -219,7 +275,7 @@ Then /^"([^"]+)" has loaded in the Tor Browser$/ do |title|
   page_has_loaded_in_the_tor_browser(title)
 end
 
-def xul_app_shared_lib_check(pid, expected_absent_tbb_libs = [])
+def xul_app_shared_lib_check(pid, expected_absent_tbb_libs: [])
   absent_tbb_libs = []
   unwanted_native_libs = []
   tbb_libs = $vm.execute_successfully('ls -1 ${TBB_INSTALL}/*.so',
@@ -254,7 +310,7 @@ Then /^the (.*) uses all expected TBB shared libraries$/ do |application|
   ).stdout.chomp
   pid = pid.scan(/\d+/).first
   assert_match(/\A\d+\z/, pid, "It seems like #{application} is not running")
-  xul_app_shared_lib_check(pid, info[:unused_tbb_libs])
+  xul_app_shared_lib_check(pid, expected_absent_tbb_libs: info[:unused_tbb_libs])
 end
 
 Then /^the (.*) chroot is torn down$/ do |browser|
@@ -282,7 +338,7 @@ end
 When /^I download some file in the Tor Browser to the (.*) directory$/ do |target_dir|
   @some_file = 'tails-signing.key'
   some_url = "https://tails.net/#{@some_file}"
-  step "I open the address \"#{some_url}\" in the Tor Browser without waiting"
+  step "I open the address \"#{some_url}\" in the Tor Browser"
   # Note that the "Opening ..." dialog sometimes appear with roleName
   # "frame" and sometimes with "dialog", so we deliberately do not
   # specify the roleName.
@@ -291,10 +347,7 @@ When /^I download some file in the Tor Browser to the (.*) directory$/ do |targe
            .button('Save File')
   try_for(10) { button.sensitive? }
   button.press
-  file_dialog = desktop_portal_save_as_dialog
-  activate_places_sidebar_item(file_dialog, "/home/#{LIVE_USER}/#{target_dir}")
-  file_dialog.child('Save', roleName: 'push button').click
-
+  desktop_portal_save_as(directory: "/home/#{LIVE_USER}/#{target_dir}")
   @torbrowser
     .button('Downloads')
     .press
@@ -310,10 +363,6 @@ end
 
 When /^I open the Tails homepage in the (.+)$/ do |browser|
   step "I open the address \"https://tails.net\" in the #{browser}"
-end
-
-Then /^the Tails homepage loads in the Unsafe Browser$/ do
-  @screen.wait('TailsHomepage.png', 60)
 end
 
 def headings_in_page(browser, page_title)
@@ -389,8 +438,6 @@ Then /^DuckDuckGo is the default search engine$/ do
   case $language
   when 'Arabic', 'Persian'
     ddg_search_prompt = 'DuckDuckGoSearchPromptRTL.png'
-  when 'Hindi'
-    ddg_search_prompt = "DuckDuckGoSearchPrompt#{$language}.png"
   end
   step 'I open a new tab in the Tor Browser'
   set_browser_url('a random search string')
@@ -407,6 +454,7 @@ Then(/^the screen keyboard works in Tor Browser$/) do
   when 'Persian'
     osk_key_images = ['ScreenKeyboardKeyCommaPersian.png',
                       'ScreenKeyboardKeyCommaPersian_alt.png',]
+    browser_bar_x = 'BrowserAddressBarCommaRTL.png'
   end
   step 'I start the Tor Browser'
   step 'I open a new tab in the Tor Browser'
@@ -432,7 +480,7 @@ When /^I log-in to the Captive Portal$/ do
 end
 
 Then /^Tor Browser's circuit view is working$/ do
-  @torbrowser.child('Tor Circuit', roleName: 'push button').click
+  @torbrowser.child('Tor Circuit', roleName: 'button').click
   nodes = @torbrowser.child('This browser', roleName: 'list item')
                      .parent.children(roleName: 'list item')
   domain = URI.parse(get_current_browser_url).host.split('.')[-2..].join('.')
@@ -444,19 +492,10 @@ end
 When /^I start the Tor Browser( in offline mode)?$/ do |offline|
   launch_tor_browser(check_started: !offline)
   if offline
-    start_button = Dogtail::Application
-                   .new('zenity')
-                   .dialog('Tor is not ready')
-                   .button('Start Tor Browser Offline')
-    # Sometimes this click is lost. Maybe the dialog is not fully setup yet?
-    sleep 2
-    start_button.click
+    zenity_dialog_click_button('Tor is not ready', 'Start Tor Browser Offline')
   end
   step 'the Tor Browser has started'
-  if offline
-    step 'the Tor Browser shows the ' \
-         '"The proxy server is refusing connections" error'
-  end
+  step 'the Tor Browser loads about:tor'
 end
 
 Given /^the Tor Browser (?:has started|starts)$/ do
@@ -465,7 +504,7 @@ Given /^the Tor Browser (?:has started|starts)$/ do
     @torbrowser.child?(roleName: 'frame', recursive: false)
   end
   browser_info = xul_application_info('Tor Browser')
-  @screen.wait(browser_info[:new_tab_button_image], 10)
+  @screen.wait(browser_info[:new_tab_button_image], 20)
   try_for(120, delay: 3) do
     # We can't use Dogtail here: this step must support many languages
     # and using Dogtail would require maintaining a list of translations
@@ -479,15 +518,88 @@ Given /^the Tor Browser (?:has started|starts)$/ do
   end
 end
 
-Given /^the Tor Browser loads the (startup page|Tails homepage|Tails GitLab)$/ do |page|
+Given /^the Tor Browser loads about:tor$/ do
+  unless File.exist?('features/images/TorBrowser2025YECBannerRTL.png')
+    cmd_helper(['convert',
+                '-flop',
+                'features/images/TorBrowser2025YECBanner.png',
+                'features/images/TorBrowser2025YECBannerRTL.png',])
+  end
+  @screen.wait_any(
+    ['TorBrowserAboutTor.png',
+     'TorBrowser2025YECBanner.png',
+     'TorBrowser2025YECBannerRTL.png',], 60
+  )
+end
+
+# Try to debug tails#20297 ("The proxy server is refusing connections"
+# after Tor has bootstrapped).
+# rubocop:disable Metrics/MethodLength
+# rubocop:disable Metrics/AbcSize
+def debug_issue20297
+  debug_log('Issue #20297: we hit it!')
+  debug_log($vm.execute('ss -tlpn').stdout)
+  debug_log("Jenkins node name: #{cmd_helper('hostname -A')}")
+  debug_log("System DNS resolver: #{Resolv::DNS::Config.default_config_hash}")
+  debug_log('DNS resolution (Ruby Resolv) of tails.net: ' \
+            "#{Resolv.getaddresses('tails.net')}")
+  debug_log('DNS resolution (host command) of tails.net: ' \
+            "#{cmd_helper('host -t a tails.net')}")
+  debug_log("DNS resolution of tails.net inside Tails: #{$vm.execute(
+    'host -t a tails.net', user: LIVE_USER
+  ).stdout}")
+  debug_log("Issue #20297: checking if Tor Browser's SocksPort is working")
+  begin
+    c = nil
+    Timeout.timeout(5) do
+      c = $vm.execute(
+        '/usr/bin/printf "\x05\x01\x00\r\n" | nc -v 10.200.1.1 9050', user: LIVE_USER
+      )
+    end
+  rescue Timeout::Error
+    debug_log("Issue #20297: SocksPort didn't respond within 5 seconds")
+  else
+    debug_log("Issue #20297: netcat said: #{c.stderr}")
+    if c.stdout == "\x05\x00"
+      debug_log('Issue #20297: SocksPort seems to be working')
+    else
+      debug_log('Issue #20297: SocksPort responded with something unexpected: ' \
+                "#{c.stdout.bytes.pack('c*').inspect}")
+    end
+  end
+  begin
+    debug_log('Issue #20297: trying to open https://tails.net/ in the Tor Browser ' \
+              'after restarting Tor')
+    $vm.execute_successfully('systemctl stop tor@default.service')
+    try_for(30) do
+      $vm.execute(
+        '/bin/systemctl --quiet is-active tails-tor-has-bootstrapped.target'
+      ).failure?
+    end
+    $vm.execute_successfully('systemctl start tor@default.service')
+    wait_until_tor_is_working
+  rescue StandardError
+    debug_log('Issue #20297: failed to restart Tor, not retrying to reopen in ' \
+              'Tor Browser')
+  else
+    begin
+      step 'I open the address "https://tails.net/" in the Tor Browser'
+      page_has_loaded_in_the_tor_browser(['Tails'])
+      debug_log('Issue #20297: restarting Tor WORKS!')
+    rescue StandardError
+      debug_log('Issue #20297: restarting Tor did not help')
+    ensure
+      @screen.press('ctrl', 'w')
+    end
+  end
+rescue StandardError
+  # Ignore all uncaught exceptions, we did our best
+end
+# rubocop:enable Metrics/AbcSize
+# rubocop:enable Metrics/MethodLength
+
+Given /^the Tor Browser loads the (Tails homepage|Tails GitLab)$/ do |page|
   case page
-  when 'startup page'
-    titles = [
-      'Tails',
-      'Tails - Trying a testing version of Tails',
-      'Tails - Welcome to Tails!',
-      'Tails - Dear Tails user,',
-    ]
   when 'Tails homepage'
     titles = ['Tails']
   when 'Tails GitLab'
@@ -495,7 +607,15 @@ Given /^the Tor Browser loads the (startup page|Tails homepage|Tails GitLab)$/ d
   else
     raise "Unsupported page: #{page}"
   end
-  page_has_loaded_in_the_tor_browser(titles)
+  begin
+    page_has_loaded_in_the_tor_browser(titles)
+  rescue RuntimeError => e
+    if @torbrowser.child?('The proxy server is refusing connections',
+                          roleName: 'heading', retry: false)
+      debug_issue20297
+    end
+    raise e
+  end
 end
 
 Given /^I add a bookmark to eff.org in the Tor Browser$/ do
@@ -503,7 +623,7 @@ Given /^I add a bookmark to eff.org in the Tor Browser$/ do
   step "I open the address \"#{url}\" in the Tor Browser"
   step 'the Tor Browser shows the ' \
        '"The proxy server is refusing connections" error'
-  @torbrowser.child('Bookmark this page (Ctrl+D)', roleName: 'push button').click
+  @torbrowser.child('Bookmark this page (Ctrl+D)', roleName: 'button').click
   prompt = @torbrowser.child('Add bookmark', roleName: 'panel')
   prompt.child('Location', roleName: 'combo box').open
   prompt.child('Bookmarks Menu', roleName: 'menu item').click
@@ -518,73 +638,19 @@ end
 When /^I can print the current page as "([^"]+[.]pdf)" to the (.*) directory$/ do |output_file, target_dir|
   output_dir = "/home/#{LIVE_USER}/#{target_dir}"
   @screen.press('ctrl', 'p')
-  @torbrowser.child('Save', roleName: 'push button').press
-  file_dialog = desktop_portal_save_as_dialog
-  # Enter the output filename in the text entry
-  text_entry = file_dialog.child('Name', roleName: 'label').labelee
-  filename = "#{output_dir}/#{output_file}"
-  text_entry.text = filename
-  file_dialog.child('Save', roleName: 'push button').click
-
+  @torbrowser.child('Save', roleName: 'button').press
+  desktop_portal_save_as(filename: output_file, directory: output_dir)
   try_for(30,
           msg: "The page was not printed to #{output_dir}/#{output_file}") do
     $vm.file_exist?("#{output_dir}/#{output_file}")
   end
 end
 
-def activate_places_sidebar_item(parent, path)
-  list_item = parent.child(description: path, roleName: 'list item')
-  # We have had problems with the Space press not causing the
-  # bookmark to be selected despite it being focused (tails#20356,
-  # tails#20159)
-  try_for(20) do
-    # Unlike the native file picker, the XDG Desktop Portal file
-    # picker use here has this issue: grabbing focus of the list item
-    # and then pressing Space to activate it does nothing, which for
-    # the native file picker selects the list item in its list box and
-    # changes the directory. So we also manually making the list item
-    # selected and then it works as expected.
-    # Furthermore, our Dogtail::Node#select is implemented with
-    # .doActionNamed('select'), but for some reason that action is not
-    # available for this list item like it usually is. So we instead
-    # call .select() which Dogtail implements differently and is
-    # available for this list item node.
-    list_item.call_tree_api_method('select')
-    list_item.grabFocus
-    @screen.press('Space')
-    # If we successfully selected the bookmark then the path will be
-    # updated accordingly, and each path component is a 'toggle
-    # button' labelled with the name of the folder.
-    parent.child?(path.split('/').last, roleName: 'toggle button', retry: false)
-  end
-end
-
 When /^I (can|cannot) save the current page as "([^"]+[.]html)" to the (.*) (directory|GNOME bookmark)$/ do |should_work, output_file, target_dir, bookmark|
   should_work = should_work == 'can'
-  is_gnome_bookmark = bookmark == 'GNOME bookmark'
-  file_dialog = save_page_as
   output_dir = "/home/#{LIVE_USER}/#{target_dir}"
-
-  if is_gnome_bookmark
-    activate_places_sidebar_item(file_dialog, output_dir)
-  else
-    # Enter the output directory in the text entry
-    text_entry = file_dialog.child('Name', roleName: 'label').labelee
-    text_entry.text = output_dir
-    # Do the "activate" action of the text entry (same effect as
-    # pressing Enter) to open the directory.
-    text_entry.activate
-  end
-
-  # Enter the output filename in the text entry
-  text_entry = file_dialog.child('Name', roleName: 'label').labelee
-  text_entry.text = output_file
-  save_button = file_dialog.child('Save', roleName: 'push button')
-  # When changing output directory the Save button turns insensitive
-  # for a few moments
-  try_for(10) { save_button.sensitive? }
-  save_button.click
-
+  browser_save_page_as(filename: output_file, directory: output_dir,
+                       bookmark: bookmark == 'GNOME bookmark')
   if should_work
     try_for(20,
             msg: "The page was not saved to #{output_dir}/#{output_file}") do
@@ -596,9 +662,9 @@ When /^I (can|cannot) save the current page as "([^"]+[.]html)" to the (.*) (dir
 end
 
 When /^I request a new identity in Tor Browser$/ do
-  @torbrowser.child('Tor Browser', roleName: 'push button').press
-  @torbrowser.child('New identity', roleName: 'push button').press
-  @torbrowser.child('Restart Tor Browser', roleName: 'push button').press
+  @torbrowser.child(tor_browser_name, roleName: 'button').press
+  @torbrowser.child('New identity', roleName: 'button').press
+  @torbrowser.child("Restart #{tor_browser_name}", roleName: 'button').press
 end
 
 Then /^the Tor Browser has (\d+) tabs? open$/ do |expected_tab_count|

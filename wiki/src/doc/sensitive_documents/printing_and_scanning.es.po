@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-01-07 18:09+0000\n"
+"POT-Creation-Date: 2026-03-31 22:08+0000\n"
 "PO-Revision-Date: 2024-01-02 10:22+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: Spanish <https://translate.tails.net/projects/tails/"
@@ -29,26 +29,22 @@ msgid "Printing"
 msgstr "Impresión"
 
 #. type: Plain text
-#, fuzzy, no-wrap
+#, fuzzy
 #| msgid ""
-#| "To start <span class=\"application\">Simple Scan</span> choose\n"
+#| "To start *Simple Scan* choose\n"
 #| "<span class=\"menuchoice\">\n"
-#| "  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#| "  <span class=\"guisubmenu\">Graphics</span>&nbsp;▸\n"
-#| "  <span class=\"guimenuitem\">Simple Scan</span></span>.\n"
+#| "  **Applications**&nbsp;▸\n"
+#| "  **Graphics**&nbsp;▸\n"
+#| "  **Simple Scan**</span>.\n"
 msgid ""
-"To configure a printer or manage your printing jobs choose\n"
-"<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"  <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-"  <span class=\"guimenuitem\">Settings</span></span>&nbsp;▸\n"
-"  <span class=\"bold\">Printers</span></span>.\n"
+"To configure a printer or manage your printing jobs, choose **Apps&nbsp;▸ "
+"System Tools&nbsp;▸ Settings&nbsp;▸ Printers**."
 msgstr ""
-"Para arrancar <span class=\"application\">Simple Scan</span> elige\n"
+"Para arrancar *Simple Scan* elige\n"
 "<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Aplicaciones</span>&nbsp;▸\n"
-"  <span class=\"guisubmenu\">Gráficos</span>&nbsp;▸\n"
-"  <span class=\"guimenuitem\">Simple Scan</span></span>.\n"
+"  **Aplicaciones**&nbsp;▸\n"
+"  **Gráficos**&nbsp;▸\n"
+"  **Simple Scan**</span>.\n"
 
 #. type: Plain text
 msgid ""
@@ -67,6 +63,27 @@ msgid ""
 "</div>\n"
 msgstr ""
 
+#. type: Plain text
+#, fuzzy
+#| msgid "Printing"
+msgid "Printing PDFs"
+msgstr "Impresión"
+
+#. type: Plain text
+msgid ""
+"Before printing PDFs, you can use [*BookletImposer*](https://"
+"kjo.herbesfolles.org/bookletimposer/) to:"
+msgstr ""
+
+#. type: Bullet: '* '
+msgid ""
+"Reduce the number of pages in a PDF by putting several pages on every sheet."
+msgstr ""
+
+#. type: Bullet: '* '
+msgid "Produce a PDF booklet that can be folded after printing."
+msgstr ""
+
 #. type: Title =
 #, no-wrap
 msgid "Scanning"
@@ -74,32 +91,32 @@ msgstr "Escaneo"
 
 #. type: Plain text
 msgid ""
-"Tails includes the [*Document Scanner*](https://gitlab.gnome.org/GNOME/"
-"simple-scan)  utility to scan documents and photos."
+"Tails includes the [*Document Scanner*](https://apps.gnome.org//"
+"SimpleScan/)  utility to scan documents and photos."
 msgstr ""
 
 #. type: Plain text
 msgid ""
-"To start *Document Scanner*, choose **Applications**&nbsp;▸ "
-"**Utilities**&nbsp;▸ **Document Scanner**."
+"To open *Document Scanner*, choose **Apps&nbsp;▸ Utilities&nbsp;▸ Document "
+"Scanner**."
 msgstr ""
 
 #, fuzzy, no-wrap
 #~| msgid ""
-#~| "To start <span class=\"application\">Simple Scan</span> choose\n"
+#~| "To start *Simple Scan* choose\n"
 #~| "<span class=\"menuchoice\">\n"
-#~| "  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~| "  <span class=\"guisubmenu\">Graphics</span>&nbsp;▸\n"
-#~| "  <span class=\"guimenuitem\">Simple Scan</span></span>.\n"
+#~| "  **Applications**&nbsp;▸\n"
+#~| "  **Graphics**&nbsp;▸\n"
+#~| "  **Simple Scan**</span>.\n"
 #~ msgid ""
-#~ "To start <span class=\"application\">Simple Scan</span> choose\n"
+#~ "To start *Simple Scan* choose\n"
 #~ "<span class=\"menuchoice\">\n"
-#~ "  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "  <span class=\"guisubmenu\">Graphics</span>&nbsp;▸\n"
-#~ "  <span class=\"guimenuitem\">Simple Scan</span></span>.\n"
+#~ "  **Applications**&nbsp;▸\n"
+#~ "  **Graphics**&nbsp;▸\n"
+#~ "  **Simple Scan**</span>.\n"
 #~ msgstr ""
-#~ "Para arrancar <span class=\"application\">Simple Scan</span> elige\n"
+#~ "Para arrancar *Simple Scan* elige\n"
 #~ "<span class=\"menuchoice\">\n"
-#~ "  <span class=\"guimenu\">Aplicaciones</span>&nbsp;▸\n"
-#~ "  <span class=\"guisubmenu\">Gráficos</span>&nbsp;▸\n"
-#~ "  <span class=\"guimenuitem\">Simple Scan</span></span>.\n"
+#~ "  **Aplicaciones**&nbsp;▸\n"
+#~ "  **Gráficos**&nbsp;▸\n"
+#~ "  **Simple Scan**</span>.\n"

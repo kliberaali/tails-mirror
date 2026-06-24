@@ -7,21 +7,21 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-07-16 15:01+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"POT-Creation-Date: 2025-06-24 16:27-0600\n"
+"PO-Revision-Date: 2025-10-08 22:19+0000\n"
+"Last-Translator: _ignifugo <ignifugo@insicuri.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!meta title=\"Known issues with graphics cards\"]]\n"
-msgstr ""
+msgstr "[[!meta title=\"Problemi conosciuti con schede video\"]]\n"
 
 #. type: Bullet: '- '
 msgid ""
@@ -249,10 +249,9 @@ msgid "-->\n"
 msgstr "-->\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "<a id=\"radeon-r5\"></a>\n"
+#, no-wrap
 msgid "<h2 id=\"radeon-hd\">AMD Radeon HD</h2>\n"
-msgstr "<a id=\"radeon-r5\"></a>\n"
+msgstr "<h2 id=\"radeon-hd\">AMD Radeon HD</h2>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -277,16 +276,12 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- `modprobe.blacklist=amdgpu`"
 msgid "`modprobe.blacklist=amdgpu`"
-msgstr "- `modprobe.blacklist=amdgpu`"
+msgstr "`modprobe.blacklist=amdgpu`"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- `modprobe.blacklist=radeon`"
 msgid "`modprobe.blacklist=radeon`"
-msgstr "- `modprobe.blacklist=radeon`"
+msgstr "`modprobe.blacklist=radeon`"
 
 #. type: Plain text
 #, no-wrap
@@ -410,10 +405,9 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "<a id=\"intel\"></a>\n"
+#, no-wrap
 msgid "<h2 id=\"intel-hdu\">Intel UHD Graphics 620 GPU</h2>\n"
-msgstr "<a id=\"intel\"></a>\n"
+msgstr "<h2 id=\"intel-hdu\">Intel UHD Graphics 620 GPU</h2>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -479,10 +473,9 @@ msgid "`nouveau.modeset=0`"
 msgstr "`nouveau.modeset=0`"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "<a id=\"intel\"></a>\n"
+#, no-wrap
 msgid "<h2 id=\"intel-bay-trail\">Intel HD Graphics (Bay Trail)</h2>\n"
-msgstr "<a id=\"intel\"></a>\n"
+msgstr "<h2 id=\"intel-bay-trail\">Intel HD Graphics (Bay Trail)</h2>\n"
 
 #. type: Plain text
 msgid "For example, in the Acer Aspire e13."
@@ -524,21 +517,19 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "<h2 id=\"qemu\">Virtual machines with <span class=\"application\">virt-manager</span>, <span class=\"application\">libvirt</span> and <span class=\"application\">QEMU</span></h2>\n"
+msgid "<h2 id=\"qemu\">Virtual machines with <i>virt-manager</i>, <i>libvirt</i>, and <i>QEMU</i></h2>\n"
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"See the\n"
-"[[dedicated troubleshooting documentation|doc/advanced_topics/virtualization/virt-manager#graphics-issues]]\n"
-"about graphics issues in Tails running inside a virtual machine\n"
-"with <span class=\"application\">virt-manager</span>.\n"
+"See the [[dedicated troubleshooting documentation|doc/advanced_topics/"
+"virtualization/virt-manager#graphics-issues]] about graphics issues in Tails "
+"running inside a virtual machine with *virt-manager*."
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "<h2 id=\"vmware\">Virtual machines with <span class=\"application\">VMware</span></h2>\n"
+msgid "<h2 id=\"vmware\">Virtual machines with <i>VMware</i></h2>\n"
 msgstr ""
 
 #. type: Plain text

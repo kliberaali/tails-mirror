@@ -12,6 +12,7 @@ Feature: The Tor enforcement is effective
     And the firewall's NAT rules only redirect traffic for the Unsafe Browser, Tor's TransPort, and DNSPort
     And the firewall is configured to block all external IPv6 traffic
 
+  @doc
   Scenario: Anti test: Detecting TCP leaks from the Unsafe Browser with the firewall leak detector
     Given I have started Tails from DVD and logged in and the network is connected
     And I capture all network traffic
@@ -40,13 +41,6 @@ Feature: The Tor enforcement is effective
     And I disable Tails' firewall
     When I send some ICMP pings
     Then the firewall leak detector has detected leaks
-
-  @check_tor_leaks
-  Scenario: The Tor enforcement is effective at blocking untorified TCP connection attempts
-    Given I have started Tails from DVD and logged in and the network is connected
-    When I open an untorified TCP connection to 1.2.3.4 on port 42
-    Then the untorified connection fails
-    And the untorified connection is logged as dropped by the firewall
 
   @check_tor_leaks
   Scenario: The Tor enforcement is effective at blocking untorified UDP connection attempts

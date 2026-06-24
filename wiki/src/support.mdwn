@@ -3,7 +3,7 @@
 Search the documentation
 ========================
 
-Our comprehensive [[documentation|doc]] might already answer your question:
+Our comprehensive [[documentation|doc]] might already answer your question.
 
 <form method="get" action="https://duckduckgo.com/" target="_blank">
   <input aria-label="Search" type="search" name="q" value="" size="32" placeholder="Using DuckDuckGo&hellip;" />
@@ -37,32 +37,4 @@ You can have a look at:
 
 - The [[!tails_ticket "" desc="rest of our open issues on GitLab"]]
 
-<div class="blocks">
-
-<div class="block block-half">
-
-  <h1>Report an error</h1>
-
-  <p>[[Report an error using
-  <i>WhisperBack</i>|doc/first_steps/whisperback]]</p>
-
-</div>
-
-<div class="block block-half">
-
-  <h1>Request a feature</h1>
-
-  <p>Search the [[!tails_ticket "" desc="open issues in GitLab"]] and create a
-  new issue if no existing one matches your needs.</p>
-
-</div>
-
-<div id="talk" class="block block-full">
-
-  <h1>Contact us</h1>
-
-  [[!inline pages="support/talk" raw="yes" sort="age"]]
-
-</div>
-
-</div>
+[[!inline pages="support/talk" raw="yes" sort="age"]]

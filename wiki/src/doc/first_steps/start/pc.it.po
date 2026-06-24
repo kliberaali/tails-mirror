@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-12-04 17:08+0000\n"
+"POT-Creation-Date: 2026-03-30 09:38+0000\n"
+"PO-Revision-Date: 2025-12-06 23:29+0000\n"
 "Last-Translator: _ignifugo <ignifugo@insicuri.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -46,8 +46,9 @@ msgid "[[!toc levels=2]]\n"
 msgstr "[[!toc levels=2]]\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"windows-restart\">Starting from Windows 8 or 10</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"windows-restart\">Starting from Windows 8 or 10</h1>\n"
+msgid "<h1 id=\"windows-restart\">Starting from Windows</h1>\n"
 msgstr "<h1 id=\"windows-restart\">Avvia da Windows 8 o 10</h1>\n"
 
 #. type: Plain text
@@ -83,30 +84,28 @@ msgid "[[!inline pages=\"install/inc/steps/pc_boot_menu.inline\" raw=\"yes\" sor
 msgstr "[[!inline pages=\"install/inc/steps/pc_boot_menu.inline.it\" raw=\"yes\" sort=\"age\"]]\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "<h1 id=\"not-at-all\">Troubleshooting Tails not starting at all</h1>\n"
+#, no-wrap
 msgid "<h1 id=\"automatically\">Starting on Tails automatically</h1>\n"
-msgstr "<h1 id=\"not-at-all\">Risoluzione dei problemi Tails non si avvia</h1>\n"
+msgstr "<h1 id=\"automatically\">Avvio automatico di Tails</h1>\n"
 
 #. type: Plain text
 msgid ""
 "To start on Tails automatically when your Tails USB stick is plugged in:"
 msgstr ""
+"Avviare automaticamente Tails quando la chiavetta USB di Tails è collegata:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "In the BIOS or UEFI settings, try to apply the following changes:"
 msgid "Open the BIOS or UEFI settings of the computer."
-msgstr ""
-"Nelle impostazioni del BIOS o UEFI prova ad applicare le seguenti modifiche:"
+msgstr "Apri le impostazioni del BIOS o dell'UEFI del computer."
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "To learn how to edit the BIOS or UEFI settings, search for the user manual of the computer on the support website of the manufacturer."
+#, no-wrap
 msgid ""
 "  To learn how to edit the BIOS or UEFI settings, search for the user manual of\n"
 "  the computer on the support website of the manufacturer.\n"
-msgstr "Per imparare a modificare le impostazioni del BIOS o UEFI, cerca il manuale d'uso del computer sul sito web di supporto del produttore."
+msgstr ""
+"  Per imparare a modificare le impostazioni del BIOS o UEFI, cerca il manuale d'uso del \n"
+"  computer sul sito web di supporto del produttore.\n"
 
 #. type: Bullet: '- '
 msgid ""
@@ -120,10 +119,8 @@ msgstr ""
 "dalla chiavetta USB prima di avviarsi dal disco rigido interno."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "Shut down the computer."
 msgid "Restart the computer."
-msgstr "Spegni il computer."
+msgstr "Riaccendi il computer."
 
 #. type: Plain text
 #, no-wrap
@@ -144,9 +141,8 @@ msgid ""
 "[[!img install/inc/screenshots/grub.png class=\"screenshot\" alt=\"Black screen ('GNU GRUB') with Tails\n"
 "logo and 3 options: 'Tails' and 'Tails (Troubleshooting Mode)' and 'Tails (External Hard Disk)'.\"]]\n"
 msgstr ""
-"[[!img install/inc/screenshots/grub.png class=\"screenshot\" alt=\"Schermo nero\n"
-"('GNU GRUB') con logo Tails e 3 opzioni: 'Tails' e 'Tails\n"
-"(Modalità Risoluzione dei Problemi)' e 'Tails (Hard Disk Esterno)'.\"]]\n"
+"[[!img install/inc/screenshots/grub.png class=\"screenshot \" alt=\"Schermo nero\n"
+"('GNU GRUB') con logo Tails e 3 opzioni: 'Tails' e 'Tails (Modalità Risoluzione dei Problemi)' e 'Tails (Hard Disk Esterno)'.\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -174,10 +170,9 @@ msgid "<p class=\"code\">The disc image file is corrupted.</p>\n"
 msgstr "<p class=\"code\">L'immagine disco è corrotta.</p>\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "<p>Then, you have to [[install Tails using <i>balenaEtcher</i>|install/windows#etcher]].</p>\n"
+#, no-wrap
 msgid "<p>Then, you have to [[install Tails using <i>Rufus</i>|install/windows#rufus]].</p>\n"
-msgstr "<p>Poi,  devi [[installare Tails usando <i>balenaEtcher</i>|install/windows#etcher]].</p>\n"
+msgstr "<p>Poi, devi [[installare Tails usando <i>Rufus</i>|install/windows#rufus]].</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -244,16 +239,12 @@ msgstr ""
 "di Avvio** o in modo simile a seconda del computer."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Disable **Fast Boot**."
 msgid "Disable **Fast Boot**."
-msgstr "- Disabilita **Avvio rapido**."
+msgstr "Disabilita **Avvio rapido**."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Enable **CSM Boot**."
 msgid "Enable **CSM Boot**."
-msgstr "- Abilita **Avvio CSM**."
+msgstr "Abilita **Avvio CSM**."
 
 #. type: Bullet: '- '
 msgid ""
@@ -375,8 +366,7 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.it\" raw=\"y
 #, fuzzy
 #~| msgid ""
 #~| "If the computer starts on Tails, the <span class=\"guilabel\">Boot "
-#~| "Tails</span> menu appears. Choose <span class=\"guilabel\">Live</span> "
-#~| "and press <span class=\"keycap\">Enter</span>."
+#~| "Tails</span> menu appears. Choose **Live** and press **Enter**."
 #~ msgid ""
 #~ "If the computer starts on Tails, the <span class=\"application\">Boot "
 #~ "Loader Menu</span> appears and Tails starts automatically after 4 seconds."
@@ -384,7 +374,7 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.it\" raw=\"y
 #~ msgstr ""
 #~ "Se il computer si avvia su Tails, comparirà il menù <span "
 #~ "class=\"guilabel\">Avvia Tails</span>. Scegli <span "
-#~ "class=\"guilabel\">Live</span> e premi <span class=\"keycap\">Invio</span>"
+#~ "class=\"guilabel\">Live</span> e premi **Invio**"
 
 #, fuzzy
 #~| msgid ""
@@ -448,8 +438,7 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.it\" raw=\"y
 #~| msgid ""
 #~| "   The following section applies if the <span class=\"guilabel\">Boot "
 #~| "Tails</span> menu appears but not\n"
-#~| "   <span class=\"application\">Tails Greeter</span> when starting "
-#~| "Tails.\n"
+#~| "   *Tails Greeter* when starting Tails.\n"
 #~ msgid ""
 #~ "   The following section applies if the <span class=\"application\">Boot "
 #~ "Loader Menu</span>\n"
@@ -457,8 +446,7 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.it\" raw=\"y
 #~ msgstr ""
 #~ "   La seguente sessione si applica a quando il menù <span "
 #~ "class=\"guilabel\">Avvia Tails</span> compare, ma non il\n"
-#~ "   <span class=\"application\">Tails Greeter</span> quando si avvia "
-#~ "Tails.\n"
+#~ "   *Tails Greeter* quando si avvia Tails.\n"
 
 #, fuzzy
 #~| msgid ""
@@ -505,26 +493,25 @@ msgstr "[[!inline pages=\"doc/first_steps/start/not_entirely.inline.it\" raw=\"y
 
 #~ msgid ""
 #~ "   <p class=\"mac-dvd\">Immediately press-and-hold the\n"
-#~ "   <span class=\"keycap\">Option</span> key (<span class=\"keycap\">Alt</"
-#~ "span> key) until a list of possible startup\n"
+#~ "   **Option** key (<span class=\"keycap\">Alt</span> key) until a list of "
+#~ "possible startup\n"
 #~ "   disks appears.</p>\n"
 #~ msgstr ""
 #~ "   <p class=\"mac-dvd\">Immediatamente premi e tieni premuto il tasto\n"
-#~ "   <span class=\"keycap\">Opzione</span> (<span class=\"keycap\">Alt</"
-#~ "span> key) finché non appare una lista di\n"
+#~ "   **Opzione** (<span class=\"keycap\">Alt</span> key) finché non appare "
+#~ "una lista di\n"
 #~ "   possibili dischi d'avvio.</p>\n"
 #~ "\n"
 
 #~ msgid ""
 #~ "   <p class=\"mac-dvd\">Choose the DVD and press\n"
-#~ "   <span class=\"keycap\">Enter</span>. The DVD\n"
-#~ "   might be labeled <span class=\"guilabel\">Windows</span> like in the "
-#~ "following screenshot:</p>\n"
+#~ "   **Enter**. The DVD\n"
+#~ "   might be labeled **Windows** like in the following screenshot:</p>\n"
 #~ msgstr ""
 #~ "   <p class=\"mac-dvd\">Scegli il DVD e premi\n"
-#~ "   <span class=\"keycap\">Invio</span>. Il DVD\n"
-#~ "   potrebbe essere etichettato <span class=\"guilabel\">Windows</span> "
-#~ "come nello screenshot seguente:</p>\n"
+#~ "   **Invio**. Il DVD\n"
+#~ "   potrebbe essere etichettato **Windows** come nello screenshot seguente:"
+#~ "</p>\n"
 
 #~ msgid ""
 #~ "   [[!img install/inc/screenshots/mac_startup_dvd.png class=\"mac-dvd\" "

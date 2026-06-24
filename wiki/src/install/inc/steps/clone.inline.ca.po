@@ -6,16 +6,16 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"POT-Creation-Date: 2024-10-09 13:39+0000\n"
-"PO-Revision-Date: 2025-06-03 00:30+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"POT-Creation-Date: 2025-09-17 11:40+0200\n"
+"PO-Revision-Date: 2026-01-23 15:29+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: \n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -84,43 +84,46 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"   <div class=\"caution pc-clone mac-clone\">\n"
-"   <p>All the data on this USB stick will be lost.</p>\n"
-"   </div>\n"
+msgid "   <div class=\"caution pc-clone mac-clone\">\n"
+msgstr "   <div class=\"caution pc-clone mac-clone\">\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>All the data on this USB stick will be lost.</p>\n"
+msgstr "   <p>Totes les dades d'aquest llapis USB es perdran.</p>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>Some data might still be recovered using advanced forensics tools.</p>\n"
 msgstr ""
-"   <div class=\"caution pc-clone mac-clone\">\n"
-"   <p>Totes les dades d'aquest llapis USB es perdran.</p>\n"
-"   </div>\n"
+"   <p>Algunes dades encara es podrien recuperar mitjançant eines forenses "
+"avançades.</p>\n"
 
 #. type: Plain text
 #, no-wrap
+msgid "   </div>\n"
+msgstr "   </div>\n"
+
+#. type: Bullet: '1. '
 msgid ""
-"1. Choose\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Tails Cloner</span>\n"
-"   </span>\n"
-"   to start <span class=\"application\">Tails Cloner</span>.\n"
+"Choose **Apps&nbsp;▸ Tails&nbsp;▸ Tails Cloner** to open *Tails Cloner*."
 msgstr ""
-"1. Trieu\n"
-"    <span class=\"menuchoice\">\n"
-"      <span class=\"guimenu\">Aplicacions</span>&nbsp;▸\n"
-"      <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-"      <span class=\"guimenuitem\">Clonador de Tails</span>\n"
-"    </span>\n"
-"    per iniciar el <span class=\"application\">Clonador de Tails</span>.\n"
+"Trieu**Aplicacions**&nbsp;▸ **Tails**&nbsp;▸ **Clonador del Tails** per "
+"obrir el *Clonador del Tails*."
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img install/inc/screenshots/tails_cloner.png link=\"no\" class=\"pc-clone mac-clone screenshot\" alt=\"Tails Cloner: 'Clone the current Tails'\"]]\n"
-msgstr "   [[!img install/inc/screenshots/tails_cloner.png link=\"no\" class=\"pc-clone mac-clone screenshot\" alt=\"Clonador de Tails: 'Clona el Tails actual'\"]]\n"
+msgid "   [[!img install/inc/screenshots/tails_cloner.png class=\"pc-clone mac-clone screenshot\" alt=\"Tails Cloner: 'Clone the current Tails'\"]]\n"
+msgstr ""
+"   [[!img install/inc/screenshots/tails_cloner.png class=\"pc-clone mac-"
+"clone screenshot\" alt=\"Clonador de Tails: 'Clona el Tails actual'\"]]\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img install/inc/screenshots/tails_cloner_upgrade.png link=\"no\" class=\"upgrade screenshot\" alt=\"Tails Cloner: 'Clone the current Tails'\"]]\n"
-msgstr "   [[!img install/inc/screenshots/tails_cloner_upgrade.png link=\"no\" class=\"upgrade screenshot\" alt=\"Clonador de Tails: 'Clona el Tails actual'\"]]\n"
+msgid "   [[!img install/inc/screenshots/tails_cloner_upgrade.png class=\"upgrade screenshot\" alt=\"Tails Cloner: 'Clone the current Tails'\"]]\n"
+msgstr ""
+"   [[!img install/inc/screenshots/tails_cloner_upgrade.png class="
+"\"upgrade screenshot\" alt=\"Clonador de Tails: 'Clona el Tails actual'\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -128,18 +131,17 @@ msgid ""
 "   <p class=\"clone upgrade-clone\">If the other Tails has a Persistent Storage, another\n"
 "   option <b>Clone the current Persistent Storage</b> is available.</p>\n"
 msgstr ""
-"   <p class=\"clone upgrade-clone\">Si l'altre Tails té un Emmagatzematge "
-"Persistent, apareix una nova\n"
+"   <p class=\"clone upgrade-clone\">Si l'altre Tails té un Emmagatzematge Persistent, apareix una nova\n"
 "   opció de <b>Clona l'Emmagatzematge Persistent actual</b>.</p>\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"clone upgrade-clone\">[[!img install/inc/screenshots/tails_cloner_persistent_storage.png link=\"no\" class=\"screenshot\" alt=\"Option: **Clone the current Persistent Storage** below **Clone the current Tails**\"]]</p>\n"
+msgid "   <p class=\"clone upgrade-clone\">[[!img install/inc/screenshots/tails_cloner_persistent_storage.png class=\"screenshot\" alt=\"Option: **Clone the current Persistent Storage** below **Clone the current Tails**\"]]</p>\n"
 msgstr ""
 "   <p class=\"clone upgrade-clone\">[[!img install/inc/screenshots/"
-"tails_cloner_persistent_storage.png link=\"no\" class=\"screenshot\" alt="
-"\"Opció: **Clona l'Emmagatzematge Persistent actual** sota **Clona el Tails "
-"actual**\"]]</p>\n"
+"tails_cloner_persistent_storage.png class=\"screenshot\" alt=\"Opció: **"
+"Clona l'Emmagatzematge Persistent actual** sota **Clona el Tails actual**\""
+"]]</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -152,12 +154,7 @@ msgid "   <div class=\"clone upgrade-clone\">\n"
 msgstr "   <div class=\"clone upgrade-clone\">\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "   <li><p>If you select the option <b>Clone the current Persistent Storage</b>,\n"
-#| "   the Persistent Storage of the other Tails will also be copied when\n"
-#| "   upgrading. You will lose all the data in your Persistent Storage, if you\n"
-#| "   have one.</p></li>\n"
+#, no-wrap
 msgid ""
 "   <p>If you select the option <b>Clone the current Persistent Storage</b>, the\n"
 "   Persistent Storage of the other Tails is also be copied.\n"
@@ -165,10 +162,13 @@ msgid ""
 "   and you can only [[reinstall|install/clone]] and delete all data on the\n"
 "   target USB stick.</span></p>\n"
 msgstr ""
-"   <li><p>Si seleccioneu l'opció <b>Clona l'Emmagatzematge Persistent actual</b>,\n"
-"   l'Emmagatzematge Persistent de l'altre Tails també es copiarà en\n"
-"   actualitzar. Perdreu totes les dades del vostre Emmagatzematge Persistent, si en\n"
-"   teniu un.</p></li>\n"
+"   <p>Si seleccioneu l'opció <b>Clona l'Emmagatzematge Persistent actual</b>,"
+"\n"
+"   l'Emmagatzematge Persistent de l'altre Tails també s'hi copiarà.\n"
+"   <span class=\"upgrade-clone\">El botó <b>Actualitza</b> esdevé no "
+"disponible\n"
+"   i només podeu [[reinstal·lar|install/clone]] i suprimir totes les dades\n"
+"   de la memòria USB objectiu.</span></p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -182,27 +182,17 @@ msgid ""
 "   upgrading as well, for example to make it quicker to update a [[backup Tails\n"
 "   USB stick|doc/persistent_storage/backup]]. ([[!tails_ticket 20362]])</p>\n"
 msgstr ""
-"   <p>En el futur, volem permetre la clonació de l'Emmagatzematge Persistent "
-"en\n"
-"   actualitzar, per exemple, per fer més ràpida l'actualització d'un [["
-"llapis USB de Tails\n"
-"   còpia de seguretat|doc/persistent_storage/backup]]. ([[!tails_ticket "
-"20362]])</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "   </div>\n"
-msgstr "   </div>\n"
+"   <p>En el futur, volem permetre la clonació de l'Emmagatzematge Persistent en\n"
+"   actualitzar, per exemple, per fer més ràpida l'actualització d'un [[llapis USB de Tails\n"
+"   còpia de seguretat|doc/persistent_storage/backup]]. ([[!tails_ticket 20362]])</p>\n"
 
 #. type: Bullet: '1. '
 msgid ""
 "Choose <span class=\"pc-clone mac-clone\">the new</span> <span "
-"class=\"upgrade\">your</span> USB stick in the <span "
-"class=\"guilabel\">Target USB stick</span> menu."
+"class=\"upgrade\">your</span> USB stick in the **Target USB stick** menu."
 msgstr ""
-"Trieu <span class=\"pc-clone mac-clone\">el nou</span> <span "
-"class=\"upgrade\">el vostre</span> llapis USB al menú <span "
-"class=\"guilabel\">Llapis USB de destí</span>."
+"Trieu <span class=\"pc-clone mac-clone\">el nou</span> <span class="
+"\"upgrade\">el vostre</span> llapis USB al menú **Llapis USB de destí**."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -261,8 +251,10 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img install/inc/screenshots/installation_complete.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "   [[!img install/inc/screenshots/installation_complete.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img install/inc/screenshots/installation_complete.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr ""
+"   [[!img install/inc/screenshots/installation_complete.png class="
+"\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -297,9 +289,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "  <p>You are done upgrading Tails. You can now restart on your primary Tails USB stick.</p>\n"
-msgstr ""
-"  <p>Heu acabat d'actualitzar Tails. Ara podeu reiniciar el vostre llapis "
-"USB principal de Tails.</p>\n"
+msgstr "  <p>Heu acabat d'actualitzar Tails. Ara podeu reiniciar el vostre llapis USB principal de Tails.</p>\n"
 
 #. type: Plain text
 #, no-wrap

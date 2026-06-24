@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails 2.2.1\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2022-02-25 15:41-0600\n"
+"POT-Creation-Date: 2026-03-18 09:16+0000\n"
 "PO-Revision-Date: 2022-06-16 21:07+0000\n"
 "Last-Translator: drebs <drebs@riseup.net>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
@@ -26,16 +26,12 @@ msgstr "[[!meta title=\"Atualize manualmente a partir do seu Tails\"]]\n"
 #. type: Plain text
 #, no-wrap
 msgid "[[!meta stylesheet=\"install/inc/stylesheets/overview\" rel=\"stylesheet\" title=\"\"]]\n"
-msgstr ""
-"[[!meta stylesheet=\"install/inc/stylesheets/overview\" rel=\"stylesheet\" "
-"title=\"\"]]\n"
+msgstr "[[!meta stylesheet=\"install/inc/stylesheets/overview\" rel=\"stylesheet\" title=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!meta stylesheet=\"install/inc/stylesheets/download\" rel=\"stylesheet\" title=\"\"]]\n"
-msgstr ""
-"[[!meta stylesheet=\"install/inc/stylesheets/download\" rel=\"stylesheet\" "
-"title=\"\"]]\n"
+msgstr "[[!meta stylesheet=\"install/inc/stylesheets/download\" rel=\"stylesheet\" title=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -45,9 +41,7 @@ msgstr "[[!meta stylesheet=\"install/inc/stylesheets/steps\" rel=\"stylesheet\" 
 #. type: Plain text
 #, no-wrap
 msgid "[[!meta stylesheet=\"install/inc/stylesheets/upgrade-tails\" rel=\"stylesheet\" title=\"\"]]\n"
-msgstr ""
-"[[!meta stylesheet=\"install/inc/stylesheets/upgrade-tails\" rel=\"stylesheet"
-"\" title=\"\"]]\n"
+msgstr "[[!meta stylesheet=\"install/inc/stylesheets/upgrade-tails\" rel=\"stylesheet\" title=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -55,43 +49,35 @@ msgid "[[!meta script=\"install/inc/js/download\"]]\n"
 msgstr "[[!meta script=\"install/inc/js/download\"]]\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "[[!meta script=\"install/inc/js/forge.sha256.min\"]]\n"
+#, fuzzy, no-wrap
+#| msgid "[[!meta script=\"install/inc/js/forge.sha256.min\"]]\n"
+msgid "[[!meta script=\"install/inc/js/forge.min\"]]\n"
 msgstr "[[!meta script=\"install/inc/js/forge.sha256.min\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!inline pages=\"install/inc/overview\" raw=\"yes\" sort=\"age\"]]\n"
-msgstr ""
-"[[!inline pages=\"install/inc/overview.pt\" raw=\"yes\" sort=\"age\"]]\n"
+msgstr "[[!inline pages=\"install/inc/overview.pt\" raw=\"yes\" sort=\"age\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!inline pages=\"install/inc/steps/download.inline\" raw=\"yes\" sort=\"age\"]]\n"
-msgstr ""
-"[[!inline pages=\"install/inc/steps/download.inline.pt\" raw=\"yes\" sort="
-"\"age\"]]\n"
+msgstr "[[!inline pages=\"install/inc/steps/download.inline.pt\" raw=\"yes\" sort=\"age\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "[[!inline pages=\"install/inc/steps/verify.inline\" raw=\"yes\" sort=\"age\"]]\n"
-msgstr ""
-"[[!inline pages=\"install/inc/steps/verify.inline.pt\" raw=\"yes\" sort=\"age"
-"\"]]\n"
+msgstr "[[!inline pages=\"install/inc/steps/verify.inline.pt\" raw=\"yes\" sort=\"age\"]]\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<h1 id=\"install\" class=\"step\">Install an intermediary Tails using <em>GNOME Disks</em></h1>\n"
-msgstr ""
-"<h1 id=\"install\" class=\"step\">Instale um Tails intermediário usando "
-"<em>GNOME Disks</em></h1>\n"
+msgstr "<h1 id=\"install\" class=\"step\">Instale um Tails intermediário usando <em>GNOME Disks</em></h1>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "<div class=\"step-image\">[[!img install/inc/infography/install-upgrade-usb.png link=\"no\" alt=\"\"]]</div>\n"
-msgstr ""
-"<div class=\"step-image\">[[!img install/inc/infography/install-upgrade-"
-"usb.png link=\"no\" alt=\"\"]]</div>\n"
+msgstr "<div class=\"step-image\">[[!img install/inc/infography/install-upgrade-usb.png link=\"no\" alt=\"\"]]</div>\n"
 
 #. type: Plain text
 msgid ""
@@ -160,11 +146,11 @@ msgstr "[[!inline pages=\"install/inc/steps/clone.inline.pt\" raw=\"yes\" sort=\
 #~ msgstr "<p>Todos os dados nesta unidade USB serão perdidos.</p>\n"
 
 #~ msgid ""
-#~ "<div class=\"step-image\">[[!img install/inc/infography/plug-upgrade-usb."
-#~ "png link=\"no\" alt=\"\"]]</div>\n"
+#~ "<div class=\"step-image\">[[!img install/inc/infography/plug-upgrade-"
+#~ "usb.png link=\"no\" alt=\"\"]]</div>\n"
 #~ msgstr ""
-#~ "<div class=\"step-image\">[[!img install/inc/infography/plug-upgrade-usb."
-#~ "png link=\"no\" alt=\"\"]]</div>\n"
+#~ "<div class=\"step-image\">[[!img install/inc/infography/plug-upgrade-"
+#~ "usb.png link=\"no\" alt=\"\"]]</div>\n"
 
 #~ msgid "Plug the intermediary USB stick in the computer."
 #~ msgstr "Insira a unidade USB intermediária no computador."
@@ -173,49 +159,48 @@ msgstr "[[!inline pages=\"install/inc/steps/clone.inline.pt\" raw=\"yes\" sort=\
 #~ msgid ""
 #~ "1. Choose\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Tails Installer</span>\n"
+#~ "     **Applications**&nbsp;▸\n"
+#~ "     **Tails**&nbsp;▸\n"
+#~ "     **Tails Installer**\n"
 #~ "   </span>\n"
-#~ "   to start <span class=\"application\">Tails Installer</span>.\n"
+#~ "   to start *Tails Installer*.\n"
 #~ msgstr ""
 #~ "1. Selecione\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Aplicativos</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Tails Installer</span>\n"
+#~ "     **Aplicativos**&nbsp;▸\n"
+#~ "     **Tails**&nbsp;▸\n"
+#~ "     **Tails Installer**\n"
 #~ "   </span>\n"
-#~ "   para iniciar o <span class=\"application\">Tails Installer</span>.\n"
+#~ "   para iniciar o *Tails Installer*.\n"
 
 #, fuzzy
 #~| msgid ""
-#~| "   [[!img install/inc/screenshots/tails_installer_in_tails.png link=\"no"
-#~| "\"]]\n"
+#~| "   [[!img install/inc/screenshots/tails_installer_in_tails.png "
+#~| "link=\"no\"]]\n"
 #~ msgid ""
-#~ "   [[!img install/inc/screenshots/tails_installer_in_tails.png link=\"no"
-#~ "\" alt=\"Tails Installer: 'Install by cloning', 'Upgrade by cloning', "
-#~ "'Upgrade from ISO'\"]]\n"
+#~ "   [[!img install/inc/screenshots/tails_installer_in_tails.png "
+#~ "link=\"no\" alt=\"Tails Installer: 'Install by cloning', 'Upgrade by "
+#~ "cloning', 'Upgrade from ISO'\"]]\n"
 #~ msgstr ""
-#~ "   [[!img install/inc/screenshots/tails_installer_in_tails.png link=\"no"
-#~ "\"]]\n"
+#~ "   [[!img install/inc/screenshots/tails_installer_in_tails.png "
+#~ "link=\"no\"]]\n"
 
 # Mantive "Tails Installer" porque no sistema operacional, o item do menu está com este nome.
 #, fuzzy
-#~| msgid "Close <span class=\"application\">Tails Installer</span>."
-#~ msgid ""
-#~ "Choose <span class=\"guilabel\">Use a downloaded Tails ISO image</span>."
-#~ msgstr "Feche o <span class=\"application\">Tails Installer</span>."
+#~| msgid "Close *Tails Installer*."
+#~ msgid "Choose **Use a downloaded Tails ISO image**."
+#~ msgstr "Feche o *Tails Installer*."
 
 #, fuzzy
 #~| msgid ""
-#~| "Use the <span class=\"guilabel\">Target Device</span> drop-down list to "
-#~| "specify the intermediary USB stick."
+#~| "Use the **Target Device** drop-down list to specify the intermediary USB "
+#~| "stick."
 #~ msgid ""
-#~ "Use the <span class=\"guilabel\">Target USB stick</span> drop-down list "
-#~ "to specify the intermediary USB stick."
+#~ "Use the **Target USB stick** drop-down list to specify the intermediary "
+#~ "USB stick."
 #~ msgstr ""
-#~ "Use a lista <span class=\"guilabel\">Dispositivo de destino</span> para "
-#~ "especificar a unidade USB intermediária."
+#~ "Use a lista **Dispositivo de destino** para especificar a unidade USB "
+#~ "intermediária."
 
 #~ msgid ""
 #~ "To start the installation, click on the <span class=\"bold\">Install "
@@ -226,11 +211,11 @@ msgstr "[[!inline pages=\"install/inc/steps/clone.inline.pt\" raw=\"yes\" sort=\
 
 # Mantive "Yes" porque é assim que o botão é exibido.
 #~ msgid ""
-#~ "Read the warning message in the confirmation dialog. Click on <span class="
-#~ "\"bold\">Yes</span> to confirm."
+#~ "Read the warning message in the confirmation dialog. Click on <span "
+#~ "class=\"bold\">Yes</span> to confirm."
 #~ msgstr ""
-#~ "Leia a mensagem de aviso no diálogo de confirmação. Clique em <span class="
-#~ "\"bold\">Yes</span> para confirmar."
+#~ "Leia a mensagem de aviso no diálogo de confirmação. Clique em <span "
+#~ "class=\"bold\">Yes</span> para confirmar."
 
 #~ msgid "   The installation takes a few minutes.\n"
 #~ msgstr "   A instalação leva alguns minutos.\n"
@@ -248,8 +233,8 @@ msgstr "[[!inline pages=\"install/inc/steps/clone.inline.pt\" raw=\"yes\" sort=\
 #~ "   </div>\n"
 
 # Mantive "Tails Installer" porque no sistema operacional, o item do menu está com este nome.
-#~ msgid "Close <span class=\"application\">Tails Installer</span>."
-#~ msgstr "Feche o <span class=\"application\">Tails Installer</span>."
+#~ msgid "Close *Tails Installer*."
+#~ msgstr "Feche o *Tails Installer*."
 
 #~ msgid "   <a id=\"3.5\"></a>\n"
 #~ msgstr "   <a id=\"3.5\"></a>\n"
@@ -259,11 +244,11 @@ msgstr "[[!inline pages=\"install/inc/steps/clone.inline.pt\" raw=\"yes\" sort=\
 
 # Mantive "Tails Installer" porque no sistema operacional, o item do menu está com este nome.
 #, fuzzy
-#~| msgid "Close <span class=\"application\">Tails Installer</span>."
+#~| msgid "Close *Tails Installer*."
 #~ msgid ""
-#~ "     <li>Start <span class=\"application\">Tails Installer</span> in\n"
+#~ "     <li>Start *Tails Installer* in\n"
 #~ "     English from the command line:\n"
-#~ msgstr "Feche o <span class=\"application\">Tails Installer</span>."
+#~ msgstr "Feche o *Tails Installer*."
 
 #~ msgid "   </div>\n"
 #~ msgstr "   </div>\n"
@@ -272,21 +257,21 @@ msgstr "[[!inline pages=\"install/inc/steps/clone.inline.pt\" raw=\"yes\" sort=\
 #~ "   [[!inline pages=\"news/version_3.5/manual_upgrade.inline\" raw=\"yes\" "
 #~ "sort=\"age\"]]\n"
 #~ msgstr ""
-#~ "   [[!inline pages=\"news/version_3.5/manual_upgrade.inline.pt\" raw=\"yes"
-#~ "\" sort=\"age\"]]\n"
+#~ "   [[!inline pages=\"news/version_3.5/manual_upgrade.inline.pt\" "
+#~ "raw=\"yes\" sort=\"age\"]]\n"
 
 # Mantive "Tails Installer" porque no sistema operacional, o item do menu está com este nome.
 #~ msgid ""
 #~ "In this step, you will install an intermediary Tails by cloning your\n"
-#~ "outdated Tails on another USB stick using <span class=\"application"
-#~ "\">Tails Installer</span>.\n"
+#~ "outdated Tails on another USB stick using <span "
+#~ "class=\"application\">Tails Installer</span>.\n"
 #~ msgstr ""
 #~ "Nesta etapa, você instalará um Tails intermediário clonando o\n"
-#~ "Tails desatualizado em outra unidade USB usando o <span class="
-#~ "\"application\">Tails Installer</span>.\n"
+#~ "Tails desatualizado em outra unidade USB usando o <span "
+#~ "class=\"application\">Tails Installer</span>.\n"
 
-#~ msgid "Click on the <span class=\"bold\">Install by cloning</span> button."
-#~ msgstr "Clique no botão <span class=\"bold\">Instalar por clonagem</span>."
+#~ msgid "Click on the **Install by cloning** button."
+#~ msgstr "Clique no botão **Instalar por clonagem**."
 
 #~ msgid "Upgrade the intermediary Tails\n"
 #~ msgstr "Atualize o Tails intermediário\n"
@@ -302,37 +287,33 @@ msgstr "[[!inline pages=\"install/inc/steps/clone.inline.pt\" raw=\"yes\" sort=\
 #~ msgid ""
 #~ "1. Choose\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Tails Installer</span>\n"
+#~ "     **Applications**&nbsp;▸\n"
+#~ "     **Tails**&nbsp;▸\n"
+#~ "     **Tails Installer**\n"
 #~ "   </span>\n"
-#~ "   to start <span class=\"application\">Tails Installer</span> again.\n"
+#~ "   to start *Tails Installer* again.\n"
 #~ msgstr ""
 #~ "1. Selecione\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Aplicativos</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Tails Installer</span>\n"
+#~ "     **Aplicativos**&nbsp;▸\n"
+#~ "     **Tails**&nbsp;▸\n"
+#~ "     **Tails Installer**\n"
 #~ "   </span>\n"
-#~ "   para  iniciar o <span class=\"application\">Tails Installer</span> "
-#~ "novamente.\n"
+#~ "   para  iniciar o *Tails Installer* novamente.\n"
 
-#~ msgid "Click on the <span class=\"bold\">Upgrade from ISO</span> button."
-#~ msgstr "Clique no botão <span class=\"bold\">Atualizar de uma ISO</span>."
+#~ msgid "Click on the **Upgrade from ISO** button."
+#~ msgstr "Clique no botão **Atualizar de uma ISO**."
 
 #~ msgid ""
-#~ "Click <span class=\"bold\">Browse</span> and choose the ISO image that "
-#~ "you downloaded earlier."
-#~ msgstr ""
-#~ "Clique em <span class=\"bold\">Navegar</span> e escolha a imagem ISO que "
-#~ "você obteve antes."
+#~ "Click **Browse** and choose the ISO image that you downloaded earlier."
+#~ msgstr "Clique em **Navegar** e escolha a imagem ISO que você obteve antes."
 
 #~ msgid ""
 #~ "Choose the intermediary USB stick in the <span class=\"guilabel\">Target "
 #~ "Device</span> drop-down list."
 #~ msgstr ""
-#~ "Escolha a unidade USB intermediária na lista <span class=\"guilabel"
-#~ "\">Dispositivo de Destino</span>."
+#~ "Escolha a unidade USB intermediária na lista <span "
+#~ "class=\"guilabel\">Dispositivo de Destino</span>."
 
 #~ msgid ""
 #~ "To start the upgrade, click on the <span class=\"bold\">Install Tails</"
@@ -344,8 +325,8 @@ msgstr "[[!inline pages=\"install/inc/steps/clone.inline.pt\" raw=\"yes\" sort=\
 # Mantive "Yes" porque é assim que é exibido no aplicativo.
 # Adicionei itálico no termo em inglês.
 #~ msgid ""
-#~ "Read the warning message in the pop-up window. Click on the <span class="
-#~ "\"bold\">Yes</span> button to confirm."
+#~ "Read the warning message in the pop-up window. Click on the <span "
+#~ "class=\"bold\">Yes</span> button to confirm."
 #~ msgstr ""
 #~ "Leia a mensagem de aviso na janela <i>pop-up</i>. Clique no botão <span "
 #~ "class=\"bold\">Yes</span> para confirmar."
@@ -354,8 +335,8 @@ msgstr "[[!inline pages=\"install/inc/steps/clone.inline.pt\" raw=\"yes\" sort=\
 #~ msgstr "   A atualização leva alguns minutos.\n"
 
 #~ msgid ""
-#~ "[[!inline pages=\"install/inc/tails-installation-assistant.inline\" raw="
-#~ "\"yes\" sort=\"age\"]]\n"
+#~ "[[!inline pages=\"install/inc/tails-installation-assistant.inline\" "
+#~ "raw=\"yes\" sort=\"age\"]]\n"
 #~ msgstr ""
-#~ "[[!inline pages=\"install/inc/tails-installation-assistant.inline\" raw="
-#~ "\"yes\" sort=\"age\"]]\n"
+#~ "[[!inline pages=\"install/inc/tails-installation-assistant.inline\" "
+#~ "raw=\"yes\" sort=\"age\"]]\n"

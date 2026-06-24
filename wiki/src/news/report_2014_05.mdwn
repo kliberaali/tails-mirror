@@ -136,7 +136,7 @@ Funding
 =======
 
 - Special thanks to all the people who donated
-  [[bitcoins|donate]]. We received more than [60 bitcoins in
+  bitcoins. We received more than [60 bitcoins in
   May](https://blockchain.info/address/1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2)!
 
 - Received a grant from Debian to fund our yearly summit.
@@ -155,8 +155,8 @@ Funding
 - We are still in the process of getting the contract signed for the Access
   Innovation Prize.
 
-- Were contacted for partnership by the [User Verifiable Social Telematics R&D
-  Project](http://www.openmediacluster.com/en/user-verifiable-social-telematics-project/).
+- Were contacted for partnership by the User Verifiable Social Telematics R&D
+  Project.
 
 Outreach
 ========
@@ -181,7 +181,7 @@ In late April and early May, many press articles covered the Tails 1.0 release,
 including:
 
   - [Tails 1.0 – La distrib sécurisée sort enfin en version
-    stable](http://korben.info/tails-1-0.html) (in French).
+    stable](https://korben.info/tails-1-0.html) (in French).
   - Anonymisierungs-OS Tails wird
     erwachsen
     in heise Security (in German).

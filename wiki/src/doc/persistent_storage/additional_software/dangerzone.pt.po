@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-10-13 21:10+0000\n"
+"POT-Creation-Date: 2026-04-23 23:59+0000\n"
+"PO-Revision-Date: 2026-04-25 09:18+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: pt\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -137,11 +137,11 @@ msgstr ""
 #, no-wrap
 msgid ""
 "<table>\n"
-"<tr><th></th><th class=\"w30\"><span class=\"application\">Dangerzone</span></th><th class=\"w30\"><span class=\"application\">Metadata Cleaner</span></th></tr>\n"
+"<tr><th></th><th class=\"w30\">*Dangerzone*</th><th class=\"w30\">*Metadata Cleaner*</th></tr>\n"
 "<tr><td>Safe to use on</td><td>Other people's files</td><td>Your files only</td></tr>\n"
 "<tr><td>Clean audio and video files</td><td class=\"cross\">No</td><td class=\"check\">Yes</td></tr>\n"
 "<tr><td>Remove malware and trackers</td><td class=\"check\">Yes</td><td class=\"cross\">No</td></tr>\n"
-"<tr><td>Remove visual metadata and fingerprints ¹</td><td class=\"cross\">No</td><td class=\"cross\">No</td></tr>\n"
+"<tr><td>Remove visual metadata and fingerprints¹</td><td class=\"cross\">No</td><td class=\"cross\">No</td></tr>\n"
 "<tr><td>Allow selecting text in generated PDFs</td><td class=\"check\">Yes</td><td class=\"cross\">No</td></tr>\n"
 "<tr><td>Speed</td><td class=\"cross\">Slower</td><td class=\"check\">Faster</td></tr>\n"
 "<tr><td>Included in Tails by default</td><td class=\"cross\">No</td><td class=\"check\">Yes</td></tr>\n"
@@ -217,29 +217,24 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid ""
-"Choose **Applications&nbsp;▸ Persistent Storage** to open the Persistent "
-"Storage settings."
+"Choose **Apps&nbsp;▸ Tails&nbsp;▸ Persistent Storage** to open the "
+"Persistent Storage settings."
 msgstr ""
 
-#. type: Plain text
-#, no-wrap
-msgid "   Create a Persistent Storage if you don't have one already.\n"
+#. type: Bullet: '   1. '
+msgid "Create a Persistent Storage if you don't have one already."
 msgstr ""
 
-#. type: Plain text
-#, no-wrap
-msgid "   Make sure that the **Additional Software** feature is enabled.\n"
+#. type: Bullet: '   1. '
+msgid "Make sure that the **Additional Software** feature is turned on."
 msgstr ""
 
-#. type: Plain text
-#, no-wrap
-msgid "   Close the Persistent Storage settings.\n"
+#. type: Bullet: '   1. '
+msgid "Close the Persistent Storage settings."
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid ""
-"Choose **Applications&nbsp;▸ Utilities&nbsp;▸ Terminal** to open a terminal "
-"without administration rights."
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Console**."
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -250,43 +245,34 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "       gnome-text-editor admin:///live/persistence/TailsData_unlocked/persistence.conf\n"
-msgstr "       gnome-text-editor admin:///live/persistence/TailsData_unlocked/persistence.conf\n"
+msgid "       gnome-text-editor admin:/live/persistence/TailsData_unlocked/persistence.conf\n"
+msgstr "       gnome-text-editor admin:/live/persistence/TailsData_unlocked/persistence.conf\n"
 
-#. type: Plain text
-#, no-wrap
+#. type: Bullet: '   1. '
 msgid ""
-"   Add the following line to store the configuration of third-party APT\n"
-"   repositories in your Persistent Storage.\n"
+"Add the following line to store the configuration of third-party APT "
+"repositories in your Persistent Storage."
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "       /etc/apt/sources.list.d\tsource=apt/sources,link\n"
-msgstr "       /etc/apt/sources.list.d\tsource=apt/sources,link\n"
+msgid "          /etc/apt/sources.list.d\tsource=apt/sources,link\n"
+msgstr "          /etc/apt/sources.list.d\tsource=apt/sources,link\n"
 
-#. type: Plain text
-#, no-wrap
+#. type: Bullet: '   1. '
 msgid ""
-"   Add the following line to store *Podman* containers in your Persistent\n"
-"   Storage. [*Podman*](https://podman.io/) is the containerization technology\n"
-"   used by *Dangerzone*.\n"
+"Add the following line to store *Podman* containers in your Persistent "
+"Storage. [*Podman*](https://podman.io/) is the containerization technology "
+"used by *Dangerzone*."
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "       /home/amnesia/.local/share/containers\tsource=podman\n"
-msgstr "       /home/amnesia/.local/share/containers\tsource=podman\n"
+msgid "          /home/amnesia/.local/share/containers\tsource=podman\n"
+msgstr "          /home/amnesia/.local/share/containers\tsource=podman\n"
 
-#. type: Plain text
-#, no-wrap
-msgid "   Save your changes and close the *Text Editor*.\n"
-msgstr ""
-
-#. type: Bullet: '1. '
-msgid ""
-"Choose **Applications&nbsp;▸ System Tools&nbsp;▸ Root Terminal** to open a "
-"terminal with administration rights."
+#. type: Bullet: '   1. '
+msgid "Save your changes and close the *Text Editor*."
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -297,13 +283,13 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">mkdir /live/persistence/TailsData_unlocked/apt/sources</p>\n"
-msgstr "   <p class=\"command-root\">mkdir /live/persistence/TailsData_unlocked/apt/sources</p>\n"
+msgid "   <p class=\"command\">sudo mkdir /live/persistence/TailsData_unlocked/apt/sources</p>\n"
+msgstr "   <p class=\"command\">sudo mkdir /live/persistence/TailsData_unlocked/apt/sources</p>\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">ln -s /usr/share/tails/apt/dangerzone.sources /live/persistence/TailsData_unlocked/apt/sources/</p>\n"
-msgstr "   <p class=\"command-root\">ln -s /usr/share/tails/apt/dangerzone.sources /live/persistence/TailsData_unlocked/apt/sources/</p>\n"
+msgid "   <p class=\"command\">sudo ln -s /usr/share/tails/apt/dangerzone.sources /live/persistence/TailsData_unlocked/apt/sources/</p>\n"
+msgstr "   <p class=\"command\">sudo ln -s /usr/share/tails/apt/dangerzone.sources /live/persistence/TailsData_unlocked/apt/sources/</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -345,7 +331,7 @@ msgid "<h2 id=\"install\">Install the <i>Dangerzone</i> package</h2>\n"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "[[Connect to the Tor network|doc/anonymous_internet/tor]]."
+msgid "[[Connect to the Tor network.|doc/anonymous_internet/tor]]"
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -356,13 +342,13 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">apt update</p>\n"
-msgstr "   <p class=\"command-root\">apt update</p>\n"
+msgid "   <p class=\"command\">sudo apt update</p>\n"
+msgstr "   <p class=\"command\">sudo apt update</p>\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-root\">apt install dangerzone fuse-overlayfs uidmap</p>\n"
-msgstr "   <p class=\"command-root\">apt install dangerzone fuse-overlayfs uidmap</p>\n"
+msgid "   <p class=\"command\">sudo apt install dangerzone fuse-overlayfs uidmap</p>\n"
+msgstr "   <p class=\"command\">sudo apt install dangerzone fuse-overlayfs uidmap</p>\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -377,7 +363,7 @@ msgid "   Choose to **Install Every Time**.\n"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Close the *Root Terminal*."
+msgid "Close the *Console*."
 msgstr ""
 
 #. type: Plain text
@@ -386,14 +372,12 @@ msgid "<h2 id=\"test\">Convert a test document</h2>\n"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid ""
-"Choose **Applications&nbsp;▸ Office&nbsp;▸ Dangerzone** to start "
-"*Dangerzone*."
+msgid "Choose **Apps&nbsp;▸ Office&nbsp;▸ Dangerzone** to open *Dangerzone*."
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   When started for the first time, *Dangerzone* installs its container.\n"
+msgid "   When opened for the first time, *Dangerzone* installs its container.\n"
 msgstr ""
 
 #. type: Plain text
@@ -413,8 +397,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img dangerzone.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "   [[!img dangerzone.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img dangerzone.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img dangerzone.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -466,4 +450,16 @@ msgid ""
 "       ├── document-safe.odt\n"
 "       └── unsafe\n"
 "           └── document.odt\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "<div class=\"next\">\n"
+msgstr "<div class=\"next\">\n"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"<p>You can use several applications included in Tails to [[edit the safe\n"
+"PDF|sensitive_documents/pdf]] produced by <i>Dangerzone</i>.</p>\n"
 msgstr ""

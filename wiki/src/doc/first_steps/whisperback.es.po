@@ -6,9 +6,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-04-22 16:50-0600\n"
-"PO-Revision-Date: 2025-01-10 16:57+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"POT-Creation-Date: 2026-03-12 10:28+0000\n"
+"PO-Revision-Date: 2026-03-26 15:22+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Spanish <http://translate.tails.net/projects/tails/"
 "bug_reporting/es/>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, fuzzy, no-wrap
@@ -25,7 +25,18 @@ msgid "[[!meta title=\"Reporting an error using WhisperBack\"]]\n"
 msgstr "[[!meta title=\"Reportar errores\"]]\n"
 
 #. type: Plain text
-msgid "Reporting errors is a great way of helping us improve Tails."
+#, no-wrap
+msgid ""
+"*WhisperBack* allows you to report errors anonymously from inside Tails. Reports\n"
+"are sent to us encrypted and over the Tor network.\n"
+msgstr ""
+
+#. type: Plain text
+#, fuzzy
+#| msgid "Reporting errors is a great way of helping us improve Tails."
+msgid ""
+"Reporting errors is a great way of helping us improve Tails. Even if we are "
+"not able to reply to every report, we analyze all reports."
 msgstr "Reportar errores es una muy buena forma de ayudarnos a mejorar Tails."
 
 #. type: Plain text
@@ -57,21 +68,22 @@ msgstr "<h1 id=\"whisperback\">Usa WhisperBack</h1>\n"
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"*WhisperBack* allows you to report errors anonymously from inside Tails. Reports\n"
-"are sent to us encrypted and over the Tor network.\n"
-msgstr ""
-
-#. type: Plain text
-#, no-wrap
 msgid "<div class=\"note\">\n"
 msgstr "<div class=\"note\">\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<p>Even if we are not able to reply to every report, we analyze all reports to\n"
-"improve Tails.</p>\n"
+"<p>If you are not connected to the Tor network yet, your cannot send us your\n"
+"report from Tails.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"<p>Either, send your report after you connected to Tor or [[save your\n"
+"report|whisperback#offline]] and [[contact us outside of\n"
+"Tails|support/talk]].</p>\n"
 msgstr ""
 
 #. type: Plain text
@@ -80,10 +92,22 @@ msgid "</div>\n"
 msgstr "</div>\n"
 
 #. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "To start *WhisperBack*, choose\n"
+#| "<span class=\"menuchoice\">\n"
+#| "  **Applications**&nbsp;▸\n"
+#| "  **System Tools**&nbsp;▸\n"
+#| "  **WhisperBack Error Reporting**</span>.\n"
 msgid ""
-"To start *WhisperBack*, choose **Applications**&nbsp;▸ **System Tools**&nbsp;"
-"▸ **WhisperBack Error Reporting**."
+"Choose **Apps&nbsp;▸ System Tools&nbsp;▸ WhisperBack Error Reporting** to "
+"open *WhisperBack*."
 msgstr ""
+"Para arrancar *WhisperBack*, elige\n"
+"<span class=\"menuchoice\">\n"
+"  **Aplicaciones**&nbsp;▸\n"
+"  **Herramientas del sistema**&nbsp;▸\n"
+"  **Informe de Errores WhisperBack**</span>.\n"
 
 #. type: Bullet: '1. '
 msgid "*WhisperBack* helps you write a useful error report."
@@ -188,28 +212,15 @@ msgid "Click **Send** to send your report."
 msgstr "Enviando tu reporte"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"offline\">If you cannot connect to the Internet or the Tor network</h1>\n"
-msgstr ""
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"whisperback\">Use WhisperBack</h1>\n"
+msgid "<h1 id=\"offline\">Saving your <i>WhisperBack</i> report</h1>\n"
+msgstr "<h1 id=\"whisperback\">Usa WhisperBack</h1>\n"
 
 #. type: Plain text
 msgid ""
-"If you cannot connect to the Internet or the Tor network, you cannot send us "
-"your error report using *WhisperBack*."
-msgstr ""
-
-#. type: Plain text
-#, no-wrap
-msgid "<div class=\"next\">\n"
-msgstr "<div class=\"next\">\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<p>See also: [[Troubleshooting Wi-Fi not working|anonymous_internet/no-wifi]]</p>\n"
-msgstr ""
-
-#. type: Plain text
-msgid "To send us your error report by email instead:"
+"To save your *WhisperBack* report and share it with us outside of Tails, for "
+"example by email:"
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -218,9 +229,27 @@ msgid ""
 msgstr ""
 
 #. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "To start *WhisperBack*, choose\n"
+#| "<span class=\"menuchoice\">\n"
+#| "  **Applications**&nbsp;▸\n"
+#| "  **System Tools**&nbsp;▸\n"
+#| "  **WhisperBack Error Reporting**</span>.\n"
 msgid ""
-"In parallel, choose **Applications**&nbsp;▸ **Accessories**&nbsp;▸ **Text "
-"Editor** to open the *Text Editor*."
+"To open *WhisperBack*, choose **Apps&nbsp;▸ System Tools&nbsp;▸ WhisperBack "
+"Error Reporting**."
+msgstr ""
+"Para arrancar *WhisperBack*, elige\n"
+"<span class=\"menuchoice\">\n"
+"  **Aplicaciones**&nbsp;▸\n"
+"  **Herramientas del sistema**&nbsp;▸\n"
+"  **Informe de Errores WhisperBack**</span>.\n"
+
+#. type: Bullet: '1. '
+msgid ""
+"In parallel, choose **Apps&nbsp;▸ Accessories&nbsp;▸ Text Editor** to open "
+"the *Text Editor*."
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -240,11 +269,7 @@ msgid "Save your report from the *Text Editor* to the other USB stick."
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Restart on your regular operating system."
-msgstr ""
-
-#. type: Bullet: '1. '
-msgid "Send your report to [[support@tails.net|doc/about/contact#support]]."
+msgid "Check the [[other ways of contacting us|support/talk]]."
 msgstr ""
 
 #. type: Plain text
@@ -337,6 +362,10 @@ msgid ""
 msgstr ""
 "<https://cdimage.debian.org/images/weekly-live-builds/amd64/iso-hybrid/>"
 
+#, no-wrap
+#~ msgid "<div class=\"next\">\n"
+#~ msgstr "<div class=\"next\">\n"
+
 #~ msgid ""
 #~ "In this documentation we use the term *bug* to refer to a software error."
 #~ msgstr ""
@@ -420,20 +449,6 @@ msgstr ""
 #~ msgstr "Inicia WhisperBack"
 
 #, no-wrap
-#~ msgid ""
-#~ "To start <span class=\"application\">WhisperBack</span>, choose\n"
-#~ "<span class=\"menuchoice\">\n"
-#~ "  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "  <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-#~ "  <span class=\"guimenuitem\">WhisperBack Error Reporting</span></span>.\n"
-#~ msgstr ""
-#~ "Para arrancar <span class=\"application\">WhisperBack</span>, elige\n"
-#~ "<span class=\"menuchoice\">\n"
-#~ "  <span class=\"guimenu\">Aplicaciones</span>&nbsp;▸\n"
-#~ "  <span class=\"guisubmenu\">Herramientas del sistema</span>&nbsp;▸\n"
-#~ "  <span class=\"guimenuitem\">Informe de Errores WhisperBack</span></span>.\n"
-
-#, no-wrap
 #~ msgid "Write the report"
 #~ msgstr "Escribe el reporte"
 
@@ -503,38 +518,38 @@ msgstr ""
 #, no-wrap
 #~ msgid ""
 #~ "The screenshot will automatically be saved in the\n"
-#~ "<span class=\"filename\">Pictures</span> folder located in your\n"
-#~ "<span class=\"filename\">Home</span> folder. The file name will begin with the\n"
-#~ "word <span class=\"filename\">Screenshot</span>.\n"
+#~ "*Pictures* folder located in your\n"
+#~ "*Home* folder. The file name will begin with the\n"
+#~ "word *Screenshot*.\n"
 #~ msgstr ""
 #~ "La captura de pantalla se guardará en el directorio\n"
-#~ "<span class=\"filename\">Imágenes</span> que se encuentra en el directorio\n"
-#~ "<span class=\"filename\">Home</span>. El nombre del archivo comenzará con\n"
-#~ "las palabras <span class=\"filename\">Captura de pantalla</span>.\n"
+#~ "*Imágenes* que se encuentra en el directorio\n"
+#~ "*Home*. El nombre del archivo comenzará con\n"
+#~ "las palabras *Captura de pantalla*.\n"
 
 #, no-wrap
 #~ msgid ""
 #~ "You can also take a screenshot using\n"
-#~ "<span class=\"application\">GNOME Screenshot</span>.\n"
-#~ msgstr "Si no puedes usar <span class=\"application\">GNOME Screenshot</span>\n"
+#~ "*GNOME Screenshot*.\n"
+#~ msgstr "Si no puedes usar *GNOME Screenshot*\n"
 
 #, no-wrap
 #~ msgid ""
-#~ "To start <span class=\"application\">GNOME Screenshot</span>, choose\n"
+#~ "To start *GNOME Screenshot*, choose\n"
 #~ "<span class=\"menuchoice\">\n"
-#~ "  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "  <span class=\"guisubmenu\">Utilities</span>&nbsp;▸\n"
-#~ "  <span class=\"guimenuitem\">Screenshot</span></span>.\n"
+#~ "  **Applications**&nbsp;▸\n"
+#~ "  **Utilities**&nbsp;▸\n"
+#~ "  **Screenshot**</span>.\n"
 #~ msgstr ""
-#~ "Para arrancar <span class=\"application\">GNOME Screenshot</span>, elige\n"
+#~ "Para arrancar *GNOME Screenshot*, elige\n"
 #~ "<span class=\"menuchoice\">\n"
-#~ "  <span class=\"guimenu\">Aplicaciones</span>&nbsp;▸\n"
-#~ "  <span class=\"guisubmenu\">Utilidades</span>&nbsp;▸\n"
-#~ "  <span class=\"guimenuitem\">Captura de pantalla</span></span>.\n"
+#~ "  **Aplicaciones**&nbsp;▸\n"
+#~ "  **Utilidades**&nbsp;▸\n"
+#~ "  **Captura de pantalla**</span>.\n"
 
 #~ msgid ""
-#~ "You can upload the screenshot to an [encrypted Up1 host](https://github."
-#~ "com/Upload/Up1) such as the one available at:"
+#~ "You can upload the screenshot to an [encrypted Up1 host](https://"
+#~ "github.com/Upload/Up1) such as the one available at:"
 #~ msgstr ""
 #~ "Puedes subir la captura de pantalla a un [servidor cifrado Up1](https://"
 #~ "github.com/Upload/Up1) como el disponible en:"
@@ -580,14 +595,14 @@ msgstr ""
 #, no-wrap
 #~ msgid ""
 #~ "Once your email has been sent correctly you will get the following\n"
-#~ "notification: <span class=\"guilabel\">Your message has been sent</span>.\n"
+#~ "notification: **Your message has been sent**.\n"
 #~ msgstr ""
 #~ "Una vez que tu correo ha sido enviado correctamente recibirás la siguiente notificación:\n"
-#~ "<span class=\"guilabel\">Tu mensaje ha sido enviado</span>.\n"
+#~ "**Tu mensaje ha sido enviado**.\n"
 
 #, no-wrap
-#~ msgid "<h1 id=\"special-cases\">If you cannot use <span class=\"application\">WhisperBack</span></h1>\n"
-#~ msgstr "<h1 id=\"special-cases\">Si no puedes usar <span class=\"application\">WhisperBack</span></h1>\n"
+#~ msgid "<h1 id=\"special-cases\">If you cannot use <i>WhisperBack</i></h1>\n"
+#~ msgstr "<h1 id=\"special-cases\">Si no puedes usar <i>WhisperBack</i></h1>\n"
 
 #~ msgid ""
 #~ "You might not always be able to use WhisperBack. In those cases, you can "
@@ -722,13 +737,13 @@ msgstr ""
 #~ "Debian also distributes images (*Debian live*) that you can install on a\n"
 #~ "USB stick, like Tails. To do so, you can follow our instructions to\n"
 #~ "[[Install an intermediary Tails|install/linux/usb#install-intermediary]]\n"
-#~ "from Linux using <span class=\"application\">GNOME Disks</span>.\n"
+#~ "from Linux using *GNOME Disks*.\n"
 #~ msgstr ""
 #~ "Debian también distribuye imágenes (*Debian live*) que puedes instalar\n"
 #~ "en una memoria USB, como Tails. Para hacerlo sigue nuestras instrucciones "
 #~ "para\n"
 #~ "[[Instalar un Tails intermedio|install/linux/usb#install-intermediary]]\n"
-#~ "desde Linux usando <span class=\"application\">GNOME Disks</span>.\n"
+#~ "desde Linux usando *GNOME Disks*.\n"
 
 #~ msgid "[[Starting a Mac on a DVD|install/mac/dvd#start-dvd]]"
 #~ msgstr "[[Arrancar un Mac desde DVD|install/mac/dvd#start-dvd]]"

@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-02-20 00:23+0000\n"
-"PO-Revision-Date: 2025-04-04 18:56+0000\n"
+"POT-Creation-Date: 2026-04-10 19:22+0000\n"
+"PO-Revision-Date: 2026-04-11 15:18+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
 "Language: fr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Content of: outside any tag (error?)
 msgid "[[!meta robots=\"noindex\"]]"
@@ -86,8 +86,8 @@ msgid "[[!img install/inc/icons/windows.png link=\"no\" alt=\"\"]]"
 msgstr "[[!img install/inc/icons/windows.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><div><p>
-msgid "Windows 7"
-msgstr "Windows 7"
+msgid "Windows 8"
+msgstr "Windows 8"
 
 #. type: Content of: <div><div><p>
 msgid "or later"
@@ -164,8 +164,8 @@ msgid "Intel processor"
 msgstr "Processeur Intel"
 
 #. type: Content of: <div><div><p>
-msgid "not Apple M1 or M2"
-msgstr "pas Apple M1 ou M2"
+msgid "not Apple processor"
+msgstr "pas un processeur Apple"
 
 #. type: Content of: <div><div><p>
 msgid ""
@@ -223,13 +223,50 @@ msgstr "½ heure pour installer"
 msgid "½ hour to upgrade"
 msgstr "½ heure pour mettre à jour"
 
+#. type: Content of: <div><p>
+msgid ""
+"To learn about the processor in your Mac, choose <b>Apple menu &nbsp;▸ About "
+"This Mac</b> and check the <b>Processor</b> or <b>Chip</b> information."
+msgstr ""
+"Pour en savoir plus sur le processeur de votre Mac, choisissez <b>Menu Pomme "
+"&nbsp;▸ À propos de ce Mac</b> et vérifiez l'information <b>Processeur</b> "
+"ou <b>Puce</b>."
+
+#. type: Content of: <div><p>
+msgid "If your Mac has an Apple chip, Tails won't work."
+msgstr "Si votre Mac est équipé d'une puce Apple, Tails ne fonctionnera pas."
+
+#. type: Content of: <div><p>
+msgid ""
+"Making Tails work on Apple chips represents a massive engineering challenge."
+msgstr ""
+"Faire fonctionner Tails sur les puces Apple représente un défi technique de "
+"taille."
+
+#. type: Content of: <div><p>
+msgid ""
+"The <a href=\"https://asahilinux.org/\">Asahi Linux</a> project is working "
+"on support for Apple chips in Linux. Support for <a href=\"https://"
+"wiki.debian.org/InstallingDebianOn/Apple/M1\">Apple chips in Debian</a> is "
+"following along, but it is not complete yet."
+msgstr ""
+"Le projet <a href=\"https://asahilinux.org/\">Asahi Linux</a> travaille sur "
+"le support des puces Apple sous Linux. Le support des <a href=\"https://"
+"wiki.debian.org/InstallingDebianOn/Apple/M1\">puces Apple dans Debian</a> "
+"suit, mais il n'est pas encore terminé."
+
+#. type: Content of: <div><p>
+msgid "You can track our own experiments on [[!tails_ticket 10972]]."
+msgstr ""
+"Vous pouvez suivre nos propres expérimentations sur [[!tails_ticket 10972]]."
+
 #. type: Content of: <p>
 msgid ""
-"[[!toggle id=\"requirements\" text=\"Detailed system requirements and "
-"recommended hardware.\"]]"
+"[[!toggle id=\"requirements\" text=\"System requirements and recommended USB "
+"sticks\"]]"
 msgstr ""
-"[[!toggle id=\"requirements\" text=\"Configuration requise détaillée et "
-"matériel recommandé.\"]]"
+"[[!toggle id=\"requirements\" text=\"Configuration requise et clés USB "
+"recommandées\"]]"
 
 #. type: Content of: outside any tag (error?)
 msgid ""
@@ -326,10 +363,8 @@ msgstr ""
 "install-rufus.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><a><p>
-#, fuzzy
-#| msgid "Download <i>balenaEtcher</i>"
 msgid "Download <i>Rufus</i>"
-msgstr "Télécharger <i>balenaEtcher</i>"
+msgstr "Télécharger <i>Rufus</i>"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -368,10 +403,8 @@ msgstr ""
 "inc/infography/install-tails.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><a><p>
-#, fuzzy
-#| msgid "Install Tails using <i>GNOME Disks</i>"
 msgid "Install Tails using <i>Rufus</i>"
-msgstr "Installer Tails à l'aide de <i>GNOME Disks</i>"
+msgstr "Installer Tails avec <i>Rufus</i>"
 
 #. type: Content of: <div><a><p>
 msgid "Install Tails using <i>balenaEtcher</i>"
@@ -379,7 +412,7 @@ msgstr "Installer Tails à l'aide de <i>balenaEtcher</i>"
 
 #. type: Content of: <div><a><p>
 msgid "Install Tails using <i>GNOME Disks</i>"
-msgstr "Installer Tails à l'aide de <i>GNOME Disks</i>"
+msgstr "Installer Tails à l'aide de <i>GNOME Disques</i>"
 
 #. type: Content of: <div><a><p>
 msgid "Install Tails using <code>dd</code>"
@@ -394,10 +427,8 @@ msgstr ""
 "infography/install-upgrade-usb-only.png link=\"no\" alt=\"\"]]"
 
 #. type: Content of: <div><a><p>
-#, fuzzy
-#| msgid "Install intermediary using <i>GNOME Disks</i>"
 msgid "Install intermediary using <i>Rufus</i>"
-msgstr "Installer l'intermédiaire à l'aide de <i>GNOME Disks</i>"
+msgstr "Installer l'intermédiaire avec <i>Rufus</i>"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -421,7 +452,7 @@ msgstr ""
 
 #. type: Content of: <div><a><p>
 msgid "Install intermediary using <i>GNOME Disks</i>"
-msgstr "Installer l'intermédiaire à l'aide de <i>GNOME Disks</i>"
+msgstr "Installer l'intermédiaire à l'aide de <i>GNOME Disques</i>"
 
 #. type: Content of: <div><a>
 msgid ""
@@ -514,6 +545,9 @@ msgstr "Bienvenue dans Tails !"
 #. type: Content of: <div>
 msgid "</a>"
 msgstr "</a>"
+
+#~ msgid "not Apple M1 or M2"
+#~ msgstr "pas Apple M1 ou M2"
 
 #~ msgid ""
 #~ "</a> <a href=\"#install\" class=\"upgrade-mac upgrade-windows\"> [[!img "

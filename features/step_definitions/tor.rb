@@ -95,7 +95,20 @@ Then /^the firewall is configured to only allow the (.+) users? to connect direc
   allowed_output.each do |rule|
     rule.elements.each('actions/*') do |action|
       destination = try_xml_element_text(rule, 'conditions/match/d')
+      protocol = try_xml_element_text(rule, 'conditions/match/p')
+      outerface = rule.elements['conditions/match/o']
+      outerface_not_loopback = outerface&.text == 'lo' &&
+                               outerface&.attribute('invert').to_s == '1'
       if action.name == 'ACCEPT'
+        # Ignore transparent proxying rule
+        if outerface_not_loopback &&
+           protocol == 'tcp' &&
+           destination == '127.0.0.1/32' &&
+           try_xml_element_text(rule, 'conditions/tcp/dport').to_i == 9040 &&
+           try_xml_element_text(rule, 'conditions/owner/uid-owner').to_i == 1000
+          next
+        end
+
         # nil == 0.0.0.0/0 according to iptables-xml
         assert(destination == '0.0.0.0/0' || destination.nil?,
                "The following rule has an unexpected destination:\n#{rule}")
@@ -112,8 +125,7 @@ Then /^the firewall is configured to only allow the (.+) users? to connect direc
                  "(#{users_str}) to have such access:\n#{rule}")
         end
       elsif action.name == 'call' && action.elements[1].name == 'lan'
-        lan_subnets = ['10.0.0.0/8', '172.16.0.0/12', '192.168.0.0/16']
-        assert(lan_subnets.include?(destination),
+        assert(LAN_SUBNETS.include?(destination),
                "The following lan-targeted rule's destination is " \
                "#{destination} which may not be a private subnet:\n" +
                rule.to_s)
@@ -136,13 +148,14 @@ Then /^the firewall's NAT rules only redirect traffic for the Unsafe Browser, To
   tor_trans_port = '9040'
   dns_port = '53'
   tor_dns_port = '5353'
-  ip4tables_chains('nat') do |name, _, rules|
+  ip4tables_chains('nat') do |name, _, rules| # rubocop:disable Metrics/BlockLength
     case name
     when 'OUTPUT'
-      good_rules = rules.select do |rule|
-        redirect = rule.get_elements('actions/*').all? do |action|
-          action.name == 'REDIRECT'
-        end
+      good_rules = []
+      rules.each do |rule|
+        actions = rule.get_elements('actions/*')
+        assert_equal(1, actions.size, 'Support for multiple actions not implemented')
+        action = actions.first.name
         destination = try_xml_element_text(rule, 'conditions/match/d')
         redir_port = try_xml_element_text(rule, 'actions/REDIRECT/to-ports')
         redirected_to_trans_port = redir_port == tor_trans_port
@@ -150,11 +163,32 @@ Then /^the firewall's NAT rules only redirect traffic for the Unsafe Browser, To
                                                     'conditions/udp/dport')
         dns_redirected_to_tor_dns_port = (udp_destination_port == dns_port) &&
                                          (redir_port == tor_dns_port)
-        redirect &&
-          (
-           (destination == tor_onion_addr_space && redirected_to_trans_port) ||
-           (destination == loopback_address && dns_redirected_to_tor_dns_port)
-         )
+        owner = try_xml_element_text(rule, 'conditions/owner/uid-owner').to_i
+        protocol = try_xml_element_text(rule, 'conditions/match/p')
+        outerface = rule.elements['conditions/match/o']
+        outerface_not_loopback = outerface&.text == 'lo' &&
+                                 outerface&.attribute('invert').to_s == '1'
+        case action
+        when 'REDIRECT'
+          # .onion mapped addresses
+          if destination == tor_onion_addr_space && redirected_to_trans_port
+            good_rules << rule
+          end
+          # DNS queries
+          if destination == loopback_address && dns_redirected_to_tor_dns_port
+            good_rules << rule
+          end
+          # transparent proxying for the live user
+          if owner == 1000 && outerface_not_loopback && protocol == 'tcp' &&
+             redirected_to_trans_port
+            good_rules << rule
+          end
+        when 'RETURN'
+          # LAN addresses are exempt from transparent proxying for the live user
+          if owner == 1000 && LAN_SUBNETS.include?(destination)
+            good_rules << rule
+          end
+        end
       end
       bad_rules = rules - good_rules
       assert(bad_rules.empty?,
@@ -210,7 +244,7 @@ def firewall_has_dropped_packet_to?(host, proto: nil, port: nil, uid: nil, gid: 
   regex << "UID=#{uid}" if uid
   regex << "GID=#{gid}" if gid
   regex = regex.join('\s(?:.*\s)?')
-  $vm.execute("journalctl --dmesg --output=cat | grep -qP '#{regex}'").success?
+  systemd_journal_includes?(regex, regexp: true)
 end
 
 When /^I open an untorified (TCP|UDP|ICMP) connection to (\S*)(?: on port (\d+))?$/ do |proto, host, port|
@@ -255,6 +289,11 @@ Then /^the untorified connection fails$/ do
   assert(conn_failed,
          "The untorified #{@conn_proto} connection didn't fail as expected:\n" +
          @conn_res.to_s)
+end
+
+Then /^the untorified TCP connection succeeds$/ do
+  assert_equal('TCP', @conn_proto)
+  assert(@conn_res.success?, "The untorified TCP connection failed:\n#{@conn_res}")
 end
 
 Then /^the untorified connection is logged as dropped by the firewall$/ do
@@ -375,8 +414,8 @@ rescue Timeout::Error
   raise TorBootstrapFailure, 'TCA did not start'
 end
 
-def tor_connection_assistant
-  Dogtail::Application.new('Tor Connection', translation_domain: 'tails')
+def tor_connection_assistant(**opts)
+  Dogtail::Application.new('Tor Connection', translation_domain: 'tails', **opts)
 end
 
 class TCAConnectionFailure < TorBootstrapFailure
@@ -394,8 +433,10 @@ Then /^the Tor Connection Assistant connects to Tor$/ do
   try_for(120,
           msg:       'Timed out while waiting for TCA to connect to Tor',
           exception: TCAConnectionTimeout) do
-    if tor_connection_assistant.child?('Error connecting to Tor',
-                                       roleName: 'label', retry: false)
+    if tor_connection_assistant.child?(
+      'Error connecting to Tor.*|Error asking for a bridge',
+      roleName: 'label', retry: false
+    )
       if failure_reported_once
         failure_reported_twice = true
         done = true
@@ -493,7 +534,7 @@ def tca_configure(mode, connect: true, &block)
     radio_button_label, roleName: 'radio button'
   )
   try_for(10) do
-    radio_button.click
+    radio_button.doActionNamed('click')
     radio_button.checked?
   end
   block.call if block_given?
@@ -523,7 +564,7 @@ When(/^I look at the hide mode but then I go back$/) do
 
     btn = tor_connection_assistant.child(
       '_Back',
-      roleName: 'push button'
+      roleName: 'button'
     )
     assert btn.sensitive?
     btn.click
@@ -605,6 +646,7 @@ def setup_qrcode_bridges_on_webcam(bridges)
   )
   # rubocop:enable Style/StringConcatenation
   $vm.file_copy_local(qrcode_image, '/tmp/qrcode.jpg')
+  $vm.execute_successfully("chmod a+r '/tmp/qrcode.jpg'")
   feed_qr_code_video_to_virtual_webcam('/tmp/qrcode.jpg')
   # Give ffmpeg time to start pushing frames to the virtual webcam
   sleep 5
@@ -638,7 +680,7 @@ When /^I configure (?:some|the) (persistent )?(\w+) bridges (from a QR code )?in
     if bridge_type == 'default'
       assert_equal(:easy, config_mode)
 
-      @bridge_hosts = if config_bool('DISABLE_CHUTNEY')
+      @bridge_hosts = if @real_tor
                         bridges_to_ipport(
                           $vm.file_content('/usr/share/tails/tca/default_bridges.txt')
                         )
@@ -652,15 +694,38 @@ When /^I configure (?:some|the) (persistent )?(\w+) bridges (from a QR code )?in
                                      roleName: 'radio button')
                               .click
     else
+      add_dns_to_extra_allowed_host if bridge_type == 'webtunnel'
+      bridges = if @real_tor
+                  default_bridges_path = '/usr/share/tails/tca/default_bridges.txt'
+                  all_bridges = $vm.file_content(default_bridges_path).lines + [
+                    [
+                      'webtunnel',
+                      '[2001:db8:d6b7:10ae:b5cf:811a:7f22:4596]:443',
+                      '770EA6412C8D3997ABFFF7173A3E53F1D3660167',
+                      'url=https://shallotfarm.org/jcHgyp7m90iQr9QaVSprq1wP',
+                    ].join(' '),
+                    [
+                      'bridge',
+                      '[2001:db8:d6b7:10ae:b5cf:811a:7f22:bbbb]:443',
+                    ].join(' '),
+                  ]
+                  matching = all_bridges.find { |b| b.start_with? bridge_type }&.rstrip
+                  @allowed_dns_queries ||= []
+                  @allowed_dns_queries += bridge_expected_dns_queries(matching)
+                  bridges_to_ipport(matching).map do |addressport|
+                    { line: matching }.merge(addressport)
+                  end
+                else
+                  [chutney_bridges(bridge_type).first]
+                end
       if qr_code
         # We currently support only 1 bridge
-        qr_code_bridges = chutney_bridges(bridge_type).slice(0, 1)
-        setup_qrcode_bridges_on_webcam(qr_code_bridges)
-        tor_connection_assistant.child('_Ask for a Tor bridge by email',
+        setup_qrcode_bridges_on_webcam(bridges)
+        tor_connection_assistant.child('_Ask for a bridge by email',
                                        roleName: 'radio button')
                                 .click
         tor_connection_assistant.child('Scan QR code',
-                                       roleName: 'push button')
+                                       roleName: 'button')
                                 .click
         try_for(30) do
           all_labels = tor_connection_assistant.children(roleName: 'label')
@@ -678,25 +743,16 @@ When /^I configure (?:some|the) (persistent )?(\w+) bridges (from a QR code )?in
         # we'd like to use btn.labelee, which is the semantic way to reach
         # the text entry
         # (for details, see label-for and labelled-by accessibility relations
-        # in main.ui.in, aka. "Label For" and "Labeled By" in Glade)
+        # in main.ui.in)
         # however, this doesn't seem to work anymore
-        bridge_entry = tor_connection_assistant.child(roleName: 'text')
-        # XXX: re-enable when we support more than 1 bridge
-        # rubocop:disable Lint/UnreachableLoop
-        chutney_bridges(bridge_type).each do |bridge|
-          bridge_entry.text = bridge[:line]
-          break # We currently support only 1 bridge
-        end
-        # rubocop:enable Lint/UnreachableLoop
+        bridge_entry = tor_connection_assistant.child('Bridge', roleName: 'label')
+                                               .parent
+                                               .child(roleName: 'text')
+        bridge_entry.text = bridges.first[:line]
       end
-      @bridge_hosts = []
-      # XXX: re-enable when we support more than 1 bridge
-      # rubocop:disable Lint/UnreachableLoop
-      chutney_bridges(bridge_type).each do |bridge|
-        @bridge_hosts << { address: bridge[:address], port: bridge[:port] }
-        break # We currently support only 1 bridge
+      @bridge_hosts = bridges.map do |bridge|
+        { address: bridge[:address], port: bridge[:port] }
       end
-      # rubocop:enable Lint/UnreachableLoop
       begin
         step 'the Tor Connection Assistant complains ' \
              'that normal bridges are not allowed'
@@ -718,27 +774,6 @@ When /^I configure (?:some|the) (persistent )?(\w+) bridges (from a QR code )?in
     end
   end
   # rubocop:enable Metrics/BlockLength
-end
-
-When /^I scan a QR code from the error page in Tor Connection Assistant$/ do
-  bridge_type = 'obfs4'
-
-  @bridge_hosts = []
-  # XXX: re-enable when we support more than 1 bridge
-  # rubocop:disable Lint/UnreachableLoop
-  chutney_bridges(bridge_type).each do |bridge|
-    @bridge_hosts << { address: bridge[:address], port: bridge[:port] }
-    break # We currently support only 1 bridge
-  end
-  # rubocop:enable Lint/UnreachableLoop
-
-  qr_code_bridges = chutney_bridges(bridge_type).slice(0, 1)
-  setup_qrcode_bridges_on_webcam(qr_code_bridges)
-  tor_connection_assistant.child('Scan QR Code', roleName: 'push button').click
-
-  try_for(30) do
-    !tor_connection_assistant.textentry('').text.empty?
-  end
 end
 
 When /^I disable saving bridges to Persistent Storage$/ do
@@ -773,6 +808,73 @@ rescue StandardError => e
         "#{e.class.name}: #{e}"
 else
   raise 'TCA managed to connect to Tor but was expected to fail'
+end
+
+def mock_moat_response(response)
+  response_json = JSON.pretty_generate(response)
+  $vm.file_overwrite('/run/moat-response.json', response_json)
+  moat_wrapper = <<~WRAPPER
+    #!/bin/sh
+    cat /run/moat-response.json
+  WRAPPER
+  $vm.file_overwrite('/usr/local/lib/tails-circumvention-settings', moat_wrapper)
+end
+
+Given /^the Moat distributor responds with the default bridges$/ do
+  transport = 'obfs4'
+  default_bridges = $vm.execute_successfully(
+    "grep ^#{transport} /usr/share/tails/tca/default_bridges.txt | sort"
+  ).stdout.chomp.split("\n")
+  response = {
+    "settings": [
+      {
+        "bridges": {
+          "type":           transport,
+          "source":         'builtin',
+          "bridge_strings": default_bridges,
+        },
+      },
+    ],
+    "country":  'foo',
+  }
+  mock_moat_response(response)
+end
+
+Given /^the Moat distributor responds with an API error$/ do
+  @mocked_moat_api_error = {
+    'errors' => [
+      {
+        'code'   => 404,
+        'detail' => 'No provided transport is available for this country',
+      },
+    ],
+  }
+  mock_moat_response(@mocked_moat_api_error)
+end
+
+When /^I configure Tor Connection to ask for bridge settings (?:based on my location|for "(.*)")$/ do |region|
+  tca_configure(:easy, connect: false) do
+    tor_connection_assistant.child(
+      'Configure a Tor _bridge',
+      roleName: 'check box'
+    ).click
+    click_connect_to_tor
+    moat_radio = tor_connection_assistant.child(
+      'Ask for a bridge based on your _region',
+      roleName: 'radio button'
+    )
+    moat_radio.click
+    if region
+      combo_box = moat_radio.parent.child(roleName: 'combo box')
+      combo_input = moat_radio.parent.child(roleName: 'text')
+      old_combovalue = combo_box.combovalue
+      assert_equal('automatic', old_combovalue)
+      combo_input.text = region
+      try_for(5) { old_combovalue != combo_box.combovalue }
+    end
+    click_connect_to_tor
+  end
+  @user_wants_pluggable_transports = true
 end
 
 When /^I accept Tor Connection's offer to use my persistent bridges$/ do
@@ -811,13 +913,33 @@ end
 
 Then /^the Tor Connection Assistant reports that it failed to connect$/ do
   try_for(120) do
-    tor_connection_assistant.child('Error connecting to Tor', roleName: 'label')
+    tor_connection_assistant.child(
+      'Error connecting to Tor.*|Error asking for a bridge', roleName: 'label'
+    )
   end
+end
+
+Then /^the Tor Connection Assistant reports the Moat API error$/ do
+  expected_error_code = 'moat_api_error'
+  # We need to unset drop_accelerator because we'll look for a string
+  # with two underscores which otherwise would be confused as two
+  # accelerators, resulting in tripping a sanity check in translate().
+  tor_connection_assistant(drop_accelerator: false)
+    .child("Error code: #{expected_error_code}", roleName: 'label')
+  tor_connection_assistant.child('Open _details', roleName: 'button').click
+  details = Dogtail::Application.new('gnome-text-editor')
+                                .child(roleName: 'text')
+                                .text
+  error_code = details.lines.first.chomp.delete_prefix('Code: ')
+  assert_equal(expected_error_code, error_code)
+  error_details = JSON.parse(details.lines.last.chomp)
+  assert_equal(@mocked_moat_api_error['errors'], error_details)
 end
 
 Then /^the Tor Connection Assistant complains that normal bridges are not allowed$/ do
   tor_connection_assistant.child(
-    'You need to configure an obfs4 bridge to hide that you are using Tor',
+    'You need to configure a WebTunnel or an obfs4 bridge ' \
+    'to hide that you are using Tor',
     roleName: 'label',
     retry:    false
   )
@@ -825,14 +947,14 @@ end
 
 def click_connect_to_tor
   btn = nil
-  try_for(3) do
+  try_for(10) do
     btn = tor_connection_assistant.child(
       '_Connect to Tor',
-      roleName: 'push button'
+      roleName: 'button'
     )
     btn.sensitive?
   end
-  assert !btn.nil?
+  assert_not_nil(btn)
   btn.click
 end
 
@@ -840,8 +962,9 @@ When /^(?:I click "Connect to Tor"|I retry connecting to Tor)$/ do
   click_connect_to_tor
 end
 
-Then /^I cannot click the "Connect to Tor" button$/ do
-  assert !tor_connection_assistant.child('_Connect to Tor').sensitive?
+Then /^I can(not)? click the "Connect to Tor" button$/ do |cannot|
+  can = cannot.nil?
+  assert_equal(can, tor_connection_assistant.child('_Connect to Tor').sensitive?)
 end
 
 When /^I set the time zone in Tor Connection to "([^"]*)"$/ do |timezone|
@@ -873,7 +996,7 @@ When /^I set the time zone in Tor Connection to "([^"]*)"$/ do |timezone|
   @screen.press('Return')
 
   try_for(5) do
-    time_dialog.child('Apply', roleName: 'push button').click
+    time_dialog.child('Apply', roleName: 'button').click
     true
   end
 
@@ -887,19 +1010,50 @@ When /^I set the time zone in Tor Connection to "([^"]*)"$/ do |timezone|
   end
 end
 
+def bridge_expected_dns_queries(line)
+  return [] if ['obfs4', 'bridge'].include?(line&.split&.first)
+
+  m = Regexp.new('\burl=https://([^/]+)(:\d+|)[/]').match(line)
+  return [] if m.nil?
+
+  ["#{m[1]}."]
+end
+
+def bridge_line_to_ipports(line)
+  case line.split.first
+  when 'obfs4', 'bridge'
+    addresses = [/\s[a-f0-9.:\[\]]+:\d+\b/.match(line)[0]]
+  when 'webtunnel'
+    m = Regexp.new('\burl=https://([^/]+)(:\d+|)[/]').match(line)
+    return [] if m.nil?
+
+    domain = m[1]
+    port = m[2].empty? ? '443' : m.captures[1]
+    resolver = Resolv::DNS.new
+    addresses = resolver.getaddresses(domain).map { |ip| "#{ip}:#{port}" }
+  else
+    raise "Unsupported bridge type '#{line.split.first}'"
+  end
+  addresses
+    .reject(&:nil?)
+    .map { |l| l.chomp.strip }
+    .reject(&:empty?)
+    .map do |address|
+      ip, _colon, port = address.rpartition(':')
+      { address: ip, port: port.to_i }
+    end
+end
+
 def bridges_to_ipport(file_content)
+  supported_transports = supported_bridge_transports
   # given the content of a default_bridges.txt, extract all IPs:Port,
   # returning an array of hashes; only IPv4 are considered
   file_content
     .chomp
     .split("\n")
-    .filter { |l| l.start_with?('obfs4') }
-    .map { |l| / [0-9.]+:\d+ /.match(l) }
-    .reject(&:nil?)
-    .map { |m| m[0].chomp.strip }
-    .reject(&:empty?)
-    .map { |l| l.split(':') }
-    .map { |ip, port| { address: ip, port: port.to_i } }
+    .filter { |l| supported_transports.include?(l.split.first) }
+    .map { |l| bridge_line_to_ipports(l) }
+    .flatten
 end
 
 Then /^all Internet traffic has only flowed through (Tor|the \w+ bridges)( or (?:fake )?connectivity check service|)$/ do |flow_target, connectivity_check|
@@ -907,7 +1061,7 @@ Then /^all Internet traffic has only flowed through (Tor|the \w+ bridges)( or (?
   when 'Tor'
     allowed_hosts = allowed_hosts_under_tor_enforcement
   when 'the default bridges'
-    allowed_hosts = if config_bool('DISABLE_CHUTNEY')
+    allowed_hosts = if @real_tor
                       bridges_to_ipport(
                         $vm.file_content('/usr/share/tails/tca/default_bridges.txt')
                       )
@@ -1103,17 +1257,52 @@ Then(/^Tor Connection suggests me to connect to Wi-Fi$/) do
 end
 
 Then(/^I click on the Wi-Fi settings$/) do
-  tor_connection_assistant.child('Open Wi-Fi Settings', roleName: 'push button').click
+  tor_connection_assistant.child('Open Wi-Fi Settings', roleName: 'button').click
 end
 
 Then(/^The Wi-Fi settings are displayed$/) do
-  # Gnome Control Center is buggy vs Dogtail: except the Settings (frame) child all
-  # other children apparently are invisible so our default Dogtail option
-  # showingOnly: true makes us not find them.
   Dogtail::Application.new('gnome-control-center')
-                      .child('Settings categories', roleName:    'list',
-                                                    showingOnly: false)
-                      .children(roleName: 'list item', showingOnly: false)
-                      .find(&:selected?)
-                      .child('Wi-Fi', roleName: 'label', showingOnly: false)
+                      .child('Wi-Fi', roleName: 'grouping')
+                      .child('Wi-Fi', roleName: 'check box')
+end
+
+def torrc_bridges
+  $vm.file_content('/etc/tor/torrc').lines.grep(/^Bridge\s/)
+end
+
+def supported_bridge_transports
+  transports = JSON.parse(
+    $vm.execute_successfully(
+      'python3 -c "import json; import tca.torutils; ' \
+      'print(json.dumps(list(tca.torutils.VALID_BRIDGE_TYPES)))"'
+    ).stdout
+  )
+  # Sanity check
+  assert_include(transports, 'obfs4')
+  transports
+end
+
+Given /^no bridges are configured in torrc$/ do
+  assert_equal(0, torrc_bridges.size)
+end
+
+Then /^some real world bridges are eventually configured in torrc$/ do
+  expected_transports = supported_bridge_transports
+  try_for(60) do
+    bridges = torrc_bridges
+    assert_not_empty(bridges, 'there are no bridge lines in torrc')
+    bridges.each do |line|
+      line_split = line.split
+      if line_split.size == 2
+        transport = 'bridge'
+        addr_port = line_split.last
+      else
+        _, transport, addr_port, = line_split
+      end
+      assert_include(expected_transports, transport)
+      addr = addr_port.sub(/:\d+$/, '')
+      assert(!IPAddr.new(addr).private?,
+             'real world bridges do not have private IP addresses')
+    end
+  end
 end

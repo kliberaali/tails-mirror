@@ -6,16 +6,16 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-09-28 20:22+0000\n"
-"Last-Translator: Chre <tor@renaudineau.org>\n"
+"POT-Creation-Date: 2026-03-26 08:18+0100\n"
+"PO-Revision-Date: 2026-03-29 14:22+0000\n"
+"Last-Translator: conan <conan@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -24,8 +24,8 @@ msgstr "[[!meta title=\"Se connecter au réseau Tor\"]]\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!toc levels=2]]\n"
-msgstr "[[!toc levels=2]]\n"
+msgid "[[!toc startlevel=2]]\n"
+msgstr "[[!toc startlevel=2]]\n"
 
 #. type: Plain text
 msgid ""
@@ -144,8 +144,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img tor-connection.png link=\"no\"]]\n"
-msgstr "   [[!img tor-connection.png link=\"no\"]]\n"
+msgid "   [[!img tor-connection.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img tor-connection.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '3. '
 msgid "Choose whether you want to:"
@@ -165,15 +165,14 @@ msgid "   The implications of both methods are detailed below.\n"
 msgstr "   Les implications des deux méthodes sont détaillées ci-dessous.\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"bridges\">Tor relays and bridges</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"bridges\">Tor relays and bridges</h1>\n"
+msgid "<h2 id=\"bridges\">Tor relays and bridges</h2>\n"
 msgstr "<h1 id=\"bridges\">Relais et ponts Tor</h1>\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **Public Tor relays**"
 msgid "**Public Tor relays**"
-msgstr "- **Relais Tor publics**"
+msgstr "**Relais Tor publics**"
 
 #. type: Plain text
 #, no-wrap
@@ -196,16 +195,15 @@ msgstr ""
 "  en ligne sécurisée et anonyme.\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- **Tor bridges**"
 msgid "**Tor bridges**"
-msgstr "- **Ponts Tor**"
+msgstr "**Ponts Tor**"
 
 #. type: Plain text
-#, no-wrap
-msgid ""
-"  Tor bridges are secret Tor relays that keep your connection to the Tor\n"
-"  network hidden.\n"
+#, fuzzy, no-wrap
+#| msgid ""
+#| "  Tor bridges are secret Tor relays that keep your connection to the Tor\n"
+#| "  network hidden.\n"
+msgid "  Tor bridges are secret Tor relays that hide that you are connecting to Tor.\n"
 msgstr ""
 "  Les ponts Tor sont des relais Tor secrets qui maintiennent votre connexion au \n"
 "  réseau Tor cachée.\n"
@@ -251,8 +249,9 @@ msgid "  Tor bridges are often less reliable and slower than public Tor relays.\
 msgstr "  Les ponts Tor sont souvent moins fiables et plus lents que les relais Tor publics.\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"automatic\">Connecting to Tor automatically</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"automatic\">Connecting to Tor automatically</h1>\n"
+msgid "<h2 id=\"automatic\">Connecting to Tor automatically</h2>\n"
 msgstr "<h1 id=\"automatic\">Se connecter à Tor automatiquement</h1>\n"
 
 #. type: Plain text
@@ -281,14 +280,14 @@ msgstr ""
 #, no-wrap
 msgid ""
 "   Tails learns the current time by connecting to the captive portal detection\n"
-"   service of [Fedora](https://getfedora.org/), which is used by most Linux\n"
+"   service of [Fedora](http://fedoraproject.org/static/hotspot.txt), which is used by most Linux\n"
 "   distributions. This connection does not go through the Tor network and is an\n"
 "   exception to our policy of only making Internet connections through the Tor\n"
 "   network.\n"
 msgstr ""
 "   Tails demande l'heure en se connectant au service de détection de portail captif\n"
-"   de [Fedora](https://getfedora.org/), qui est utilisé par la plupart des distributions\n"
-"   Linux. Cette connexion ne se fait pas à travers le réseau réseau Tor. C'est une\n"
+"   de [Fedora](http://fedoraproject.org/static/hotspot.txt), qui est utilisé par la plupart des distributions\n"
+"   Linux. Cette connexion ne se fait pas à travers le réseau Tor. C'est une\n"
 "   exception à notre politique de se connecter à Internet uniquement via le réseau\n"
 "   Tor.\n"
 
@@ -384,12 +383,22 @@ msgid "      </div>\n"
 msgstr "      </div>\n"
 
 #. type: Bullet: '   1. '
+#, fuzzy
+#| msgid ""
+#| "If public relays and default bridges don't work, Tails asks you to "
+#| "configure a **custom bridge**, if connecting using the default bridges "
+#| "fails."
 msgid ""
 "If public relays and default bridges don't work, Tails asks you to configure "
-"a **custom bridge**, if connecting using the default bridges fails."
+"a **custom bridge**."
 msgstr ""
 "Si les relais publics et ponts par défaut ne fonctionnent pas, Tails vous "
 "demande de configurer un **pont par courriel** (« ponts personnalisés »)."
+
+#. type: Plain text
+#, no-wrap
+msgid "      See [[configuring a Tor bridge|tor#bridge]] below.\n"
+msgstr ""
 
 #. type: Plain text
 msgid ""
@@ -400,8 +409,9 @@ msgstr ""
 "que ces tentatives proviennent d'un utilisateur de Tails."
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"hiding\">Hiding to your local network that you are connecting to Tor</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"hiding\">Hiding to your local network that you are connecting to Tor</h1>\n"
+msgid "<h2 id=\"hiding\">Hiding to your local network that you are connecting to Tor</h2>\n"
 msgstr "<h1 id=\"hiding\">Dissimuler à mon réseau local que je me connecte à Tor</h1>\n"
 
 #. type: Plain text
@@ -452,32 +462,30 @@ msgstr ""
 "un réseau avec un portail captif|unsafe_browser]]."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Default bridges are not available."
 msgid "Default bridges are not available."
-msgstr "- Les ponts par défaut ne sont pas disponibles."
+msgstr "Les ponts par défaut ne sont pas disponibles."
 
 #. type: Plain text
-#, no-wrap
-msgid "  [[!inline pages=\"doc/anonymous_internet/tor/bridge.inline\" raw=\"yes\" sort=\"age\"]]\n"
-msgstr "  [[!inline pages=\"doc/anonymous_internet/tor/bridge.inline.fr\" raw=\"yes\" sort=\"age\"]]\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"bridges\">Tor relays and bridges</h1>\n"
+msgid "<h2 id=\"bridge\">Configuring a Tor bridge</h2>\n"
+msgstr "<h1 id=\"bridges\">Relais et ponts Tor</h1>\n"
 
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- You can only use the types of bridges that our team considers discreet "
-#| "enough."
+#. type: Plain text
 msgid ""
-"You can only use the types of bridges that our team considers discreet "
-"enough."
+"When *Tor Connection* fails to connect to Tor using public relays and "
+"default bridges, select **Configure a Tor Bridge** from the error screen."
 msgstr ""
-"- Vous ne pouvez utiliser que les types de ponts que notre équipe considère "
-"comme suffisamment discrets."
 
 #. type: Plain text
 #, no-wrap
-msgid "  Currently in Tails, only *obfs4* bridges hide that you are using Tor.\n"
-msgstr "  Actuellement dans Tails, seuls les ponts *obfs4* dissimulent le fait que vous utilisiez Tor.\n"
+msgid "[[!img bridge.png class=\"screenshot\" alt=\"Tor Connection: Configure a Tor bridge\"]]\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "[[!inline pages=\"doc/anonymous_internet/tor/bridge.inline\" raw=\"yes\" sort=\"age\"]]\n"
+msgstr "[[!inline pages=\"doc/anonymous_internet/tor/bridge.inline.fr\" raw=\"yes\" sort=\"age\"]]\n"
 
 #. type: Plain text
 msgid ""
@@ -490,26 +498,9 @@ msgstr ""
 "configure#bridge]]."
 
 #. type: Plain text
-#, no-wrap
-msgid "<p>In the future, we will make it easier to use a custom bridge by:</p>\n"
-msgstr "<p>Dans le futur, nous allons rendre plus facile l'utilisation d'un pont personnalisé en :</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"<ul>\n"
-"<li>Allowing you to request a bridge from Tails by solving a CAPTCHA. ([[!tails_ticket 15331]])</li>\n"
-"<li>Supporting <i>snowflake</i> bridges. ([[!tails_ticket 5494]])</li>\n"
-"</ul>\n"
-msgstr ""
-"<ul>\n"
-"<li>Permettant de demander un pont depuis Tails en résolvant un CAPTCHA. ([[!tails_ticket 15331]])</li>\n"
-"<li>Supportant les ponts <i>snowflake</i>. ([[!tails_ticket 5494]])</li>\n"
-"</ul>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"troubleshoot-tor\">Troubleshooting connecting to Tor</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"troubleshoot-tor\">Troubleshooting connecting to Tor</h1>\n"
+msgid "<h2 id=\"troubleshoot-tor\">Troubleshooting connecting to Tor</h2>\n"
 msgstr "<h1 id=\"troubleshoot-tor\">Résoudre les problèmes pour se connecter à Tor</h1>\n"
 
 #. type: Plain text
@@ -523,31 +514,32 @@ msgid "<p>See our documentation on [[troubleshooting connecting to Tor|tor/troub
 msgstr "<p>Voir notre documentation sur [[comment résoudre les problèmes de connexion à Tor|tor/troubleshoot]].</p>\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"status\">Viewing the status of Tor</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"status\">Viewing the status of Tor</h1>\n"
+msgid "<h2 id=\"status\">Viewing the status of Tor</h2>\n"
 msgstr "<h1 id=\"status\">Visualiser l'état de Tor</h1>\n"
 
 #. type: Plain text
 msgid "The status of Tor appears as an onion icon in the notification area:"
 msgstr ""
 "L'état de Tor apparaît sous la forme d'un icône d'oignon dans la zone de "
-"notification :"
+"notification :"
 
 #. type: Bullet: '  - '
 msgid ""
-"[[!img lib/symbolic/tor-connected.png alt=\"Onion icon\" link=no "
-"class=symbolic]] You are connected to Tor."
+"[[!img lib/symbolic/tor-connected.png alt=\"Onion icon\" link=\"no\" "
+"class=\"symbolic\"]] You are connected to Tor."
 msgstr ""
-"[[!img lib/symbolic/tor-connected.png alt=\"Icône oignon\" link=no "
-"class=symbolic]] Vous êtes connecté à Tor."
+"[[!img lib/symbolic/tor-connected.png alt=\"Icône oignon\" link=\"no\" "
+"class=\"symbolic\"]] Vous êtes connecté à Tor."
 
 #. type: Bullet: '  - '
 msgid ""
 "[[!img lib/symbolic/tor-disconnected.png alt=\"Onion icon that is crossed "
-"out\" link=no class=\"symbolic\"]] You are not connected to Tor."
+"out\" link=\"no\" class=\"symbolic\"]] You are not connected to Tor."
 msgstr ""
-"[[!img lib/symbolic/tor-disconnected.png alt=\"Icône oignon barré\" link=no "
-"class=\"symbolic\"]] Vous n'êtes pas connecté à Tor."
+"[[!img lib/symbolic/tor-disconnected.png alt=\"Icône oignon barré\" "
+"link=\"no\" class=\"symbolic\"]] Vous n'êtes pas connecté à Tor."
 
 #. type: Plain text
 msgid ""
@@ -555,6 +547,37 @@ msgid ""
 "applications, click on the Tor status icon and choose **View Tor Circuits**. "
 "Learn more about [[managing Tor circuits|circuits]]."
 msgstr ""
+"Pour voir la liste des circuits Tor qui sont utilisés par vos différentes "
+"applications, cliquez sur l'icône du statut Tor et choisissez **Visualiser "
+"les circuits Tor**. En apprendre plus sur [[la gestion des circuits Tor|"
+"circuits]]."
+
+#, no-wrap
+#~ msgid "<p>In the future, we will make it easier to use a custom bridge by:</p>\n"
+#~ msgstr "<p>Dans le futur, nous allons rendre plus facile l'utilisation d'un pont personnalisé en :</p>\n"
+
+#, no-wrap
+#~ msgid ""
+#~ "<ul>\n"
+#~ "<li>Allowing you to request a bridge from Tails by solving a CAPTCHA. ([[!tails_ticket 15331]])</li>\n"
+#~ "<li>Supporting <i>Snowflake</i> bridges. ([[!tails_ticket 5494]])</li>\n"
+#~ "</ul>\n"
+#~ msgstr ""
+#~ "<ul>\n"
+#~ "<li>Permettant de demander un pont depuis Tails en résolvant un CAPTCHA. ([[!tails_ticket 15331]])</li>\n"
+#~ "<li>Supportant les ponts <i>Snowflake</i>. ([[!tails_ticket 5494]])</li>\n"
+#~ "</ul>\n"
+
+#~ msgid ""
+#~ "You can only use the types of bridges that our team considers discreet "
+#~ "enough."
+#~ msgstr ""
+#~ "Vous ne pouvez utiliser que les types de ponts que notre équipe considère "
+#~ "comme suffisamment discrets."
+
+#, no-wrap
+#~ msgid "  Currently in Tails, only *obfs4* bridges hide that you are using Tor.\n"
+#~ msgstr "  Actuellement dans Tails, seuls les ponts *obfs4* dissimulent le fait que vous utilisiez Tor.\n"
 
 #, no-wrap
 #~ msgid "[[!img doc/first_steps/desktop/tor-status.png link=\"no\"]]\n"

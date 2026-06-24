@@ -53,24 +53,28 @@ PYTHON_PROGS="\
     /usr/lib/python3/dist-packages/whisperBack/exceptions.py \
     /usr/lib/python3/dist-packages/whisperBack/gui.py \
     /usr/lib/python3/dist-packages/whisperBack/whisperback.py \
+    /usr/local/lib/polkit-policy-change-message \
+    /usr/local/lib/change-apps-menu-name \
     /usr/local/lib/additional-software/asp-handle-package-changes \
     /usr/local/lib/additional-software/asp-install \
     /usr/local/lib/tails-additional-software-notify \
+    /usr/local/lib/tails-low-ram-notify-user \
+    /usr/local/lib/tails-uefi-ca-notify-user \
     /usr/local/lib/tails-virt-notify-user"
 SHELL_PROGS=" \
-    /usr/local/bin/keepassxc \
+    /usr/local/bin/gnome-software \
+    /usr/local/bin/secrets \
     /usr/local/bin/tca \
     /usr/local/lib/launch-tor-browser \
     /usr/local/lib/tails-spoof-mac \
     /usr/local/lib/tails-report-disk-ioerrors \
     /usr/local/lib/tails-report-disk-partitioning-errors \
-    /usr/local/bin/thunderbird \
     /usr/local/sbin/unsafe-browser"
 JAVASCRIPT_PROGS=" \
     /usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js \
     /usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js \
 "
-GLADE_UI="\
+GTKBUILDER_UI="\
     /usr/share/tails/additional-software/configuration-window.ui \
 "
 
@@ -281,7 +285,9 @@ for prog in $PERL_PROGS; do create_pot "$prog" Perl; done
 for prog in $PYTHON_PROGS; do create_pot "$prog" Python; done
 for prog in $SHELL_PROGS; do create_pot "$prog" Shell; done
 for prog in $JAVASCRIPT_PROGS; do create_pot "$prog" JavaScript; done
-for prog in $GLADE_UI; do create_pot "$prog" Glade; done
+# GtkBuilder UI Description files are called "Glade" by xgettext, even though Glade as a project is archived
+# since at least 2025.
+for prog in $GTKBUILDER_UI; do create_pot "$prog" Glade; done
 intltool_update_pot
 
 # If left out files are detected, intltool-update --maintain writes

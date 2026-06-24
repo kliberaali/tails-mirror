@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-01-15 11:18+0000\n"
-"PO-Revision-Date: 2025-06-03 00:31+0000\n"
+"POT-Creation-Date: 2026-03-12 10:28+0000\n"
+"PO-Revision-Date: 2026-04-06 12:18+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -24,8 +24,26 @@ msgid "[[!meta title=\"Reporting an error using WhisperBack\"]]\n"
 msgstr "[[!meta title=\"Informar d'un error usant WhisperBack\"]]\n"
 
 #. type: Plain text
-msgid "Reporting errors is a great way of helping us improve Tails."
-msgstr "Informar d'errors és una bona manera d'ajudar-nos a millorar Tails."
+#, no-wrap
+msgid ""
+"*WhisperBack* allows you to report errors anonymously from inside Tails. Reports\n"
+"are sent to us encrypted and over the Tor network.\n"
+msgstr ""
+"*WhisperBack* us permet informar d'errors de manera anònima des de Tails. Els\n"
+"informes ens arriben encriptats i a través de la xarxa Tor.\n"
+
+#. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "<p>Even if we are not able to reply to every report, we analyze all "
+#| "reports to\n"
+#| "improve Tails.</p>\n"
+msgid ""
+"Reporting errors is a great way of helping us improve Tails. Even if we are "
+"not able to reply to every report, we analyze all reports."
+msgstr ""
+"<p>Encara que no puguem respondre a tots els informes, els analitzem tots\n"
+"per millorar Tails.</p>\n"
 
 #. type: Plain text
 msgid ""
@@ -57,26 +75,24 @@ msgstr "<h1 id=\"whisperback\">Informar d'un error utilitzant <i>WhisperBack</i>
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"*WhisperBack* allows you to report errors anonymously from inside Tails. Reports\n"
-"are sent to us encrypted and over the Tor network.\n"
-msgstr ""
-"*WhisperBack* us permet informar d'errors de manera anònima des de Tails. Els\n"
-"informes ens arriben encriptats i a través de la xarxa Tor.\n"
-
-#. type: Plain text
-#, no-wrap
 msgid "<div class=\"note\">\n"
 msgstr "<div class=\"note\">\n"
 
 #. type: Plain text
+#, fuzzy, no-wrap
+#| msgid "If you cannot connect to the Internet or the Tor network, you cannot send us your error report using *WhisperBack*."
+msgid ""
+"<p>If you are not connected to the Tor network yet, your cannot send us your\n"
+"report from Tails.</p>\n"
+msgstr "Si no us podeu connectar a Internet o a la xarxa Tor, no ens podeu enviar el vostre informe d'error mitjançant *WhisperBack*."
+
+#. type: Plain text
 #, no-wrap
 msgid ""
-"<p>Even if we are not able to reply to every report, we analyze all reports to\n"
-"improve Tails.</p>\n"
+"<p>Either, send your report after you connected to Tor or [[save your\n"
+"report|whisperback#offline]] and [[contact us outside of\n"
+"Tails|support/talk]].</p>\n"
 msgstr ""
-"<p>Encara que no puguem respondre a tots els informes, els analitzem tots\n"
-"per millorar Tails.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -84,9 +100,13 @@ msgid "</div>\n"
 msgstr "</div>\n"
 
 #. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "To start *WhisperBack*, choose **Applications**&nbsp;▸ **System "
+#| "Tools**&nbsp;▸ **WhisperBack Error Reporting**."
 msgid ""
-"To start *WhisperBack*, choose **Applications**&nbsp;▸ **System Tools**&nbsp;"
-"▸ **WhisperBack Error Reporting**."
+"Choose **Apps&nbsp;▸ System Tools&nbsp;▸ WhisperBack Error Reporting** to "
+"open *WhisperBack*."
 msgstr ""
 "Per iniciar *WhisperBack*, trieu **Aplicacions**&nbsp;▸ **Eines del "
 "sistema**&nbsp;▸ **Informe d'errors de WhisperBack**."
@@ -186,31 +206,16 @@ msgid "Click **Send** to send your report."
 msgstr "Feu clic a **Envia** per enviar el vostre informe."
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"offline\">If you cannot connect to the Internet or the Tor network</h1>\n"
-msgstr "<h1 id=\"offline\">Si no podeu connectar-vos a Internet o a la xarxa Tor</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"special-cases\">If you cannot use <i>WhisperBack</i></h1>\n"
+msgid "<h1 id=\"offline\">Saving your <i>WhisperBack</i> report</h1>\n"
+msgstr "<h1 id=\"special-cases\">Si no podeu utilitzar <i>WhisperBack</i></h1>\n"
 
 #. type: Plain text
 msgid ""
-"If you cannot connect to the Internet or the Tor network, you cannot send us "
-"your error report using *WhisperBack*."
+"To save your *WhisperBack* report and share it with us outside of Tails, for "
+"example by email:"
 msgstr ""
-"Si no us podeu connectar a Internet o a la xarxa Tor, no ens podeu enviar el "
-"vostre informe d'error mitjançant *WhisperBack*."
-
-#. type: Plain text
-#, no-wrap
-msgid "<div class=\"next\">\n"
-msgstr "<div class=\"next\">\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<p>See also: [[Troubleshooting Wi-Fi not working|anonymous_internet/no-wifi]]</p>\n"
-msgstr "<p>Vegeu també: [[Resolució de problemes de Wi-Fi quan aquest no funciona|anonymous_internet/no-wifi]]</p>\n"
-
-#. type: Plain text
-msgid "To send us your error report by email instead:"
-msgstr "Per enviar-nos el vostre informe d'error per correu electrònic:"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -220,9 +225,25 @@ msgstr ""
 "Tails."
 
 #. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "To start *WhisperBack*, choose **Applications**&nbsp;▸ **System "
+#| "Tools**&nbsp;▸ **WhisperBack Error Reporting**."
 msgid ""
-"In parallel, choose **Applications**&nbsp;▸ **Accessories**&nbsp;▸ **Text "
-"Editor** to open the *Text Editor*."
+"To open *WhisperBack*, choose **Apps&nbsp;▸ System Tools&nbsp;▸ WhisperBack "
+"Error Reporting**."
+msgstr ""
+"Per iniciar *WhisperBack*, trieu **Aplicacions**&nbsp;▸ **Eines del "
+"sistema**&nbsp;▸ **Informe d'errors de WhisperBack**."
+
+#. type: Bullet: '1. '
+#, fuzzy
+#| msgid ""
+#| "In parallel, choose **Applications**&nbsp;▸ **Accessories**&nbsp;▸ **Text "
+#| "Editor** to open the *Text Editor*."
+msgid ""
+"In parallel, choose **Apps&nbsp;▸ Accessories&nbsp;▸ Text Editor** to open "
+"the *Text Editor*."
 msgstr ""
 "Paral·lelament, trieu **Aplicacions**&nbsp;▸ **Accessoris**&nbsp;▸ **Editor "
 "de text** per obrir l'*Editor de text*."
@@ -248,15 +269,8 @@ msgid "Save your report from the *Text Editor* to the other USB stick."
 msgstr "Deseu l'informe des de l'*Editor de text* a l'altre llapis USB."
 
 #. type: Bullet: '1. '
-msgid "Restart on your regular operating system."
-msgstr "Reinicieu el vostre sistema operatiu habitual."
-
-#. type: Bullet: '1. '
-#, fuzzy
-#| msgid "Send your report to [[support@tails.net|about/contact#support]]."
-msgid "Send your report to [[support@tails.net|doc/about/contact#support]]."
+msgid "Check the [[other ways of contacting us|support/talk]]."
 msgstr ""
-"Envieu el vostre informe a [[support@tails.net|about/contact#support]]."
 
 #. type: Plain text
 #, no-wrap
@@ -348,6 +362,33 @@ msgid ""
 "<https://cdimage.debian.org/images/weekly-live-builds/amd64/iso-hybrid/>"
 msgstr ""
 "<https://cdimage.debian.org/images/weekly-live-builds/amd64/iso-hybrid/>"
+
+#~ msgid "Reporting errors is a great way of helping us improve Tails."
+#~ msgstr "Informar d'errors és una bona manera d'ajudar-nos a millorar Tails."
+
+#, no-wrap
+#~ msgid "<h1 id=\"offline\">If you cannot connect to the Internet or the Tor network</h1>\n"
+#~ msgstr "<h1 id=\"offline\">Si no podeu connectar-vos a Internet o a la xarxa Tor</h1>\n"
+
+#, no-wrap
+#~ msgid "<div class=\"next\">\n"
+#~ msgstr "<div class=\"next\">\n"
+
+#, no-wrap
+#~ msgid "<p>See also: [[Troubleshooting Wi-Fi not working|anonymous_internet/no-wifi]]</p>\n"
+#~ msgstr "<p>Vegeu també: [[Resolució de problemes de Wi-Fi quan aquest no funciona|anonymous_internet/no-wifi]]</p>\n"
+
+#~ msgid "To send us your error report by email instead:"
+#~ msgstr "Per enviar-nos el vostre informe d'error per correu electrònic:"
+
+#~ msgid "Restart on your regular operating system."
+#~ msgstr "Reinicieu el vostre sistema operatiu habitual."
+
+#, fuzzy
+#~| msgid "Send your report to [[support@tails.net|about/contact#support]]."
+#~ msgid "Send your report to [[support@tails.net|doc/about/contact#support]]."
+#~ msgstr ""
+#~ "Envieu el vostre informe a [[support@tails.net|about/contact#support]]."
 
 #~ msgid "Have a look at:"
 #~ msgstr "Feu una ullada a:"
@@ -517,11 +558,6 @@ msgstr ""
 #~ "notificació: <span class=\"guilabel\">El vostre missatge s'ha enviat "
 #~ "correctament</span>.\n"
 
-#, fuzzy, no-wrap
-#~| msgid "<h1 id=\"special-cases\">If you cannot use <span class=\"application\">WhisperBack</span></h1>\n"
-#~ msgid "<h1 id=\"special\">If you cannot use <i>WhisperBack</i></h1>\n"
-#~ msgstr "<h1 id=\"special-cases\">Si no podeu utilitzar <span class=\"application\">WhisperBack</span></h1>\n"
-
 #, fuzzy
 #~| msgid ""
 #~| "You might not always be able to use WhisperBack. In those cases, you can "
@@ -633,17 +669,17 @@ msgstr ""
 
 #, no-wrap
 #~ msgid ""
-#~ "To start <span class=\"application\">WhisperBack</span>, choose\n"
+#~ "To start *WhisperBack*, choose\n"
 #~ "<span class=\"menuchoice\">\n"
-#~ "  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "  <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-#~ "  <span class=\"guimenuitem\">WhisperBack Error Reporting</span></span>.\n"
+#~ "  **Applications**&nbsp;▸\n"
+#~ "  **System Tools**&nbsp;▸\n"
+#~ "  **WhisperBack Error Reporting**</span>.\n"
 #~ msgstr ""
-#~ "Per iniciar <span class=\"application\">WhisperBack</span>, trieu\n"
+#~ "Per iniciar *WhisperBack*, trieu\n"
 #~ "<span class=\"menuchoice\">\n"
-#~ "   <span class=\"guimenu\">Aplicacions</span>&nbsp;▸\n"
-#~ "   <span class=\"guisubmenu\">Eines del sistema</span>&nbsp;▸\n"
-#~ "   <span class=\"guimenuitem\">Informe d'errors WhisperBack</span></span>.\n"
+#~ "   **Aplicacions**&nbsp;▸\n"
+#~ "   **Eines del sistema**&nbsp;▸\n"
+#~ "   **Informe d'errors WhisperBack**</span>.\n"
 
 #, no-wrap
 #~ msgid "<h2 id=\"screenshot\">Take a screenshot</h2>\n"
@@ -674,40 +710,40 @@ msgstr ""
 #, no-wrap
 #~ msgid ""
 #~ "The screenshot will automatically be saved in the\n"
-#~ "<span class=\"filename\">Pictures</span> folder located in your\n"
-#~ "<span class=\"filename\">Home</span> folder. The file name will begin with the\n"
-#~ "word <span class=\"filename\">Screenshot</span>.\n"
+#~ "*Pictures* folder located in your\n"
+#~ "*Home* folder. The file name will begin with the\n"
+#~ "word *Screenshot*.\n"
 #~ msgstr ""
 #~ "La captura de pantalla es desarà automàticament a la carpeta\n"
-#~ "<span class=\"filename\">Imatges</span> ubicada a la vostra\n"
-#~ "carpeta d'<span class=\"filename\">Inici</span>. El nom del fitxer començarà amb\n"
-#~ "la paraula <span class=\"filename\">Captura</span>.\n"
+#~ "*Imatges* ubicada a la vostra\n"
+#~ "carpeta d'*Inici*. El nom del fitxer començarà amb\n"
+#~ "la paraula *Captura*.\n"
 
 #, no-wrap
 #~ msgid ""
 #~ "You can also take a screenshot using\n"
-#~ "<span class=\"application\">GNOME Screenshot</span>.\n"
+#~ "*GNOME Screenshot*.\n"
 #~ msgstr ""
 #~ "També podeu fer una captura de pantalla amb\n"
-#~ "<span class=\"application\">Captura de pantalla de GNOME</span>.\n"
+#~ "*Captura de pantalla de GNOME*.\n"
 
 #, no-wrap
 #~ msgid ""
-#~ "To start <span class=\"application\">GNOME Screenshot</span>, choose\n"
+#~ "To start *GNOME Screenshot*, choose\n"
 #~ "<span class=\"menuchoice\">\n"
-#~ "  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "  <span class=\"guisubmenu\">Utilities</span>&nbsp;▸\n"
-#~ "  <span class=\"guimenuitem\">Screenshot</span></span>.\n"
+#~ "  **Applications**&nbsp;▸\n"
+#~ "  **Utilities**&nbsp;▸\n"
+#~ "  **Screenshot**</span>.\n"
 #~ msgstr ""
-#~ "Per iniciar <span class=\"application\">Captura de pantalla de GNOME</span>, trieu\n"
+#~ "Per iniciar *Captura de pantalla de GNOME*, trieu\n"
 #~ "<span class=\"menuchoice\">\n"
-#~ "   <span class=\"guimenu\">Aplicacions</span>&nbsp;▸\n"
-#~ "   <span class=\"guisubmenu\">Utilitats</span>&nbsp;▸\n"
-#~ "   <span class=\"guimenuitem\">Captura de pantalla</span></span>.\n"
+#~ "   **Aplicacions**&nbsp;▸\n"
+#~ "   **Utilitats**&nbsp;▸\n"
+#~ "   **Captura de pantalla**</span>.\n"
 
 #~ msgid ""
-#~ "You can upload the screenshot to an [encrypted Up1 host](https://github."
-#~ "com/Upload/Up1) such as the one available at:"
+#~ "You can upload the screenshot to an [encrypted Up1 host](https://"
+#~ "github.com/Upload/Up1) such as the one available at:"
 #~ msgstr ""
 #~ "Podeu carregar la captura de pantalla a un [amfitrió Up1 encriptat]"
 #~ "(https://github.com/Upload/Up1), com ara el disponible a:"
@@ -758,7 +794,7 @@ msgstr ""
 #~ "Debian also distributes images (*Debian live*) that you can install on a\n"
 #~ "USB stick, like Tails. To do so, you can follow our instructions to\n"
 #~ "[[Install an intermediary Tails|install/linux/usb#install-intermediary]]\n"
-#~ "from Linux using <span class=\"application\">GNOME Disks</span>.\n"
+#~ "from Linux using *GNOME Disks*.\n"
 #~ msgstr ""
 #~ "Debian stellt auch Images (*Debian live*) zur Verfügung, die Sie auf "
 #~ "einen USB-Stick, genauso wie Tails, installieren können.\n"

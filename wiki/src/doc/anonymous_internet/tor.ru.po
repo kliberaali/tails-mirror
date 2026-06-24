@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
+"POT-Creation-Date: 2026-03-26 08:18+0100\n"
 "PO-Revision-Date: 2024-05-20 09:55+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -24,8 +24,9 @@ msgid "[[!meta title=\"Connecting to the Tor network\"]]\n"
 msgstr "[[!meta title=\"Подключение к сети Tor\"]]\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "[[!toc levels=2]]\n"
+#, fuzzy, no-wrap
+#| msgid "[[!toc levels=2]]\n"
+msgid "[[!toc startlevel=2]]\n"
 msgstr "[[!toc levels=2]]\n"
 
 #. type: Plain text
@@ -140,8 +141,9 @@ msgid ""
 msgstr "Появится *мастер подключения Tor*. Он поможет подключиться к сети Tor."
 
 #. type: Plain text
-#, no-wrap
-msgid "   [[!img tor-connection.png link=\"no\"]]\n"
+#, fuzzy, no-wrap
+#| msgid "   [[!img tor-connection.png link=\"no\"]]\n"
+msgid "   [[!img tor-connection.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "   [[!img tor-connection.png link=\"no\"]]\n"
 
 #. type: Bullet: '3. '
@@ -162,8 +164,9 @@ msgid "   The implications of both methods are detailed below.\n"
 msgstr "   Далее мы рассказываем об особенностях каждого метода.\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"bridges\">Tor relays and bridges</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"bridges\">Tor relays and bridges</h1>\n"
+msgid "<h2 id=\"bridges\">Tor relays and bridges</h2>\n"
 msgstr "<h1 id=\"bridges\">Узлы и мосты Tor</h1>\n"
 
 #. type: Bullet: '- '
@@ -194,10 +197,11 @@ msgid "**Tor bridges**"
 msgstr "- **Мосты Tor**"
 
 #. type: Plain text
-#, no-wrap
-msgid ""
-"  Tor bridges are secret Tor relays that keep your connection to the Tor\n"
-"  network hidden.\n"
+#, fuzzy, no-wrap
+#| msgid ""
+#| "  Tor bridges are secret Tor relays that keep your connection to the Tor\n"
+#| "  network hidden.\n"
+msgid "  Tor bridges are secret Tor relays that hide that you are connecting to Tor.\n"
 msgstr ""
 "  Мосты Tor — секретные узлы Tor, которые помогают \n"
 "  скрыть факт вашего подключения к сети Tor.\n"
@@ -233,8 +237,9 @@ msgid "  Tor bridges are often less reliable and slower than public Tor relays.\
 msgstr "  Мосты Tor часто оказываются менее надёжными и быстрыми, чем публичные узлы Tor.\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"automatic\">Connecting to Tor automatically</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"automatic\">Connecting to Tor automatically</h1>\n"
+msgid "<h2 id=\"automatic\">Connecting to Tor automatically</h2>\n"
 msgstr "<h1 id=\"automatic\">Автоматическое подключение к Tor</h1>\n"
 
 #. type: Plain text
@@ -260,7 +265,7 @@ msgstr ""
 #, no-wrap
 msgid ""
 "   Tails learns the current time by connecting to the captive portal detection\n"
-"   service of [Fedora](https://getfedora.org/), which is used by most Linux\n"
+"   service of [Fedora](http://fedoraproject.org/static/hotspot.txt), which is used by most Linux\n"
 "   distributions. This connection does not go through the Tor network and is an\n"
 "   exception to our policy of only making Internet connections through the Tor\n"
 "   network.\n"
@@ -365,8 +370,13 @@ msgstr "      </div>\n"
 #| "default bridges fails."
 msgid ""
 "If public relays and default bridges don't work, Tails asks you to configure "
-"a **custom bridge**, if connecting using the default bridges fails."
+"a **custom bridge**."
 msgstr "Если и это не получится, Tails попросит вас **указать мосты вручную**."
+
+#. type: Plain text
+#, no-wrap
+msgid "      See [[configuring a Tor bridge|tor#bridge]] below.\n"
+msgstr ""
 
 #. type: Plain text
 msgid ""
@@ -377,8 +387,9 @@ msgstr ""
 "эти попытки исходят от пользователя Tails."
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"hiding\">Hiding to your local network that you are connecting to Tor</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"hiding\">Hiding to your local network that you are connecting to Tor</h1>\n"
+msgid "<h2 id=\"hiding\">Hiding to your local network that you are connecting to Tor</h2>\n"
 msgstr "<h1 id=\"hiding\">Как скрыть факт использования Tor от локальной сети</h1>\n"
 
 #. type: Plain text
@@ -443,26 +454,27 @@ msgid "Default bridges are not available."
 msgstr "- Мосты по умолчанию недоступны."
 
 #. type: Plain text
-#, no-wrap
-msgid "  [[!inline pages=\"doc/anonymous_internet/tor/bridge.inline\" raw=\"yes\" sort=\"age\"]]\n"
-msgstr "  [[!inline pages=\"doc/anonymous_internet/tor/bridge.inline.ru\" raw=\"yes\" sort=\"age\"]]\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"bridges\">Tor relays and bridges</h1>\n"
+msgid "<h2 id=\"bridge\">Configuring a Tor bridge</h2>\n"
+msgstr "<h1 id=\"bridges\">Узлы и мосты Tor</h1>\n"
 
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- You can only use the types of bridges that our team considers discreet "
-#| "enough."
+#. type: Plain text
 msgid ""
-"You can only use the types of bridges that our team considers discreet "
-"enough."
+"When *Tor Connection* fails to connect to Tor using public relays and "
+"default bridges, select **Configure a Tor Bridge** from the error screen."
 msgstr ""
-"- Вы можете использовать только те виды мостов, которые наша команда считает "
-"достаточно незаметными."
 
 #. type: Plain text
 #, no-wrap
-msgid "  Currently in Tails, only *obfs4* bridges hide that you are using Tor.\n"
-msgstr "  В настоящее время для сокрытия факта использования Tor в Tails подходят только мосты *obfs4*.\n"
+msgid "[[!img bridge.png class=\"screenshot\" alt=\"Tor Connection: Configure a Tor bridge\"]]\n"
+msgstr ""
+
+#. type: Plain text
+#, fuzzy, no-wrap
+#| msgid "  [[!inline pages=\"doc/anonymous_internet/tor/bridge.inline\" raw=\"yes\" sort=\"age\"]]\n"
+msgid "[[!inline pages=\"doc/anonymous_internet/tor/bridge.inline\" raw=\"yes\" sort=\"age\"]]\n"
+msgstr "  [[!inline pages=\"doc/anonymous_internet/tor/bridge.inline.ru\" raw=\"yes\" sort=\"age\"]]\n"
 
 #. type: Plain text
 msgid ""
@@ -473,23 +485,8 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-#| msgid "<p>In the future, we will make it easier to use custom bridges by:</p>\n"
-msgid "<p>In the future, we will make it easier to use a custom bridge by:</p>\n"
-msgstr "<p>В перспективе использовать вручную настроенные мосты станет проще:</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"<ul>\n"
-"<li>Allowing you to request a bridge from Tails by solving a CAPTCHA. ([[!tails_ticket 15331]])</li>\n"
-"<li>Supporting <i>snowflake</i> bridges. ([[!tails_ticket 5494]])</li>\n"
-"</ul>\n"
-msgstr ""
-
-#. type: Plain text
-#, fuzzy, no-wrap
 #| msgid "Troubleshooting Tor bridges"
-msgid "<h1 id=\"troubleshoot-tor\">Troubleshooting connecting to Tor</h1>\n"
+msgid "<h2 id=\"troubleshoot-tor\">Troubleshooting connecting to Tor</h2>\n"
 msgstr "Решение проблем с мостами Tor"
 
 #. type: Plain text
@@ -503,8 +500,9 @@ msgid "<p>See our documentation on [[troubleshooting connecting to Tor|tor/troub
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
-msgid "<h1 id=\"status\">Viewing the status of Tor</h1>\n"
+#, fuzzy, no-wrap
+#| msgid "<h1 id=\"status\">Viewing the status of Tor</h1>\n"
+msgid "<h2 id=\"status\">Viewing the status of Tor</h2>\n"
 msgstr "<h1 id=\"status\">Как увидеть статус Tor</h1>\n"
 
 #. type: Plain text
@@ -512,17 +510,25 @@ msgid "The status of Tor appears as an onion icon in the notification area:"
 msgstr "Статус Tor виден как значок луковицы в области уведомлений:"
 
 #. type: Bullet: '  - '
+#, fuzzy
+#| msgid ""
+#| "[[!img lib/symbolic/tor-connected.png alt=\"Onion icon\" link=no "
+#| "class=symbolic]] You are connected to Tor."
 msgid ""
-"[[!img lib/symbolic/tor-connected.png alt=\"Onion icon\" link=no "
-"class=symbolic]] You are connected to Tor."
+"[[!img lib/symbolic/tor-connected.png alt=\"Onion icon\" link=\"no\" "
+"class=\"symbolic\"]] You are connected to Tor."
 msgstr ""
 "[[!img lib/symbolic/tor-connected.png alt=\"Значок луковицы\" link=no "
 "class=symbolic]] Вы подключены к Tor."
 
 #. type: Bullet: '  - '
+#, fuzzy
+#| msgid ""
+#| "[[!img lib/symbolic/tor-disconnected.png alt=\"Onion icon that is crossed "
+#| "out\" link=no class=\"symbolic\"]] You are not connected to Tor."
 msgid ""
 "[[!img lib/symbolic/tor-disconnected.png alt=\"Onion icon that is crossed "
-"out\" link=no class=\"symbolic\"]] You are not connected to Tor."
+"out\" link=\"no\" class=\"symbolic\"]] You are not connected to Tor."
 msgstr ""
 "[[!img lib/symbolic/tor-disconnected.png alt=\"Значок луковицы зачёркнут\" "
 "link=no class=\"symbolic\"]] Вы не подключены к Tor."
@@ -533,6 +539,26 @@ msgid ""
 "applications, click on the Tor status icon and choose **View Tor Circuits**. "
 "Learn more about [[managing Tor circuits|circuits]]."
 msgstr ""
+
+#, fuzzy, no-wrap
+#~| msgid "<p>In the future, we will make it easier to use custom bridges by:</p>\n"
+#~ msgid "<p>In the future, we will make it easier to use a custom bridge by:</p>\n"
+#~ msgstr "<p>В перспективе использовать вручную настроенные мосты станет проще:</p>\n"
+
+#, fuzzy
+#~| msgid ""
+#~| "- You can only use the types of bridges that our team considers discreet "
+#~| "enough."
+#~ msgid ""
+#~ "You can only use the types of bridges that our team considers discreet "
+#~ "enough."
+#~ msgstr ""
+#~ "- Вы можете использовать только те виды мостов, которые наша команда "
+#~ "считает достаточно незаметными."
+
+#, no-wrap
+#~ msgid "  Currently in Tails, only *obfs4* bridges hide that you are using Tor.\n"
+#~ msgstr "  В настоящее время для сокрытия факта использования Tor в Tails подходят только мосты *obfs4*.\n"
 
 #, no-wrap
 #~ msgid "[[!img doc/first_steps/desktop/tor-status.png link=\"no\"]]\n"

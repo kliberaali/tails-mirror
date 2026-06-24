@@ -50,8 +50,6 @@ massive amount of content in ikiwiki.
 
 The [inline directive](https://ikiwiki.info/ikiwiki/directive/inline/) of
 ikiwiki allows embedding a file into another file to avoid duplicating content.
-It is quite limited and brittle, especially when used together with the PO
-plugin. See [[!tails_ticket 6907]].
 
 ### Conditional CSS content
 
@@ -122,11 +120,9 @@ Download
 The download of the ISO image is the 1st step of the most common installation scenarios.
 It is also available as a [[standalone page|install/download]].
 
-We propose 2 download techniques displayed in equal weight:
+We only offer direct downloads over HTTPS.
 
-a. Direct download.
-
-b. BitTorrent download.
+We stopped providing BitTorrent downloads in 2026. See [[!tails_ticket 19275]].
 
 See our [[design document on download
 verification|download_verification]] for a security analysis of the
@@ -156,7 +152,7 @@ and download.
 =======
 
 For Windows, we instruct people to use
-[*Rufus*](https://rufus.io/) to copy the USB image onto
+[*Rufus*](https://rufus.ie/) to copy the USB image onto
 their USB stick. On top of this, we self-host the downloads of *Rufus*
 on our own infrastructure. The
 <https://gitlab.tails.boum.org/tails/etcher-binary> repository is added as an

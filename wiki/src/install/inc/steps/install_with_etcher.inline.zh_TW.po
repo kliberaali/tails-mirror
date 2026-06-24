@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-02-19 16:42+0000\n"
+"POT-Creation-Date: 2026-04-01 00:15+0000\n"
 "PO-Revision-Date: 2021-10-30 11:04+0000\n"
 "Last-Translator: Weblate Admin <tails-weblate@boum.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -101,8 +101,7 @@ msgid "Make sure that your USB stick is unplugged."
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid ""
-"Open the **Terminal** utility from **Applications**&nbsp;▸ **Utilities**."
+msgid "Open the **Terminal** utility from **Applications&nbsp;▸ Utilities**."
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -176,17 +175,24 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#, fuzzy, no-wrap
-msgid ""
-"   <div class=\"caution\">\n"
-"   <p>If you are unsure about the device name, you should stop proceeding or\n"
-"   <strong>you risk overwriting any hard disk on the system</strong>.</p>\n"
-"   </div>\n"
+#, no-wrap
+msgid "   <div class=\"caution\">\n"
 msgstr ""
-"     <div class=\"caution\">\n"
-"     <p>如果不確定設備的名稱，最好立即停止 否則將有\n"
-"     <strong>覆寫掉系統上任何一個硬碟的風險。</strong>.</p>\n"
-"     </div>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>You might overwrite any hard disk on the computer.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>If you are not sure about the device, stop proceeding.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   </div>\n"
+msgstr "   </div>\n"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -203,12 +209,7 @@ msgstr ""
 #. type: Bullet: '1. '
 msgid ""
 "Execute the following commands to copy the USB image that you downloaded "
-"earlier to the USB stick."
-msgstr ""
-
-#. type: Plain text
-#, no-wrap
-msgid "   Replace:\n"
+"earlier to the USB stick. Replace:"
 msgstr ""
 
 #. type: Bullet: '   - '
@@ -223,13 +224,12 @@ msgid ""
 "     <div class=\"tip\">\n"
 "     <p>If you are unsure about the path to the USB image, you can insert the\n"
 "     correct path by dragging and dropping the icon of the USB image from\n"
-"     <span class=\"application\">Finder</span> onto <span class=\"application\">\n"
-"     Terminal</span>.</p>\n"
+"     <i>Finder</i> onto <i>Terminal</i>.</p>\n"
 "     </div>\n"
 msgstr ""
 "       <div class=\"tip\">\n"
 "       <p>如果不確定 ISO-映像檔的存放路徑, 可以透過\n"
-"       從<span class=\"application\">Finder</span>下拖迤與放入  ISO檔案至<span class=\"application\">\n"
+"       從<i>Finder</i>下拖迤與放入  ISO檔案至<span class=\"application\">\n"
 "       Terminal</span> 底下來插入正確的路徑。</p>\n"
 "       </div>\n"
 
@@ -282,7 +282,7 @@ msgid ""
 "   adding <code>sudo</code> at the beginning of the command:</p>\n"
 msgstr ""
 "     <div class=\"tip\">\n"
-"     <p>Wenn Sie eine <span class=\"guilabel\">Permission denied</span> Fehlermeldung erhalten, versuchen Sie\n"
+"     <p>Wenn Sie eine **Permission denied** Fehlermeldung erhalten, versuchen Sie\n"
 "     <code>sudo</code> vor den Beginn des Befehls hinzuzufügen:</p>\n"
 
 #. type: Plain text
@@ -296,18 +296,13 @@ msgid ""
 "   <p>If you get an <code>invalid number ‘16m’</code> error, try\n"
 "   using <code>16M</code> instead:</p>\n"
 msgstr ""
-"     <p>如果看到返回<span class=\"guilabel\">invalid number ‘16m’</span>的錯誤訊息, 試試\n"
+"     <p>如果看到返回**invalid number ‘16m’**的錯誤訊息, 試試\n"
 "     使用 <code>16M</code>替代：</p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid "   <p class=\"command-template\">dd if=<span class=\"command-placeholder\">tails.img</span> of=<span class=\"command-placeholder\">device</span> bs=16M && sync</p>\n"
 msgstr ""
-
-#. type: Plain text
-#, no-wrap
-msgid "   </div>\n"
-msgstr "   </div>\n"
 
 #. type: Plain text
 #, fuzzy, no-wrap
@@ -329,27 +324,22 @@ msgid "   Save your download to your usual *Downloads* folder and not to the USB
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid ""
-"Open the <span class=\"application\">balenaEtcher</span> download (DMG disk "
-"image)."
+msgid "Open the *balenaEtcher* download (DMG disk image)."
 msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "   [[!img install/inc/screenshots/install_etcher_in_mac.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img install/inc/screenshots/install_etcher_in_mac.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr "   [[!img install/inc/screenshots/install_etcher_in_mac.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
 msgid ""
-"To install <span class=\"application\">balenaEtcher</span>, drag the <span "
-"class=\"application\">balenaEtcher</span> icon onto the <span "
-"class=\"guilabel\">Applications</span> icon."
+"To install *balenaEtcher*, drag the *balenaEtcher* icon onto the "
+"**Applications** icon."
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid ""
-"Close the installation window of <span class=\"application\">balenaEtcher</"
-"span>."
+msgid "Close the installation window of *balenaEtcher*."
 msgstr ""
 
 #. type: Plain text
@@ -371,26 +361,25 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid ""
-"<p class=\"mac upgrade-mac\"> Open <span class=\"application\">Finder</span> "
-"and choose <span class=\"application\">balenaEtcher</span> in <span "
-"class=\"guilabel\">Applications</span>.  </p>"
+"<p class=\"mac upgrade-mac\"> Open <i>Finder</i> and choose <i>balenaEtcher</"
+"i> in <b>Applications</b>.  </p>"
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
 msgid ""
 "   At the security warning, confirm that you want to open\n"
-"   <span class=\"application\">balenaEtcher</span>.\n"
+"   *balenaEtcher*.\n"
 msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <span class=\"application\">balenaEtcher</span> starts.\n"
+msgid "   *balenaEtcher* starts.\n"
 msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-msgid "   [[!img install/inc/screenshots/etcher_in_mac.png class=\"mac upgrade-mac screenshot\" link=\"no\" alt=\"\"]]\n"
+msgid "   [[!img install/inc/screenshots/etcher_in_mac.png class=\"mac upgrade-mac screenshot\" alt=\"\"]]\n"
 msgstr "   [[!img install/inc/screenshots/install_etcher_in_mac.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Bullet: '1. '
@@ -401,7 +390,12 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <div class=\"caution\"><p>All the data on this USB stick will be lost.</p></div>\n"
+msgid "   <p>All the data on this USB stick will be lost.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>Some data might still be recovered using advanced forensics tools.</p>\n"
 msgstr ""
 
 #. type: Plain text
@@ -434,7 +428,7 @@ msgid ""
 "   <p>If the image has an <i>.iso</i> file\n"
 "   extension, it is the wrong image. Please go back to the\n"
 "   <span class=\"mac\">[[download step|mac#download]].</span>\n"
-"   <span class=\"upgrade-mac\">[[download step|upgrade/mac#download]].</span></p>\n"
+"   <span class=\"upgrade-mac\">[[download step|doc/upgrade/mac#download]].</span></p>\n"
 "   </div>\n"
 msgstr ""
 
@@ -443,7 +437,7 @@ msgid "Click the **Select target** button to select your USB stick."
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Click <span class=\"bold\">Flash</span>."
+msgid "Click **Flash**."
 msgstr ""
 
 #. type: Plain text
@@ -459,7 +453,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   After installing Tails, <span class=\"application\">balenaEtcher</span> verifies the\n"
+"   After installing Tails, *balenaEtcher* verifies the\n"
 "   installation.\n"
 msgstr ""
 
@@ -467,14 +461,14 @@ msgstr ""
 #, no-wrap
 msgid ""
 "   <div class=\"bug\">\n"
-"   <p>If the verification of <span class=\"application\">balenaEtcher</span>\n"
+"   <p>If the verification of <i>balenaEtcher</i>\n"
 "   fails, try to install again or try using a different USB\n"
 "   stick.</p>\n"
 "   </div>\n"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Close <span class=\"application\">balenaEtcher</span>."
+msgid "Close *balenaEtcher*."
 msgstr ""
 
 #. type: Plain text
@@ -482,23 +476,35 @@ msgstr ""
 msgid ""
 "   <p class=\"mac upgrade-mac\">\n"
 "   If a notification about the USB stick not being readable appears,\n"
-"   click <span class=\"bold\">Eject</span> to eject the USB stick.\n"
+"   click <b>Eject</b> to eject the USB stick.\n"
 "   </p>\n"
 msgstr ""
 
 #, fuzzy, no-wrap
 #~ msgid ""
-#~ "1. Open <span class=\"application\">Terminal</span> from\n"
+#~ "   <div class=\"caution\">\n"
+#~ "   <p>If you are unsure about the device name, you should stop proceeding or\n"
+#~ "   <strong>you risk overwriting any hard disk on the system</strong>.</p>\n"
+#~ "   </div>\n"
+#~ msgstr ""
+#~ "     <div class=\"caution\">\n"
+#~ "     <p>如果不確定設備的名稱，最好立即停止 否則將有\n"
+#~ "     <strong>覆寫掉系統上任何一個硬碟的風險。</strong>.</p>\n"
+#~ "     </div>\n"
+
+#, fuzzy, no-wrap
+#~ msgid ""
+#~ "1. Open *Terminal* from\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Utilities</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Terminal.app</span></span>.\n"
+#~ "     **Applications**&nbsp;▸\n"
+#~ "     **Utilities**&nbsp;▸\n"
+#~ "     **Terminal.app**</span>.\n"
 #~ msgstr ""
 #~ "1. 開啟  <span class=\"menuchoice\">底下的\n"
-#~ "     <span class=\"application\">Terminal</span>\n"
-#~ "     <span class=\"guimenu\">應用程式</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">工具</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Terminal.app</span></span>.\n"
+#~ "     *Terminal*\n"
+#~ "     **應用程式**&nbsp;▸\n"
+#~ "     **工具**&nbsp;▸\n"
+#~ "     **Terminal.app**</span>.\n"
 
 #, no-wrap
 #~ msgid "<div class=\"hidden-step-1\"></div>\n"

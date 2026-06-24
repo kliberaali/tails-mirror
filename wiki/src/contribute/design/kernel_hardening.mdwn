@@ -49,7 +49,7 @@ overflows. Its performance impact is negligible.
 
 An additional note: any time `slub_debug=` is put in the kernel
 command line, `slab_nomerge` is implied. But having `slab_nomerge`
-explicitely declared can help prevent regressions where disabling of
+explicitly declared can help prevent regressions where disabling of
 debugging features is desired but re-enabling of merging is not.
 
 ### `vsyscall=none`
@@ -125,7 +125,7 @@ if the CPU is vulnerable, this:
 
 1. enables "all available mitigations for the MDS vulnerability, CPU
    buffer clearing on exit to userspace";
-2. disables SMT which is another avenue for exploiting this class
+2. disables simultaneous multithreading (SMT), such as Hyper-Threading, which is another avenue for exploiting this class
    of attacks.
 
 ### `randomize_kstack_offset=on`

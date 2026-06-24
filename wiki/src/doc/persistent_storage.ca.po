@@ -8,15 +8,15 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
 "POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-06-03 00:31+0000\n"
-"Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
+"PO-Revision-Date: 2026-01-23 15:29+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -37,28 +37,20 @@ msgstr ""
 "exemple:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Your documents"
 msgid "Your documents"
-msgstr "- Els vostres documents"
+msgstr "Els vostres documents"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Your Wi-Fi passwords"
 msgid "Your Wi-Fi passwords"
-msgstr "- Les vostres contrasenyes de Wi-Fi"
+msgstr "Les vostres contrasenyes de Wi-Fi"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Your browser bookmarks"
 msgid "Your browser bookmarks"
-msgstr "- Les adreces d'interès del vostre navegador"
+msgstr "Les adreces d'interès del vostre navegador"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- ..."
 msgid "..."
-msgstr "- …"
+msgstr "…"
 
 #. type: Plain text
 msgid ""
@@ -231,12 +223,12 @@ msgstr ""
 
 #~ msgid ""
 #~ "<p>It is only possible to create a persistent volume if the USB stick\n"
-#~ "was installed using <span class=\"application\">Tails Installer</span>.</"
+#~ "was installed using *Tails Installer*.</"
 #~ "p>\n"
 #~ msgstr ""
 #~ "<p>Es ist nur möglich, einen beständigen Speicherbereich zu erstellen, "
 #~ "wenn der\n"
-#~ "USB-Stick mit dem <span class=\"application\">Tails Installer</span> "
+#~ "USB-Stick mit dem *Tails Installer* "
 #~ "erstellt wurde.</p>\n"
 
 #~ msgid ""

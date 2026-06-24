@@ -66,7 +66,7 @@ Documentation on how to actually do that is on
 
 #### I should test the IUK
 
-Until we have more complete [[!tails_ticket 6090 desc="automated tests"]],
+Until this is [[!tails_ticket 18004 desc="automated"]],
 I should manually try to install the IUK as intended on top of the old
 version of Tails, and I should check that the resulting system behaves
 as it should.
@@ -527,7 +527,7 @@ Given:
   transport-level security here. Mirrors are not trusted anyway.
 
 * Availability, location, hash and size of target files are published
-  in upgrade-description files, towards wich some minimal trust-path
+  in upgrade-description files, towards which some minimal trust-path
   was established (see above).
 
 * In the old Tails upgrade system, target files are signed by the Tails
@@ -593,7 +593,7 @@ new releases in other ways:
 
 * one that does not rely on our website to be safe at the time Tails
   Upgrader checks for available upgrades, as long as it was safe at
-  the time the new release was published ([[amnesia-news@boum.org|doc/about/contact#amnesia-news]]
+  the time the new release was published ([[amnesia-news@boum.org|https://www.autistici.org/mailman/listinfo/amnesia-news]]
   announce mailing list).
 
 The move to a secure upgrade system, such as TUF, would make this

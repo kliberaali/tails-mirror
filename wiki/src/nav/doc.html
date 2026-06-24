@@ -28,7 +28,7 @@ Subtopic
   <label for="menu-about">[[General information|doc/about]]</label>
   <div class="topic">
     <input type="checkbox" id="menu-about-requirements"/>
-    <label for="menu-about-requirements">[[System requirements and recommended hardware|doc/about/requirements]]</label>
+    <label for="menu-about-requirements">[[System requirements and recommended USB sticks|doc/about/requirements]]</label>
   </div>
   <div class="topic">
     <input type="checkbox" id="menu-about-warnings"/>
@@ -121,19 +121,23 @@ Subtopic
     <label for="menu-first-shutdown">[[Shutting down Tails|doc/first_steps/shutdown]]</label>
   </div>
   <div class="topic">
-    <input type="checkbox" id="menu-first-reset"/>
-    <label for="menu-first-reset">[[Uninstalling Tails or resetting a USB stick|doc/first_steps/reset]]</label>
+    <input type="checkbox" id="menu-first-uninstall"/>
+    <label for="menu-first-uninstall">[[Uninstalling Tails|doc/first_steps/uninstall]]</label>
     <div class="subtopic">
-      <input type="checkbox" id="menu-first-reset-windows"/>
-      <label for="menu-first-reset-windows">[[Uninstalling Tails from Windows|doc/first_steps/reset/windows]]</label>
+      <input type="checkbox" id="menu-first-uninstall-windows"/>
+      <label for="menu-first-uninstall-windows">[[Uninstalling Tails using Windows|doc/first_steps/uninstall/windows]]</label>
     </div>
     <div class="subtopic">
-      <input type="checkbox" id="menu-first-reset-mac"/>
-      <label for="menu-first-reset-mac">[[Uninstalling Tails from macOS|doc/first_steps/reset/mac]]</label>
+      <input type="checkbox" id="menu-first-uninstall-mac"/>
+      <label for="menu-first-uninstall-mac">[[Uninstalling Tails using macOS|doc/first_steps/uninstall/mac]]</label>
     </div>
     <div class="subtopic">
-      <input type="checkbox" id="menu-first-reset-linux"/>
-      <label for="menu-first-reset-linux">[[Uninstalling Tails from Linux|doc/first_steps/reset/linux]]</label>
+      <input type="checkbox" id="menu-first-uninstall-linux"/>
+      <label for="menu-first-uninstall-linux">[[Uninstalling Tails using Linux|doc/first_steps/uninstall/linux]]</label>
+    </div>
+    <div class="subtopic">
+      <input type="checkbox" id="menu-first-uninstall-tails"/>
+      <label for="menu-first-uninstall-tails">[[Uninstalling Tails using Tails itself|doc/first_steps/uninstall/tails]]</label>
     </div>
   </div>
 </div>
@@ -290,7 +294,7 @@ Subtopic
   <label for="menu-encryption-and-privacy">[[Encryption and privacy|doc/encryption_and_privacy]]</label>
   <div class="topic">
     <input type="checkbox" id="menu-encryption-and-privacy-passwords"/>
-    <label for="menu-encryption-and-privacy-passwords">[[Managing passwords <i>using</i> KeePassXC|doc/encryption_and_privacy/manage_passwords]]</label>
+    <label for="menu-encryption-and-privacy-passwords">[[Managing passwords using the <i>Secrets</i> password manager|doc/encryption_and_privacy/manage_passwords]]</label>
   </div>
   <div class="topic">
     <input type="checkbox" id="menu-encryption-and-privacy-luks"/>
@@ -329,6 +333,10 @@ Subtopic
   <div class="topic">
     <input type="checkbox" id="menu-sensitive-documents-sound-and-video"/>
     <label for="menu-sensitive-documents-sound-and-video">[[Sound and video|doc/sensitive_documents/sound_and_video]]</label>
+  </div>
+  <div class="topic">
+    <input type="checkbox" id="menu-sensitive-documents-editing-pdfs"/>
+    <label for="menu-sensitive-documents-editing-pdfs">[[Editing PDFs|doc/sensitive_documents/pdf]]</label>
   </div>
   <div class="topic">
     <input type="checkbox" id="menu-sensitive-documents-printing-and-scanning"/>

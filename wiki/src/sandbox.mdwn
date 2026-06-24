@@ -1,8 +1,9 @@
 This is the SandBox.
 
+
 ----
 
-*emphasised* text.
+*emphasized* text.
 
 # GitLab syntax
 
@@ -47,3 +48,7 @@ Bulleted list:
 ## Heading level 2
 
 Another test!!!!
+
+### Level 3
+
+hey.

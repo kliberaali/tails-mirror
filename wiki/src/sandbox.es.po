@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
+"POT-Creation-Date: 2025-12-17 16:14+0000\n"
 "PO-Revision-Date: 2024-05-06 21:32+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: None\n"
@@ -22,8 +22,9 @@ msgid "This is the SandBox."
 msgstr "Este es el SandBox."
 
 #. type: Plain text
-#, no-wrap
-msgid "*emphasised* text.\n"
+#, fuzzy, no-wrap
+#| msgid "*emphasised* text.\n"
+msgid "*emphasized* text.\n"
 msgstr "texto *resaltado*.\n"
 
 #. type: Title #
@@ -123,6 +124,15 @@ msgstr ""
 #| msgid "Another test!"
 msgid "Another test!!!!"
 msgstr "¡Otro test!"
+
+#. type: Title ###
+#, no-wrap
+msgid "Level 3"
+msgstr ""
+
+#. type: Plain text
+msgid "hey."
+msgstr ""
 
 #~ msgid ""
 #~ "This is the SandBox, a page anyone can edit to learn how to use the wiki."

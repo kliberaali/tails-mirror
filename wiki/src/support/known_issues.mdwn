@@ -14,7 +14,7 @@
 
 This section lists known problems with specific hardware.
 
-Tails does not start at all on Mac models that use the Apple M1 chip and on
+Tails does not start at all on Mac models that use the Apple chips (M1, M2, and so on) and on
 many other Mac models.
 
 Apple does not prioritize collaborating with Free Software projects. Their
@@ -165,13 +165,6 @@ Verifying shim SBAT data failed: Security Policy Violation<br>
 Something has gone seriously wrong: SBAT self-check failed: Security Policy Violation
 </p>
 
-Or
-
-<p class="code">
-Verifiying shim SBAT data failed: Security Policy Violation<br>
-Something has gone seriously wrong: SBAT self-check failed: Security Policy Violation
-</p>
-
 - If you get this error message when starting Tails, then do a [[manual
   upgrade|doc/upgrade#manual]] of your Tails USB to Tails 6.7 or later.
 
@@ -206,7 +199,7 @@ if there is a workaround to get your Wi-Fi interface work in Tails.
 
 To know the model of your Wi-Fi interface:
 
-1. Open <span class="application">Terminal</span> and execute the following command:
+1. Open a *Console* and execute the following command.
 
        lspci -v | grep "Network controller"
 
@@ -314,8 +307,8 @@ it from /doc/anonymous_internet/Tor_Browser#fingerprint.
 Browser fingerprint
 ===================
 
-There are known differences between the fingerprints of <span
-class="application">Tor Browser</span> inside and outside of Tails:
+There are known differences between the fingerprints of
+*Tor Browser* inside and outside of Tails:
 
 For more detail, see our documentation about the [[fingerprint of *Tor Browser*
 in Tails|doc/anonymous_internet/Tor_Browser#fingerprint]].
@@ -432,7 +425,7 @@ option|doc/advanced_topics/boot_options]]:
 
 <h2 id="video-memory">Tails does not erase video memory</h2>
 
-Tails doesn't erase the [[!wikipedia Video_RAM_(dual-ported_DRAM) desc="video memory"]].
+Tails doesn't erase the [[!wikipedia Video_random-access_memory desc="video memory"]].
 
 When you restart your computer after using Tails, it might briefly display the
 last screen that was displayed in Tails.

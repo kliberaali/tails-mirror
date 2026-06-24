@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-12-04 17:08+0000\n"
-"Last-Translator: _ignifugo <ignifugo@insicuri.net>\n"
+"POT-Creation-Date: 2025-10-02 10:14+0000\n"
+"PO-Revision-Date: 2026-03-14 17:42+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: \n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -27,37 +27,35 @@ msgstr "[[!meta title=\"Utilizzare i volumi cifrati VeraCrypt\"]]\n"
 msgid "[[!toc levels=2]]\n"
 msgstr "[[!toc levels=2]]\n"
 
-#. type: Title =
+#. type: Plain text
 #, no-wrap
-msgid "Introduction to <span class=\"application\">VeraCrypt</span>"
-msgstr "Introduzione a <span class=\"application\">VeraCrypt</span>"
+msgid ""
+"Introduction to *VeraCrypt*\n"
+"==========================================================\n"
+msgstr ""
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<span class=\"application\">[VeraCrypt](https://www.veracrypt.fr/)</span> is a\n"
+"*[VeraCrypt](https://www.veracrypt.fr/)* is a\n"
 "disk encryption tool that works on Windows, macOS, and Linux.\n"
 msgstr ""
-"<span class=\"application\">[VeraCrypt](https://www.veracrypt.fr/)</span> è uno\n"
+"*[VeraCrypt](https://www.veracrypt.fr/)* è uno\n"
 "strumento di crittografia del disco che funziona su Windows, macOS e Linux.\n"
 
-#. type: Title -
-#, no-wrap
-msgid "Comparison between <span class=\"application\">LUKS</span> and <span class=\"application\">VeraCrypt</span>"
-msgstr "Confronto tra <span class=\"application\">LUKS</span> e <span class=\"application\">VeraCrypt</span>"
+#. type: Plain text
+msgid "Comparison between *LUKS* and *VeraCrypt*"
+msgstr "Confronto tra *LUKS* e *VeraCrypt*"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"You can also create and open <span class=\"application\">LUKS</span>\n"
-"encrypted volumes in Tails. <span class=\"application\">LUKS</span> is the\n"
-"standard for disk encryption in Linux. [[See our documentation about\n"
-"<span class=\"application\">LUKS</span>.|encrypted_volumes]]\n"
+"You can also create and open *LUKS* encrypted volumes in Tails. *LUKS* is "
+"the standard for disk encryption in Linux. [[See our documentation about "
+"*LUKS*.|encrypted_volumes]]"
 msgstr ""
-"E' possibile creare ed aprire volumi criptati <span class=\"application\">LUKS</span>\n"
-"in Tails. <span class=\"application\">LUKS</span> è lo\n"
-"standard per la crittografia del disco in Linux. [[Guardate la nostra documentazione su\n"
-"<span class=\"application\">LUKS</span>.|encrypted_volumes]]\n"
+"E' possibile creare ed aprire volumi criptati *LUKS* in Tails. *LUKS* è lo "
+"standard per la crittografia del disco in Linux. [[Guardate la nostra "
+"documentazione su *LUKS*.|encrypted_volumes]]"
 
 #. type: Plain text
 #, no-wrap
@@ -65,17 +63,21 @@ msgid "[[!inline pages=\"doc/encryption_and_privacy/luks_vs_veracrypt.inline\" r
 msgstr "[[!inline pages=\"doc/encryption_and_privacy/luks_vs_veracrypt.inline.it\" raw=\"yes\" sort=\"age\"]]\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "To create new <span class=\"application\">VeraCrypt</span> volumes, do so\n"
-#| "outside of Tails. See the step-by-step guides by Security-in-a-Box:\n"
+#, no-wrap
+msgid "<div class=\"next\">\n"
+msgstr "<div class=\"next\">\n"
+
+#. type: Plain text
+#, no-wrap
 msgid ""
-"To create new <span class=\"application\">VeraCrypt</span> volumes, do so\n"
-"outside of Tails. See the step-by-step guides by Security-in-a-Box on\n"
-"[VeraCrypt for Windows](https://securityinabox.org/en/tools/veracrypt/).\n"
+"<p>To create new <i>VeraCrypt</i> volumes, do so outside of Tails. See\n"
+"[[VeraCrypt: Beginner's Tutorial|https://veracrypt.io/en/Beginner%27s%20Tutorial.html]].</p>\n"
 msgstr ""
-"E' possibile creare nuovi volumi <span class=\"application\">VeraCrypt</span>\n"
-"all'infuori di Tails. Seguite la guida passo-passo di Security-in-a-Box:\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "</div>\n"
+msgstr "</div>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -88,13 +90,12 @@ msgid "Difference between file containers and partitions"
 msgstr "Differenza tra file container e partizioni"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"With <span class=\"application\">VeraCrypt</span> you can store your files\n"
-"encrypted in two different kinds of *volumes*:\n"
+"With *VeraCrypt* you can store your files encrypted in two different kinds "
+"of *volumes*:"
 msgstr ""
-"Con <span class=\"application\">VeraCrypt</span> puoi salvare i tuoi files\n"
-"criptati in due differenti tipi di *volumi*:\n"
+"Con *VeraCrypt* puoi salvare i tuoi files criptati in due differenti tipi di "
+"*volumi*:"
 
 #. type: Plain text
 #, no-wrap
@@ -108,8 +109,8 @@ msgstr "<div class=\"icon\">\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img container-icon.png link=\"no\"]]\n"
-msgstr "[[!img container-icon.png link=\"no\"]]\n"
+msgid "[[!img container-icon.png link=\"no\" alt=\"\"]]\n"
+msgstr "[[!img container-icon.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -133,8 +134,8 @@ msgstr "<h3>Partizioni o drives</h3>\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img partition-icon.png link=\"no\"]]\n"
-msgstr "[[!img partition-icon.png link=\"no\"]]\n"
+msgid "[[!img partition-icon.png link=\"no\" alt=\"\"]]\n"
+msgstr "[[!img partition-icon.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -164,15 +165,13 @@ msgid "Unlocking parameters"
 msgstr "Parametri di sblocco"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"To unlock a <span class=\"application\">VeraCrypt</span> volume, you might need\n"
-"the following parameters, depending on the options that were selected when the\n"
-"volume was created:\n"
+"To unlock a *VeraCrypt* volume, you might need the following parameters, "
+"depending on the options that were selected when the volume was created:"
 msgstr ""
-"Per sbloccare un volume <span class=\"application\">VeraCrypt</span>, potrebbero essere necessari\n"
-"i seguenti parametri, secondo le opzioni che avete selezionato quando avete creato\n"
-"il volume:\n"
+"Per sbloccare un volume *VeraCrypt*, potrebbero essere necessari i seguenti "
+"parametri, secondo le opzioni che avete selezionato quando avete creato il "
+"volume:"
 
 #. type: Bullet: '- '
 #, fuzzy
@@ -182,9 +181,8 @@ msgstr "- **Password**"
 
 #. type: Bullet: '- '
 msgid ""
-"**Keyfiles**: instead of or in addition to the passphrase, a <span "
-"class=\"application\">VeraCrypt</span> volume can be unlocked using a "
-"particular file or set of files."
+"**Keyfiles**: instead of or in addition to the passphrase, a *VeraCrypt* "
+"volume can be unlocked using a particular file or set of files."
 msgstr ""
 "**Keyfiles**: Invece o in aggiunta ad una password, un volume <span "
 "class=\"application\">VeraCrypt</span> potrebbe essere sbloccato utilizzando "
@@ -193,44 +191,44 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"  [See the <span class=\"application\">VeraCrypt</span> documentation on\n"
+"  [See the *VeraCrypt* documentation on\n"
 "  keyfiles.](https://www.veracrypt.fr/en/Keyfiles.html)\n"
 msgstr ""
-"  [Guarda la documentazione <span class=\"application\">VeraCrypt</span> sui\n"
+"  [Guarda la documentazione *VeraCrypt* sui\n"
 " keyfiles.](https://www.veracrypt.fr/en/Keyfiles.html)\n"
 
 #. type: Bullet: '- '
 msgid ""
-"**PIM**: a number that is needed if it was specified when creating the <span "
-"class=\"application\">VeraCrypt</span> volume."
+"**PIM**: a number that is needed if it was specified when creating the "
+"*VeraCrypt* volume."
 msgstr ""
 "**PIM**: Un numero necessario se è stato specificato durante la creazione "
-"del volume <span class=\"application\">VeraCrypt</span>."
+"del volume *VeraCrypt*."
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"  [See the <span class=\"application\">VeraCrypt</span> documentation on\n"
+"  [See the *VeraCrypt* documentation on\n"
 "  PIM.](https://www.veracrypt.fr/en/Personal%20Iterations%20Multiplier%20\\(PIM\\).html)\n"
 msgstr ""
-"  [Guarda la documentazione <span class=\"application\">VeraCrypt</span> sul\n"
+"  [Guarda la documentazione *VeraCrypt* sul\n"
 "  PIM.](https://www.veracrypt.fr/en/Personal%20Iterations%20Multiplier%20\\(PIM\\).html)\n"
 
 #. type: Bullet: '- '
 msgid ""
-"**Hidden volume**: if you want to unlock the hidden volume inside the <span "
-"class=\"application\">VeraCrypt</span> volume."
+"**Hidden volume**: if you want to unlock the hidden volume inside the "
+"*VeraCrypt* volume."
 msgstr ""
 "**Volume nascosto**: Se volete sbloccare il volume nascosto all'interno del "
-"volume <span class=\"application\">VeraCrypt</span>."
+"volume *VeraCrypt*."
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"  [See the <span class=\"application\">VeraCrypt</span> documentation on hidden\n"
+"  [See the *VeraCrypt* documentation on hidden\n"
 "  volumes.](https://www.veracrypt.fr/en/Hidden%20Volume.html)\n"
 msgstr ""
-"  [Guardate la documentazione <span class=\"application\">VeraCrypt</span> sui volumi\n"
+"  [Guardate la documentazione *VeraCrypt* sui volumi\n"
 "  nascosti.](https://www.veracrypt.fr/en/Hidden%20Volume.html)\n"
 
 #. type: Bullet: '- '
@@ -248,21 +246,16 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"  [See the <span class=\"application\">VeraCrypt</span> documentation on\n"
+"  [See the *VeraCrypt* documentation on\n"
 "  encrypting a Windows system partition.](https://www.veracrypt.fr/en/System%20Encryption.html)\n"
 msgstr ""
-"  [Guardate la documentazione <span class=\"application\">VeraCrypt</span>\n"
+"  [Guardate la documentazione *VeraCrypt*\n"
 " relativa al criptare una partizione sul sistema Windows.](https://www.veracrypt.fr/en/System%20Encryption.html)\n"
 
 #. type: Title =
 #, no-wrap
 msgid "Using a file container"
 msgstr "Utilizzare un file container"
-
-#. type: Plain text
-#, no-wrap
-msgid "[[!img container-icon.png link=\"no\" alt=\"\"]]\n"
-msgstr "[[!img container-icon.png link=\"no\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -274,34 +267,14 @@ msgstr "<a id=\"container-files\"></a>\n"
 msgid "Unlocking a file container without keyfiles"
 msgstr "Sbloccare un file container senza keyfiles"
 
-#. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "1. Choose\n"
-#| "   <span class=\"menuchoice\">\n"
-#| "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#| "     <span class=\"guisubmenu\">Utilities</span>&nbsp;▸\n"
-#| "     <span class=\"guisubmenuitem\">Unlock VeraCrypt Volumes</span></span>.\n"
-msgid ""
-"1. Choose\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Utilities</span>&nbsp;▸\n"
-"     <span class=\"guisubmenuitem\">Unlock VeraCrypt Volumes</span></span>.\n"
-msgstr ""
-"1. Selezionare\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applicazioni</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Utilità</span>&nbsp;▸\n"
-"     <span class=\"guisubmenuitem\">Sbloccare volumi VeraCrypt</span></span>.\n"
+#. type: Bullet: '1. '
+msgid "Choose **Apps&nbsp;▸ Utilities&nbsp;▸ Unlock VeraCrypt Volumes**."
+msgstr "Selezionare **App&nbsp;▸ Utilità&nbsp;▸ Sblocca i Volumi VeraCrypt**."
 
 #. type: Bullet: '1. '
-msgid ""
-"Click <span class=\"bold\">Add</span> and choose the file container that you "
-"want to unlock."
+msgid "Click **Add** and choose the file container that you want to unlock."
 msgstr ""
-"Cliccate su <span class=\"bold\">Aggiungi</span> e scegliete il file "
-"container che volete sbloccare."
+"Cliccate su **Aggiungi** e scegliete il file container che volete sbloccare."
 
 #. type: Bullet: '1. '
 msgid ""
@@ -313,32 +286,27 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid "Click **Unlock**."
-msgstr ""
+msgstr "Clicca **Sblocca**."
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "<span class=\"application\">Unlock VeraCrypt Volumes</span> unlocks your volume."
-msgid "   <span class=\"application\">Unlock VeraCrypt Volumes</span> unlocks your volume.\n"
-msgstr "<span class=\"application\">Unlock VeraCrypt Volumes</span> sblocca il tuo volume."
+#, no-wrap
+msgid "   *Unlock VeraCrypt Volumes* unlocks your volume.\n"
+msgstr "   *Sblocca i Volumi VeraCrypt* sblocca il tuo volume.\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
 "   If unlocking the volume fails (for example, if you mistyped the\n"
-"   password), click on <span class=\"bold\">Unlock</span> to try\n"
+"   password), click on **Unlock** to try\n"
 "   unlocking again.\n"
 msgstr ""
 "   Se lo sblocco del volume fallisce (per esempio, se sbagli a digitare la\n"
-"   password), clicca su <span class=\"bold\">Unlock</span> e prova\n"
+"   password), clicca su **Sblocca** e prova\n"
 "   a sbloccarlo di nuovo.\n"
 
 #. type: Bullet: '1. '
-msgid ""
-"Click <span class=\"bold\">Open</span> to open the volume in the <span "
-"class=\"application\">Files</span> browser."
-msgstr ""
-"Clicca <span class=\"bold\">Open</span> per aprire il volume nel gestore dei "
-"<span class=\"application\">Files</span>."
+msgid "Click **Open** to open the volume in the *Files* browser."
+msgstr "Clicca **Apri** per aprire il volume nel gestore dei *Files*."
 
 #. type: Plain text
 #, no-wrap
@@ -350,69 +318,54 @@ msgstr "<a id=\"container-disks\"></a>\n"
 msgid "Unlocking a file container with keyfiles"
 msgstr "Sbloccare un file container con keyfiles"
 
-#. type: Plain text
-#, fuzzy, no-wrap
+#. type: Bullet: '1. '
+#, fuzzy
 #| msgid ""
-#| "1. Choose\n"
-#| "   <span class=\"menuchoice\">\n"
-#| "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#| "     <span class=\"guisubmenu\">Utilities</span>&nbsp;▸\n"
-#| "     <span class=\"guisubmenuitem\">Disks</span></span>\n"
-#| "   to start the <span class=\"application\">Disks</span> utility.\n"
+#| "Choose **Applications**&nbsp;▸ **Utilities**&nbsp;▸ **Disks** to start "
+#| "the *Disks* utility."
 msgid ""
-"1. Choose\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Utilities</span>&nbsp;▸\n"
-"     <span class=\"guisubmenuitem\">Disks</span></span>\n"
-"   to start the <span class=\"application\">Disks</span> utility.\n"
+"Choose **Apps&nbsp;▸ Utilities&nbsp;▸ Disks** to open the *Disks* utility."
 msgstr ""
-"1. Selezionare\n"
-"   <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applicazioni</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Utilità</span>&nbsp;▸\n"
-"     <span class=\"guisubmenuitem\">Dischi</span></span>\n"
-"   per avviare l'applicazione <span class=\"application\">Dischi</span>.\n"
+"Scegli **Applicazioni**&nbsp;▸ **Utilità**&nbsp;▸ **Dischi** per avviare "
+"l'utilità *Dischi*."
 
 #. type: Bullet: '1. '
 msgid ""
-"Choose **[[!img lib/open-menu.png alt=\"\" class=symbolic "
-"link=\"no\"]]&nbsp;▸ Attach Disk Image&hellip;** from the top navigation bar."
+"Choose **[[!img lib/open-menu.png link=\"no\" class=\"symbolic\" "
+"alt=\"\"]]&nbsp;▸ Attach Disk Image** from the top navigation bar."
 msgstr ""
+"Selezionare **"
+"[[!img lib/open-menu.png link=\"no\" class=\"symbolic\" alt=\"\"]]&nbsp;▸ "
+"Collega immagine disco** dalla barra di navigazione in alto."
 
 #. type: Bullet: '1. '
-msgid "In the <span class=\"bold\">Select Disk Image to Attach</span> dialog:"
-msgstr ""
-"Nella finestra di dialogo <span class=\"bold\">Seleziona immagine disco da "
-"collegare</span> :"
+msgid "In the **Select Disk Image to Attach** dialog:"
+msgstr "Nella finestra di dialogo **Seleziona immagine disco da collegare**:"
 
 #. type: Bullet: '   - '
 msgid ""
-"Unselect the <span class=\"guilabel\">Set up read-only loop device</span> "
-"check box in the bottom-left corner if you want to modify the content of the "
+"Unselect the **Set up read-only loop device** check box in the bottom-left "
+"corner if you want to modify the content of the file container."
+msgstr ""
+"Togliete la spunta al box **Impostare dispositivo di loop in sola-lettura** "
+"che si trova nell'angolo sinistro se intendete modificare il contenuto del "
 "file container."
-msgstr ""
-"Togliete la spunta al box <span class=\"guilabel\">Set up read-only loop "
-"device</span> che si trova nell'angolo sinistro se intendete modificare il "
-"contenuto del file container."
 
 #. type: Plain text
 #, no-wrap
-msgid "     [[!img read-only.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "     [[!img read-only.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "     [[!img read-only.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "     [[!img read-only.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '   - '
-msgid ""
-"Choose <span class=\"guilabel\">All Files</span> in the file filter in the "
-"bottom-right corner."
+msgid "Choose **All Files** in the file filter in the bottom-right corner."
 msgstr ""
-"Selezionate <span class=\"guilabel\">Tutti i file</span> nel menù posto a "
-"lato in basso a destra della finestra."
+"Selezionate **Tutti i file** nel menù posto a lato in basso a destra della "
+"finestra."
 
 #. type: Plain text
 #, no-wrap
-msgid "     [[!img all-files.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "     [[!img all-files.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "     [[!img all-files.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "     [[!img all-files.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '   - '
 msgid ""
@@ -421,23 +374,41 @@ msgstr ""
 "Andate nella cartella contenente il file container che intendete aprire."
 
 #. type: Bullet: '   - '
-msgid "Select the file container and click <span class=\"bold\">Attach</span>."
-msgstr ""
-"Selezionate il file container e cliccate su <span class=\"bold\">Collegare</"
-"span>."
+msgid "Select the file container and click **Attach**."
+msgstr "Selezionate il file container e cliccate su **Collega**."
 
-#. type: Plain text
-#, no-wrap
-msgid "   An authentication dialog appears.\n"
+#. type: Bullet: '1. '
+msgid "A first dialog appears to unlock the container."
 msgstr ""
 
 #. type: Plain text
+#, fuzzy, no-wrap
+#| msgid "     [[!img read-only.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img authentication.png class=\"screenshot\" alt=\"Authentication required\"]]\n"
+msgstr "     [[!img read-only.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+
+#. type: Bullet: '1. '
+msgid "Select **Cancel**."
+msgstr ""
+
+#. type: Plain text
 #, no-wrap
-msgid "   [[!img authentication.png link=\"no\" class=\"screenshot\" alt=\"Authentication required\"]]\n"
+msgid "   It is impossible to use keyfiles with this first dialog.\n"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Open your *VeraCrypt* volumes from the **Places** menu."
+msgid ""
+"A second dialog called **Set options to unlock** appears to unlock the "
+"container."
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   [[!img options.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img options.png class=\"screenshot\" alt=\"\"]]\n"
+
+#. type: Bullet: '1. '
+msgid "Open your *VeraCrypt* volume from the sidebar of the *Files* menu."
 msgstr ""
 
 #. type: Title =
@@ -447,23 +418,18 @@ msgstr "Utilizzare una partizione o drive"
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img partition-icon.png link=\"no\" alt=\"\"]]\n"
-msgstr "[[!img partition-icon.png link=\"no\" alt=\"\"]]\n"
-
-#. type: Plain text
-#, no-wrap
 msgid "<h2 id=\"partition-external\">Unlocking a partition on an external storage device</h2>\n"
 msgstr ""
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid ""
-#| "   Otherwise, plug in the USB stick or the hard disk that you want to\n"
-#| "   unlock.\n"
 msgid "Plug in the USB stick or hard disk that you want to unlock."
 msgstr ""
-"   In alternativa, inserite la chiavetta USB o l'hard disk che volete\n"
-"   sbloccare.\n"
+"In alternativa, inserite la chiavetta USB o l'hard disk che volete sbloccare."
+
+#. type: Plain text
+#, no-wrap
+msgid "   An authentication dialog appears.\n"
+msgstr ""
 
 #. type: Plain text
 #, no-wrap
@@ -471,26 +437,12 @@ msgid "<h2 id=\"partition-internal\">Unlocking a partition on an internal hard d
 msgstr ""
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid ""
-#| "If your partition or drive is on an internal hard disk, [[set up an "
-#| "administration password|doc/first_steps/welcome_screen/"
-#| "administration_password]] when starting Tails."
 msgid ""
 "When starting Tails, [[set up an administration password|doc/first_steps/"
 "welcome_screen/administration_password]]."
 msgstr ""
-"Se la vostra partizione o il vostro drive è su un hard disk interno, "
-"[[settate la password di amministrazione |doc/first_steps/welcome_screen/"
-"administration_password]] quando avviate Tails."
-
-#. type: Bullet: '1. '
-msgid ""
-"Choose **Applications**&nbsp;▸ **Utilities**&nbsp;▸ **Disks** to start the "
-"*Disks* utility."
-msgstr ""
-"Scegli **Applicazioni**&nbsp;▸ **Utilità**&nbsp;▸ **Dischi** per avviare "
-"l'utilità *Dischi*."
+"Quando avvii Tails, [[imposta una password di amministrazione|doc/"
+"first_steps/welcome_screen/administration_password]]."
 
 #. type: Bullet: '1. '
 #, fuzzy
@@ -512,55 +464,43 @@ msgstr ""
 
 #. type: Plain text
 #, fuzzy, no-wrap
-#| msgid "   It should have an <span class=\"guilabel\">Encrypted?</span> label.\n"
+#| msgid "   It should have an **Encrypted?** label.\n"
 msgid "   It should have an **Encrypted?** label.\n"
-msgstr "   Dovrebbe esserci un'etichetta <span class=\"guilabel\">Criptato?</span>.\n"
+msgstr "   Dovrebbe esserci un'etichetta **Criptato?**.\n"
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid ""
-#| "Click the <span class=\"bold\">[[!img lib/unlock.png alt=\"Unlock "
-#| "selected encrypted partition\" class=\"symbolic\" link=\"no\"]]</span> "
-#| "button in the right pane."
 msgid ""
 "Click the [[!img lib/unlock.png alt=\"Unlock selected encrypted partition\" "
 "class=\"symbolic\" link=\"no\"]] button in the right pane."
 msgstr ""
-"Cliccate sul bottone <span class=\"bold\">[[!img lib/unlock.png alt=\"Unlock "
-"selected encrypted partition\" class=\"symbolic\" link=\"no\"]]</span> nel "
-"lato destro."
+"Cliccate sul bottone [[!img lib/unlock.png alt="
+"\"Sblocca la partizione cifrata selezionata\" class=\"symbolic\" link=\"no\""
+"]] nel lato destro."
 
 #. type: Bullet: '1. '
 msgid "Select the file system that appears below the unlocked volume."
 msgstr ""
 
 #. type: Bullet: '1. '
-#, fuzzy
-#| msgid ""
-#| "Click the <span class=\"bold\">[[!img lib/media-playback-start.png "
-#| "alt=\"Mount selected partition\" class=\"symbolic\" link=\"no\"]]</span> "
-#| "button to mount the volume."
 msgid ""
 "Click the [[!img lib/media-playback-start.png alt=\"Mount selected "
 "partition\" class=\"symbolic\" link=\"no\"]] button to mount the volume."
 msgstr ""
-"Cliccate sul bottone <span class=\"bold\">[[!img lib/media-playback-"
-"start.png alt=\"Mount selected partition\" class=\"symbolic\" link=\"no\"]]</"
-"span> per montare il volume."
+"Cliccate sul bottone [[!img lib/media-playback-start.png alt="
+"\"Monta la partizione selezionata\" class=\"symbolic\" link=\"no\"]] per "
+"montare il volume."
 
 #. type: Bullet: '1. '
 #, fuzzy
 #| msgid ""
-#| "Click on the <span class=\"filename\">*/media/amnesia/*</span> link in "
-#| "the right pane to open the volume in the <span "
-#| "class=\"application\">Files</span> browser."
+#| "Click on the **/media/amnesia/** link in the right pane to open the "
+#| "volume in the <span class=\"application\">Files</span> browser."
 msgid ""
 "Click on the */media/amnesia/* link in the right pane to open the volume in "
 "the *Files* browser."
 msgstr ""
-"Cliccate sul link <span class=\"filename\">*/media/amnesia/*</span> nel lato "
-"destro per aprire il volume nel gestore dei <span "
-"class=\"application\">Files</span> ."
+"Cliccate sul link **/media/amnesia/** nel lato destro per aprire il volume "
+"nel gestore dei <span class=\"application\">Files</span> ."
 
 #. type: Plain text
 #, no-wrap
@@ -568,16 +508,19 @@ msgid "<h2 id=\"eject\">Ejecting a <i>VeraCrypt</i> volume</h2>\n"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid "Choose **Applications**&nbsp;▸ **Files** to open the *Files* browser."
+msgid ""
+"Choose **Apps&nbsp;▸ Accessories&nbsp;▸ Files** to open the *Files* browser."
 msgstr ""
+"Seleziona **App&nbsp;▸ Accessori&nbsp;▸ File** per aprire il navigatore di "
+"*File*."
 
 #. type: Bullet: '1. '
 #, fuzzy
 #| msgid ""
-#| "In the sidebar of the <span class=\"application\">Files</span> browser, "
-#| "click on the <span class=\"bold\">[[!img lib/media-eject.png "
-#| "alt=\"Eject\" class=\"symbolic\" link=\"no\"]]</span> button on the label "
-#| "of the volume corresponding to your partition."
+#| "In the sidebar of the *Files* browser, click on the <span "
+#| "class=\"bold\">[[!img lib/media-eject.png alt=\"Eject\" "
+#| "class=\"symbolic\" link=\"no\"]]</span> button on the label of the volume "
+#| "corresponding to your partition."
 msgid ""
 "In the sidebar of the *Files* browser, click on the [[!img lib/media-"
 "eject.png alt=\"Eject\" class=\"symbolic\" link=\"no\"]] button on the label "
@@ -589,13 +532,63 @@ msgstr ""
 "link=\"no\"]]</span> sull'etichetta del volume corrispondente alla vostra "
 "partizione."
 
+#, fuzzy
+#~| msgid ""
+#~| "To create new *VeraCrypt* volumes, do so\n"
+#~| "outside of Tails. See the step-by-step guides by Security-in-a-Box:\n"
+#~ msgid ""
+#~ "To create new *VeraCrypt* volumes, do so outside of Tails. See the step-"
+#~ "by-step guides by Security-in-a-Box on [VeraCrypt for Windows](https://"
+#~ "securityinabox.org/en/tools/veracrypt/)."
+#~ msgstr ""
+#~ "E' possibile creare nuovi volumi *VeraCrypt*\n"
+#~ "all'infuori di Tails. Seguite la guida passo-passo di Security-in-a-Box:\n"
+
+#, no-wrap
+#~ msgid "[[!img container-icon.png link=\"no\"]]\n"
+#~ msgstr "[[!img container-icon.png link=\"no\"]]\n"
+
+#, no-wrap
+#~ msgid "[[!img partition-icon.png link=\"no\"]]\n"
+#~ msgstr "[[!img partition-icon.png link=\"no\"]]\n"
+
+#~ msgid ""
+#~ "Choose **Applications**&nbsp;▸ **Utilities**&nbsp;▸ **Disks** to start "
+#~ "the *Disks* utility."
+#~ msgstr ""
+#~ "Scegli **Applicazioni**&nbsp;▸ **Utilità**&nbsp;▸ **Dischi** per avviare "
+#~ "l'utilità *Dischi*."
+
+#, no-wrap
+#~ msgid "Introduction to *VeraCrypt*"
+#~ msgstr "Introduzione a *VeraCrypt*"
+
+#, fuzzy
+#~| msgid ""
+#~| "1. Choose\n"
+#~| "   <span class=\"menuchoice\">\n"
+#~| "     **Applications**&nbsp;▸\n"
+#~| "     **Utilities**&nbsp;▸\n"
+#~| "     <span class=\"guisubmenuitem\">Disks</span></span>\n"
+#~| "   to start the *Disks* utility.\n"
+#~ msgid ""
+#~ "Choose <span class=\"menuchoice\">Applications&nbsp;▸ Utilities&nbsp;▸ "
+#~ "Disks</span> to start the *Disks* utility."
+#~ msgstr ""
+#~ "1. Selezionare\n"
+#~ "   <span class=\"menuchoice\">\n"
+#~ "     **Applicazioni**&nbsp;▸\n"
+#~ "     **Utilità**&nbsp;▸\n"
+#~ "     <span class=\"guisubmenuitem\">Dischi</span></span>\n"
+#~ "   per avviare l'applicazione *Dischi*.\n"
+
 #, no-wrap
 #~ msgid "   [[!img unlock-veracrypt-volumes.png link=\"no\" alt=\"\"]]\n"
 #~ msgstr "   [[!img unlock-veracrypt-volumes.png link=\"no\" alt=\"\"]]\n"
 
 #, no-wrap
-#~ msgid "   Click <span class=\"bold\">Unlock</span>.\n"
-#~ msgstr "   Clicca <span class=\"bold\">Sblocca</span>.\n"
+#~ msgid "   Click **Unlock**.\n"
+#~ msgstr "   Clicca **Sblocca**.\n"
 
 #~ msgid ""
 #~ "In the left pane, select the new <span class=\"guilabel\">Loop Device</"
@@ -607,10 +600,10 @@ msgstr ""
 #, no-wrap
 #~ msgid ""
 #~ "   In the right pane, it should have an\n"
-#~ "   <span class=\"guilabel\">Encrypted?</span> label.\n"
+#~ "   **Encrypted?** label.\n"
 #~ msgstr ""
 #~ "   Nel lato destro dovrebbe esserci un'etichetta\n"
-#~ "   <span class=\"guilabel\">Criptato?</span>.\n"
+#~ "   **Criptato?**.\n"
 
 #, no-wrap
 #~ msgid "   [[!img container-locked.png link=\"no\" alt=\"\"]]\n"
@@ -618,12 +611,10 @@ msgstr ""
 
 #~ msgid ""
 #~ "Select the file system that appears below the unlocked volume. It "
-#~ "probably has a <span class=\"guilabel\">FAT</span> or <span "
-#~ "class=\"guilabel\">NTFS</span> content."
+#~ "probably has a **FAT** or <span class=\"guilabel\">NTFS</span> content."
 #~ msgstr ""
 #~ "Selezionate il filesystem che appare sotto il volume sbloccato. "
-#~ "Probabilmente sarà un <span class=\"guilabel\">FAT</span> o un <span "
-#~ "class=\"guilabel\">NTFS</span> ."
+#~ "Probabilmente sarà un **FAT** o un <span class=\"guilabel\">NTFS</span> ."
 
 #, no-wrap
 #~ msgid "Closing a file container"
@@ -633,10 +624,10 @@ msgstr ""
 #~ msgstr "Potete:"
 
 #~ msgid ""
-#~ "In the sidebar of the <span class=\"application\">Files</span> browser, "
-#~ "click on the <span class=\"bold\">[[!img lib/media-eject.png "
-#~ "alt=\"Eject\" class=\"symbolic\" link=\"no\"]]</span> button on the label "
-#~ "of the volume corresponding to your file container."
+#~ "In the sidebar of the *Files* browser, click on the <span "
+#~ "class=\"bold\">[[!img lib/media-eject.png alt=\"Eject\" "
+#~ "class=\"symbolic\" link=\"no\"]]</span> button on the label of the volume "
+#~ "corresponding to your file container."
 #~ msgstr ""
 #~ "Nella barra laterale di navigazione del gestore dei <span "
 #~ "class=\"application\">Files</span>, cliccate sul bottone <span "
@@ -650,15 +641,13 @@ msgstr ""
 #~ msgstr "  [[!img eject-container.png link=\"no\" alt=\"\"]]\n"
 
 #~ msgid ""
-#~ "In <span class=\"application\">Unlock VeraCrypt Volumes</span>, click on "
-#~ "the <span class=\"bold\">[[!img lib/window-close.png class=\"symbolic\" "
-#~ "link=\"no\" alt=\"\"]]</span> button in the line that corresponds to your "
-#~ "file container."
+#~ "In *Unlock VeraCrypt Volumes*, click on the <span class=\"bold\">[[!img "
+#~ "lib/window-close.png class=\"symbolic\" link=\"no\" alt=\"\"]]</span> "
+#~ "button in the line that corresponds to your file container."
 #~ msgstr ""
-#~ "In <span class=\"application\">Sblocca i Volumi VeraCrypt</span>, "
-#~ "cliccate sul bottone <span class=\"bold\">[[!img lib/window-close.png "
-#~ "class=\"symbolic\" link=\"no\" alt=\"\"]]</span> nella linea che "
-#~ "corrisponde al vostro file container."
+#~ "In *Sblocca i Volumi VeraCrypt*, cliccate sul bottone <span "
+#~ "class=\"bold\">[[!img lib/window-close.png class=\"symbolic\" link=\"no\" "
+#~ "alt=\"\"]]</span> nella linea che corrisponde al vostro file container."
 
 #, no-wrap
 #~ msgid "<a id=\"partition-files\"></a>\n"
@@ -669,8 +658,8 @@ msgstr ""
 #~ msgstr "Sbloccare una partizione o drive senza keyfiles"
 
 #~ msgid ""
-#~ "In the list of partitions, click <span class=\"bold\">Unlock</span> in "
-#~ "the line that corresponds to your USB stick or hard disk."
+#~ "In the list of partitions, click **Unlock** in the line that corresponds "
+#~ "to your USB stick or hard disk."
 #~ msgstr ""
 #~ "Nella lista delle partizioni, cliccate <span class=\"bold\">Sblocca</"
 #~ "span> nella linea che corrisponde alla vostra chiavetta USB o al vostro "
@@ -697,36 +686,18 @@ msgstr ""
 #~ msgstr "Chiudere una partizione o drive"
 
 #~ msgid ""
-#~ "In <span class=\"application\">Unlock VeraCrypt Volumes</span>, click on "
-#~ "the <span class=\"bold\">[[!img lib/window-close.png class=\"symbolic\" "
-#~ "link=\"no\" alt=\"\"]]</span> button in the line that corresponds to your "
-#~ "USB stick or hard disk."
+#~ "In *Unlock VeraCrypt Volumes*, click on the <span class=\"bold\">[[!img "
+#~ "lib/window-close.png class=\"symbolic\" link=\"no\" alt=\"\"]]</span> "
+#~ "button in the line that corresponds to your USB stick or hard disk."
 #~ msgstr ""
-#~ "In <span class=\"application\">Sblocca i Volumi VeraCrypt</span>, "
-#~ "cliccate sul bottone <span class=\"bold\">[[!img lib/window-close.png "
-#~ "class=\"symbolic\" link=\"no\" alt=\"\"]]</span> nella linea che "
-#~ "corrisponde alla vostra chiavetta USB o al vostro hard disk."
+#~ "In *Sblocca i Volumi VeraCrypt*, cliccate sul bottone <span "
+#~ "class=\"bold\">[[!img lib/window-close.png class=\"symbolic\" link=\"no\" "
+#~ "alt=\"\"]]</span> nella linea che corrisponde alla vostra chiavetta USB o "
+#~ "al vostro hard disk."
 
 #, no-wrap
 #~ msgid "  [[!img eject-partition.png link=\"no\" alt=\"\"]]\n"
 #~ msgstr "  [[!img eject-partition.png link=\"no\" alt=\"\"]]\n"
-
-#, fuzzy, no-wrap
-#~| msgid ""
-#~| "1. Choose <span class=menuchoice\">\n"
-#~| "     <span class=\"guimenu\">Disks</span>&nbsp;▸\n"
-#~| "     <span class=\"guimenuitem\">Attach Disk Image&hellip;</span></span> from the\n"
-#~| "     top navigation bar.\n"
-#~ msgid ""
-#~ "1. Choose <span class=menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Disks</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Attach Disk Image&hellip;</span></span> from the\n"
-#~ "     top navigation bar.\n"
-#~ msgstr ""
-#~ "1. Selezionare <span class=menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Dischi</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Collega immagine disco</span></span> dalla\n"
-#~ "     barra di navigazione in alto.\n"
 
 #, no-wrap
 #~ msgid "     [[!img disks-menu.png link=\"no\" alt=\"\"]]\n"
@@ -747,10 +718,6 @@ msgstr ""
 #~| msgid "<div class=\"bug\">\n"
 #~ msgid "  <div class=\"bug\">\n"
 #~ msgstr "<div class=\"bug\">\n"
-
-#, no-wrap
-#~ msgid "  </div>\n"
-#~ msgstr "  </div>\n"
 
 #~ msgid ""
 #~ "<p>Due to current limitations in Debian, using a PIM fails in Tails. It\n"

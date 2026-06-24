@@ -95,7 +95,7 @@ class TailsInstallerCreator:
     source = None  # the object representing our live source image
     label = CONFIG["branding"]["partition_label"]  # if one doesn't exist
     fstype = None  # the format of our usb stick
-    overlay = 0  # size in mb of our persisten overlay
+    overlay = 0  # size in mb of our persistent overlay
     dest = None  # the mount point of of our selected drive
     uuid = None  # the uuid of our selected drive
     output = StringIO()  # log subprocess output in case of errors
@@ -195,9 +195,9 @@ class TailsInstallerCreator:
     @retry
     def _get_udisks_object_data(
         self, obj: UDisks.Object, force_partitions=False
-    ) -> Optional[dict]:
+    ) -> dict | None:
         """
-        Returns a dictionarty containing our own description of a udisk object
+        Returns a dictionary containing our own description of a udisk object
         """
         block = obj.props.block
         self.log.debug("looking at %s", obj.get_object_path())
@@ -233,6 +233,7 @@ class TailsInstallerCreator:
             "is_device_big_enough_for_upgrade": True,
             "is_device_big_enough_for_reinstall": True,
             "removable": drive.props.removable,
+            "read_only": getattr(block.props, "read_only", False),
         }
 
         # Check non-removable drives
@@ -853,7 +854,7 @@ class TailsInstallerCreator:
         return system_partition
 
     @retry
-    def partition_device(self) -> Optional[str]:
+    def partition_device(self) -> str | None:
         """
         returns a UDI representing the new partition
         """
@@ -1092,7 +1093,7 @@ class TailsInstallerCreator:
             cancellable=None,
         )
 
-    def get_free_bytes(self, device=None):
+    def get_free_bytes(self, device=None) -> int | None:
         """Return the number of available bytes on our device"""
         device = device and device or self.dest
         if device is None:
@@ -1198,7 +1199,7 @@ class TailsInstallerCreator:
         More details on this can be found here:
             http://syslinux.zytor.com/doc/usbkey.txt
         """
-        self.log.info("Initializing %s in a zip-like fashon" % self._drive)
+        self.log.info("Initializing %s in a zip-like fashion" % self._drive)
         heads = 64
         cylinders = 32
         self.popen(

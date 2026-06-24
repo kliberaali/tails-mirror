@@ -39,7 +39,7 @@ This verification technique uses the OpenPGP Web of Trust and the
 certification made by official Debian developers on the Tails signing
 key.
 
-1. Import the Tails signing key in your <span class="application">GnuPG</span> keyring:
+1. Import the Tails signing key in your *GnuPG* keyring:
 
    <p class="command">wget https://tails.net/tails-signing.key</p>
 
@@ -137,7 +137,13 @@ using the Tails signing key.
 
 1. Plug in the USB stick on which you want to install Tails.
 
-   <div class="caution"><p>All the data on this USB stick will be lost.</p></div>
+   <div class="caution">
+
+   <p>All the data on this USB stick will be lost.</p>
+
+   <p>Some data might still be recovered using advanced forensics tools.</p>
+
+   </div>
 
 1. Execute again the same command:
 
@@ -154,14 +160,15 @@ using the Tails signing key.
    `/dev/sdb`. Yours might be different.
 
    <div class="caution">
-   <p>If you are unsure about the device name, you should stop proceeding or
-   <strong>you risk overwriting any hard disk on the system</strong>.</p>
+
+   <p>You might overwrite any hard disk on the computer.</p>
+
+   <p>If you are not sure about the device, stop proceeding.</p>
+
    </div>
 
 1. Execute the following commands to copy the USB image that you
-   downloaded earlier to the USB stick.
-
-   Replace:
+   downloaded earlier to the USB stick. Replace:
 
    - <span class="command-placeholder">tails.img</span> with the path to the USB image
 
@@ -181,7 +188,7 @@ using the Tails signing key.
    <p>If you get a <code>Permission denied</code> error, try
    adding <code>sudo</code> at the beginning of the command:</p>
 
-   <p class="command-example">sudo dd if=<span class="command-placeholder">tails.img</span> of=<span class="command-placeholder">device</span> bs=16M oflag=direct status=progress</p>
+   <p class="command-template">sudo dd if=<span class="command-placeholder">tails.img</span> of=<span class="command-placeholder">device</span> bs=16M oflag=direct status=progress</p>
 
    </div>
 

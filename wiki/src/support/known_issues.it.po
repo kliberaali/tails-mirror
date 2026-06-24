@@ -7,16 +7,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-12-04 10:33+0000\n"
-"Last-Translator: _ignifugo <ignifugo@insicuri.net>\n"
+"POT-Creation-Date: 2026-04-07 22:25+0000\n"
+"PO-Revision-Date: 2026-03-14 15:42+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: ita <transitails@inventati.org>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -24,13 +24,10 @@ msgid "[[!meta title=\"Known issues\"]]\n"
 msgstr "[[!meta title=\"Problemi noti\"]]\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- To learn what you can do with Tails, refer to our [[documentation|doc]]."
 msgid ""
 "To learn what you can do with Tails, refer to our [[documentation|doc]]."
 msgstr ""
-"- Per conoscere quello che puoi fare con Tails, consulta la nostra "
+"Per conoscere quello che puoi fare con Tails, consulta la nostra "
 "[[documentazione|doc]]."
 
 #. type: Bullet: '- '
@@ -76,9 +73,13 @@ msgstr ""
 "In questa sezione sono elencati i problemi noti con l'hardware specifico."
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "Tails does not start at all on Mac models that use the Apple M1 chip and "
+#| "on many other Mac models."
 msgid ""
-"Tails does not start at all on Mac models that use the Apple M1 chip and on "
-"many other Mac models."
+"Tails does not start at all on Mac models that use the Apple chips (M1, M2, "
+"and so on) and on many other Mac models."
 msgstr ""
 "Tails non si avvia in nessun modo sui modelli Mac che utilizzano il chip "
 "Apple M1 e su molti altri modelli Mac."
@@ -320,7 +321,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "<p class=\"code\">soft lockup - CPU#<span class=\"command-placeholder\">N</span> stuck for <span class=\"command-placeholder\">N</span>s</p>\n"
-msgstr ""
+msgstr "<p class=\"code\">soft lockup - CPU#<span class=\"command-placeholder\">N</span> stuck for <span class=\"command-placeholder\">N</span>s</p>\n"
 
 #. type: Plain text
 msgid ""
@@ -372,19 +373,6 @@ msgstr ""
 msgid ""
 "<p class=\"code\">\n"
 "Verifying shim SBAT data failed: Security Policy Violation<br>\n"
-"Something has gone seriously wrong: SBAT self-check failed: Security Policy Violation\n"
-"</p>\n"
-msgstr ""
-
-#. type: Plain text
-msgid "Or"
-msgstr ""
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"<p class=\"code\">\n"
-"Verifiying shim SBAT data failed: Security Policy Violation<br>\n"
 "Something has gone seriously wrong: SBAT self-check failed: Security Policy Violation\n"
 "</p>\n"
 msgstr ""
@@ -463,9 +451,7 @@ msgid "To know the model of your Wi-Fi interface:"
 msgstr ""
 
 #. type: Bullet: '1. '
-msgid ""
-"Open <span class=\"application\">Terminal</span> and execute the following "
-"command:"
+msgid "Open a *Console* and execute the following command."
 msgstr ""
 
 #. type: Plain text
@@ -701,10 +687,9 @@ msgid "Browser fingerprint"
 msgstr ""
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"There are known differences between the fingerprints of <span\n"
-"class=\"application\">Tor Browser</span> inside and outside of Tails:\n"
+"There are known differences between the fingerprints of *Tor Browser* inside "
+"and outside of Tails:"
 msgstr ""
 
 #. type: Plain text
@@ -979,8 +964,8 @@ msgstr ""
 
 #. type: Plain text
 msgid ""
-"Tails doesn't erase the [[!wikipedia Video_RAM_(dual-ported_DRAM) "
-"desc=\"video memory\"]]."
+"Tails doesn't erase the [[!wikipedia Video_random-access_memory desc=\"video "
+"memory\"]]."
 msgstr ""
 
 #. type: Plain text

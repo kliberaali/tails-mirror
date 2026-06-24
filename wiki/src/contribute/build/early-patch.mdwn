@@ -120,6 +120,8 @@ Examples of useful packages to drop in here are:
      `config/chroot_local-includes/etc/dconf`.
    - Re-runs `config/chroot_local-hooks/52-update-systemd-units`
      if it has changed.
+   - Reloads `polkit.service` if there are changes to
+     `config/chroot_local-includes/etc/polkit-1/rules.d`.
    - Applies changes to `.in` files to the files they are input for
      (e.g. you can hack on `.ui.in` files and the changes will be
      applied to the `.ui` file).
@@ -137,7 +139,7 @@ Examples of useful packages to drop in here are:
   - Most bind-mounted files will be owned by root inside Tails, which
     can cause issues for files that need a specific owner (like
     `/etc/tor/torrc`). The only exception to this are files under
-    `/home/amensia` which will be owned by the `amnesia` user.
+    `/home/amnesia` which will be owned by the `amnesia` user.
   - Writing to the bind-mounted files from inside Tails requires that
     you grant write permissions to the source file in your Git
     checkout to the libvirt-qemu user.
@@ -150,6 +152,14 @@ Examples of useful packages to drop in here are:
 * The special treatment of `.in` files doesn't work for _all_ kinds of
   `.in` files. As an example `.desktop.in` files do not work properly
   because the translatable keys are prefixed with an `_`.
+
+### 04-try-generate-sudoers
+
+Run `generate-sudoers` again. This allows the developer to edit files in
+`config/chroot_local-includes/etc/generate-sudoers.d/` and see the result in action.
+
+**Note:** generate-sudoers relies on packages that are not available in Tails runtime.
+For this hook to succeed, you need to have those packages in `config/patch/packages/TAILS-SUITE`
 
 ### 05-bind-rw-includes
 

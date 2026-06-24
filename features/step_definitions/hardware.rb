@@ -82,15 +82,14 @@ end
 Then /^I am recommended to migrate to a new USB stick due to partitioning errors$/ do
   warning = Dogtail::Application.new('zenity').dialog('Partitioning Error')
   assert_not_nil(
-    warning.children(roleName: 'label')
-           .last
+    warning.children(roleName: 'label')[1]
            .text['We recommend that you create a backup of your Tails']
   )
 end
 
 Then /^I am recommended to reinstall Tails due to partitioning errors$/ do
   warning = Dogtail::Application.new('zenity').dialog('Partitioning Error')
-  text = warning.children(roleName: 'label').last.text
+  text = warning.children(roleName: 'label')[1].text
   assert_include(text, 'Creation of Persistent Storage has been disabled')
   assert_include(text, 'We recommend that you reinstall Tails')
 end
@@ -103,7 +102,7 @@ end
 
 Then /^the Greeter forbids starting Tails$/ do
   assert_false(
-    greeter.child('Start Tails', roleName: 'push button').sensitive?
+    greeter.child('Start Tails', roleName: 'button').sensitive?
   )
 end
 
@@ -132,4 +131,28 @@ Then /^Tails detected partitioning error (.*)$/ do |expected_reason|
     '/var/lib/live/config/tails.disk-partitioning-errors'
   ).chomp
   assert_equal(expected_reason, actual_reason)
+end
+
+Given /^I simulate a computer with (old|new) UEFI CA$/ do |ca|
+  old = "46def63b5c Microsoft Corporation UEFI CA 2011\n"
+  new = "b5eeb4a670 Microsoft UEFI CA 2023\n"
+  content = if ca == 'old'
+              old
+            else
+              old + new
+            end
+  $vm.file_overwrite('/etc/fake-mokutil.conf', content)
+  $vm.file_overwrite('/usr/bin/mokutil', [
+                       '#!/bin/sh',
+                       'until test -f /tails-uefi-ca-notify-run; do sleep 1; done',
+                       'cat /etc/fake-mokutil.conf',
+                     ])
+end
+
+Given /^I unblock tails-uefi-ca-notify$/ do
+  # Since the main "output" of tails-uefi-ca-notify is to show a notification,
+  # and in the automated test suite we're competing with multiple notifications,
+  # we make the script "hang" until this file is created, which we'll only do after we
+  # cleared previous notifications.
+  $vm.execute('touch /tails-uefi-ca-notify-run')
 end

@@ -6,13 +6,15 @@
 # Ephraim Raj <ephraimraj11299@gmail.com>, 2016
 # Morpheus Aurelius, 2022
 # Khaleel Jageer <jskcse4@gmail.com>, 2014
+# தமிழ்நேரம் <anishprabu.t@gmail.com>, 2025.
+# emma peel <emma.peel@riseup.net>, 2025.
 msgid ""
 msgstr ""
 "Project-Id-Version: Tor Project\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-28 10:55+0200\n"
-"PO-Revision-Date: 2025-03-31 20:55+0000\n"
-"Last-Translator: emma peel <emma.peel@riseup.net>\n"
+"POT-Creation-Date: 2026-06-17 11:02+0200\n"
+"PO-Revision-Date: 2026-04-03 09:12+0000\n"
+"Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Tamil <https://hosted.weblate.org/projects/tor/tails-gui/ta/"
 ">\n"
 "Language: ta\n"
@@ -20,9 +22,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.11-dev\n"
+"X-Generator: Weblate 5.17-dev\n"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:209
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:242
 #, python-brace-format
 msgid ""
 "{details} Please check your list of additional software or read the system "
@@ -31,7 +33,7 @@ msgstr ""
 "{details} தயவாய் தங்கள் கூடுதல் மென்பொருள் பட்டியலை சரிபார்க்கவும் அல்லது சிக்கலைப் "
 "புரிந்து கொள்ள ஒருங்கிய பதிகையைப் படியுங்கள்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:216
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:249
 msgid ""
 "Please check your list of additional software or read the system log to "
 "understand the problem."
@@ -39,43 +41,55 @@ msgstr ""
 "உங்கள் கூடுதல் மென்பொருளின் பட்டியலைச் சரிபார்க்கவும் அல்லது சிக்கலைப் புரிந்துகொள்ள கணினி "
 "பதிவைப் படிக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:222
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:255
 msgid "Show Log"
 msgstr "பதிவை காட்டு"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:222
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/additional_software.py:255
 msgid "Configure"
 msgstr "கட்டமைக்க"
 
-#. Translators: Don't translate {packages}, it's a placeholder and will
-#. be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:45
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:76
+#: config/chroot_local-includes/usr/local/lib/change-apps-menu-name:25
+#, fuzzy
+msgid "Password Manager"
+msgstr "கடவுச்சொல்"
+
+#: config/chroot_local-includes/usr/local/lib/change-apps-menu-name:26
+#, fuzzy
+msgid "password"
+msgstr "கடவுச்சொல்"
+
+#: config/chroot_local-includes/usr/local/lib/change-apps-menu-name:26
+msgid "password-manager"
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:57
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:95
 #, python-brace-format
 msgid "Add {packages} to your additional software?"
 msgstr "உங்கள் கூடுதல் மென்பொருளில் {packages} சேர்க்கவா?"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:47
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:61
 msgid ""
 "To install it automatically from your persistent storage when starting Tails."
 msgstr "வால்களைத் தொடங்கும்போது உங்கள் தொடர்ச்சியான சேமிப்பகத்திலிருந்து தானாக அதை நிறுவ."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:49
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:64
 msgid "Install Every Time"
 msgstr "ஒவ்வொரு முறையும் நிறுவவும்"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:50
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:82
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:65
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:104
 msgid "Install Only Once"
 msgstr "ஒரு முறை மட்டுமே நிறுவவும்"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:57
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:88
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:172
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:74
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:112
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:206
 msgid "The configuration of your additional software failed."
 msgstr "உங்கள் கூடுதல் மென்பொருளின் உள்ளமைவு தோல்வியடைந்தது."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:78
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:99
 msgid ""
 "To install it automatically when starting Tails, you can create a Persistent "
 "Storage and activate the <b>Additional Software</b> feature."
@@ -83,74 +97,71 @@ msgstr ""
 "வால்களைத் தொடங்கும்போது அதை தானாக நிறுவ, நீங்கள் ஒரு தொடர்ச்சியான சேமிப்பிடத்தை "
 "உருவாக்கி <b> கூடுதல் மென்பொருள் </b> அம்சத்தை செயல்படுத்தலாம்."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:81
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:270
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:289
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:103
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:312
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:331
 msgid "Create Persistent Storage"
 msgstr "தொடர்ச்சியான சேமிப்பிடத்தை உருவாக்கவும்"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:90
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:113
 msgid "Creating your Persistent Storage failed."
 msgstr "உங்கள் தொடர்ச்சியான சேமிப்பிடத்தை உருவாக்குவது தோல்வியடைந்தது."
 
-#. Translators: Don't translate {packages}, it's a placeholder and
-#. will be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:99
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:124
 #, python-brace-format
 msgid "You could install {packages} automatically when starting Tails"
 msgstr "வால்களைத் தொடங்கும்போது தானாகவே {packages} நிறுவலாம்"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:102
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:126
 msgid "To do so, you need to run Tails from a USB stick."
 msgstr "அவ்வாறு செய்ய, நீங்கள் ஒரு யூ.எச்.பி குச்சியிலிருந்து வால்களை இயக்க வேண்டும்."
 
-#. Translators: Don't translate {packages}, it's a placeholder and will be
-#. replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:159
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:190
 #, python-brace-format
 msgid "Remove {packages} from your additional software?"
 msgstr "உங்கள் கூடுதல் மென்பொருளிலிருந்து {packages} அகற்றவா?"
 
 #. Translators: Don't translate {packages}, it's a placeholder
 #. and will be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:163
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:195
 #, python-brace-format
 msgid "This will stop installing {packages} automatically."
 msgstr "இது {packages} தானாக நிறுவுவதை நிறுத்திவிடும்."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:165
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:198
 #: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:188
 msgid "Remove"
 msgstr "நீக்கு"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:166
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:199
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/add_settings_dialog.py:40
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:178
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:483
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:834
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:728
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:119
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:376
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:185
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:199
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:525
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:945
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:744
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:128
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:378
 msgid "Cancel"
 msgstr "ரத்துசெய்"
 
 #. Translators: Don't translate {beginning} or {last}, they are
 #. placeholders and will be replaced.
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:186
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:219
 #, python-brace-format
 msgid "{beginning} and {last}"
 msgstr "{beginning} மற்றும் {last}"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:187
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-handle-package-changes:220
 msgid ", "
-msgstr ", "
+msgstr "அருவடிக்கு "
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:37
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:45
 msgid "The check for upgrades of your additional software failed"
 msgstr "உங்கள் கூடுதல் மென்பொருளின் மேம்படுத்தலுக்கான சோதனை தோல்வியடைந்தது"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:39
 #: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:47
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:59
 msgid ""
 "Please check your network connection, restart Tails, or read the system log "
 "to understand the problem."
@@ -158,29 +169,29 @@ msgstr ""
 "உங்கள் பிணைய இணைப்பை சரிபார்க்கவும், வால்களை மறுதொடக்கம் செய்யவும் அல்லது சிக்கலைப் "
 "புரிந்துகொள்ள கணினி பதிவைப் படிக்கவும்."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:46
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:57
 msgid "The upgrade of your additional software failed"
 msgstr "உங்கள் கூடுதல் மென்பொருளின் மேம்படுத்தல் தோல்வியடைந்தது"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:111
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:127
 msgid "Installing your additional software from persistent storage..."
 msgstr "தொடர்ச்சியான சேமிப்பகத்திலிருந்து உங்கள் கூடுதல் மென்பொருளை நிறுவுதல் ..."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:113
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:128
 msgid "This can take several minutes."
 msgstr "இதற்கு பல நிமிடங்கள் ஆகலாம்."
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:126
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:146
 msgid "The installation of your additional software failed"
 msgstr "உங்கள் கூடுதல் மென்பொருளின் நிறுவல் தோல்வியடைந்தது"
 
-#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:142
+#: config/chroot_local-includes/usr/local/lib/additional-software/asp-install:161
 msgid "Additional software installed successfully"
 msgstr "கூடுதல் மென்பொருள் வெற்றிகரமாக நிறுவப்பட்டுள்ளது"
 
 #: config/chroot_local-includes/usr/share/tails/additional-software/configuration-window.ui:8
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.AdditionalSoftware.desktop.in.h:1
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:646
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:648
 msgid "Additional Software"
 msgstr "கூடுதல் மென்பொருட்கள்"
 
@@ -215,8 +226,7 @@ msgstr ""
 msgid "_Create persistent storage"
 msgstr "_ஒரேநிலை சேமிப்பகத்தை உருவாக்கு"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:69
-#, fuzzy
+#: config/chroot_local-includes/usr/local/bin/electrum:62
 msgid ""
 "Tails needs donations to keep everybody free and safe online.\n"
 "\n"
@@ -226,41 +236,42 @@ msgstr ""
 "அனைவரையும் இலவசமாகவும் பாதுகாப்பாகவும் ஆன்லைனில் வைத்திருக்க வால்களுக்கு நன்கொடைகள் "
 "தேவை.\n"
 "\n"
-" கண்காணிப்பு மற்றும் தணிக்கைக்கு எதிரான எங்கள் போராட்டத்திற்கு ஒவ்வொரு பிட்டும் "
-"உதவுகிறது!\n"
+"கண்காணிப்பு மற்றும் தணிக்கைக்கு எதிரான எங்கள் போராட்டத்திற்கு ஒவ்வொரு பிட்டும் உதவுகிறது!\n"
 "\n"
-" <a href = \"கோப்பு: ///usr/share/doc/tails/website/"
-"donate.en.html#expenses\"> எங்கள் பணத்தை எவ்வாறு செலவிடுகிறோம். </a>"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:79
+#: config/chroot_local-includes/usr/local/bin/electrum:72
+#, fuzzy
 msgid ""
 "Tails protects your wallet.\n"
 "\n"
 "Help us keep your bitcoins safe!\n"
 "\n"
 msgstr ""
+"ஓடுகள் உங்கள் பணப்பையை பாதுகாக்கின்றன. \n"
+"உங்கள் பிட்காயினைப் பாதுகாப்பாக வைத்திருக்க எங்களுக்கு உதவுங்கள்!\n"
+"\n"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:156
+#: config/chroot_local-includes/usr/local/bin/electrum:140
 msgid "Donate Now"
 msgstr "இப்போதே நன்கொடையளியுங்கள்"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:158
+#: config/chroot_local-includes/usr/local/bin/electrum:142
 msgid "Later"
 msgstr "பிறகு"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:173
+#: config/chroot_local-includes/usr/local/bin/electrum:156
 msgid "Opening Electrum with our donation address..."
 msgstr "எங்கள் நன்கொடை முகவரியுடன் மின்முனை திறத்தல் ..."
 
-#: config/chroot_local-includes/usr/local/bin/electrum:174
+#: config/chroot_local-includes/usr/local/bin/electrum:157
 msgid "Thank you for making the Internet a safer place!"
 msgstr "இணையத்தை பாதுகாப்பான இடமாக மாற்றியதற்கு நன்றி!"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:208
+#: config/chroot_local-includes/usr/local/bin/electrum:191
 msgid "Persistence is disabled for Electrum"
 msgstr "ஒரேநிலை Electrum இற்கு முடக்கப்பட்டுள்ளது"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:210
+#: config/chroot_local-includes/usr/local/bin/electrum:193
 msgid ""
 "When you reboot Tails, all of Electrum's data will be lost, including your "
 "Bitcoin wallet.\n"
@@ -272,15 +283,15 @@ msgstr ""
 " எலக்ட்ரம் அதன் விடாமுயற்சி நற்பொருத்தம் செயல்படுத்தப்படும்போது மட்டுமே இயக்க "
 "பரிந்துரைக்கப்படுகிறது."
 
-#: config/chroot_local-includes/usr/local/bin/electrum:212
+#: config/chroot_local-includes/usr/local/bin/electrum:195
 msgid "Do you want to start Electrum anyway?"
 msgstr "நீங்கள் எப்படியும் எலக்ட்ரம் தொடங்க விரும்புகிறீர்களா?"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:218
+#: config/chroot_local-includes/usr/local/bin/electrum:201
 msgid "_Launch"
 msgstr "_இயக்கு"
 
-#: config/chroot_local-includes/usr/local/bin/electrum:219
+#: config/chroot_local-includes/usr/local/bin/electrum:202
 msgid "_Exit"
 msgstr "_வெளியேறு"
 
@@ -341,30 +352,32 @@ msgstr[1] "{count} கள்"
 #. Translators: don't translate {time}, {downloaded}, {size}
 #. and {speed}, they are placeholders and will be replaced.
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/DownloadProgress.pm:139
-#, fuzzy, perl-brace-format
+#, perl-brace-format
 msgid "#{time} left — {downloaded} of {size} ({speed}/sec)\n"
-msgstr "#{time} இடது - {downloaded} ({size}/நொடி) பதிவிறக்கம் செய்யப்பட்டுள்ளது\n"
+msgstr ""
+"#{time} மீதம் - {downloaded} இதில் {size} ({speed}/நொடி) பதிவிறக்கம் "
+"செய்யப்பட்டுள்ளது\n"
 
 #. Translators: KB is the short form for kilobyte
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Role/FormatByte.pm:32
 msgid "KB"
-msgstr "KB"
+msgstr "கே.பி."
 
 #. Translators: MB is the short form for megabyte
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Role/FormatByte.pm:34
 msgid "MB"
-msgstr "MB"
+msgstr "எம்பி"
 
 #. Translators: GB is the short form for gigabyte
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Role/FormatByte.pm:36
 msgid "GB"
-msgstr "GB"
+msgstr "சிபி"
 
 #: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Role/FormatByte.pm:42
 msgid "bytes"
 msgstr "எண்ணுன்மிகள்"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:296
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:295
 #, fuzzy
 msgid ""
 "<b>An error occurred while updating the signing key.</b>\\n\\n<b>This "
@@ -373,20 +386,17 @@ msgid ""
 "persists, try doing a manual upgrade."
 msgstr ""
 "<b> கையொப்பமிடும் விசையைப் புதுப்பிக்கும்போது பிழை ஏற்பட்டது. </b> \\ n \\ n <b> இது "
-"எங்கள் வலைத்தளத்திலிருந்து மேம்படுத்தல் கிடைக்குமா என்பதை தீர்மானிப்பதைத் தடுக்கிறது. மீண்டும் "
-"மேம்படுத்த முயற்சிக்க. \\ n \\ nif சிக்கல் தொடர்ந்தது, கோப்புக்குச் செல்லவும்: ///usr/"
-"share/doc/tails/website/doc/upgrade/error/check.en.html"
+"எங்கள் வலைத்தளத்திலிருந்து மேம்படுத்தல் கிடைக்குமா என்பதை தீர்மானிப்பதைத் தடுக்கிறது."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:310
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:309
 msgid "Error while downloading the signing key"
 msgstr "கையொப்பமிடும் விசையைப் பதிவிறக்கும் போது பிழை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:343
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:342
 msgid "Error while checking for upgrades"
 msgstr "மேம்படுத்தல் சோதனையில் பிழை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:345
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:344
 msgid ""
 "<b>Could not determine whether an upgrade is available from our website.</"
 "b>\n"
@@ -396,60 +406,58 @@ msgid ""
 "If the problem persists, try doing a manual upgrade."
 msgstr ""
 "<b> எங்கள் வலைத்தளத்திலிருந்து மேம்படுத்தல் கிடைக்குமா என்பதை தீர்மானிக்க முடியவில்லை. </"
-"b>\n"
+"b> \n"
 "\n"
-" உங்கள் பிணைய இணைப்பைச் சரிபார்த்து, மீண்டும் மேம்படுத்த முயற்சிக்க வால்களை மறுதொடக்கம் "
-"செய்யுங்கள்.\n"
+"உங்கள் பிணைய இணைப்பை சரிபார்த்து வால்களை மறுதொடக்கம் செய்யுங்கள். \n"
 "\n"
-" சிக்கல் தொடர்ந்தால், கோப்புக்குச் செல்லவும்: ///usr/share/doc/tails/website/doc/"
-"upgrade/error/check.en.html"
+"சிக்கல் தொடர்ந்தால், கையேடு மேம்படுத்தலை செய்ய முயற்சிக்கவும்."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:360
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:359
 msgid "no automatic upgrade is available from our website for this version"
 msgstr ""
 "இந்த பதிப்பிற்காக எங்கள் வலைத்தளத்திலிருந்து தானியங்கி மேம்படுத்தல் எதுவும் கிடைக்கவில்லை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:366
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:365
 msgid "your device was not created using a USB image or Tails Cloner"
 msgstr "உங்கள் சாதனம் யூ.எச்.பி படம் அல்லது வால் குளோனரைப் பயன்படுத்தி உருவாக்கப்படவில்லை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:371
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:370
 msgid "Tails was started from a DVD or a read-only device"
 msgstr "டிவிடி அல்லது படிக்க மட்டும் சாதனத்திலிருந்து வால்கள் தொடங்கப்பட்டன"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:376
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:375
 msgid "there is not enough free space on the Tails system partition"
 msgstr "வால்கள் அமைப்பு பகிர்வில் போதுமான இலவச இடம் இல்லை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:381
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:380
 msgid "not enough memory is available on this system"
 msgstr "இந்த அமைப்பில் போதுமான நினைவகம் கிடைக்கவில்லை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:386
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:385
 #, perl-brace-format
 msgid "No explanation available for reason '{reason}'."
 msgstr "காரணத்திற்காக எந்த விளக்கமும் கிடைக்கவில்லை '{reason}'."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:409
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:408
 msgid "The system is up-to-date"
 msgstr "கணினி புதுப்பித்த நிலையில் உள்ளது"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:412
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:411
 msgid ""
 "You are currently running the latest version. There is no upgrade "
 "available.\n"
 msgstr ""
+"நீங்கள் தற்போது அண்மைக் கால பதிப்பை இயக்குகிறீர்கள். மேம்படுத்தல் எதுவும் கிடைக்கவில்லை.\n"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:415
-#, fuzzy
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:414
 msgid "Tails is up to date"
-msgstr "கணினி புதுப்பித்த நிலையில் உள்ளது"
+msgstr "வால்கள் புதுப்பித்த நிலையில் உள்ளன"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:421
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:420
 msgid "This version of Tails is outdated, and may have security issues."
 msgstr "வால்களின் இந்த பதிப்பு காலாவதியானது, மேலும் பாதுகாப்பு சிக்கல்கள் இருக்கலாம்."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:451
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:450
 #, perl-brace-format
 msgid ""
 "The available incremental upgrade requires {space_needed} of free space on "
@@ -458,7 +466,7 @@ msgstr ""
 "கிடைக்கக்கூடிய அதிகரிக்கும் மேம்படுத்தலுக்கு வால்கள் கணினி பகிர்வில் இலவச இடத்தின் "
 "{space_needed} தேவைப்படுகிறது, ஆனால் {free_space} மட்டுமே கிடைக்கிறது."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:463
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:462
 #, perl-brace-format
 msgid ""
 "The available incremental upgrade requires {memory_needed} of free memory, "
@@ -467,20 +475,20 @@ msgstr ""
 "கிடைக்கக்கூடிய அதிகரிக்கும் மேம்படுத்தலுக்கு இலவச நினைவகத்தின் {memory_needed} "
 "தேவைப்படுகிறது, ஆனால் {free_memory} மட்டுமே கிடைக்கிறது."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:474
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:473
 msgid ""
-"An error ocurred while detecting available upgrades.\n"
+"An error occurred while detecting available upgrades.\n"
 "This should not happen. Please report a bug."
 msgstr ""
-"கிடைக்கக்கூடிய மேம்படுத்தல்களைக் கண்டறியும் போது பிழை ஏற்பட்டது.\n"
-" இது நடக்கக்கூடாது. ஒரு பிழையைப் புகாரளிக்கவும்."
+"கிடைக்கக்கூடிய மேம்படுத்தல்களைக் கண்டறியும் போது பிழை ஏற்பட்டது. \n"
+"இது நடக்கக்கூடாது. ஒரு பிழையைப் புகாரளிக்கவும்."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:477
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:496
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:476
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:495
 msgid "Error while detecting available upgrades"
 msgstr "கிடைக்கக்கூடிய மேம்படுத்தல்களைக் கண்டறியும் போது பிழை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:492
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:491
 msgid ""
 "An incremental upgrade is available, but no full upgrade is.\n"
 "This should not happen. Please report a bug."
@@ -488,7 +496,7 @@ msgstr ""
 "அதிகரிக்கும் மேம்படுத்தல் கிடைக்கிறது, ஆனால் முழு மேம்படுத்தல் இல்லை.\n"
 " இது நடக்கக்கூடாது. ஒரு பிழையைப் புகாரளிக்கவும்."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:505
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:504
 #, perl-brace-format
 msgid ""
 "<b>You should upgrade to {name} {version}.</b>\n"
@@ -515,19 +523,19 @@ msgstr ""
 "\n"
 " இப்போது மேம்படுத்த விரும்புகிறீர்களா?"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:518
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:517
 msgid "Upgrade available"
 msgstr "மேம்படுத்தல் கிடைக்கிறது"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:519
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:518
 msgid "Upgrade now"
 msgstr "இப்போது மேம்படுத்து"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:520
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:519
 msgid "Upgrade later"
 msgstr "பின்னர் மேம்படுத்த"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:528
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:527
 #, fuzzy, perl-brace-format
 msgid ""
 "<b>You should do a manual upgrade to the latest version of {name}.</b>\n"
@@ -540,43 +548,41 @@ msgid ""
 "To learn how to do a manual upgrade, go to {manual_upgrade_url}"
 msgstr ""
 "<b> {பெயரின் அண்மைக் கால பதிப்பிற்கு நீங்கள் ஒரு கையேடு மேம்படுத்தலை செய்ய வேண்டும். </"
-"b>\n"
+"b> \n"
 "\n"
-" இந்த புதிய பதிப்பைப் பற்றிய கூடுதல் தகவலுக்கு, {name} க்குச் செல்லவும்\n"
+"இந்த புதிய பதிப்பைப் பற்றிய கூடுதல் தகவலுக்கு, {name} க்குச் செல்லவும் \n"
 "\n"
-" இந்த புதிய பதிப்பிற்கு உங்கள் வால்களை தானாக மேம்படுத்துவது சாத்தியமில்லை: "
-"{details_url}.\n"
+"இந்த புதிய பதிப்பிற்கு உங்கள் வால்களை தானாக மேம்படுத்துவது சாத்தியமில்லை: "
+"{details_url}. \n"
 "\n"
-" கையேடு மேம்படுத்தலை எவ்வாறு செய்வது என்பதை அறிய, {explanation} க்குச் செல்லவும்"
+"கையேடு மேம்படுத்தலை எவ்வாறு செய்வது என்பதை அறிய, {explanation} க்குச் செல்லவும்"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:538
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:537
 msgid "New version available"
 msgstr "புதிய பதிப்பு கிடைக்கும்"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:619
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:618
 msgid "Downloading upgrade"
 msgstr "மேம்படுத்தல் பதிவிறக்குதல்"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:621
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:620
 #, perl-brace-format
 msgid "Downloading the upgrade to {name} {version}..."
 msgstr "மேம்படுத்தலை {name} {version} க்கு பதிவிறக்குகிறது ..."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:712
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:711
 #, fuzzy
 msgid ""
 "<b>The upgrade could not be downloaded.</b>\\n\\nCheck your network "
 "connection, and restart Tails to try upgrading again."
-msgstr ""
-"<b> மேம்படுத்தலை பதிவிறக்கம் செய்ய முடியவில்லை. /tails/website/doc/upgrade/error/"
-"download.en.html"
+msgstr "<b> மேம்படுத்தலை பதிவிறக்கம் செய்ய முடியவில்லை."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:715
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:730
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:714
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:729
 msgid "Error while downloading the upgrade"
 msgstr "மேம்படுத்தலைப் பதிவிறக்கும் போது பிழை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:725
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:724
 #, perl-brace-format
 msgid ""
 "Output file '{output_file}' does not exist, but tails-iuk-get-target-file "
@@ -585,15 +591,15 @@ msgstr ""
 "வெளியீட்டு கோப்பு '{output_file}' இல்லை, ஆனால் வால்கள்-iuk-get-target-கோப்பு "
 "குற்றச்சாட்டு செய்யவில்லை. ஒரு பிழையைப் புகாரளிக்கவும்."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:741
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:740
 msgid "Error while creating temporary downloading directory"
 msgstr "தற்காலிக பதிவிறக்க கோப்பகத்தை உருவாக்கும் போது பிழை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:744
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:743
 msgid "Failed to create temporary download directory"
 msgstr "தற்காலிக பதிவிறக்க கோப்பகத்தை உருவாக்குவதில் தோல்வி"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:756
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:755
 msgid ""
 "The upgrade was successfully downloaded.\n"
 "\n"
@@ -607,15 +613,15 @@ msgstr ""
 "\n"
 " தயவுசெய்து உங்கள் வேலையைச் சேமித்து மற்ற எல்லா பயன்பாடுகளையும் மூடு."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:761
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:760
 msgid "Upgrade successfully downloaded"
 msgstr "வெற்றிகரமாக பதிவிறக்கம் செய்யப்பட்ட மேம்படுத்தவும்"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:762
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:761
 msgid "Apply upgrade"
 msgstr "மேம்படுத்தலைப் பயன்படுத்துங்கள்"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:769
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:768
 msgid ""
 "<b>Your Tails device was successfully upgraded.</b>\n"
 "\n"
@@ -631,47 +637,47 @@ msgstr ""
 "\n"
 " நீங்கள் இப்போது மறுதொடக்கம் செய்ய விரும்புகிறீர்களா?"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:774
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:773
 msgid "Restart Tails"
 msgstr "Tails மறுதொடக்கு"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:775
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:774
 msgid "Restart now"
 msgstr "இப்போது மறுதொடக்கம்"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:776
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:775
 msgid "Restart later"
 msgstr "பின்னர் மறுதொடக்கு"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:787
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:786
 msgid "Error while restarting the system"
 msgstr "கணினியை மறுதொடக்கம் செய்யும் போது பிழை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:788
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:787
 msgid "Failed to restart the system"
 msgstr "கணினியை மறுதொடக்கம் செய்வதில் தோல்வி"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:801
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:800
 msgid "Error while shutting down the network"
 msgstr "நெட்வொர்க்கை மூடும்போது பிழை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:802
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:801
 msgid "Failed to shutdown network"
 msgstr "நெட்வொர்க்கை பணிநிறுத்தம் செய்வதில் தோல்வி"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:812
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:811
 msgid "Error while cancelling the upgrade download"
 msgstr "மேம்படுத்தல் பதிவிறக்கத்தை ரத்து செய்யும் போது பிழை"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:813
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:812
 msgid "Failed to cancel the upgrade download"
 msgstr "மேம்படுத்தல் பதிவிறக்கத்தை ரத்து செய்வதில் தோல்வி"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:819
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:818
 msgid "Upgrading the system"
 msgstr "கணினியை மேம்படுத்துதல்"
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:821
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:820
 msgid ""
 "<b>Your Tails device is being upgraded...</b>\n"
 "\n"
@@ -681,20 +687,26 @@ msgstr ""
 "\n"
 " பாதுகாப்பு காரணங்களுக்காக, பிணைய இணைப்பு இப்போது முடக்கப்பட்டுள்ளது."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:856
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:855
 #, fuzzy
 msgid ""
 "<b>An error occurred while installing the upgrade.</b>\\n\\nYour Tails "
 "device needs to be repaired and might be unable to restart.\\n\\nPlease "
 "follow the instructions at file:///usr/share/doc/tails/website/doc/upgrade/"
 "error/install.en.html"
-msgstr ""
-"<b> மேம்படுத்தலை நிறுவும் போது பிழை ஏற்பட்டது. /tails/website/doc/upgrade/error/"
-"install.en.html"
+msgstr "<b> மேம்படுத்தலை நிறுவும் போது பிழை ஏற்பட்டது."
 
-#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:861
+#: config/chroot_local-includes/usr/src/iuk/lib/Tails/IUK/Frontend.pm:860
 msgid "Error while installing the upgrade"
 msgstr "பிழை மேம்படுத்தல்கள் நிறுவும் போது"
+
+#: config/chroot_local-includes/usr/local/bin/gnome-software:13
+msgid "GNOME Software"
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/bin/gnome-software:14
+msgid "GNOME Software can only start once Tor has bootstrapped."
+msgstr ""
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/add_settings_dialog.py:32
 msgid "Additional Settings"
@@ -722,104 +734,113 @@ msgid "_Offline Mode"
 msgstr "_Offline பயன்முறை"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:276
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:445
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:399
 msgid "Enable networking (default)"
 msgstr "நெட்வொர்க்கிங் இயக்கவும் (இயல்புநிலை)"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:278
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:491
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:445
 msgid "Disable all networking"
 msgstr "அனைத்து நெட்வொர்க்கிங்கை முடக்கு"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:339
-#, fuzzy
-msgid "_Network Connection"
-msgstr "பிணைய இணைப்பு"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:347
-msgid "Obsolete"
-msgstr "வழக்கற்றுப்போன"
-
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:362
 msgid "_Unsafe Browser"
 msgstr "_Unsafe உலாவி"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:371
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:348
 msgid "Enabled (default)"
 msgstr "இயக்கப்பட்டது (இயல்புநிலை)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:373
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:350
 msgid "Disabled"
 msgstr "முடக்கப்பட்டது"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:442
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:419
 msgid "On (default)"
 msgstr "ஆன் (இயல்புநிலை)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:444
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:421
 msgid "On"
 msgstr "துவங்கு"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:446
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:423
 msgid "Off"
 msgstr "நிறுத்து"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:448
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/additional_settings.py:425
 msgid "Off (default)"
 msgstr "ஆஃப் (இயல்புநிலை)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:174
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:181
 msgid "Persistent Storage Still Locked"
 msgstr "தொடர்ச்சியான சேமிப்பு இன்னும் பூட்டப்பட்டுள்ளது"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:176
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:183
 msgid ""
 "Do you really want to start Tails without unlocking your Persistent Storage?"
 msgstr "உங்கள் தொடர்ச்சியான சேமிப்பிடத்தைத் திறக்காமல் வால்களைத் தொடங்க விரும்புகிறீர்களா?"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:179
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:186
 msgid "Start Without Persistent Storage"
 msgstr "தொடர்ச்சியான சேமிப்பு இல்லாமல் தொடங்கவும்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:247
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:193
+#, fuzzy
+msgid "Language and Keyboard layout"
+msgstr "மொழி மற்றும் வடிவங்கள்"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:195
+msgid ""
+"Your language and keyboard layout will be saved unencrypted on your Tails "
+"USB stick and applied automatically in the future.\n"
+"\n"
+"Someone who finds your Tails USB stick can see your language and keyboard "
+"layout."
+msgstr ""
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:200
+msgid "Save Unencrypted"
+msgstr ""
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:288
 msgid ""
 "Impossible to unlock the Persistent Storage because the USB stick is read-"
 "only."
 msgstr ""
 "யூ.எச்.பி குச்சி படிக்க மட்டுமே இருப்பதால், தொடர்ச்சியான சேமிப்பிடத்தைத் திறக்க இயலாது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:408
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:440
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:449
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:482
 msgid "Unlocking…"
 msgstr "திறத்தல்…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:448
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:490
 msgid "Checking the file system…"
 msgstr "கோப்பு முறைமையை சரிபார்க்கிறது…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:481
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:523
 msgid "Repairing the File System"
 msgstr "கோப்பு முறைமையை சரிசெய்தல்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:482
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:524
 msgid "This might take a long time..."
 msgstr "இதற்கு நீண்ட நேரம் ஆகலாம் ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:500
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:542
 msgid "Failed to repair the file system of your Persistent Storage."
 msgstr "உங்கள் தொடர்ச்சியான சேமிப்பகத்தின் கோப்பு முறைமையை சரிசெய்யத் தவறிவிட்டது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:502
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:544
 msgid "Start Tails to send an error report and learn how to recover your data."
 msgstr ""
 "பிழை அறிக்கையை அனுப்ப வால்களைத் தொடங்கவும், உங்கள் தரவை எவ்வாறு மீட்டெடுப்பது என்பதை "
 "அறியவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:516
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:559
 msgid "File System Repaired Successfully"
 msgstr "கோப்பு முறைமை வெற்றிகரமாக சரிசெய்யப்பட்டது"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:518
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:561
 msgid ""
 "It's possible that some data was lost during the repair. Please check the "
 "contents of your Persistent Storage and restore any lost data from a backup."
@@ -828,12 +849,12 @@ msgstr ""
 "சேமிப்பகத்தின் உள்ளடக்கங்களை சரிபார்த்து, இழந்த தரவுகளை காப்புப்பிரதியிலிருந்து "
 "மீட்டெடுக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:522
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:565
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-partitioning-errors:32
 msgid "Close"
 msgstr "மூடுக"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:537
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:580
 msgid ""
 "You aborted the repair of the file system. You can either start Tails "
 "without Persistent Storage or restart the computer to try repairing the file "
@@ -843,11 +864,11 @@ msgstr ""
 "நீங்கள் வால்களைத் தொடங்கலாம் அல்லது கோப்பு முறைமையை மீண்டும் சரிசெய்ய முயற்சிக்க கணினியை "
 "மறுதொடக்கம் செய்யலாம்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:756
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:866
 msgid "Start Tails and open the Persistent Storage settings to find out more."
 msgstr "வால்களைத் தொடங்கி, மேலும் அறிய தொடர்ச்சியான சேமிப்பக அமைப்புகளைத் திறக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:785
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:896
 msgid ""
 "Your Persistent Storage is unlocked. Its content will be available until you "
 "shut down Tails."
@@ -855,11 +876,11 @@ msgstr ""
 "உங்கள் தொடர்ச்சியான சேமிப்பு திறக்கப்பட்டுள்ளது. நீங்கள் வால்களை மூடும் வரை அதன் உள்ளடக்கம் "
 "கிடைக்கும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:800
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:911
 msgid "Incorrect passphrase. Please try again."
 msgstr "தவறான கடவுச்சொல். மீண்டும் முயற்சிக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:811
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:922
 msgid ""
 "Error reading data from your Persistent Storage. The hardware of your USB "
 "stick is probably failing."
@@ -867,24 +888,25 @@ msgstr ""
 "உங்கள் தொடர்ச்சியான சேமிப்பகத்திலிருந்து தரவைப் படிப்பதில் பிழை. உங்கள் யூ.எச்.பி "
 "குச்சியின் வன்பொருள் தோல்வியுற்றது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:813
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:924
 msgid "Start Tails to learn how to recover your data."
 msgstr "உங்கள் தரவை எவ்வாறு மீட்டெடுப்பது என்பதை அறிய வால்களைத் தொடங்குங்கள்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:824
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:935
 msgid "File System Errors"
 msgstr "கோப்பு முறைமை பிழைகள்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:826
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:937
+#, fuzzy
 msgid ""
 "Errors were detected in the file system of your Persistent Storage.\n"
-"                \n"
+"\n"
 "Tails can try to fix these errors, but this might erase some of your data "
 "and take a long time.\n"
 "\n"
 "If you already have an up-to-date backup of your Persistent Storage, we "
 "recommend that you try to repair.\n"
-"                \n"
+"\n"
 "If you don't have a backup, we recommend that you create a partition image "
 "of your Persistent Storage first."
 msgstr ""
@@ -899,15 +921,15 @@ msgstr ""
 " உங்களிடம் காப்புப்பிரதி இல்லையென்றால், முதலில் உங்கள் தொடர்ச்சியான சேமிப்பகத்தின் பகிர்வு "
 "படத்தை உருவாக்க பரிந்துரைக்கிறோம்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:835
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:946
 msgid "Repair File System"
 msgstr "கோப்பு முறைமையை சரிசெய்யவும்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:836
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:947
 msgid "Create Partition Image"
 msgstr "பகிர்வு படத்தை உருவாக்கவும்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:847
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:958
 msgid ""
 "Start Tails to learn how to create a partition image of your Persistent "
 "Storage."
@@ -915,11 +937,11 @@ msgstr ""
 "உங்கள் தொடர்ச்சியான சேமிப்பகத்தின் பகிர்வு படத்தை எவ்வாறு உருவாக்குவது என்பதை அறிய "
 "வால்களைத் தொடங்குங்கள்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:856
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:967
 msgid "Failed to unlock the Persistent Storage due to file system errors."
 msgstr "கோப்பு முறைமை பிழைகள் காரணமாக தொடர்ச்சியான சேமிப்பிடத்தைத் திறக்கத் தவறிவிட்டது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:865
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:976
 msgid ""
 "Failed to upgrade the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -927,7 +949,7 @@ msgstr ""
 "தொடர்ச்சியான சேமிப்பிடத்தை மேம்படுத்தத் தவறிவிட்டது. தயவுசெய்து வால்களைத் தொடங்கி பிழை "
 "அறிக்கையை அனுப்பவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:872
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:983
 msgid ""
 "Failed to unlock the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -935,7 +957,7 @@ msgstr ""
 "தொடர்ச்சியான சேமிப்பகத்தைத் திறக்கத் தவறிவிட்டது. தயவுசெய்து வால்களைத் தொடங்கி பிழை "
 "அறிக்கையை அனுப்பவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:880
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:991
 msgid ""
 "Failed to activate the Persistent Storage. Please start Tails and send an "
 "error report."
@@ -943,7 +965,7 @@ msgstr ""
 "தொடர்ச்சியான சேமிப்பிடத்தை செயல்படுத்தத் தவறிவிட்டது. தயவுசெய்து வால்களைத் தொடங்கி பிழை "
 "அறிக்கையை அனுப்பவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:891
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tailsgreeter/ui/main_window.py:1002
 msgid "Upgrading the Persistent Storage. This might take a while…"
 msgstr "தொடர்ச்சியான சேமிப்பிடத்தை மேம்படுத்துதல். இதற்கு சிறிது நேரம் ஆகலாம்…"
 
@@ -982,21 +1004,21 @@ msgstr "_ வடிவங்கள்"
 msgid "_Keyboard Layout"
 msgstr "_ கீபோர்டு தளவமைப்பு"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:321
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:322
 #, python-format
 msgid "Unable to write on %(device)s, skipping."
 msgstr "%(device)s, ச்கிப்பிங் ஆகியவற்றில் எழுத முடியவில்லை."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:370
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:371
 #, python-format
 msgid "Wrote to device at %(speed)d MB/s"
 msgstr "சாதனத்திற்கு %(speed)d எம்பி/வி"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:382
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:383
 msgid "Extracting live image to the target device..."
 msgstr "இலக்கு சாதனத்திற்கு நேரடி படத்தை பிரித்தெடுக்கிறது ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:477
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:478
 #, python-format
 msgid ""
 "There was a problem executing the following command: `%(command)s`.\n"
@@ -1005,163 +1027,161 @@ msgstr ""
 "பின்வரும் கட்டளையை செயல்படுத்துவதில் சிக்கல் இருந்தது: `%(filename)s`.\n"
 " இன்னும் விரிவான பிழை பதிவு \"%(command)s\" க்கு எழுதப்பட்டுள்ளது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:496
-#, fuzzy, python-format
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:497
+#, python-format
 msgid ""
 "Not enough free space on device.\n"
 "%(iso_size)dMB ISO + %(overlay_size)dMB overlay > %(free_space)dMB free space"
 msgstr ""
-"சாதனத்தில் போதுமான இலவச இடம் இல்லை.\n"
-" %"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:509
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:510
 #, python-format
 msgid "Creating %sMB persistent overlay"
 msgstr "%sMB தொடர்ச்சியான மேலடுக்கை உருவாக்குதல்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:575
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:576
 #, python-format
 msgid "Unable to copy %(infile)s to %(outfile)s: %(message)s"
 msgstr "%(infile)s முதல் %(outfile)s: %(message)s நகலெடுக்க முடியவில்லை"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:588
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:589
 msgid "Removing existing Tails system"
 msgstr "இருக்கும் வால்கள் அமைப்பை அகற்றுதல்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:599
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:600
 #, python-format
 msgid "Unable to remove file from previous Tails system: %(message)s"
 msgstr "முந்தைய வால்கள் அமைப்பிலிருந்து கோப்பை அகற்ற முடியவில்லை: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:609
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:610
 #, python-format
 msgid "Unable to chmod %(file)s: %(message)s"
 msgstr "Chmod %(file)s: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:617
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:618
 #, python-format
 msgid "Unable to remove directory from previous Tails system: %(message)s"
 msgstr "முந்தைய வால்கள் அமைப்பிலிருந்து கோப்பகத்தை அகற்ற முடியவில்லை: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:668
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:669
 #, python-format
 msgid "Cannot find device %s"
 msgstr "%s கருவியை கண்டுபிடிக்க முடியவில்லை"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:704
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1024
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:705
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1025
 msgid "Unknown filesystem.  Your device may need to be reformatted."
 msgstr "தெரியாத கோப்பு முறைமை. உங்கள் சாதனம் மறுவடிவமைக்கப்பட வேண்டியிருக்கலாம்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:707
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1027
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:708
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1028
 #, python-format
 msgid "Unsupported filesystem: %s"
 msgstr "ஆதரிக்கப்படாத கோப்பு முறைமை: %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:723
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:724
 #, python-format
 msgid "Unknown GLib exception while trying to mount device: %(message)s"
 msgstr "சாதனத்தை ஏற்ற முயற்சிக்கும்போது அறியப்படாத கிளிப் விதிவிலக்கு: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:730
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:731
 #, python-format
 msgid "Unable to mount device: %(message)s"
 msgstr "சாதனத்தை ஏற்ற முடியவில்லை: %(message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:735
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:736
 msgid "No mount points found"
 msgstr "மவுண்ட் புள்ளிகள் எதுவும் கிடைக்கவில்லை"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:805
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:806
 msgid "Target device has opened files"
 msgstr "இலக்கு சாதனம் கோப்புகளைத் திறந்துள்ளது"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:833
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:834
 #, python-format
 msgid "Mount %s exists after unmounting"
 msgstr "மவுண்ட் %s அவிழ்க்கப்பட்ட பிறகு உள்ளன"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:864
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:865
 #, python-format
 msgid "Partitioning device %(device)s"
 msgstr "பகிர்வு சாதனம் %(device)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1008
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1009
 #, python-format
 msgid "Unsupported device '%(device)s', please report a bug."
 msgstr "ஆதரிக்கப்படாத சாதனம் '%(device)s', தயவுசெய்து ஒரு பிழையைப் புகாரளிக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1011
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1012
 msgid "Trying to continue anyway."
 msgstr "எப்படியும் முயற்சி தொடர்கிறது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1020
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1021
 msgid "Verifying filesystem..."
 msgstr "கோப்பு முறைமையை சரிபார்க்கிறது ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1043
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1044
 #, python-format
 msgid "Unable to change volume label: %s"
 msgstr "தொகுதி லேபிளை மாற்ற முடியவில்லை: %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1049
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1050
 msgid "Installing bootloader..."
 msgstr "துவக்க ஏற்றி நிறுவுதல் ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1057
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1058
 #, python-format
 msgid "Removing %(file)s"
 msgstr "%(file)s நீக்குதல்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1086
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1087
 msgid "Cloning Persistent Storage..."
 msgstr "தொடர்ச்சியான சேமிப்பகத்தை குளோனிங் ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1169
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1170
 #, python-format
 msgid "%s already bootable"
 msgstr "ஏற்கனவே துவங்கக்கூடிய %s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1190
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1191
 msgid "Unable to find partition"
 msgstr "பகிர்வைக் கண்டுபிடிக்க முடியவில்லை"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1212
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1213
 #, fuzzy, python-format
 msgid "Formatting %(device)s as FAT32"
 msgstr "FAT32 ஆக %(சாதனம்) வடிவமைத்தல்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1289
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1290
 #, python-format
 msgid "Reading extracted MBR from %s"
 msgstr "%s இலிருந்து MBR பிரித்தெடுக்கப்பட்ட வாசிப்பு"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1294
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1295
 #, python-format
 msgid "Could not read the extracted MBR from %(path)s"
 msgstr "பிரித்தெடுக்கப்பட்ட MBR ஐ %(path)s இலிருந்து படிக்க முடியவில்லை"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1308
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1309
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1310
 #, python-format
 msgid "Resetting Master Boot Record of %s"
 msgstr "%s இன் முதன்மை துவக்க பதிவை மீட்டமைத்தல்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1313
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1314
 #, python-format
 msgid "Writing random seed to LBA 34 of %s"
 msgstr "%s இன் எல்பிஏ 34 க்கு சீரற்ற விதை எழுதுதல்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1320
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1321
 msgid "Drive is a loopback, skipping MBR reset"
 msgstr "இதுவொரு loopback கருவி, MBR மீட்டமைத்தல் செய்யபடாது"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1324
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/creator.py:1325
 msgid "Synchronizing data on disk..."
 msgstr "வட்டில் தரவை ஒத்திசைத்தல் ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:148
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:157
 msgid ""
 "Unable to clone because the target USB stick is being used. Close all open "
 "files on the target USB stick, restart Tails Cloner, and try to clone again."
@@ -1170,7 +1190,7 @@ msgstr ""
 "ச்டிக்கில் உள்ள அனைத்து திறந்த கோப்புகளையும் மூடி, வால் க்ளோனரை மறுதொடக்கம் செய்து, மீண்டும் "
 "நகலி செய்ய முயற்சிக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:180
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:189
 msgid ""
 "Error: Cannot set the label or obtain the UUID of your device.  Unable to "
 "continue."
@@ -1178,67 +1198,67 @@ msgstr ""
 "பிழை: அடையாளச் சிட்டையை நிறுவ முடியவில்லை அல்லது உங்களுடைய கருவியின் UUID ஐப் பெற "
 "முடியவில்லை. மேற்கொண்டு தொடர முடியவில்லை."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:225
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:234
 #, python-format
 msgid "Cloning complete! (%s)"
 msgstr "குளோனிங் முடிந்தது! (%s)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:230
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:239
 msgid "Tails installation failed!"
 msgstr "வால்கள் நிறுவல் தோல்வியடைந்தது!"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:332
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:341
 #: ../config/chroot_local-includes/usr/share/applications/tails-installer.desktop.in.h:1
 msgid "Tails Cloner"
 msgstr "வால்கள் குளோனர்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:384
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:393
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:164
 msgid "Clone the current Tails"
 msgstr "தற்போதைய வால்களை நகலி செய்யுங்கள்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:392
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:401
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:200
 msgid "Use a downloaded Tails ISO image"
 msgstr "பதிவிறக்கம் செய்யப்பட்ட வால்கள் ஐஎச்ஓ படத்தைப் பயன்படுத்தவும்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:444
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:453
 msgid "Upgrade"
 msgstr "மேம்படுத்தல்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:445
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:454
 msgid "Manual Upgrade Instructions"
 msgstr "கையேடு மேம்படுத்தல் வழிமுறைகள்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:456
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:714
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:465
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:730
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:374
 msgid "Install"
 msgstr "நிறுவு"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:459
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:468
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:131
 msgid "Installation Instructions"
 msgstr "நிறுவல் வழிமுறைகள்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:462
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:471
 msgid "Backup Instructions"
 msgstr "காப்புப்பிரதி வழிமுறைகள்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:473
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:482
 #, python-format
 msgid "%(size)s %(vendor)s %(model)s device (%(device)s)"
 msgstr "%(size)s %(vendor)s %(model)s சாதனம் ( %(device)s)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:486
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:495
 msgid "No ISO image selected"
 msgstr "ஐஎச்ஓ படம் இல்லை"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:486
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:495
 msgid "Please select a Tails ISO image."
 msgstr "டெயில்ச் ஐஎச்ஓ படத்தைத் தேர்ந்தெடுக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:537
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:546
 msgid ""
 "Clone the current Persistent Storage\n"
 "Impossible to clone the Persistent Storage because it is locked."
@@ -1246,12 +1266,12 @@ msgstr ""
 "தற்போதைய தொடர்ச்சியான சேமிப்பகத்தை நகலி செய்யுங்கள்\n"
 " தொடர்ச்சியான சேமிப்பிடத்தை பூட்டியிருப்பதால் நகலி செய்ய இயலாது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:541
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:550
 #: ../config/chroot_local-includes/usr/share/tails-installer/tails-installer.ui.in:180
 msgid "Clone the current Persistent Storage"
 msgstr "தற்போதைய தொடர்ச்சியான சேமிப்பகத்தை நகலி செய்யுங்கள்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:544
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:553
 msgid ""
 "Clone the current Persistent Storage\n"
 "You can only choose to reinstall when cloning the Persistent Storage."
@@ -1259,7 +1279,7 @@ msgstr ""
 "தற்போதைய தொடர்ச்சியான சேமிப்பகத்தை நகலி செய்யுங்கள்\n"
 " தொடர்ச்சியான சேமிப்பகத்தை நகலி செய்யும் போது மட்டுமே நீங்கள் மீண்டும் நிறுவ முடியும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:582
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:591
 #, python-format
 msgid ""
 "The USB stick \"%(pretty_name)s\" is configured as non-removable by its "
@@ -1270,7 +1290,12 @@ msgstr ""
 "கட்டமைக்கப்பட்டுள்ளது மற்றும் வால்கள் அதிலிருந்து தொடங்கத் தவறும். வேறு மாதிரியில் நிறுவ "
 "முயற்சிக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:592
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:600
+#, python-format
+msgid "The device \"%(pretty_name)s\" is read-only."
+msgstr ""
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:608
 #, python-format
 msgid ""
 "The device \"%(pretty_name)s\" is too small to install Tails (at least "
@@ -1279,7 +1304,7 @@ msgstr ""
 "\" %(pretty_name)s\" சாதனம் வால்களை நிறுவ மிகவும் சிறியது (குறைந்தது %(size)s "
 "சிபி தேவை)."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:607
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:623
 #, python-format
 msgid ""
 "To upgrade device \"%(pretty_name)s\" from this Tails, you need to use a "
@@ -1290,29 +1315,29 @@ msgstr ""
 "செய்யப்பட்ட வால்கள் ஐஎச்ஓ படத்தைப் பயன்படுத்த வேண்டும்:\n"
 " %(dl_url)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:628
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:644
 msgid "No device suitable to install Tails could be found"
 msgstr "வால்களை நிறுவ பொருத்தமான எந்த சாதனத்தையும் காண முடியவில்லை"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:631
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:647
 #, fuzzy, python-format
 msgid "Plug in a USB stick of at least %0.1f GB."
 msgstr "குறைந்தது %0.1F GB இன் யூ.எச்.பி குச்சியை செருகவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:644
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:660
 msgid "An error happened while installing Tails"
 msgstr "வால்களை நிறுவும் போது பிழை ஏற்பட்டது"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:701
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:717
 msgid "Installation complete!"
 msgstr "நிறுவுதல் முடிந்தது!"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:757
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:773
 #, python-format
 msgid "%(parent_size)s %(vendor)s %(model)s device (%(device)s)"
 msgstr "%(device)s %(vendor)s %(model)s சாதனம் ( %(parent_size)s)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:770
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:786
 msgid ""
 "\n"
 "\n"
@@ -1322,11 +1347,11 @@ msgstr ""
 "\n"
 "இந்த யூ.எச்.பி குச்சியின் தொடர்ச்சியான சேமிப்பு இழக்கப்படும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:772
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:788
 msgid "Delete Persistent Storage and Reinstall"
 msgstr "தொடர்ச்சியான சேமிப்பிடத்தை நீக்கி மீண்டும் நிறுவவும்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:774
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:790
 msgid ""
 "\n"
 "\n"
@@ -1336,24 +1361,24 @@ msgstr ""
 "\n"
 "இந்த யூ.எச்.பி குச்சியின் அனைத்து தரவும் இழக்கப்படும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:775
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:791
 msgid "Delete All Data and Install"
 msgstr "எல்லா தரவையும் நீக்கி நிறுவவும்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:776
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:792
 #, python-format
 msgid "%(description)s%(delete_message)s"
 msgstr "%(description)s%(delete_message)s"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:781
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:797
 msgid "Confirm the target USB stick"
 msgstr "இலக்கு யூ.எச்.பி குச்சியை உறுதிப்படுத்தவும்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:811
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:827
 msgid "Unable to mount device"
 msgstr "கருவியை ஏற்ற இயலவில்லை"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:840
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:856
 msgid ""
 "The selected file is unreadable. Please fix its permissions or select "
 "another file."
@@ -1361,7 +1386,7 @@ msgstr ""
 "தேர்ந்தெடுக்கப்பட்ட கோப்பு படிக்க முடியாதது. தயவுசெய்து அதன் அனுமதிகளை சரிசெய்யவும் "
 "அல்லது மற்றொரு கோப்பைத் தேர்ந்தெடுக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:850
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:866
 msgid ""
 "Unable to use the selected file.  You may have better luck if you move your "
 "ISO to the root of your drive (ie: C:\\)"
@@ -1369,7 +1394,7 @@ msgstr ""
 "தேர்ந்தெடுக்கப்பட்ட கோப்பைப் பயன்படுத்த முடியவில்லை. உங்கள் ஐஎச்ஓவை உங்கள் இயக்ககத்தின் "
 "வேருக்கு நகர்த்தினால் உங்களுக்கு நல்ல அதிர்ச்டம் இருக்கலாம் (அதாவது: சி: \\)"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:859
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tails_installer/gui.py:875
 #, python-format
 msgid "%(filename)s selected"
 msgstr "%(filename)s தேர்வுசெய்யபட்டது"
@@ -1422,36 +1447,39 @@ msgstr ""
 msgid "Could not open device for writing."
 msgstr "எழுதுவதற்கான சாதனத்தைத் திறக்க முடியவில்லை."
 
-#: config/chroot_local-includes/usr/local/bin/keepassxc:24
+#: config/chroot_local-includes/usr/local/bin/secrets:19
 #, fuzzy, sh-format
 msgid ""
-"<b><big>Do you want to rename your <i>KeePassXC</i> database?</big></b>\n"
-"\n"
-"You have a <i>KeePassXC</i> database in your <i>Persistent</i> folder:\n"
+"You have a <i>KeePassXC</i> or <i>Secrets</i> database in your "
+"<i>Persistent</i> folder:\n"
 "\n"
 "<i>${filename}</i>\n"
 "\n"
-"Renaming your database to <i>${default_filename}</i> would allow "
-"<i>KeePassXC</i> to open it automatically in the future."
+"Renaming your database to <i>${default_filename}</i> allows <i>Secrets</i> "
+"to open it automatically in the future."
 msgstr ""
 "<b> <big> உங்கள் <i> keepassxc </i> தரவுத்தளத்தை மறுபெயரிட விரும்புகிறீர்களா? </"
-"big> </b>\n"
+"big> </b> \n"
 "\n"
-" உங்கள் <i> தொடர்ந்து உங்கள் <i> தொடர்ச்சியான </i> கோப்புறையில் ஒரு <i> keepassxc </i> "
-"தரவுத்தளம் உள்ளது:\n"
+"உங்கள் <i> தொடர்ந்து உங்கள் <i> தொடர்ச்சியான </i> கோப்புறையில் ஒரு <i> keepassxc </i> "
+"தரவுத்தளம் உள்ளது: \n"
 "\n"
-" <i> $ {default_filename} </i>\n"
+"<i> $ {filename} </i> \n"
 "\n"
-" உங்கள் தரவுத்தளத்தை <i> $ {filename} </i> க்கு மறுபெயரிடுவது <i> feetassxc </i> "
-"ஐ எதிர்காலத்தில் தானாக திறக்க அனுமதிக்கும்."
+"உங்கள் தரவுத்தளத்தை <i> $ {default_filename} </i> க்கு மறுபெயரிடுவது <i> "
+"feetassxc </i> ஐ எதிர்காலத்தில் தானாக திறக்க அனுமதிக்கும்."
 
-#: config/chroot_local-includes/usr/local/bin/keepassxc:33
+#: config/chroot_local-includes/usr/local/bin/secrets:25
 msgid "Rename"
 msgstr "மறுபெயரிடு"
 
-#: config/chroot_local-includes/usr/local/bin/keepassxc:35
+#: config/chroot_local-includes/usr/local/bin/secrets:27
 msgid "Keep current name"
 msgstr "தற்போதைய பெயரை வைத்திருங்கள்"
+
+#: config/chroot_local-includes/usr/local/bin/secrets:29
+msgid "Rename Password Database?"
+msgstr ""
 
 #: config/chroot_local-includes/usr/local/bin/replace-su-with-sudo:19
 msgid "su is disabled. Please use sudo instead."
@@ -1482,51 +1510,52 @@ msgid "Dismiss"
 msgstr "நிராகரி"
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-ioerrors:11
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:40
+#: config/chroot_local-includes/usr/local/lib/tails-additional-software-notify:63
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:44
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:52
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:45
 msgid "Learn More"
 msgstr "மேலும் அறிய"
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-partitioning-errors:18
-#, fuzzy
 msgid "Partitioning Error"
-msgstr "வட்டு பகிர்வு பிழைகள்"
+msgstr "பகிர்வு பிழை"
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-partitioning-errors:19
 msgid "Errors were detected in the partitioning of your Tails USB stick."
-msgstr ""
+msgstr "உங்கள் வால்கள் யூ.எச்.பி ச்டிக்கின் பகிர்வில் பிழைகள் கண்டறியப்பட்டன."
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-partitioning-errors:26
-#, fuzzy
 msgid ""
 "We recommend that you create a backup of your Tails using <i>Tails Cloner</"
 "i> to migrate to a new USB stick."
-msgstr "வேறு யூ.எச்.பி குச்சியில் வால்களை மீண்டும் நிறுவுமாறு நாங்கள் பரிந்துரைக்கிறோம்."
+msgstr ""
+"புதிய யூ.எச்.பி குச்சிக்கு இடம்பெயர <i> வால் குளோனர் </i> ஐப் பயன்படுத்தி உங்கள் "
+"வால்களின் காப்புப்பிரதியை உருவாக்க பரிந்துரைக்கிறோம்."
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-partitioning-errors:33
-#, fuzzy
 msgid "Open Tails Cloner"
-msgstr "வால்கள் குளோனர்"
+msgstr "திறந்த வால்கள் குளோனர்"
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-partitioning-errors:42
-#, fuzzy
 msgid "Creation of Persistent Storage has been disabled."
-msgstr "உங்கள் தொடர்ச்சியான சேமிப்பிடத்தை உருவாக்குவது தோல்வியடைந்தது."
+msgstr "தொடர்ச்சியான சேமிப்பகத்தை உருவாக்குவது முடக்கப்பட்டுள்ளது."
 
 #: config/chroot_local-includes/usr/local/lib/tails-report-disk-partitioning-errors:44
-#, fuzzy
 msgid ""
 "We recommend that you reinstall Tails from scratch. If the error persists, "
 "reinstall on a new USB stick."
-msgstr "வேறு யூ.எச்.பி குச்சியில் வால்களை மீண்டும் நிறுவுமாறு நாங்கள் பரிந்துரைக்கிறோம்."
+msgstr ""
+"புதிதாக வால்களை மீண்டும் நிறுவ பரிந்துரைக்கிறோம். பிழை தொடர்ந்தால், புதிய யூ.எச்.பி "
+"குச்சியை மீண்டும் நிறுவவும்."
 
 #: config/chroot_local-includes/usr/src/perl5lib/lib/Tails/RunningSystem.pm:207
-#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:77
+#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:79
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:79
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:37
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:314
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:460
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:593
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1096
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:375
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:521
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:654
 msgid "Error"
 msgstr "பிழை"
 
@@ -1545,20 +1574,20 @@ msgid ""
 msgstr ""
 "Tails இயங்கும் வட்டு காணப்பெறவில்லை. நீங்கள் 'toram' வகையினை பயன்படுத்தியிருக்கலாம்?"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:86
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:110
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:103
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:120
 msgid "Lock Screen"
 msgstr "பூட்டுத் திரை"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:90
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:107
 msgid "Suspend"
 msgstr "இடைநிறுத்தம்"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:94
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:111
 msgid "Restart"
 msgstr "மறுதுவக்கு"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:98
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/status-menu-helper@tails.boum.org/extension.js:115
 msgid "Power Off"
 msgstr "அனைத்து விடு"
 
@@ -1573,9 +1602,8 @@ msgid "About Tails"
 msgstr "வால்கள் பற்றி"
 
 #: config/chroot_local-includes/usr/local/bin/tails-about:34
-#, fuzzy
 msgid "Check for Upgrades"
-msgstr "மேம்படுத்தல் சோதனையில் பிழை"
+msgstr "மேம்படுத்தல்களை சரிபார்க்கவும்"
 
 #: config/chroot_local-includes/usr/local/bin/tails-about:57
 msgid "UNRELEASED"
@@ -1585,10 +1613,6 @@ msgstr "வெளியிடப்பட்டது"
 #, python-format
 msgid "Built from %s"
 msgstr "%s இலிருந்து கட்டப்பட்டது"
-
-#: config/chroot_local-includes/usr/local/lib/tails-additional-software-notify:36
-msgid "Documentation"
-msgstr "ஆவணப்படுத்தல்"
 
 #: config/chroot_local-includes/usr/local/bin/tails-additional-software-config:114
 #, python-brace-format
@@ -1664,20 +1688,43 @@ msgstr "[விளக்கம் கிடைக்கவில்லை]"
 msgid "Failed to synchronize the clock!"
 msgstr "கடிகாரத்தை ஒத்திசைக்கத் தவறிவிட்டது!"
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:125
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:26
+msgid "Insufficient Memory Detected"
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:28
+#, python-brace-format
+msgid ""
+"Tails requires {required_ram_gb} GB of RAM, but this computer only has "
+"{installed_ram_gb} GB. You might experience reduced performance, "
+"instability, or crashes."
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/lib/tails-low-ram-notify-user:41
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:47
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:42
+msgid "Don't Show Again"
+msgstr "மீண்டும் காட்ட வேண்டாம்"
+
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:132
 msgid "Screen Locker"
 msgstr "திரை லாக்கர்"
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:131
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:138
 msgid "Set up a password to unlock the screen."
 msgstr "திரையைத் திறக்க கடவுச்சொல்லை அமைக்கவும்."
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:149
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2277
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:147
+#, fuzzy
+msgid "Show Password"
+msgstr "கடவுச்சொல்"
+
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:151
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2580
 msgid "Password"
 msgstr "கடவுச்சொல்"
 
-#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:150
+#: config/chroot_local-includes/usr/local/bin/tails-screen-locker:152
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:109
 msgid "Confirm"
 msgstr "உறுதிப்படுத்தவும்"
@@ -1686,7 +1733,7 @@ msgstr "உறுதிப்படுத்தவும்"
 msgid "This version of Tails has known security issues:"
 msgstr "வால்களின் இந்த பதிப்பு பாதுகாப்பு சிக்கல்களைக் கொண்டுள்ளது:"
 
-#: config/chroot_local-includes/usr/local/bin/tails-security-check:132
+#: config/chroot_local-includes/usr/local/bin/tails-security-check:131
 msgid "Known security issues"
 msgstr "அறியப்பட்ட பாதுகாப்பு சிக்கல்கள்"
 
@@ -1782,7 +1829,18 @@ msgstr ""
 "உங்கள் பிணைய இடைமுகத்திற்கு MAC முகவரி அநாமதேயமாக்கல் தோல்வியடைந்தது. பிழை "
 "மீட்டெடுப்பும் தோல்வியடைந்தது, எனவே அனைத்து நெட்வொர்க்கிங் முடக்கப்பட்டுள்ளது."
 
-#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:36
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:28
+msgid "Secure Boot Update Needed"
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/lib/tails-uefi-ca-notify-user:30
+msgid ""
+"Tails will no longer start on this computer at some point in the future. "
+"Apply all available updates from your regular operating system to update to "
+"the latest Secure Boot certificates of Microsoft."
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:37
 #, python-brace-format
 msgid ""
 "<b>Not enough memory available to check for upgrades.</b>\n"
@@ -1806,20 +1864,20 @@ msgstr ""
 " அல்லது கையேடு மேம்படுத்தல் செய்யுங்கள்.\n"
 " {manual_upgrade_url} ஐப் பார்க்கவும்"
 
-#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:76
+#: config/chroot_local-includes/usr/local/bin/tails-upgrade-frontend-wrapper:78
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:36
 msgid "error:"
 msgstr "பிழை:"
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:21
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:24
 msgid "Warning: virtual machine detected!"
 msgstr "எச்சரிக்கை: மெய்நிகர் இயந்திரம் கண்டறியப்பட்டது!"
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:23
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:26
 msgid "Warning: non-free virtual machine detected!"
 msgstr "எச்சரிக்கை: இல்லாத மெய்நிகர் இயந்திரம் கண்டறியப்பட்டது!"
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:25
+#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:28
 msgid ""
 "Both the host operating system and the virtualization software are able to "
 "monitor what you are doing in Tails. Only free software can be considered "
@@ -1830,22 +1888,31 @@ msgstr ""
 "செய்கின்றன என்பதை கண்காணிக்க முடியும். புரவலன் இயக்க முறைமை மற்றும் மெய்நிகராக்க "
 "மென்பொருள் ஆகிய இரண்டிற்கும் இலவச மென்பொருளை மட்டுமே நம்பகமானதாகக் கருத முடியும்."
 
-#: config/chroot_local-includes/usr/local/lib/tails-virt-notify-user:38
-msgid "Don't Show Again"
-msgstr "மீண்டும் காட்ட வேண்டாம்"
-
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/config.py:9
 #: config/chroot_local-includes/usr/local/bin/tca:10
 #: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:1
 msgid "Tor Connection"
 msgstr "TOR இணைப்பு"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:200
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:283
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:331
+msgid "Automatic"
+msgstr "தானியங்கி"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:284
+msgid "Frequently selected regions"
+msgstr ""
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:291
+msgid "Other regions"
+msgstr ""
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:369
 #, fuzzy
 msgid "_Use a bridge that you already know"
-msgstr "உங்களுக்கு ஏற்கனவே தெரிந்த ஒரு பாலத்தைப் பயன்படுத்தவும்"
+msgstr "You நீங்கள் ஏற்கனவே அறிந்த ஒரு பாலத்தைப் பயன்படுத்தவும்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:242
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:411
 msgid ""
 "To save your bridge, <a href=\"doc/persistent_storage\">unlock your "
 "Persistent Storage</a>."
@@ -1853,7 +1920,7 @@ msgstr ""
 "உங்கள் பாலத்தை சேமிக்க, <a href = \"doc/persistent_storage\"> உங்கள் தொடர்ச்சியான "
 "சேமிப்பிடத்தைத் திறக்கவும் </a>."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:249
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:418
 msgid ""
 "To save your bridge, <a href=\"doc/persistent_storage\">create a Persistent "
 "Storage</a> on your Tails USB stick."
@@ -1861,90 +1928,110 @@ msgstr ""
 "உங்கள் பாலத்தை சேமிக்க, <a href = \"doc/persistent_storage\"> உங்கள் வால்கள் "
 "யூ.எச்.பி ச்டிக்கில் ஒரு தொடர்ச்சியான சேமிப்பிடத்தை உருவாக்கவும் </a>."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:269
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:792
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:438
 #, python-brace-format
 msgid "Invalid: {exception}"
 msgstr "தவறானது: {exception}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:281
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:805
-msgid "You need to configure an obfs4 bridge to hide that you are using Tor"
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:450
+msgid ""
+"You need to configure a WebTunnel or an obfs4 bridge to hide that you are "
+"using Tor"
 msgstr ""
-"நீங்கள் டோர் பயன்படுத்துகிறீர்கள் என்பதை மறைக்க நீங்கள் ஒரு OBFS4 பாலத்தை உள்ளமைக்க வேண்டும்"
+"நீங்கள் டோரைப் பயன்படுத்துகிறீர்கள் என்பதை மறைக்க நீங்கள் ஒரு வெப்டன்னல் அல்லது ஒரு OBFS4 "
+"பாலத்தை உள்ளமைக்க வேண்டும்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:336
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:514
 msgid "Failed to configure your Persistent Storage"
 msgstr "உங்கள் தொடர்ச்சியான சேமிப்பிடத்தை உள்ளமைக்கத் தவறிவிட்டது"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:388
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:566
 msgid "Failed to detect a webcam. Maybe your webcam is too old."
 msgstr "வெப்கேம் கண்டறியத் தவறிவிட்டது. உங்கள் வெப்கேம் மிகவும் பழையதாக இருக்கலாம்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:399
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:577
 msgid "Failed to scan QR code. Try with more light or closer to the camera."
 msgstr ""
 "QR குறியீட்டை ச்கேன் செய்வதில் தோல்வி. அதிக ஒளியுடன் அல்லது கேமராவுக்கு நெருக்கமாக "
 "முயற்சிக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:410
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:588
 msgid "Invalid QR code. Try sending another email and scanning again."
 msgstr ""
 "தவறான QR குறியீடு. மற்றொரு மின்னஞ்சலை அனுப்பவும் மீண்டும் ச்கேன் செய்யவும் முயற்சிக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:468
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:649
 msgid "Synchronizing the system's clock…"
 msgstr "கணினியின் கடிகாரத்தை ஒத்திசைத்தல்…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:520
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:726
+#, fuzzy
+msgid "Asking for a Tor bridge based on your region…"
+msgstr "_ மின்னஞ்சல் மூலம் ஒரு டோர் பாலத்திற்கு கேளுங்கள்"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:774
 msgid "Connecting to Tor without bridges…"
 msgstr "பாலங்கள் இல்லாமல் TOR உடன் இணைக்கிறது…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:527
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:551
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:781
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:813
 msgid "Connecting to Tor with default bridges…"
 msgstr "இயல்புநிலை பாலங்களுடன் TOR உடன் இணைகிறது…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:534
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:789
+#, fuzzy
+msgid "Connecting to Tor with a bridge based on your region…"
+msgstr "இயல்புநிலை பாலங்களுடன் TOR உடன் இணைகிறது…"
+
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:796
 msgid "Connecting to Tor with a custom bridge…"
 msgstr "தனிப்பயன் பாலத்துடன் TOR உடன் இணைகிறது…"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:642
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:914
 msgid "Connected to Tor successfully with bridges"
 msgstr "பாலங்களுடன் வெற்றிகரமாக TOR உடன் இணைக்கப்பட்டுள்ளது"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:644
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2037
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:916
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2340
 msgid "Connected to Tor successfully"
 msgstr "TOR உடன் வெற்றிகரமாக இணைக்கப்பட்டுள்ளது"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:648
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2062
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:920
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2365
 msgid "You can now browse the Internet anonymously and uncensored."
 msgstr "நீங்கள் இப்போது இணையத்தை அநாமதேயமாகவும் தணிக்கை செய்யாமலும் உலாவலாம்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:720
-msgid "This local network seems to be blocking access to Tor."
-msgstr "இந்த உள்ளக பிணையம் TOR க்கான அணுகலைத் தடுப்பதாகத் தெரிகிறது."
+#. Translators: only translate "Bridge:" and adjust
+#. text-direction
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:985
+#, python-brace-format
+msgid "Bridge: <b>{bridge}</b>"
+msgstr ""
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:795
-msgid "Bridge address malformed"
-msgstr "பாலம் முகவரி தவறாக"
+#. Translators: only translate "Error code:" and adjust
+#. text-direction
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:997
+#, python-brace-format
+msgid "Error code: {code}"
+msgstr ""
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:813
-msgid "Setting a bridge is needed if you want to hide that you are using Tor"
-msgstr "நீங்கள் டோர் பயன்படுத்துகிறீர்கள் என்று மறைக்க விரும்பினால் பாலம் அமைப்பது தேவை"
+#. Translators: only translate "Proxy:" and adjust
+#. text-direction
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1024
+#, python-brace-format
+msgid "Proxy: <b>{proxy}</b>"
+msgstr ""
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1052
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1323
 #, python-brace-format
 msgid "Scanned {bridge_type} bridge: <b>{bridge_info}</b>."
 msgstr "ச்கேன் செய்யப்பட்ட {bridge_info} பாலம்: <b> {bridge_type} </b>."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1141
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1408
 msgid "Are you sure you want to lose progress?"
 msgstr "முன்னேற்றத்தை இழக்க விரும்புகிறீர்களா?"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1145
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1412
 msgid ""
 "Tails will continue connecting to Tor after you close the Tor Connection "
 "assistant.\n"
@@ -1957,35 +2044,13 @@ msgstr ""
 " TOR உடன் இணைப்பது தோல்வியுற்றால், உங்கள் இணைப்பை சரிசெய்ய முன்னேற்றப் பட்டியின் இறுதி வரை "
 "நீங்கள் மீண்டும் காத்திருக்க வேண்டியிருக்கும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1151
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1418
 msgid "Close and Lose Progress"
 msgstr "மூடு மற்றும் முன்னேற்றத்தை இழக்கவும்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1153
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tca/ui/main_window.py:1420
 msgid "Wait"
 msgstr "காத்திரு"
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:41
-msgid "You need to migrate your OpenPGP keys"
-msgstr "உங்கள் OpenPGP விசைகளை நீங்கள் இடம்பெயர வேண்டும்"
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:43
-msgid ""
-"<i>Thunderbird</i> 78 now replaces the <i>Enigmail</i> extension with built-"
-"in support for OpenPGP encryption. To continue using your OpenPGP keys in "
-"<i>Thunderbird</i>, follow our migration instructions."
-msgstr ""
-"<i> தண்டர்பேர்ட் </i> 78 இப்போது <i> enigmail </i> நீட்டிப்பை OpenPGP "
-"குறியாக்கத்திற்கான உள்ளமைக்கப்பட்ட ஆதரவுடன் மாற்றுகிறது. <i> தண்டர்பேர்ட் </i> இல் உங்கள் "
-"OpenPGP விசைகளைப் பயன்படுத்த, எங்கள் இடம்பெயர்வு வழிமுறைகளைப் பின்பற்றவும்."
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:45
-msgid "_Open Migration Instructions"
-msgstr "_ ஆபென் இடம்பெயர்வு வழிமுறைகள்"
-
-#: config/chroot_local-includes/usr/local/bin/thunderbird:46
-msgid "_Migrate Later"
-msgstr "_ பின்னர் சிந்திக்கவும்"
 
 #: config/chroot_local-includes/usr/local/lib/launch-tor-browser:38
 msgid "Tor is not ready"
@@ -2003,21 +2068,20 @@ msgstr "டோர் உலாவி ஆஃப்லைனில் தொடங
 msgid "Open Tor Connection"
 msgstr "திறந்த TOR இணைப்பு"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:37
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:38
 msgid "Tor Status"
 msgstr "Tor நிலைமை"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:46
-#, fuzzy
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:47
 msgid "Open Tor Connection Assistant"
-msgstr "திறந்த TOR இணைப்பு"
+msgstr "திறந்த டோர் இணைப்பு உதவியாளர்"
 
-#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:50
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2103
+#: config/chroot_local-includes/usr/share/gnome-shell/extensions/torstatus@tails.boum.org/extension.js:51
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2406
 msgid "View Tor Circuits"
 msgstr "டோர் சுற்றுகள் காண்க"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:348
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:353
 #, python-brace-format
 msgid ""
 "Only {available_memory} KiB of memory is available, need at least "
@@ -2030,34 +2094,34 @@ msgstr ""
 "\n"
 " சில பயன்பாடுகளை மூடிய பிறகு அல்லது மறுதொடக்கம் செய்த பிறகு மீண்டும் முயற்சிக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:362
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:367
 msgid "Creating a partition for the Persistent Storage..."
 msgstr "தொடர்ச்சியான சேமிப்பகத்திற்கு ஒரு பகிர்வை உருவாக்குதல் ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:384
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:389
 msgid ""
 "Initializing the LUKS encryption... The computer might stop responding for a "
 "few seconds."
 msgstr ""
 "LUKS குறியாக்கத்தைத் தொடங்குகிறது ... கணினி சில வினாடிகள் பதிலளிப்பதை நிறுத்தக்கூடும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:413
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:420
 msgid "Unlocking the encryption..."
 msgstr "குறியாக்கத்தைத் திறத்தல் ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:421
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:428
 msgid "Formatting the file system..."
 msgstr "கோப்பு முறைமையை வடிவமைத்தல் ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:439
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:446
 msgid "Activating the Persistent Storage..."
 msgstr "தொடர்ச்சியான சேமிப்பிடத்தை செயல்படுத்துகிறது ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:444
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:451
 msgid "Finishing setting up the Persistent Storage..."
 msgstr "தொடர்ச்சியான சேமிப்பிடத்தை அமைப்பதை முடித்தல் ..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:697
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:704
 msgid ""
 "Can't unmount Persistent Storage, some process is still using it. Please "
 "close all applications that could be accessing it and try again. If that "
@@ -2069,7 +2133,7 @@ msgstr ""
 "அது வேலை செய்யவில்லை என்றால், வால்களை மறுதொடக்கம் செய்து, அதைத் திறக்காமல் தொடர்ச்சியான "
 "சேமிப்பிடத்தை நீக்க முயற்சிக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:730
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps/device.py:737
 msgid ""
 "Not enough memory to change the passphrase of the Persistent Storage. Try "
 "again after closing some applications or rebooting."
@@ -2089,7 +2153,7 @@ msgstr ""
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/application.py:30
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:49
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:1
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:25
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:24
 msgid "Persistent Storage"
 msgstr "தொடர்ச்சியான சேமிப்பு"
 
@@ -2101,61 +2165,61 @@ msgstr "தொடர்ச்சியான சேமிப்பக சேவ�
 msgid "Could not find the WhisperBack application"
 msgstr "விச்பர்பேக் பயன்பாட்டைக் கண்டுபிடிக்க முடியவில்லை"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:94
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:96
 msgid "Delete Data…"
 msgstr "தரவை நீக்கு…"
 
 #. Translators: Don't translate {feature}, it's a placeholder
 #. and will be replaced.
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:100
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:102
 #, python-brace-format
 msgid "Delete {feature} data"
 msgstr "{feature} தரவை நீக்கு"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:122
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:124
 msgid "Activation failed"
 msgstr "செயல்படுத்தல் தோல்வியடைந்தது"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:178
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:180
 msgid "Activation failed. Try again or delete data."
 msgstr "செயல்படுத்தல் தோல்வியடைந்தது. மீண்டும் முயற்சிக்கவும் அல்லது தரவை நீக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:180
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:182
 msgid "Activation failed. Try again."
 msgstr "செயல்படுத்தல் தோல்வியடைந்தது. மீண்டும் முயற்சிக்கவும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:182
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:184
 msgid "The data of this feature is still saved."
 msgstr "இந்த அம்சத்தின் தரவு இன்னும் சேமிக்கப்பட்டுள்ளது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:289
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:296
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:291
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:298
 msgid "Error activating feature {}"
 msgstr "அம்சத்தை செயல்படுத்துவதில் பிழை {}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:297
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:299
 msgid "An error occurred while activating the feature."
 msgstr "அம்சத்தை செயல்படுத்தும்போது பிழை ஏற்பட்டது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:298
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:347
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:411
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:300
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:349
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:413
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/change_passphrase_dialog.py:115
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:270
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:298
 msgid "Details"
 msgstr "விவரங்கள்"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:338
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:345
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:340
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:347
 msgid "Error deactivating feature {}"
 msgstr "நற்பொருத்தம் செயலிழக்கச் செய்யும் பிழை {}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:346
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:348
 msgid "An error occurred while deactivating the feature."
 msgstr "அம்சத்தை செயலிழக்கும்போது பிழை ஏற்பட்டது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:366
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:368
 #, fuzzy
 msgid ""
 "Delete all the data of the {} feature that is saved in the Persistent "
@@ -2163,50 +2227,50 @@ msgid ""
 "\n"
 "If you cancel, the data will be restored when you turn this feature on again."
 msgstr ""
-"தொடர்ச்சியான சேமிப்பகத்தில் சேமிக்கப்பட்ட}} அம்சத்தின் அனைத்து தரவையும் நீக்கவா?\n"
+"தொடர்ச்சியான சேமிப்பகத்தில் சேமிக்கப்பட்ட}} அம்சத்தின் அனைத்து தரவையும் நீக்கவா? \n"
 "\n"
-" நீங்கள் ரத்து செய்தால், இந்த அம்சத்தை மீண்டும் இயக்கும்போது தரவு மீட்டமைக்கப்படும்."
+"நீங்கள் ரத்து செய்தால், இந்த அம்சத்தை மீண்டும் இயக்கும்போது தரவு மீட்டமைக்கப்படும்."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:377
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:379
 msgid "_Delete Data"
 msgstr "_ தரவு"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:407
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:409
 msgid "Error deleting data of feature {}"
 msgstr "அம்சத்தின் தரவை நீக்குவதில் பிழை {}"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:408
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:410
 #, fuzzy
 msgid "An error occurred while deleting the data of feature {}."
-msgstr "அம்சத்தின் தரவை நீக்கும்போது பிழை ஏற்பட்டது {of}."
+msgstr "அம்சத்தின் தரவை நீக்கும்போது பிழை ஏற்பட்டது {offectived."
 
 #. Translators: Don't translate {applications}, it's a placeholder
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:515
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:517
 #, fuzzy, python-brace-format
 msgid "Close {applications} to continue"
 msgstr "தொடர {பயன்பாடுகளை மூடு"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:516
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:518
 msgid " and "
 msgstr " மற்றும் "
 
 #. Translators: Don't translate {app} and {pid}, they
 #. are placeholders.
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:527
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:529
 #, python-brace-format
 msgid "{app} (PID: {pid})"
 msgstr "{app} (pid: {pid})"
 
 #. Translators: Don't translate {app} and {pids}, they
 #. are placeholders.
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:532
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/feature.py:534
 #, python-brace-format
 msgid "{app} (PIDs: {pids})"
 msgstr "{app} (pids: {pids})"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/change_passphrase_dialog.py:37
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:8
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:56
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:15
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:55
 msgid "Change Passphrase"
 msgstr "கடவுச்சொற்றொடரை மாற்றவும்"
 
@@ -2280,7 +2344,7 @@ msgstr "தொடர்ச்சியான சேமிப்பிடத்�
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:183
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:218
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:36
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/window.ui.in:35
 msgid "Delete Persistent Storage"
 msgstr "தொடர்ச்சியான சேமிப்பிடத்தை நீக்கவும்"
 
@@ -2294,8 +2358,8 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/window.py:191
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:56
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:304
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:121
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:301
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:124
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:219
 msgid "_Cancel"
 msgstr "_ரத்துசெய்"
@@ -2484,8 +2548,8 @@ msgid ""
 "{error_message}"
 msgstr ""
 "கோப்பு கொள்கலன் {பாதை the எழுதும் அணுகலுடன் திறக்க முடியவில்லை. அதற்கு பதிலாக படிக்க "
-"மட்டும் திறக்கப்பட்டது. கொள்கலனின் உள்ளடக்கத்தை நீங்கள் மாற்ற முடியாது.\n"
-" {path}"
+"மட்டும் திறக்கப்பட்டது. கொள்கலனின் உள்ளடக்கத்தை நீங்கள் மாற்ற முடியாது. \n"
+"{path}"
 
 #: config/chroot_local-includes/usr/lib/python3/dist-packages/unlock_veracrypt_volumes/volume_manager.py:151
 msgid "Error opening file"
@@ -2570,7 +2634,7 @@ msgstr ""
 
 #: config/chroot_local-includes/usr/local/sbin/unsafe-browser:85
 #: ../config/chroot_local-includes/usr/share/applications/unsafe-browser.desktop.in.h:1
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:544
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:498
 msgid "Unsafe Browser"
 msgstr "பாதுகாப்பற்ற உலாவி"
 
@@ -2619,27 +2683,27 @@ msgstr "மின்னஞ்சல் அனுப்புகிறது"
 msgid "This could take a while..."
 msgstr "இது சிறிது நேரம் எடுக்கலாம்..."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:197
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:199
 msgid "The contact email address doesn't seem valid."
 msgstr "தொடர்பு மின்னஞ்சல் ஏற்புடையதாகத் தோன்றவில்லை."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:218
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:220
 msgid "Unable to send the mail: SMTP error."
 msgstr "மின்னஞ்சல் அனுப்ப முடியவில்லை: SMTP பிழை."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:220
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:222
 msgid "Unable to connect to the server."
 msgstr "சேவையகத்துடன் இணைக்க முடியவில்லை."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:222
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:224
 msgid "Tor is not ready yet"
 msgstr "டோர் இன்னும் தயாராக இல்லை"
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:224
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:226
 msgid "Unable to create or to send the mail."
 msgstr "மின்னஞ்சல் உருவாக்க அல்லது அனுப்ப முடியவில்லை."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:229
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:231
 msgid ""
 "\n"
 "\n"
@@ -2650,16 +2714,15 @@ msgstr ""
 "நீங்கள் TOR உடன் இணைக்கப்பட்டுள்ளீர்கள் என்பதை உறுதிசெய்து மீண்டும் அனுப்பு என்பதைக் சொடுக்கு "
 "செய்க."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:239
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:241
 msgid "Your message has been sent."
 msgstr "உங்கள் தகவல் அனுப்பப்பட்டது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:248
-#, fuzzy
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:250
 msgid "An error occurred during encryption."
-msgstr "மறைகுறியாக்கத்தின் பிழை போது ஏற்பட்டது."
+msgstr "குறியாக்கத்தின் போது பிழை ஏற்பட்டது."
 
-#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:317
+#: config/chroot_local-includes/usr/lib/python3/dist-packages/whisperBack/gui.py:319
 msgid "This doesn't seem to be a valid URL or OpenPGP key."
 msgstr "இது செல்லுபடியாகும் URL அல்லது OpenPGP சாவியாக தெரியவில்லை."
 
@@ -2688,6 +2751,19 @@ msgstr ""
 " டோர் மற்றும் இணையத்துடன் இணைக்க, இணைப்பில்லாத பயன்முறை இல்லாமல் வால்களை மறுதொடக்கம் "
 "செய்யுங்கள்."
 
+#: config/chroot_local-includes/usr/local/lib/polkit-policy-change-message:65
+msgid ""
+"Authentication is required to run the Synaptic Package Manager. Enter the "
+"administration password that you set up in the Welcome Screen."
+msgstr ""
+
+#: config/chroot_local-includes/usr/local/lib/polkit-policy-change-message:71
+msgid ""
+"For better security, no administration password is set up in Tails by "
+"default. To run the Synaptic Package Manager, restart Tails and set up an "
+"administration password in the Welcome Screen."
+msgstr ""
+
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:2
 msgid ""
 "Configure which files and application configuration are saved between "
@@ -2696,13 +2772,10 @@ msgstr ""
 "வேலை அமர்வுகளுக்கு இடையில் எந்த கோப்புகள் மற்றும் பயன்பாட்டு உள்ளமைவு சேமிக்கப்படுகிறது "
 "என்பதை உள்ளமைக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/applications/root-terminal.desktop.in.h:1
-msgid "Root Terminal"
-msgstr "ரூட் முனையம்"
-
-#: ../config/chroot_local-includes/usr/share/applications/root-terminal.desktop.in.h:2
-msgid "Opens a terminal as the root user, using gksu to ask for the password"
-msgstr "கடவுச்சொல்லைக் கேட்க GKSU ஐப் பயன்படுத்தி ரூட் பயனராக ஒரு முனையத்தைத் திறக்கிறது"
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.PersistentStorage.desktop.in.h:3
+#, fuzzy
+msgid "configuration;saved"
+msgstr "பிணையக் கட்டமைப்பு"
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-documentation.desktop.in.h:1
 msgid "Tails Documentation"
@@ -2711,6 +2784,10 @@ msgstr "வால் ஆவணங்கள்"
 #: ../config/chroot_local-includes/usr/share/applications/tails-documentation.desktop.in.h:2
 msgid "Learn how to use Tails"
 msgstr "Tails எப்படி"
+
+#: ../config/chroot_local-includes/usr/share/applications/tails-documentation.desktop.in.h:3
+msgid "learn"
+msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/applications/tails-about.desktop.in.h:2
 msgid "Learn more about Tails"
@@ -2725,13 +2802,27 @@ msgid ""
 "Make a backup of the Tails Persistent Storage to another Tails USB stick"
 msgstr "வால்சின் காப்புப்பிரதியை மற்றொரு வால் யூ.எச்.பி குச்சிக்கு தொடர்ந்து சேமிக்கவும்"
 
+#: ../config/chroot_local-includes/usr/share/applications/tails-backup.desktop.in.h:3
+msgid "backup"
+msgstr ""
+
 #: ../config/chroot_local-includes/usr/share/applications/tails-installer.desktop.in.h:2
 msgid "Install, clone, upgrade Tails"
+msgstr "நிறுவ, நகலி, வால்களை மேம்படுத்தவும்"
+
+#: ../config/chroot_local-includes/usr/share/applications/tails-installer.desktop.in.h:3
+#, fuzzy
+msgid "install;clone;upgrade;manual"
 msgstr "நிறுவ, நகலி, வால்களை மேம்படுத்தவும்"
 
 #: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:2
 msgid "Connect Tails to the Tor network"
 msgstr "TOR நெட்வொர்க்குடன் வால்களை இணைக்கவும்"
+
+#: ../config/chroot_local-includes/usr/share/applications/tca.desktop.in.h:3
+#, fuzzy
+msgid "connect;tor;network"
+msgstr "உள்ளக பிணையத்துடன் இணைக்கவும்"
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:1
 msgid "Tor Browser"
@@ -2741,6 +2832,11 @@ msgstr "டோர் உலாவி"
 msgid "Anonymous Web Browser"
 msgstr "அநாமதேய வலை உலாவி"
 
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.TorBrowser.desktop.in.h:3
+#, fuzzy
+msgid "web;tor;browser"
+msgstr "டோர் உலாவி"
+
 #: ../config/chroot_local-includes/usr/share/applications/unsafe-browser.desktop.in.h:2
 msgid "Browse the World Wide Web without anonymity"
 msgstr "பெயர் தெரியாமல் உலகளாவிய வலையை உலாவுக"
@@ -2749,9 +2845,17 @@ msgstr "பெயர் தெரியாமல் உலகளாவிய வ
 msgid "Unsafe Web Browser"
 msgstr "பாதுகாப்பற்ற வலை உலாவி"
 
+#: ../config/chroot_local-includes/usr/share/applications/unsafe-browser.desktop.in.h:4
+msgid "web;captive;portal"
+msgstr ""
+
 #: ../config/chroot_local-includes/usr/share/applications/unlock-veracrypt-volumes.desktop.in.h:2
 msgid "Mount VeraCrypt encrypted file containers and devices"
 msgstr "மவுண்ட் வெராக்ரிப்ட் மறைகுறியாக்கப்பட்ட கோப்பு கொள்கலன்கள் மற்றும் சாதனங்கள்"
+
+#: ../config/chroot_local-includes/usr/share/applications/unlock-veracrypt-volumes.desktop.in.h:3
+msgid "mount;encrypted;container;truecrypt"
+msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.AdditionalSoftware.desktop.in.h:2
 msgid ""
@@ -2760,6 +2864,11 @@ msgid ""
 msgstr ""
 "வால்களைத் தொடங்கும்போது உங்கள் தொடர்ச்சியான சேமிப்பகத்திலிருந்து நிறுவப்பட்ட கூடுதல் "
 "மென்பொருளை உள்ளமைக்கவும்"
+
+#: ../config/chroot_local-includes/usr/share/applications/org.boum.tails.AdditionalSoftware.desktop.in.h:3
+#, fuzzy
+msgid "persistent;storage;package;install"
+msgstr "தொடர்ச்சியான சேமிப்பிடத்தை நீக்கி மீண்டும் நிறுவவும்"
 
 #: ../config/chroot_local-includes/usr/share/applications/whisperback.desktop.in.h:1
 msgid "WhisperBack Error Reporting"
@@ -2777,10 +2886,6 @@ msgstr "பின்னூட்டம்;வழு;அறிவிப்பு;
 msgid "Tails specific tools"
 msgstr "குறிப்பிட்ட கருவிகள் வால்"
 
-#: ../config/chroot_local-includes/usr/share/polkit-1/actions/org.boum.tails.root-terminal.policy.in.h:1
-msgid "To start a Root Terminal, you need to authenticate."
-msgstr "ரூட் முனையத்தைத் தொடங்க, நீங்கள் அங்கீகரிக்க வேண்டும்."
-
 #: ../config/chroot_local-includes/usr/share/polkit-1/actions/org.boum.tails.AdditionalSoftware.policy.in.h:1
 msgid "Remove an additional software package"
 msgstr "கூடுதல் மென்பொருள் தொகுப்பை அகற்று"
@@ -2795,7 +2900,7 @@ msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:18
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:56
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:827
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:869
 msgid "Administration Password"
 msgstr "நிர்வாக கடவுச்சொல்"
 
@@ -2821,7 +2926,7 @@ msgid "Disable"
 msgstr "முடக்கு"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:186
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:831
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:873
 msgid "MAC Address Anonymization"
 msgstr "மேக் முகவரி அநாமதேயமயமாக்கல்"
 
@@ -2846,35 +2951,10 @@ msgid "Don't anonymize MAC addresses"
 msgstr "MAC முகவரிகளை அநாமதேயப்படுத்த வேண்டாம்"
 
 #: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:343
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:835
-msgid "Network Configuration"
-msgstr "பிணையக் கட்டமைப்பு"
-
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:359
-msgid ""
-"We replaced this additional setting in Tails 4.19 (June 2021) with a Tor "
-"Connection assistant integrated in the desktop.\n"
-"\n"
-"You will be asked whether you want to use Tor bridges when connecting to Tor "
-"after starting Tails.\n"
-"\n"
-"If you want to work offline, enable the Offline Mode in the additional "
-"settings."
-msgstr ""
-"இந்த கூடுதல் அமைப்பை வால்கள் 4.19 (சூன் 2021) இல் டெச்க்டாப்பில் ஒருங்கிணைந்த டோர் இணைப்பு "
-"உதவியாளருடன் மாற்றினோம்.\n"
-"\n"
-" வால்களைத் தொடங்கிய பின் டோர் இணைக்கும்போது டோர் பிரிட்ச்களைப் பயன்படுத்த விரும்புகிறீர்களா "
-"என்று கேட்கப்படும்.\n"
-"\n"
-" நீங்கள் ஆஃப்லைனில் வேலை செய்ய விரும்பினால், கூடுதல் அமைப்புகளில் இணைப்பில்லாத பயன்முறையை "
-"இயக்கவும்."
-
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:389
 msgid "Offline Mode"
 msgstr "ஆஃப்லைன் பயன்முறை"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:405
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:359
 msgid ""
 "If you want to work completely offline, you can disable all networking for "
 "increased security."
@@ -2882,7 +2962,8 @@ msgstr ""
 "நீங்கள் முற்றிலும் ஆஃப்லைனில் வேலை செய்ய விரும்பினால், அதிகரித்த பாதுகாப்பிற்காக அனைத்து "
 "நெட்வொர்க்குகளையும் முடக்கலாம்."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:560
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:514
+#, fuzzy
 msgid ""
 "The Unsafe Browser allows you to sign in to a network using a captive "
 "portal.\n"
@@ -2892,11 +2973,7 @@ msgid ""
 "enter information such as an email address.\n"
 "\n"
 "The Unsafe Browser is not anonymous and can deanonymize you. Use it only to "
-"sign in to networks.\n"
-"\n"
-"The Unsafe Browser is enabled by default again since Tails 5.8 (December "
-"2022), after we fixed the security vulnerabilities that made us disable it "
-"by default in Tails 4.8 (June 2020)."
+"sign in to networks."
 msgstr ""
 "பாதுகாப்பற்ற உலாவி சிறைப்பிடிக்கப்பட்ட போர்ட்டலைப் பயன்படுத்தி பிணையத்தில் உள்நுழைய உங்களை "
 "அனுமதிக்கிறது.\n"
@@ -2912,11 +2989,11 @@ msgstr ""
 "இயக்கப்பட்டது, பாதுகாப்பு பாதிப்புகளை நாங்கள் சரிசெய்த பிறகு, அதை முன்னிருப்பாக வால்கள் "
 "4.8 (சூன் 2020) இல் முடக்கியது."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:608
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:560
 msgid "Enable the Unsafe Browser (default)"
 msgstr "பாதுகாப்பற்ற உலாவியை இயக்கவும் (இயல்புநிலை)"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:654
+#: ../config/chroot_local-includes/usr/share/tails/greeter/additional_settings.ui.in:606
 msgid "Disable the Unsafe Browser"
 msgstr "பாதுகாப்பற்ற உலாவியை முடக்கவும்"
 
@@ -2936,13 +3013,18 @@ msgstr "மொழி மற்றும் வடிவங்கள்"
 msgid "Default Settings"
 msgstr "இயல்புநிலை அமைப்புகள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:225
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:337
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:217
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:238
+msgid "Save"
+msgstr "சேமி"
+
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:267
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:379
 #, fuzzy
 msgid "_Persistent Storage"
 msgstr "தொடர்ச்சியான சேமிப்பு"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:245
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:287
 msgid ""
 "You can save some of your files and configuration in an encrypted Persistent "
 "Storage on your Tails USB stick: your documents, browser bookmarks, Wi-Fi "
@@ -2952,55 +3034,58 @@ msgstr ""
 "மற்றும் பலவற்றில் உங்கள் சில கோப்புகள் மற்றும் உள்ளமைவுகளை மறைகுறியாக்கப்பட்ட தொடர்ச்சியான "
 "சேமிப்பகத்தில் சேமிக்கலாம்."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:272
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:314
 msgid "Create and configure a Persistent Storage after starting Tails"
 msgstr "வால்களைத் தொடங்கிய பின் தொடர்ச்சியான சேமிப்பிடத்தை உருவாக்கி உள்ளமைக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:364
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:406
 msgid "Show Passphrase"
 msgstr "பாச்ஃபிரேசைக் காட்டு"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:421
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:463
 msgid "Enter your passphrase"
 msgstr "உங்கள் கடவுச்சொல் உள்ளிடவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:436
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:478
 msgid "Unlock Encryption"
 msgstr "குறியாக்கத்தைத் திறக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:503
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:545
 msgid "Impossible to unlock the Persistent Storage."
 msgstr "தொடர்ச்சியான சேமிப்பகத்தைத் திறக்க இயலாது."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:563
-#, fuzzy
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:605
 msgid "Partitioning Errors"
-msgstr "வட்டு பகிர்வு பிழைகள்"
+msgstr "பகிர்வு பிழைகள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:599
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:641
 msgid ""
 "Errors were detected in the partitioning of your Tails USB stick.\n"
 "\n"
 "Try reinstalling Tails. If the error persists, reinstall on a new USB stick."
 msgstr ""
+"உங்கள் வால்கள் யூ.எச்.பி ச்டிக்கின் பகிர்வில் பிழைகள் கண்டறியப்பட்டன. \n"
+"\n"
+"வால்களை மீண்டும் நிறுவ முயற்சிக்கவும். பிழை தொடர்ந்தால், புதிய யூ.எச்.பி குச்சியை மீண்டும் "
+"நிறுவவும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:631
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:673
 msgid "_Additional Settings"
 msgstr "_ADDISIAL அமைப்புகள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:714
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:756
 msgid "Add an additional setting"
 msgstr "கூடுதல் அமைப்பைச் சேர்க்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:761
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:803
 msgid "Shutdown"
 msgstr "நிறுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:770
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:812
 msgid "_Start Tails"
 msgstr "_ ச்டார்ட் வால்கள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:799
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:841
 msgid ""
 "The default settings are safe in most situations. To add a custom setting, "
 "press the \"+\" button below."
@@ -3008,7 +3093,11 @@ msgstr ""
 "இயல்புநிலை அமைப்புகள் பெரும்பாலான சூழ்நிலைகளில் பாதுகாப்பானவை. தனிப்பயன் அமைப்பைச் "
 "சேர்க்க, கீழே உள்ள \"+\" பொத்தானை அழுத்தவும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:95
+#: ../config/chroot_local-includes/usr/share/tails/greeter/main.ui.in:877
+msgid "Network Configuration"
+msgstr "பிணையக் கட்டமைப்பு"
+
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:94
 msgid "Current _Passphrase"
 msgstr "தற்போதைய _ பாச்ஃப்ரேச்"
 
@@ -3020,30 +3109,29 @@ msgstr "_ புதிய பாச்ஃபிரேச்"
 msgid "_Confirm New Passphrase"
 msgstr "_ புதிய கடவுச்சொற்றொடரை உறுதிப்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:215
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:219
 msgid "_Show Passphrases"
 msgstr "_ சோ பாச்ஃப்ரேச்"
 
 #: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:253
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:301
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:289
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:161
 msgid "The passphrases do not match"
 msgstr "கடவுச்சொற்கள் பொருந்தவில்லை"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:317
-#, fuzzy
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/change_passphrase_dialog.ui.in:315
 msgid "Ch_ange"
-msgstr "Ch_ange"
+msgstr ""
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:21
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:20
 msgid "The Persistent Storage was successfully deleted."
 msgstr "தொடர்ச்சியான சேமிப்பு வெற்றிகரமாக நீக்கப்பட்டது."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:32
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/deleted_view.ui.in:36
 msgid "_Close"
 msgstr "மூடு (_C)"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:30
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:31
 msgid "Oh no! Something has gone wrong."
 msgstr "ஓ! ஏதோ தவறு நடந்துவிட்டது."
 
@@ -3059,11 +3147,11 @@ msgstr ""
 " நீங்கள் ஒரு பிழை அறிக்கையை அனுப்பலாம் அல்லது விசாரிக்க பின்வரும் கட்டளைகளின் வெளியீட்டை "
 "சரிபார்க்கலாம்:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:74
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/fail_view.ui.in:78
 msgid "Send Error Report"
 msgstr "பிழை அறிக்கையை அனுப்பவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:61
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:63
 #, fuzzy
 msgid ""
 "Your Persistent Storage is unlocked.\n"
@@ -3073,12 +3161,12 @@ msgid ""
 "<a href=\"doc/persistent_storage/backup\">Learn how to make a backup of your "
 "Persistent Storage.</a>"
 msgstr ""
-"உங்கள் தொடர்ச்சியான சேமிப்பு திறக்கப்பட்டுள்ளது.\n"
-" நீங்கள் வால்களை மூடும் வரை அதன் உள்ளடக்கம் கிடைக்கும்.\n"
-" <a href = \"doc/தொடர்ச்சியான சேமிப்பு/காப்புப்பிரதி\"> உங்கள் தொடர்ச்சியான "
+"உங்கள் தொடர்ச்சியான சேமிப்பு திறக்கப்பட்டுள்ளது. \n"
+"நீங்கள் வால்களை மூடும் வரை அதன் உள்ளடக்கம் கிடைக்கும். \n"
+"<a href = \"doc/தொடர்ச்சியான சேமிப்பு/காப்புப்பிரதி\"> உங்கள் தொடர்ச்சியான "
 "சேமிப்பகத்தின் காப்புப்பிரதியை எவ்வாறு உருவாக்குவது என்பதை அறிக. </a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:89
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:91
 msgid ""
 "Turn on the features of the Persistent Storage for the data that you want to "
 "save to your Tails USB stick."
@@ -3086,159 +3174,168 @@ msgstr ""
 "உங்கள் வால்கள் யூ.எச்.பி ச்டிக்கில் சேமிக்க விரும்பும் தரவுகளுக்கான தொடர்ச்சியான "
 "சேமிப்பகத்தின் அம்சங்களை இயக்கவும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:106
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:108
 msgid "Personal Documents"
 msgstr "தனிப்பட்ட ஆவணங்கள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:134
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:136
 msgid "Persistent Folder"
 msgstr "தொடர்ச்சியான கோப்புறை"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:135
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:137
 msgid "A folder where you can save your documents."
 msgstr "உங்கள் ஆவணங்களை சேமிக்கக்கூடிய ஒரு கோப்புறை."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:160
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:162
 msgid "Open Persistent Folder"
 msgstr "தொடர்ச்சியான கோப்புறையைத் திறக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:173
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:175
 msgid "Activate Persistent Folder"
 msgstr "தொடர்ச்சியான கோப்புறையை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:200
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:202
 msgid "System Settings"
 msgstr "கணினி அமைப்புகள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:228
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:230
 msgid "Welcome Screen"
 msgstr "வரவேற்பு திரை"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:244
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:246
 msgid "Activate Welcome Screen"
 msgstr "வரவேற்பு திரையை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:257
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:259
 msgid "Printers"
 msgstr "அச்சுப்பொறிகள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:273
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:275
 msgid "Activate Printers"
 msgstr "அச்சுப்பொறிகளை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:300
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:302
 msgid "Network"
 msgstr "பிணையம்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:328
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:330
 msgid "Network Connections"
 msgstr "பிணைய இணைப்புகள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:329
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:331
 msgid "Save Wi-Fi passwords and mobile broadband configuration."
 msgstr "வைஃபை கடவுச்சொற்கள் மற்றும் மொபைல் பிராட்பேண்ட் உள்ளமைவைச் சேமிக்கவும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:345
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:347
 msgid "Activate Network Connections"
 msgstr "பிணைய இணைப்புகளை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:358
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:360
 msgid "Tor Bridge"
 msgstr "டோர் பிரிட்ச்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:374
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:376
 msgid "Activate Tor Bridge"
 msgstr "டோர் பிரிட்ச் செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:401
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:403
 msgid "Applications"
 msgstr "பயன்பாடுகள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:429
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:431
 msgid "Tor Browser Bookmarks"
 msgstr "டோர் உலாவி புக்மார்க்குகள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:445
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:447
 msgid "Activate Tor Browser Bookmarks"
 msgstr "டோர் உலாவி புக்மார்க்குகளை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:458
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:460
 msgid "Electrum Bitcoin Wallet"
 msgstr "எலக்ட்ரம் பிட்காயின் பணப்பையை"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:474
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:476
 msgid "Activate Electrum Bitcoin Wallet"
 msgstr "எலக்ட்ரம் பிட்காயின் பணப்பையை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:487
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:489
 msgid "Thunderbird Email Client"
 msgstr "தண்டர்பேர்ட் மின்னஞ்சல் வாங்கி"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:503
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:505
 msgid "Activate Thunderbird Email Client"
 msgstr "தண்டர்பேர்ட் மின்னஞ்சல் கிளையண்டை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:516
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:518
 msgid "GnuPG"
 msgstr "Gnupg"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:517
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:519
 msgid "OpenPGP keys outside of Thunderbird, including in Kleopatra."
 msgstr "க்ளியோபாட்ரா உட்பட தண்டர்பேர்டுக்கு வெளியே ஓபன்.பி.சி.பி விசைகள்."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:533
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:535
 msgid "Activate GnuPG"
 msgstr "Gnupg ஐ செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:546
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:548
 msgid "Pidgin Internet Messenger"
 msgstr "பிட்சின் இன்டர்நெட் மெசஞ்சர்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:562
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:564
 msgid "Activate Pidgin Internet Messenger"
 msgstr "பிட்சின் இன்டர்நெட் மெசஞ்சரை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:575
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:577
 msgid "SSH Client"
 msgstr "பாஓடு கிளையன்ட்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:591
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:593
 msgid "Activate SSH Client"
 msgstr "பாஓடு கிளையண்டை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:618
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:620
 msgid "Advanced Settings"
 msgstr "மேம்பட்ட அமைப்புகள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:647
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:649
 msgid "Install additional software automatically when starting Tails."
 msgstr "வால்களைத் தொடங்கும்போது கூடுதல் மென்பொருளை தானாக நிறுவவும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:672
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:674
 msgid "Configure Additional Software"
 msgstr "கூடுதல் மென்பொருளை உள்ளமைக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:685
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:687
 msgid "Activate Additional Software"
 msgstr "கூடுதல் மென்பொருளை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:698
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:700
+msgid "Flatpak"
+msgstr ""
+
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:716
+#, fuzzy
+msgid "Activate Flatpak"
+msgstr "பாஓடு கிளையண்டை செயல்படுத்தவும்"
+
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:729
 msgid "Dotfiles"
 msgstr "டாட்ஃபைல்ச்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:699
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:730
 msgid "Symlink every file in the Dotfiles folder into the Home folder."
 msgstr "டாட்ஃபைல்ச் கோப்புறையில் உள்ள ஒவ்வொரு கோப்பையும் வீட்டு கோப்புறையில் சிம்லிங்க்."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:732
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:763
 msgid "Activate Dotfiles"
 msgstr "டாட்ஃபைல்களை செயல்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:764
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:795
 msgid "Custom"
 msgstr "விருப்ப"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:783
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:814
 msgid ""
 "To add or remove custom features, modify /live/persistence/"
 "TailsData_unlocked/persistence.conf."
@@ -3246,7 +3343,7 @@ msgstr ""
 "தனிப்பயன் அம்சங்களைச் சேர்க்க அல்லது அகற்ற, /live/persistence/tailsdata_unlocked/"
 "persistence.conf ஐ மாற்றவும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:825
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/features_view.ui.in:856
 msgid ""
 "<a href=\"doc/persistent_storage\">Learn more about the Persistent Storage.</"
 "a>"
@@ -3254,7 +3351,7 @@ msgstr ""
 "<a href = \"doc/persistent_storage\"> தொடர்ச்சியான சேமிப்பகத்தைப் பற்றி மேலும் "
 "அறிக. </a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/locked_view.ui.in:52
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/locked_view.ui.in:53
 msgid ""
 "<b>Your Persistent Storage is locked.</b>\n"
 "\n"
@@ -3272,7 +3369,7 @@ msgstr ""
 " உங்கள் தொடர்ச்சியான சேமிப்பிடத்தை நீக்க, தலைப்பு பட்டியின் வலதுபுறத்தில் <b> நீக்கு </b> "
 "என்பதைக் சொடுக்கு செய்க."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:62
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:60
 msgid ""
 "Choose the passphrase that you will use to unlock the encryption of your "
 "Persistent Storage and all its data."
@@ -3280,34 +3377,34 @@ msgstr ""
 "உங்கள் தொடர்ச்சியான சேமிப்பகத்தின் குறியாக்கத்தையும் அதன் அனைத்து தரவையும் திறக்க நீங்கள் "
 "பயன்படுத்தும் பாச்ஃபிரேசைத் தேர்வுசெய்க."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:82
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:80
 msgid "We recommend a long passphrase of 5 to 7 random words."
 msgstr "5 முதல் 7 சீரற்ற சொற்களின் நீண்ட கடவுச்சொற்றாக்க நாங்கள் பரிந்துரைக்கிறோம்."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:94
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:92
 msgid " For example:"
 msgstr " உதாரணமாக:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:186
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:175
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:46
 msgid "Passphrase:"
 msgstr "கடவுச்சொற்றொடர்:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:205
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:194
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:65
 msgid "Confirm:"
 msgstr "உறுதிப்படுத்தவும்:"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:325
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:317
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:185
 msgid "_Show Passphrase"
 msgstr "_ சோ பாச்ஃபிரேச்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:375
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:361
 msgid "_Back"
 msgstr "_ பேக்"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:391
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/passphrase_view.ui.in:378
 msgid "_Create Persistent Storage"
 msgstr "_ தொடர்ச்சியான சேமிப்பிடத்தை உருவாக்கவும்"
 
@@ -3339,7 +3436,7 @@ msgstr ""
 " <a href = \"doc/persistent_storage\"> தொடர்ச்சியான சேமிப்பகத்தைப் பற்றி மேலும் "
 "அறிக. </a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:92
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:93
 msgid ""
 "Sorry, it is impossible to create a Persistent Storage on this device.\n"
 "\n"
@@ -3351,7 +3448,7 @@ msgstr ""
 " தொடர்ச்சியான சேமிப்பகத்துடன் வால்களைப் பயன்படுத்த, தயவுசெய்து <a href = \"நிறுவு\"> "
 "ஒரு யூ.எச்.பி குச்சியில் வால்களை நிறுவுதல் </a> இல் எங்கள் வழிமுறைகளைப் பின்பற்றவும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:137
+#: ../config/chroot_local-includes/usr/share/tails/persistent-storage/welcome_view.ui.in:141
 #: ../config/chroot_local-includes/usr/share/tails-installer/passphrase_dialog.ui.in:232
 #, fuzzy
 msgid "Co_ntinue"
@@ -3436,7 +3533,7 @@ msgstr ""
 
 #: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:226
 msgid "WhisperBack"
-msgstr "WhisperBack"
+msgstr "விச்பர்பேக்"
 
 #: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:255
 msgid "Summary"
@@ -3495,6 +3592,7 @@ msgid "Description"
 msgstr "விவரம்"
 
 #: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:537
+#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:694
 msgid "Technical Details"
 msgstr "தொழில்நுட்ப விவரங்கள்"
 
@@ -3510,10 +3608,6 @@ msgstr "புகாரளிக்கப்பட்ட பிழை பற்�
 msgid "Debugging Information"
 msgstr "பிழைத்திருத்த செய்தி"
 
-#: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:694
-msgid "Technical details to include"
-msgstr "தொழில்நுட்ப விவரங்களை உள்ளடக்க"
-
 #: ../config/chroot_local-includes/usr/share/whisperback/whisperback.ui.in:730
 msgid "_Send"
 msgstr "_SEND"
@@ -3523,45 +3617,55 @@ msgid "TrueCrypt/VeraCrypt container"
 msgstr "Truecrypt/Veracrypt கொள்கலன்"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:82
+#, fuzzy
 msgid "Configure a Tor bridge"
-msgstr "ஒரு டோர் பாலத்தை உள்ளமைக்கவும்"
+msgstr "ஒரு டோர் _ பிரிட்சை உள்ளமைக்கவும்"
 
 #: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:106
 msgid ""
 "Bridges are secret Tor relays. Use a bridge as your first Tor relay if "
-"accessing Tor is blocked from where you are."
+"accessing Tor is blocked from where you are.\n"
+"\n"
+"You can use <i>obfs4</i> and <i>WebTunnel</i> bridges in Tails.\n"
 msgstr ""
 "பாலங்கள் ரகசிய டோர் ரிலேக்கள். நீங்கள் இருக்கும் இடத்திலிருந்து TOR ஐ அணுகுவது "
-"தடுக்கப்பட்டால் உங்கள் முதல் டோர் ரிலே என்ற பாலத்தைப் பயன்படுத்தவும்."
+"தடுக்கப்பட்டால் உங்கள் முதல் டோர் ரிலே என்ற பாலத்தைப் பயன்படுத்தவும். \n"
+"\n"
+"நீங்கள் <i> obfs4 </i> மற்றும் <i> வெப்டன்னல் </i> வால்களில் பாலங்களை பயன்படுத்தலாம்.\n"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:122
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:126
 #, fuzzy
 msgid "<a href=\"doc/anonymous_internet/tor\">Learn more about Tor bridges</a>"
 msgstr "<a href = \"doc/அநாமதேய இணையம்/to\"> டோர் பாலங்கள் பற்றி மேலும் அறிக </a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:157
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:161
 msgid "Use a _default bridge"
 msgstr "_ டெஃபால்ட் பாலத்தைப் பயன்படுத்தவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:180
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:184
 msgid "obfs4 (recommended)"
 msgstr "OBFS4 (பரிந்துரைக்கப்படுகிறது)"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:181
-msgid "meek"
-msgstr "மீக்"
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:185
+msgid "WebTunnel"
+msgstr "வலை சுரங்கப்பாதை"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:204
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1518
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:208
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1821
 msgid "None"
 msgstr "யாரும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:240
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:242
 #, fuzzy
-msgid "_Ask for a Tor bridge by email"
-msgstr "மின்னஞ்சல் மூலம் ஒரு டோர் பாலத்தைக் கேளுங்கள்"
+msgid "Ask for a bridge based on your _region"
+msgstr "_ மின்னஞ்சல் மூலம் ஒரு டோர் பாலத்திற்கு கேளுங்கள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:259
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:301
+#, fuzzy
+msgid "_Ask for a bridge by email"
+msgstr "_ மின்னஞ்சல் மூலம் ஒரு டோர் பாலத்திற்கு கேளுங்கள்"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:320
 msgid ""
 "Send an empty email to <tt>bridges@torproject.org</tt> from a Gmail or "
 "Riseup email address with your phone and scan the QR code that is attached "
@@ -3571,63 +3675,130 @@ msgstr ""
 "prigeges@torproject.org </tt> க்கு வெற்று மின்னஞ்சலை அனுப்பவும், தானியங்கி பதிலுடன் "
 "இணைக்கப்பட்ட QR குறியீட்டை ச்கேன் செய்யவும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:272
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:333
 #, fuzzy
 msgid "Scan _QR code"
-msgstr "QR குறியீட்டை ச்கேன் செய்யுங்கள்"
+msgstr "QR குறியீட்டை வருடு செய்யுங்கள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:373
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:434
 #, fuzzy
 msgid "_Enter a bridge that you already know"
 msgstr "You நீங்கள் ஏற்கனவே அறிந்த ஒரு பாலத்தை உள்ளிடவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:399
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1040
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:460
 msgid "Bridge"
 msgstr "பாலம்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:412
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1053
-msgid "obfs4 ..."
-msgstr "OBFS4 ..."
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:473
+msgid "obfs4 or webtunnel…"
+msgstr "OBFS4 அல்லது WebTunnel…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:485
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:546
 #, fuzzy
 msgid "Save bridge to _Persistent Storage"
 msgstr "தொடர்ச்சியான சேமிப்பகத்திற்கு பாலத்தை சேமிக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:510
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:571
 msgid "Save bridge to Persistent Storage"
 msgstr "தொடர்ச்சியான சேமிப்பகத்திற்கு பாலத்தை சேமிக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:650
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1158
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1556
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:711
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1462
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1859
 #, fuzzy
 msgid "_Connect to Tor"
 msgstr "TOR உடன் இணைக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:692
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:763
 msgid "Error connecting to Tor"
 msgstr "TOR உடன் இணைப்பதில் பிழை"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:736
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:783
+msgid "This local network seems to be blocking access to Tor."
+msgstr "இந்த உள்ளக பிணையம் TOR க்கான அணுகலைத் தடுப்பதாகத் தெரிகிறது."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:811
+#, fuzzy
+msgid "Error connecting to Tor with this bridge"
+msgstr "பாலங்கள் இல்லாமல் TOR உடன் இணைக்கிறது…"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:827
+msgid ""
+"Either this Tor bridge is not working or your network is blocking access to "
+"it."
+msgstr ""
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:856
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:930
+#, fuzzy
+msgid "Try configuring another bridge."
+msgstr "ஒரு டோர் பாலத்தை உள்ளமைக்கவும்"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:884
+#, fuzzy
+msgid "Error connecting to Tor with default bridges"
+msgstr "இயல்புநிலை பாலங்களுடன் TOR உடன் இணைகிறது…"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:900
+#, fuzzy
+msgid "Your network is blocking access to Tor and the default bridges."
+msgstr "இந்த உள்ளக பிணையம் TOR க்கான அணுகலைத் தடுக்கிறது."
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:916
+#, fuzzy
+msgid "Bridge: <b>default bridges</b>"
+msgstr "_ டெஃபால்ட் பாலத்தைப் பயன்படுத்தவும்"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:958
+#, fuzzy
+msgid "Error connecting to Tor with bridges"
+msgstr "பாலங்கள் இல்லாமல் TOR உடன் இணைக்கிறது…"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:974
+msgid "None of the bridges recommended for this region worked."
+msgstr ""
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:990
+msgid "Try another region or getting a bridge by mail."
+msgstr ""
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1018
+#, fuzzy
+msgid "Error asking for a bridge"
+msgstr "மேம்படுத்தல் சோதனையில் பிழை"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1034
+msgid "Tails failed to ask for a bridge based on your region."
+msgstr ""
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1050
+msgid ""
+"Please, <a href=\"support/talk\">report this error</a> and try asking for a "
+"bridge by email."
+msgstr ""
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1087
+#, fuzzy
+msgid "Open _details"
+msgstr "திறந்த வால்கள் குளோனர்"
+
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1142
 msgid "• Wrong clock"
 msgstr "• தவறான கடிகாரம்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:756
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1162
 msgid "Your clock and time zone need to be correct to connect to Tor."
 msgstr "TOR உடன் இணைக்க உங்கள் கடிகாரம் மற்றும் நேர மண்டலம் சரியாக இருக்க வேண்டும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:769
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1175
 msgid "Fix _Clock"
 msgstr "_ க்ளாக் சரிசெய்யவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:807
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1213
 msgid "• Public network"
 msgstr "• பொது பிணையம்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:827
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1233
 msgid ""
 "If you are in a shop, hotel, or airport, you might need to sign in to the "
 "local network using the Unsafe Browser."
@@ -3635,16 +3806,16 @@ msgstr ""
 "நீங்கள் ஒரு கடை, ஓட்டல் அல்லது விமான நிலையத்தில் இருந்தால், பாதுகாப்பற்ற உலாவியைப் "
 "பயன்படுத்தி உள்ளக நெட்வொர்க்கில் உள்நுழைய வேண்டியிருக்கும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:840
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1246
 #, fuzzy
 msgid "Try _Signing in to the Network"
 msgstr "நெட்வொர்க்கில் உள்நுழைய முயற்சிக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:879
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1285
 msgid "• Local proxy"
 msgstr "• உள்ளக பதிலாள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:899
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1305
 msgid ""
 "If you are on a corporate or university network, you might need to configure "
 "a local proxy."
@@ -3652,15 +3823,16 @@ msgstr ""
 "நீங்கள் ஒரு கார்ப்பரேட் அல்லது பல்கலைக்கழக நெட்வொர்க்கில் இருந்தால், நீங்கள் ஒரு உள்ளக ப்ராக்சியை "
 "உள்ளமைக்க வேண்டியிருக்கும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:912
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1335
 msgid "Configure a Local _Proxy"
 msgstr "உள்ளக _proxy ஐ உள்ளமைக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:951
-msgid "• Tor bridge by email"
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1374
+#, fuzzy
+msgid "• Tor bridge"
 msgstr "• மின்னஞ்சல் மூலம் டோர் பிரிட்ச்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:971
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1394
 msgid ""
 "Tor bridges are secret Tor relays. Use a bridge as your first Tor relay if "
 "connections to Tor are blocked, for example in some countries, by some "
@@ -3670,21 +3842,12 @@ msgstr ""
 "சில பொது நெட்வொர்க்குகள் அல்லது சில பெற்றோர் கட்டுப்பாடுகளால், உங்கள் முதல் டோர் ரிலே என "
 "ஒரு பாலத்தைப் பயன்படுத்தவும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:991
-msgid ""
-"To get a bridge, send an empty email to <tt>bridges@torproject.org</tt> from "
-"a Gmail or Riseup email address with your phone and scan the QR code that is "
-"attached to the automatic reply."
-msgstr ""
-"ஒரு பாலத்தைப் பெற, உங்கள் தொலைபேசியுடன் ஒரு சிமெயில் அல்லது ரைச்அப் மின்னஞ்சல் "
-"முகவரியிலிருந்து <tt> prickges@torproject.org </tt> க்கு வெற்று மின்னஞ்சலை "
-"அனுப்பவும், தானியங்கி பதிலுடன் இணைக்கப்பட்ட QR குறியீட்டை ச்கேன் செய்யவும்."
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1410
+#, fuzzy
+msgid "Configure a Tor _Bridge"
+msgstr "ஒரு டோர் பாலத்தை உள்ளமைக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1014
-msgid "Scan QR Code"
-msgstr "QR குறியீட்டை ச்கேன் செய்யுங்கள்"
-
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1145
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1449
 #, fuzzy
 msgid ""
 "<a href=\"doc/anonymous_internet/tor/troubleshoot\">Troubleshooting "
@@ -3692,15 +3855,15 @@ msgid ""
 msgstr ""
 "<a href = \"doc/அநாமதேய இணையம்/to/trableshoot\"> TOR உடன் இணைக்கும் சரிசெய்தல் </a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1191
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1599
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1494
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1902
 msgid ""
 "Everything you do on the Internet from Tails goes through the Tor network."
 msgstr ""
 "வால்களில் இருந்து இணையத்தில் நீங்கள் செய்யும் அனைத்தும் டோர் பிணையம் வழியாக செல்கின்றன."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1205
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1614
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1508
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1917
 msgid ""
 "Tor encrypts and anonymizes your connection by passing it through 3 relays.\n"
 "Tor relays are servers operated by different organizations and volunteers "
@@ -3711,11 +3874,11 @@ msgstr ""
 " டோர் ரிலேக்கள் உலகெங்கிலும் உள்ள பல்வேறு நிறுவனங்கள் மற்றும் தன்னார்வலர்களால் இயக்கப்படும் "
 "சேவையகங்கள்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1241
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1544
 msgid "<b>Connect to Tor _automatically</b>"
 msgstr "<b> TOR _AUTOTOCALLY </b> உடன் இணைக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1291
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1594
 msgid ""
 "We recommend connecting to Tor automatically if you are on a public Wi-Fi "
 "network or if many people in your country use Tor to circumvent censorship."
@@ -3723,7 +3886,7 @@ msgstr ""
 "நீங்கள் ஒரு பொது வைஃபை நெட்வொர்க்கில் இருந்தால் அல்லது உங்கள் நாட்டில் பலர் தணிக்கை செய்ய "
 "டோரைப் பயன்படுத்தினால் தானாகவே டோர் உடன் இணைக்க பரிந்துரைக்கிறோம்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1309
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1612
 msgid ""
 "Tails will try different ways of connecting to Tor until it succeeds.\n"
 "\n"
@@ -3735,11 +3898,11 @@ msgstr ""
 " உங்கள் இணைய இணைப்பைக் கண்காணிக்கும் ஒருவர் இந்த முயற்சிகளை வால் பயனரிடமிருந்து வருவதாக "
 "அடையாளம் காண முடியும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1343
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1646
 msgid "Configure a Tor _bridge"
 msgstr "ஒரு டோர் _ பிரிட்சை உள்ளமைக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1389
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1692
 msgid ""
 "Tor bridges are secret Tor relays. Use a bridge as your first Tor relay if "
 "connections to Tor are blocked, for example in some countries, by some "
@@ -3757,11 +3920,11 @@ msgstr ""
 "தேர்வுசெய்க. இல்லையெனில், உங்கள் உள்ளக நெட்வொர்க்கிலிருந்து TOR உடன் இணைக்க உங்களுக்கு ஒரு "
 "பாலம் தேவையா என்பதை வால்கள் தன்னியக்கமாக்கும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1431
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1734
 msgid "<b>_Hide to my local network that I'm connecting to Tor</b>"
 msgstr "<b> _ எனது உள்ளக நெட்வொர்க்கிற்கு நான் டோர் </b> உடன் இணைக்கிறேன்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1481
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1784
 msgid ""
 "You might need to go unnoticed if using Tor could look suspicious to someone "
 "who monitors your Internet connection."
@@ -3769,7 +3932,7 @@ msgstr ""
 "உங்கள் இணைய இணைப்பைக் கண்காணிக்கும் ஒருவருக்கு TOR ஐப் பயன்படுத்துவது சந்தேகத்திற்குரியதாக "
 "இருந்தால் நீங்கள் கவனிக்கப்படாமல் போக வேண்டும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1499
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1802
 msgid ""
 "Tails will only connect to Tor after you configured a Tor bridge. Bridges "
 "are secret Tor relays that hide that you are connecting to Tor.\n"
@@ -3791,7 +3954,7 @@ msgstr ""
 "நெட்வொர்க்கிலிருந்து இணைந்தால், அல்லது நீங்கள் கிழக்கு அரைக்கோளத்தில் இருந்தால் கூடுதல் "
 "உள்ளமைவு செய்ய வேண்டும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1544
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1847
 #, fuzzy
 msgid ""
 "<a href=\"doc/anonymous_internet/tor\">Learn more about how Tails connects "
@@ -3800,11 +3963,11 @@ msgstr ""
 "<a href = \"doc/அநாமதேய இணையம்/to\"> டோர் உடன் வால்கள் எவ்வாறு இணைகின்றன என்பதைப் "
 "பற்றி மேலும் அறிக </a>"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1634
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1937
 msgid "No Wi-Fi hardware detected"
-msgstr ""
+msgstr "வைஃபை வன்பொருள் எதுவும் கண்டறியப்படவில்லை"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1652
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1955
 msgid ""
 "Tails couldn't find any Wi-Fi interface on your computer. If your computer "
 "has a Wi-Fi interface, it might not work on Tails.\n"
@@ -3818,9 +3981,19 @@ msgid ""
 " • Buy a USB Wi-Fi adapter that works in Tails.\n"
 "                "
 msgstr ""
+"உங்கள் கணினியில் எந்த வைஃபை இடைமுகத்தையும் வால்களால் கண்டுபிடிக்க முடியவில்லை. உங்கள் "
+"கணினியில் வைஃபை இடைமுகம் இருந்தால், அது வால்களில் வேலை செய்யாது. \n"
+"\n"
+"இணையத்துடன் இணைக்க நீங்கள் முயற்சி செய்யலாம்: \n"
+"\n"
+"Wi வைஃபைக்கு பதிலாக ஈத்தர்நெட் கேபிளைப் பயன்படுத்தவும். கம்பி இடைமுகங்கள் வால்களில் வைஃபை "
+"விட மிகவும் நம்பகத்தன்மையுடன் செயல்படுகின்றன. \n"
+"Packe ஒரு கேபிளைப் பயன்படுத்தி உங்கள் தொலைபேசியின் வைஃபை அல்லது மொபைல் தரவு இணைப்பைப் "
+"பகிர யூ.எச்.பி டெதரிங் பயன்படுத்தவும். \n"
+"Us வால்சில் வேலை செய்யும் யூ.எச்.பி வைஃபை அடாப்டரை வாங்கவும்.\n"
+"                "
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1676
-#, fuzzy
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1979
 msgid ""
 "\n"
 "<a href=\"doc/anonymous_internet/no-wifi\">\n"
@@ -3828,99 +4001,102 @@ msgid ""
 "</a>\n"
 "                "
 msgstr ""
-"<a href = \"doc/அநாமதேய இணையம்/to\"> டோர் உடன் வால்கள் எவ்வாறு இணைகின்றன என்பதைப் "
-"பற்றி மேலும் அறிக </a>"
+"\n"
+"<a href = \"doc/aniany_internet/no-wifi\"> \n"
+"Wi-Fi வேலை செய்யாததை சரிசெய்தல் பற்றி மேலும் அறிக. \n"
+"</a>\n"
+"                "
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1704
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2007
 msgid "Connect to a local network"
 msgstr "உள்ளக பிணையத்துடன் இணைக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1721
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2024
+#, fuzzy
 msgid ""
 "You are not connected to a local network yet. To be able to connect to the "
-"Tor network, you first need to connect to a Wi-Fi, wire, or mobile network."
+"Tor network, you first need to connect to a Wi-Fi, wired, or mobile network."
 msgstr ""
 "நீங்கள் இன்னும் உள்ளக நெட்வொர்க்குடன் இணைக்கப்படவில்லை. TOR நெட்வொர்க்குடன் இணைக்க, நீங்கள் "
 "முதலில் வைஃபை, கம்பி அல்லது மொபைல் நெட்வொர்க்குடன் இணைக்க வேண்டும்."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1735
-#, fuzzy
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2038
 msgid "Open Wi-Fi Settings"
 msgstr "வைஃபை அமைப்புகளைத் திறக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1784
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2087
 msgid "Testing Internet access…"
 msgstr "இணைய அணுகலை சோதித்தல்…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1824
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2127
 msgid "You have access to the Internet"
 msgstr "உங்களுக்கு இணைய அணுகல் உள்ளது"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1858
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2161
 msgid "Testing access to Tor…"
 msgstr "TOR க்கான அணுகலை சோதனை…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1901
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2204
 msgid "You can connect to Tor"
 msgstr "நீங்கள் TOR உடன் இணைக்கலாம்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1931
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2234
 msgid "Failed to connect to Tor without bridges."
 msgstr "பாலங்கள் இல்லாமல் TOR உடன் இணைக்கத் தவறிவிட்டது."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1947
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2250
 msgid "This local network is blocking access to Tor."
 msgstr "இந்த உள்ளக பிணையம் TOR க்கான அணுகலைத் தடுக்கிறது."
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:1979
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2282
 msgid "Connecting to Tor…"
 msgstr "டோருடன் இணைகிறது…"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2084
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2387
 msgid "Start Tor Browser"
 msgstr "டோர் உலாவியைத் தொடங்குங்கள்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2143
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2446
 msgid "Configure a Local Proxy"
 msgstr "உள்ளக ப்ராக்சியை உள்ளமைக்கவும்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2169
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2472
 msgid "Proxy Type"
 msgstr "பதிலாள் வகை"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2186
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2489
 msgid "No proxy"
 msgstr "பதிலாள் இல்லை"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2187
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2490
 msgid "SOCKS 4"
-msgstr "SOCKS 4"
+msgstr "சாக்ச் 4"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2188
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2491
 msgid "SOCKS 5"
-msgstr "SOCKS 5"
+msgstr "சாக்ச் 5"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2189
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2492
 msgid "HTTP / HTTPS"
-msgstr "HTTP / HTTPS"
+msgstr "Http / https"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2208
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2511
 msgid "Address"
 msgstr "முகவரி"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2225
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2528
 msgid "Username"
 msgstr "பயனர்பெயர்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2242
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2545
 msgid "IP address or hostname"
 msgstr "IP முகவரி அல்லது ஹோஸ்ட்பெயர்"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2260
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2563
 msgid "Port"
 msgstr "பெயர்த்துவை"
 
-#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2384
+#: ../config/chroot_local-includes/usr/share/tails/tca/main.ui.in:2687
 msgid "_Save Proxy Settings"
 msgstr "_சேவ் பதிலாள் அமைப்புகள்"
 
@@ -4005,6 +4181,96 @@ msgstr "கா-மார்கழி"
 #: ../config/chroot_local-includes/usr/share/tails/tca/time-dialog.ui.in:368
 msgid "Clock"
 msgstr "கடிகை"
+
+#~ msgid "Bridge address malformed"
+#~ msgstr "பாலம் முகவரி தவறாக"
+
+#~ msgid ""
+#~ "Setting a bridge is needed if you want to hide that you are using Tor"
+#~ msgstr "நீங்கள் டோர் பயன்படுத்துகிறீர்கள் என்று மறைக்க விரும்பினால் பாலம் அமைப்பது தேவை"
+
+#~ msgid ""
+#~ "To get a bridge, send an empty email to <tt>bridges@torproject.org</tt> "
+#~ "from a Gmail or Riseup email address with your phone and scan the QR code "
+#~ "that is attached to the automatic reply."
+#~ msgstr ""
+#~ "ஒரு பாலத்தைப் பெற, உங்கள் தொலைபேசியுடன் ஒரு சிமெயில் அல்லது ரைச்அப் மின்னஞ்சல் "
+#~ "முகவரியிலிருந்து <tt> prickges@torproject.org </tt> க்கு வெற்று மின்னஞ்சலை "
+#~ "அனுப்பவும், தானியங்கி பதிலுடன் இணைக்கப்பட்ட QR குறியீட்டை ச்கேன் செய்யவும்."
+
+#~ msgid "Scan QR Code"
+#~ msgstr "QR குறியீட்டை ச்கேன் செய்யுங்கள்"
+
+#~ msgid "Documentation"
+#~ msgstr "ஆவணப்படுத்தல்"
+
+#, fuzzy
+#~| msgid ""
+#~| "Opens a terminal as the root user, using gksu to ask for the password"
+#~ msgid "Opens a console as the root user"
+#~ msgstr ""
+#~ "கடவுச்சொல்லைக் கேட்க GKSU ஐப் பயன்படுத்தி ரூட் பயனராக ஒரு முனையத்தைத் திறக்கிறது"
+
+#, fuzzy
+#~| msgid "To start a Root Terminal, you need to authenticate."
+#~ msgid "To start a Root Console, you need to authenticate."
+#~ msgstr "ரூட் முனையத்தைத் தொடங்க, நீங்கள் அங்கீகரிக்க வேண்டும்."
+
+#, fuzzy
+#~ msgid "_Network Connection"
+#~ msgstr "பிணைய இணைப்பு"
+
+#~ msgid "Obsolete"
+#~ msgstr "வழக்கற்றுப்போன"
+
+#~ msgid "You need to migrate your OpenPGP keys"
+#~ msgstr "உங்கள் OpenPGP விசைகளை நீங்கள் இடம்பெயர வேண்டும்"
+
+#~ msgid ""
+#~ "<i>Thunderbird</i> 78 now replaces the <i>Enigmail</i> extension with "
+#~ "built-in support for OpenPGP encryption. To continue using your OpenPGP "
+#~ "keys in <i>Thunderbird</i>, follow our migration instructions."
+#~ msgstr ""
+#~ "<i> தண்டர்பேர்ட் </i> 78 இப்போது <i> enigmail </i> நீட்டிப்பை OpenPGP "
+#~ "குறியாக்கத்திற்கான உள்ளமைக்கப்பட்ட ஆதரவுடன் மாற்றுகிறது. <i> தண்டர்பேர்ட் </i> இல் உங்கள் "
+#~ "OpenPGP விசைகளைப் பயன்படுத்த, எங்கள் இடம்பெயர்வு வழிமுறைகளைப் பின்பற்றவும்."
+
+#~ msgid "_Open Migration Instructions"
+#~ msgstr "_ ஆபென் இடம்பெயர்வு வழிமுறைகள்"
+
+#~ msgid "_Migrate Later"
+#~ msgstr "_ பின்னர் சிந்திக்கவும்"
+
+#~ msgid ""
+#~ "We replaced this additional setting in Tails 4.19 (June 2021) with a Tor "
+#~ "Connection assistant integrated in the desktop.\n"
+#~ "\n"
+#~ "You will be asked whether you want to use Tor bridges when connecting to "
+#~ "Tor after starting Tails.\n"
+#~ "\n"
+#~ "If you want to work offline, enable the Offline Mode in the additional "
+#~ "settings."
+#~ msgstr ""
+#~ "இந்த கூடுதல் அமைப்பை வால்கள் 4.19 (சூன் 2021) இல் டெச்க்டாப்பில் ஒருங்கிணைந்த டோர் "
+#~ "இணைப்பு உதவியாளருடன் மாற்றினோம்.\n"
+#~ "\n"
+#~ " வால்களைத் தொடங்கிய பின் டோர் இணைக்கும்போது டோர் பிரிட்ச்களைப் பயன்படுத்த "
+#~ "விரும்புகிறீர்களா என்று கேட்கப்படும்.\n"
+#~ "\n"
+#~ " நீங்கள் ஆஃப்லைனில் வேலை செய்ய விரும்பினால், கூடுதல் அமைப்புகளில் இணைப்பில்லாத "
+#~ "பயன்முறையை இயக்கவும்."
+
+#~ msgid "Technical details to include"
+#~ msgstr "தொழில்நுட்ப விவரங்களை உள்ளடக்க"
+
+#~ msgid "Root Terminal"
+#~ msgstr "ரூட் முனையம்"
+
+#~ msgid "meek"
+#~ msgstr "மீக்"
+
+#~ msgid "obfs4 ..."
+#~ msgstr "OBFS4 ..."
 
 #~ msgid "Open Network Monitor"
 #~ msgstr "பிணையம் மானிட்டர் திறந்த"
@@ -4164,6 +4430,3 @@ msgstr "கடிகை"
 
 #~ msgid "Enabled"
 #~ msgstr "இயக்கப்பட்டது"
-
-#~ msgid "Save"
-#~ msgstr "சேமி"

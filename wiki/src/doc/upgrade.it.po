@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Italian translations\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-05-05 18:51+0000\n"
+"POT-Creation-Date: 2025-09-17 11:40+0200\n"
+"PO-Revision-Date: 2026-03-14 15:42+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: ita <transitails@inventati.org>\n"
 "Language: it\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -80,19 +80,12 @@ msgid "<h1 id=\"check-version\">Checking which version of Tails you are currentl
 msgstr "<h1 id=\"check-version\">Verifica della versione di Tails in esecuzione</h1>\n"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"To check which version of Tails you are currently running, choose\n"
-"<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"  <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-"  <span class=\"guimenuitem\">About Tails</span></span>.\n"
+"To check which version of Tails you are currently running, choose "
+"**Apps&nbsp;▸ Tails&nbsp;▸ About Tails**."
 msgstr ""
-"Per verificare quale versione di Tails è in esecuzione, scegli\n"
-"<span class=\"menuchoice\">\n"
-"  <span class=\"guimenu\">Applicationi</span>&nbsp;▸\n"
-"  <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-"  <span class=\"guimenuitem\">A proposito di Tails</span></span>.\n"
+"Per verificare quale versione di Tails è in esecuzione, scegli **App&nbsp;▸ "
+"Tails&nbsp;▸ Informazioni su Tails**."
 
 #. type: Plain text
 msgid ""
@@ -100,6 +93,10 @@ msgid ""
 "check whether a new version of Tails is available. This check is also done "
 "automatically every time you start Tails and connect to the Tor network."
 msgstr ""
+"Nell'utility **Informazioni su Tails**, puoi cliccare su **Controlla se ci "
+"sono aggiornamenti** per verificare se è disponibile una nuova versione di "
+"Tails. Questo controllo viene effettuato automaticamente ogni volta che "
+"avvii Tails e ti connetti alla rete Tor."
 
 #. type: Plain text
 #, no-wrap
@@ -107,40 +104,34 @@ msgid "<h1 id=\"automatic\">Automatic upgrade using <i>Tails Upgrader</i></h1>\n
 msgstr "<h1 id=\"automatic\">Aggiornamento automatico usando <i>Tails Upgrader</i></h1>\n"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"After starting Tails and connecting to Tor, <span class=\"application\">Tails\n"
-"Upgrader</span> automatically checks if upgrades are available and then\n"
-"proposes you to upgrade your USB stick. The upgrades are checked for and downloaded\n"
-"through Tor.\n"
+"After starting Tails and connecting to Tor, *Tails Upgrader* automatically "
+"checks if upgrades are available and then proposes you to upgrade your USB "
+"stick. The upgrades are checked for and downloaded through Tor."
 msgstr ""
-"Dopo aver avviato Tails ed esserti connesso a Tor, <span class=\"application\">Tails\n"
-" Upgrader</span> verifica automaticamente se ci sono aggiornamenti disponibili e poi\n"
-" ti propone di aggiornare la tua chiavetta USB. Gli aggiornamenti vengono cercati e scaricati\n"
-" attraverso Tor.\n"
+"Dopo l'avvio di Tails e la connessione a Tor, *Tails Upgrader* controlla "
+"automaticamente se sono disponibili aggiornamenti e propone di aggiornare la "
+"chiavetta USB. Gli aggiornamenti vengono verificati e scaricati attraverso "
+"Tor."
 
 #. type: Plain text
-#, fuzzy
-#| msgid "The advantages of this technique are the following:"
 msgid "The advantages of automatic upgrades are the following:"
-msgstr "I vantaggi di questa tecnica sono i seguenti:"
+msgstr "I vantaggi degli aggiornamenti automatici sono i seguenti:"
 
 #. type: Bullet: '- '
 msgid ""
 "You only need a single Tails USB stick. The upgrade is done on the fly from "
 "a running Tails. After upgrading, you can restart and use the new version."
 msgstr ""
-"Hai bisogno di una sola chiavetta USB di Tails. L'aggiornamento è fatto al "
-"volo da un Tails avviato. Dopo l'aggiornamento, puoi riavviare e utilizzare "
-"la nuova versione."
+"È sufficiente una sola chiavetta USB di Tails. L'aggiornamento viene "
+"eseguito al volo da un Tails in funzione. Dopo l'aggiornamento, puoi "
+"riavviare e utilizzare la nuova versione."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- The upgrade is much smaller to download than a full USB image."
 msgid "The upgrade is much smaller to download than a full USB image."
 msgstr ""
-"- L'aggiornamento è molto più piccolo da scaricare rispetto a un'immagine "
-"USB completa."
+"L'aggiornamento è molto più piccolo da scaricare rispetto a un'immagine USB "
+"intera."
 
 #. type: Bullet: '- '
 msgid ""
@@ -156,16 +147,12 @@ msgid "Requirements:"
 msgstr "Requisiti:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- A Tails USB stick"
 msgid "A Tails USB stick"
-msgstr "- Una chiavetta USB Tails"
+msgstr "Una chiavetta USB Tails"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- An Internet connection"
 msgid "An Internet connection"
-msgstr "- Una connessione a Internet"
+msgstr "Una connessione a Internet"
 
 #. type: Plain text
 msgid ""
@@ -177,19 +164,16 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img upgrader_automatic.png link=no]]\n"
-msgstr "[[!img upgrader_automatic.png link=no]]\n"
+msgid "[[!img upgrader_automatic.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img upgrader_automatic.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"If you decide to do the upgrade, click on <span\n"
-"class=\"guilabel\">Upgrade now</span>,\n"
-"and follow the assistant through the upgrade process.\n"
+"If you decide to do the upgrade, click on **Upgrade now**, and follow the "
+"assistant through the upgrade process."
 msgstr ""
-"Se decidi di eseguire l'aggiornamento, fai clic su <span\n"
-"class=\"guilabel\">Upgrade now</span>,\n"
-"e segui l'assistente attraverso la procedura di aggiornamento.\n"
+"Se decidi di eseguire l'aggiornamento, fai clic su **Upgrade now**, e segui "
+"l'assistente attraverso la procedura di aggiornamento."
 
 #. type: Plain text
 #, no-wrap
@@ -199,20 +183,10 @@ msgstr "<div class=\"tip\">\n"
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<p>If you cannot upgrade at startup (for example, if you have no network\n"
-"connection by then), you can start <span class=\"application\">Tails\n"
-"Upgrader</span> later by opening a terminal and executing the following\n"
-"command:</p>\n"
+"<p>If you cannot upgrade at startup, you can open <i>Tails Upgrader</i>\n"
+"later by choosing <b>Apps&nbsp;▸ Tails&nbsp;▸ About Tails</b> and clicking\n"
+"<b>Check for Upgrades</b>.</p>\n"
 msgstr ""
-"<p>Se non puoi eseguire l'aggiornamento all'avvio (ad esempio, se non hai una connessione\n"
-"di rete in quel momento), puoi avviare l'<span class=\"application\">Upgrader\n"
-"di Tails</span> in un secondo momento aprendo un terminale e lanciando il comando\n"
-"seguente:</p>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "<pre>tails-upgrade-frontend-wrapper</pre>\n"
-msgstr "<pre>tails-upgrade-frontend-wrapper</pre>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -220,12 +194,12 @@ msgid "<h2 id=\"troubleshooting\">Troubleshooting</h2>\n"
 msgstr "<h2 id=\"troubleshooting\">Risoluzione dei problemi</h2>\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- If an error occurs while installing the upgrade:"
 msgid ""
 "If an error occurs while installing the upgrade, *Tails Upgrader* asks you "
 "to visit:"
-msgstr "- Se si verifica un errore durante l'installazione dell'aggiornamento:"
+msgstr ""
+"Se si verifica un errore durante l'installazione dell'aggiornamento, *Tails "
+"Upgrader* chiede di visitare il sito:"
 
 #. type: Plain text
 #, no-wrap
@@ -233,17 +207,14 @@ msgid "  [[file:///usr/share/doc/tails/website/doc/upgrade/error/install.en.html
 msgstr "  [[file:///usr/share/doc/tails/website/doc/upgrade/error/install.it.html|upgrade/error/install]]\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "If your Tails USB stick fails to start after an automatic upgrade, see "
-#| "below how to do a manual upgrade."
 msgid ""
 "If another error occur while upgrading or if your Tails USB stick fails to "
 "start after an automatic upgrade, we recommend that you do a manual upgrade "
 "instead. See below."
 msgstr ""
-"Se la tua chiavetta USB Tails non si avvia dopo un aggiornamento automatico, "
-"leggi sotto per sapere come eseguire un aggiornamento manuale."
+"Se si verifica un altro errore durante l'aggiornamento o se la chiavetta USB "
+"Tails non si avvia dopo un aggiornamento automatico, ti consigliamo di "
+"eseguire un aggiornamento manuale. Vedi sotto."
 
 #. type: Plain text
 #, no-wrap
@@ -259,12 +230,9 @@ msgstr ""
 "come descritto [[sopra|upgrade#automatic]]. Per esempio, quando:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- No automatic upgrade is available from our website for this version."
 msgid "No automatic upgrade is available from our website for this version."
 msgstr ""
-"- Non ci sono aggiornamenti automatici disponibili per questa versione sul "
+"Non ci sono aggiornamenti automatici disponibili per questa versione sul "
 "nostro sito web."
 
 #. type: Bullet: '- '
@@ -283,12 +251,10 @@ msgid "       there is not enough free space on the Tails system partition\n"
 msgstr "       non c'è abbastanza spazio libero nella partizione di sistema di Tails\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- The automatic upgrade failed and you need to repair a Tails USB stick."
 msgid "The automatic upgrade failed and you need to repair a Tails USB stick."
 msgstr ""
-"- L'aggiornamento automatico fallisce e devi riparare la chiavetta USB Tails."
+"L'aggiornamento automatico non è riuscito e devi riparare la chiavetta USB "
+"Tails."
 
 #. type: Bullet: '- '
 msgid ""
@@ -301,39 +267,40 @@ msgstr ""
 "Internet è lenta."
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"After connecting to Tor, a dialog informs you if you have to\n"
-"upgrade your USB stick using <span class=\"application\">Tails Cloner</span>\n"
-"to a newer version of Tails.\n"
+"After connecting to Tor, a dialog informs you if you have to upgrade your "
+"USB stick using *Tails Cloner* to a newer version of Tails."
 msgstr ""
-"Dopo la connessione a Tor, una finestra di dialogo ti informa se devi\n"
-"aggiornare la tua chiavetta USB a una versione di Tails più recente\n"
-"utilizzando l'<span class=\"application\">Tails Cloner</span>.\n"
+"Dopo la connessione a Tor, una finestra di dialogo ti informa se devi "
+"aggiornare la tua chiavetta USB a una versione di Tails più recente "
+"utilizzando l'*Tails Cloner*."
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img upgrader_manual.png link=no]]\n"
-msgstr "[[!img upgrader_manual.png link=no]]\n"
+msgid "[[!img upgrader_manual.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img upgrader_manual.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "<p>You can also do a manual upgrade to reduce the size of future automatic\n"
-#| "upgrades, as described [[above|upgrade#reduce]].</p>\n"
+#, no-wrap
 msgid ""
 "<p>You can also do a manual upgrade to reduce the size of future automatic\n"
 "upgrades.</p>\n"
-msgstr "<p>È anche possibile eseguire un aggiornamento manuale per ridurre le dimensioni dei futuri aggiornamenti automatici, come descritto [[sopra|upgrade#reduce]].</p>\n"
+msgstr ""
+"<p>Puoi anche eseguire un aggiornamento manuale per ridurre la dimensione "
+"dei futuri aggiornamenti automatici.</p>\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid "When doing automatic upgrades, the size of the download increases over time."
+#, no-wrap
 msgid ""
 "<p>When doing automatic upgrades, the size of the download increases over time.\n"
 "If you do a manual upgrade, the size of future automatic upgrades will become\n"
 "smaller again.</p>\n"
-msgstr "Durante gli aggiornamenti automatici, le dimensioni del download aumentano progressivamente."
+msgstr ""
+"<p>Quando si effettuano aggiornamenti automatici, la dimensione del download "
+"aumenta nel tempo. \n"
+"Se si effettua un aggiornamento manuale, la dimensione dei futuri "
+"aggiornamenti automatici diventerà \n"
+"di nuovo più piccola.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -342,31 +309,28 @@ msgid ""
 "overall download size, it's only worth it to do 1 manual upgrade every year if\n"
 "you apply all upgrades of Tails.</p>\n"
 msgstr ""
+"<p>Abbiamo stimato che, per ridurre effettivamente la\n"
+"dimensione complessiva del download vale la pena di fare solo 1 "
+"aggiornamento manuale ogni anno se\n"
+"applichi tutti gli aggiornamenti di Tails.</p>\n"
 
 #. type: Plain text
 msgid "To do a manual upgrade, you can either:"
 msgstr "Per eseguire un aggiornamento manuale, puoi a scelta:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [[Download and upgrade|doc/upgrade/#download]] (below)"
 msgid "[[Download and upgrade|doc/upgrade/#download]] (below)"
-msgstr "- [[Download e aggiornamento|doc/upgrade/#download]] (sotto)"
+msgstr "[[Download e aggiornamento|doc/upgrade/#download]] (sotto)"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [[Upgrade by cloning from another Tails|doc/upgrade/#clone]] (below)"
 msgid "[[Upgrade by cloning from another Tails|doc/upgrade/#clone]] (below)"
 msgstr ""
-"- [[Aggiornamento tramite clonazione da un altro Tails|doc/upgrade/#clone]] "
+"[[Aggiornamento tramite clonazione da un altro Tails|doc/upgrade/#clone]] "
 "(sotto)"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [[Burn a new Tails DVD|install/dvd]]"
 msgid "[[Burn a new Tails DVD|install/dvd]]"
-msgstr "- [[Masterizzare un nuovo DVD di Tails|install/dvd]]"
+msgstr "[[Masterizzare un nuovo DVD di Tails|install/dvd]]"
 
 #. type: Plain text
 #, no-wrap
@@ -378,10 +342,8 @@ msgid "You need:"
 msgstr "Ti servono:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Your Tails USB stick"
 msgid "Your Tails USB stick"
-msgstr "- La tua chiavetta USB Tails"
+msgstr "La tua chiavetta USB Tails"
 
 #. type: Bullet: '- '
 msgid ""
@@ -400,10 +362,8 @@ msgstr ""
 "pages=\"inc/stable_amd64_iso_size\" raw=\"yes\" sort=\"age\"]]</small>)"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- ½ hour to upgrade"
 msgid "½ hour to upgrade"
-msgstr "- ½ mezz'ora per aggiornare"
+msgstr "½ mezz'ora per aggiornare"
 
 #. type: Plain text
 #, no-wrap
@@ -432,38 +392,24 @@ msgstr ""
 "tramite:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [[Downloading and upgrading from your Tails|upgrade/tails]] (more "
-#| "secure)"
 msgid ""
 "[[Downloading and upgrading from your Tails|upgrade/tails]] (more secure)"
-msgstr "- [[Download e aggiornamento da Tails|upgrade/tails]] (più sicuro)"
+msgstr "[[Download e aggiornamento da Tails|upgrade/tails]] (più sicuro)"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [[Downloading and upgrading from Windows|upgrade/windows]] (more "
-#| "convenient)"
 msgid ""
 "[[Downloading and upgrading from Windows|upgrade/windows]] (more convenient)"
 msgstr ""
-"- [[Download e aggiornamento da Windows|upgrade/windows]] (più conveniente)"
+"[[Download e aggiornamento da Windows|upgrade/windows]] (più conveniente)"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [[Downloading and upgrading from macOS|upgrade/mac]] (more convenient)"
 msgid "[[Downloading and upgrading from macOS|upgrade/mac]] (more convenient)"
-msgstr "- [[Scaricare e aggiornare da macOS|upgrade/mac]] (più conveniente)"
+msgstr "[[Scaricare e aggiornare da macOS|upgrade/mac]] (più conveniente)"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [[Downloading and upgrading from Linux|upgrade/linux]] (more convenient)"
 msgid ""
 "[[Downloading and upgrading from Linux|upgrade/linux]] (more convenient)"
-msgstr "- [[Scaricare e aggiornare da Linux|upgrade/linux]] (più conveniente)"
+msgstr "[[Scaricare e aggiornare da Linux|upgrade/linux]] (più conveniente)"
 
 #. type: Plain text
 #, no-wrap
@@ -493,22 +439,32 @@ msgstr ""
 "l'aggiornamento, puoi aggiornare il tuo Tails clonandolo dal suo Tails."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Another up-to-date Tails (USB stick or DVD)"
 msgid "Another up-to-date Tails (USB stick or DVD)"
-msgstr "- Un altro aggiornato di Tails (chiavetta USB o DVD)"
+msgstr "Un altro aggiornamento di Tails (chiavetta USB o DVD)"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- ¼ hour to upgrade"
 msgid "¼ hour to upgrade"
-msgstr "- ¼ d'ora per aggiornare"
+msgstr "¼ d'ora per aggiornare"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [[Cloning from another Tails|upgrade/clone]]"
 msgid "[[Cloning from another Tails|upgrade/clone]]"
-msgstr "- [[Clonare da un altro Tails|upgrade/clone]]"
+msgstr "[[Clonare da un altro Tails|upgrade/clone]]"
+
+#, no-wrap
+#~ msgid ""
+#~ "<p>If you cannot upgrade at startup (for example, if you have no network\n"
+#~ "connection by then), you can start <i>Tails Upgrader</i>\n"
+#~ "later by opening a terminal and executing the following\n"
+#~ "command:</p>\n"
+#~ msgstr ""
+#~ "<p>Se non puoi eseguire l'aggiornamento all'avvio (ad esempio, se non hai una connessione\n"
+#~ "di rete in quel momento), puoi avviare l'<span class=\"application\">Upgrader\n"
+#~ "di Tails</span> in un secondo momento aprendo un terminale e lanciando il comando\n"
+#~ "seguente:</p>\n"
+
+#, no-wrap
+#~ msgid "<pre>tails-upgrade-frontend-wrapper</pre>\n"
+#~ msgstr "<pre>tails-upgrade-frontend-wrapper</pre>\n"
 
 #~ msgid ""
 #~ "If an error occurs during the upgrade, the assistant proposes you to read "
@@ -737,13 +693,11 @@ msgstr "- [[Clonare da un altro Tails|upgrade/clone]]"
 #~| msgid ""
 #~| "Both techniques only work if the upgraded device, USB stick or SD card, "
 #~| "was\n"
-#~| "installed using <span class=\"application\">Tails Installer</span>. "
-#~| "**The\n"
+#~| "installed using *Tails Installer*. **The\n"
 #~| "persistent storage on the device will be preserved.**\n"
 #~ msgid ""
 #~ "Both techniques only work if the upgraded USB stick, was\n"
-#~ "installed using <span class=\"application\">Tails Installer</span>. "
-#~ "**The\n"
+#~ "installed using *Tails Installer*. **The\n"
 #~ "persistent storage on the USB stick will be preserved.**\n"
 #~ msgstr ""
 #~ "Entrambe le tecniche funzionano solo se il dispositivo aggiornato, chiave "
@@ -782,11 +736,9 @@ msgstr "- [[Clonare da un altro Tails|upgrade/clone]]"
 #~ "seguenti sono quelle vecchie\n"
 #~ ", fornite in caso di necessità.</p>\n"
 
-#~| msgid ""
-#~| "Manual upgrade using <span class=\"application\">Tails Installer</span>\n"
-#~ msgid ""
-#~ "Using <span class=\"application\">Tails Installer</span> you can either:\n"
-#~ msgstr "Usando <span class=\"application\">Tails Installer</span> puoi:\n"
+#~| msgid "Manual upgrade using *Tails Installer*\n"
+#~ msgid "Using *Tails Installer* you can either:\n"
+#~ msgstr "Usando *Tails Installer* puoi:\n"
 
 #~ msgid ""
 #~ "[[Upgrade by cloning from another device|upgrade#clone]] which already "
@@ -821,24 +773,23 @@ msgstr "- [[Clonare da un altro Tails|upgrade/clone]]"
 #~ msgid ""
 #~ "2. Choose\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Tails Installer</span>\n"
+#~ "     **Applications**&nbsp;▸\n"
+#~ "     **Tails**&nbsp;▸\n"
+#~ "     **Tails Installer**\n"
 #~ "   </span>\n"
-#~ "   to start <span class=\"application\">Tails Installer</span>.\n"
+#~ "   to start *Tails Installer*.\n"
 #~ msgstr ""
 #~ "2. Scegli\n"
 #~ "   <span class=\"menuchoice\">\n"
-#~ "     <span class=\"guimenu\">Applicazioni</span>&nbsp;▸\n"
-#~ "     <span class=\"guisubmenu\">Tails</span>&nbsp;▸\n"
-#~ "     <span class=\"guimenuitem\">Tails Installer</span>\n"
+#~ "     **Applicazioni**&nbsp;▸\n"
+#~ "     **Tails**&nbsp;▸\n"
+#~ "     **Tails Installer**\n"
 #~ "   </span>\n"
-#~ "   per avviare <span class=\"application\">Tails Installer</span>.\n"
+#~ "   per avviare *Tails Installer*.\n"
 
-#~| msgid "Choose <span class=\"guilabel\">Upgrade from ISO</span>."
-#~ msgid "Choose <span class=\"guilabel\">Upgrade by cloning</span>."
-#~ msgstr ""
-#~ "Scegliere <span class=\"guilabel\">Aggiornamento da clonazione</span>."
+#~| msgid "Choose **Upgrade from ISO**."
+#~ msgid "Choose **Upgrade by cloning**."
+#~ msgstr "Scegliere **Aggiornamento da clonazione**."
 
 #~ msgid "Plug the device that you want to upgrade."
 #~ msgstr "Connetti il dispositivo che vuoi aggiornare."
@@ -846,16 +797,14 @@ msgstr "- [[Clonare da un altro Tails|upgrade/clone]]"
 #~ msgid ""
 #~ "   A new device, which corresponds to the USB stick or SD card, appears "
 #~ "in the\n"
-#~ "   <span class=\"guilabel\">Target Device</span> drop-down list.\n"
+#~ "   **Target Device** drop-down list.\n"
 #~ msgstr ""
 #~ "   Un nuovo dispositivo, che corrisponderà alla chiave USB  scheda SD, "
 #~ "apparirà nella\n"
 #~ "   lista a cascata <span class=\"guilabel\">Dispositivo di Destinazione</"
 #~ "span>.\n"
 
-#~ msgid ""
-#~ "Choose the device from the <span class=\"guilabel\">Target Device</span> "
-#~ "drop-down list."
+#~ msgid "Choose the device from the **Target Device** drop-down list."
 #~ msgstr ""
 #~ "Scegli il dispositivo dalla lista a cascata <span "
 #~ "class=\"guilabel\">Dispositivo di Destinazione</span>."
@@ -872,7 +821,7 @@ msgstr "- [[Clonare da un altro Tails|upgrade/clone]]"
 #~ "class=\"bold\">Yes</span> button to confirm."
 #~ msgstr ""
 #~ "Leggi il messaggio d'avvertimento nella finestra pop-up. Clicca sul "
-#~ "pulsante <span class=\"bold\">Sì</span> per confermare."
+#~ "pulsante **Sì** per confermare."
 
 #~ msgid "<a id=\"from_iso\"></a>\n"
 #~ msgstr "<a id=\"from_iso\"></a>\n"
@@ -887,21 +836,19 @@ msgstr "- [[Clonare da un altro Tails|upgrade/clone]]"
 #~ "Avvia Tails da un DVD, chiave USB o scheda SD diversa da quella che vuoi "
 #~ "aggiornare."
 
-#~ msgid "Choose <span class=\"guilabel\">Upgrade from ISO</span>."
-#~ msgstr "Scegli <span class=\"guilabel\">Aggiorna da immagine ISO</span>."
+#~ msgid "Choose **Upgrade from ISO**."
+#~ msgstr "Scegli **Aggiorna da immagine ISO**."
 
 #~ msgid ""
-#~ "Click on the <span class=\"guilabel\">Browse</span> button to specify the "
-#~ "location of the ISO image."
+#~ "Click on the **Browse** button to specify the location of the ISO image."
 #~ msgstr ""
-#~ "Clicca sul pulsante <span class=\"guilabel\">Browse</span> per "
-#~ "specificare la posizione dell'immagine ISO."
+#~ "Clicca sul pulsante **Browse** per specificare la posizione dell'immagine "
+#~ "ISO."
 
 #~ msgid ""
 #~ "   If the ISO image is saved on another media, plug it if necessary and "
 #~ "click on\n"
-#~ "   the corresponding device in the <span class=\"guilabel\">Places</span> "
-#~ "column.\n"
+#~ "   the corresponding device in the **Places** column.\n"
 #~ msgstr ""
 #~ "   Se l'immagine ISO è salvata su un altro media, connettilo se è "
 #~ "necessario e clicca sul\n"
@@ -914,14 +861,12 @@ msgstr "- [[Clonare da un altro Tails|upgrade/clone]]"
 #~ msgid ""
 #~ "   If the ISO image is stored in a persistent volume, the corresponding "
 #~ "device\n"
-#~ "   appears first as <span class=\"guilabel\">Encrypted</span>. Click on "
-#~ "the device\n"
+#~ "   appears first as **Encrypted**. Click on the device\n"
 #~ "   and, in the popup window, enter the passphrase to unlock it.\n"
 #~ msgstr ""
 #~ "   Se l'immagine ISO è archiviata in un volume persistente, il "
 #~ "dispositivo corrispondente\n"
-#~ "   apparirà prima come <span class=\"emphasis\">Crittato</span>. Clicca "
-#~ "sul dispositivo\n"
+#~ "   apparirà prima come *Crittato*. Clicca sul dispositivo\n"
 #~ " e, nella finestra pop-up, inserisci la frase per sbloccarlo.\n"
 
 #~ msgid "   </div>\n"
@@ -930,16 +875,14 @@ msgstr "- [[Clonare da un altro Tails|upgrade/clone]]"
 #~ msgid ""
 #~ "If you use Tails from a DVD or if your Tails device was not installed "
 #~ "using\n"
-#~ "<span class=\"application\">Tails Installer</span>, it is not possible to "
-#~ "upgrade\n"
+#~ "*Tails Installer*, it is not possible to upgrade\n"
 #~ "and you need to follow our [[installation instructions|download#media]] "
 #~ "again\n"
 #~ "with the new ISO image.\n"
 #~ msgstr ""
 #~ "Se você usa Tails a partir de um DVD ou se seu dispositivo com Tails não "
 #~ "foi\n"
-#~ "instalado usando o <span class=\"application\">Tails Installer</span>, "
-#~ "então\n"
+#~ "instalado usando o *Tails Installer*, então\n"
 #~ "não é possível atualizar e você terá de seguir as [[instruções de "
 #~ "instalação|download#media]]\n"
 #~ "novamente, usando a nova imagem ISO.\n"
@@ -947,5 +890,5 @@ msgstr "- [[Clonare da un altro Tails|upgrade/clone]]"
 #~ msgid "Clone & Upgrade\n"
 #~ msgstr "Clonar & Atualizar\n"
 
-#~ msgid "Choose <span class=\"guilabel\">Clone & Upgrade</span>."
-#~ msgstr "Escolha <span class=\"guilabel\">Clonar & Atualizar</span>."
+#~ msgid "Choose **Clone & Upgrade**."
+#~ msgstr "Escolha **Clonar & Atualizar**."

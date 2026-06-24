@@ -2,7 +2,7 @@
 #
 # htpdate time poller version 0.9.3
 # Copyright (C) 2005 Eddy Vervest
-# Copyright (C) 2010-2011 Tails developers <tails@boum.org>
+# Copyright (C) 2010-2011 Tails developers <foundations@tails.net>
 #
 # This program is free software; you can redistribute it and/or
 # modify it under the terms of the GNU General Public License
@@ -54,7 +54,7 @@ sub done {
 }
 
 $SIG{__DIE__} = sub {
-    # Avoid the "done" file to be created by an catched exception.
+    # Avoid the "done" file to be created by a caught exception.
     # When a eval block is being run, e.g. for exception catching, $^S is true.
     # It is false otherwise.
     done unless $^S;
@@ -174,7 +174,7 @@ giving up.
 $args->{code} is called with two arguments: the currently (randomly
 picked) considered element, and $args->{args}.
 
-Any exceptions thrown by $args->{code} is catched.
+Any exceptions thrown by $args->{code} is caught.
 
 =cut
 sub random_first_with_allowed_failure_ratio {

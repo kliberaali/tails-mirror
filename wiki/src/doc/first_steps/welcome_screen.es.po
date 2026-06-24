@@ -6,9 +6,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2024-05-06 23:46+0000\n"
-"PO-Revision-Date: 2025-01-02 23:57+0000\n"
-"Last-Translator: cacu <cacukin@cryptolab.net>\n"
+"POT-Creation-Date: 2025-09-17 11:40+0200\n"
+"PO-Revision-Date: 2026-03-26 15:22+0000\n"
+"Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Spanish <http://translate.tails.net/projects/tails/"
 "welcome_screen/es/>\n"
 "Language: es\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -42,15 +42,11 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid "[[!img welcome_screen.png class=\"screenshot\" alt=\"Welcome to Tails!\"]]\n"
-msgstr ""
-"[[!img welcome_screen.png class=\"screenshot\" alt=\"¡Bienvenido a Tails!\"]]"
-"\n"
+msgstr "[[!img welcome_screen.png class=\"screenshot\" alt=\"¡Bienvenido a Tails!\"]]\n"
 
 #. type: Plain text
-#, no-wrap
-msgid ""
-"To start Tails without options, click on the\n"
-"<span class=\"bold\">Start Tails</span> button.\n"
+#, fuzzy
+msgid "To start Tails without options, click on the **Start Tails** button."
 msgstr ""
 "Para iniciar Tails sin opciones, haz clic en el\n"
 "botón de <span class=\"bold\">Iniciar Tails</span>.\n"
@@ -61,18 +57,16 @@ msgid "<div class=\"note\">\n"
 msgstr "<div class=\"note\">\n"
 
 #. type: Plain text
-#, fuzzy, no-wrap
-#| msgid ""
-#| "<p>To store the settings of the Welcome Screen across different Tails sessions,\n"
-#| "turn on the [[Welcome Screen|doc/first_steps/persistence#welcome_screen]]\n"
-#| "feature of the Persistent Storage.</p>\n"
+#, no-wrap
 msgid ""
 "<p>To store the settings of the Welcome Screen across different Tails sessions,\n"
 "turn on the [[Welcome Screen|persistent_storage/configure#welcome_screen]]\n"
 "feature of the Persistent Storage.</p>\n"
 msgstr ""
-"<p>Para mantener la configuración de la Pantalla de Bienvenida en las próximas sesiones de Tails,\n"
-"activa la [[Pantalla de Bienvenida|doc/first_steps/persistence#welcome_screen]]\n"
+"<p>Para mantener la configuración de la Pantalla de Bienvenida en las "
+"próximas sesiones de Tails,\n"
+"activa la "
+"[[Pantalla de Bienvenida|persistent_storage/configure#welcome_screen]]\n"
 "en el Almacenamiento Persistente.</p>\n"
 
 #. type: Plain text
@@ -114,8 +108,10 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img lib/accessibility.png alt=\"accessiblity menu\" class=\"symbolic\" link=\"no\"]]\n"
-msgstr "[[!img lib/accessibility.png alt=\"menú de accesibilidad\" class=\"symbolic\" link=\"no\"]]\n"
+msgid "[[!img lib/accessibility.png alt=\"accessibility menu\" class=\"symbolic\" link=\"no\"]]\n"
+msgstr ""
+"[[!img lib/accessibility.png alt=\"menú de accesibilidad\" class=\"symbolic\""
+" link=\"no\"]]\n"
 
 #. type: Plain text
 msgid "icon that looks like a person."
@@ -141,13 +137,13 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img locale.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img locale.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img locale.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img locale.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '* '
 msgid ""
-"The <span class=\"guilabel\">Language</span> option allows you to change the "
-"main language of the interface."
+"The **Language** option allows you to change the main language of the "
+"interface."
 msgstr ""
 "La opción <span class=\"guilabel\">Idioma</span> te permite cambiar el "
 "idioma principal de la interfaz."
@@ -163,9 +159,9 @@ msgstr ""
 
 #. type: Bullet: '* '
 msgid ""
-"The <span class=\"guilabel\">Keyboard Layout</span> option allows you to "
-"change the layout of the keyboard. For example to switch to an *AZERTY* "
-"keyboard which is common in France."
+"The **Keyboard Layout** option allows you to change the layout of the "
+"keyboard. For example to switch to an *AZERTY* keyboard which is common in "
+"France."
 msgstr ""
 "La opción de <span class=\"guilabel\">Configuración de teclado </span> te "
 "permite cambiar la configuración del teclado. Por ejemplo para cambiar a un "
@@ -181,15 +177,15 @@ msgstr ""
 "  el escritorio después de haber arrancado Tails.\n"
 
 #. type: Plain text
-#, no-wrap
-msgid "  [[!img desktop/keyboard.png link=\"no\" alt=\"Keyboard Menu\"]]\n"
+#, fuzzy, no-wrap
+msgid "  [[!img desktop/keyboard.png class=\"screenshot\" alt=\"Keyboard Menu\"]]\n"
 msgstr "  [[!img desktop/keyboard.png link=\"no\" alt=\"Menú de teclado\"]]\n"
 
 #. type: Bullet: '* '
 msgid ""
-"The <span class=\"guilabel\">Formats</span> option allows you to change the "
-"date and time format, first day of the week, measurement units, and default "
-"paper size according to the standards in use in a country."
+"The **Formats** option allows you to change the date and time format, first "
+"day of the week, measurement units, and default paper size according to the "
+"standards in use in a country."
 msgstr ""
 "La opción <span class=\"guilabel\">Formatos</span> te permite cambiar el "
 "formato de fecha y hora, el primer día de la semana, las unidades de medida, "
@@ -259,10 +255,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img create_persistent_storage.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr ""
-"  [[!img create_persistent_storage.png link=\"no\" class=\"screenshot\" alt="
-"\"\"]]\n"
+msgid "  [[!img create_persistent_storage.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img create_persistent_storage.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '- '
 msgid ""
@@ -273,16 +267,11 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img unlock_persistent_storage.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr ""
-"  [[!img unlock_persistent_storage.png link=\"no\" class=\"screenshot\" alt="
-"\"\"]]\n"
+msgid "  [[!img unlock_persistent_storage.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img unlock_persistent_storage.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Plain text
 #, fuzzy
-#| msgid ""
-#| "To learn more about the Persistent Storage and create one, see our "
-#| "documentation on the [[Persistent Storage|first_steps/persistence]]."
 msgid ""
 "See also our [[documentation on the Persistent Storage|persistent_storage]]."
 msgstr ""
@@ -311,8 +300,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!img additional.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "[[!img additional.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "[[!img additional.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "[[!img additional.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Title -
 #, no-wrap
@@ -320,15 +309,14 @@ msgid "Administration Password"
 msgstr "Contraseña de administración"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"Set an <span class=\"guilabel\">Administration Password</span> to be\n"
-"able to perform administrative tasks like installing additional\n"
-"software or accessing the internal hard disks of the computer.\n"
+"Set an **Administration Password** to be able to perform administrative "
+"tasks like installing additional software or accessing the internal hard "
+"disks of the computer."
 msgstr ""
-"Define una <span class=\"guilabel\">Contraseña de administración</span>\n"
-"para poder ejecutar tareas administrativas como instalar un programa\n"
-"adicional o acceder al disco duro interno del computador.\n"
+"Define una <span class=\"guilabel\">Contraseña de administración</span> para "
+"poder ejecutar tareas administrativas como instalar un programa adicional o "
+"acceder al disco duro interno del computador."
 
 #. type: Plain text
 msgid ""
@@ -344,11 +332,12 @@ msgid "MAC Address Anonymization"
 msgstr "Anonimización de dirección MAC"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"Disable <span class=\"guilabel\">MAC Address Anonymization</span> to prevent\n"
-"connectivity problems with your network interfaces.\n"
-msgstr "Desactiva la <span class=\"guilabel\">Anonimización de la dirección MAC</span> para evitar problemas de conexión con la interfaz de red.\n"
+"Disable **MAC Address Anonymization** to prevent connectivity problems with "
+"your network interfaces."
+msgstr ""
+"Desactiva la <span class=\"guilabel\">Anonimización de la dirección MAC</"
+"span> para evitar problemas de conexión con la interfaz de red."
 
 #. type: Plain text
 msgid "See our documentation about [[MAC address anonymization|mac_spoofing]]."
@@ -395,33 +384,25 @@ msgstr "Atajos de teclado"
 #, no-wrap
 msgid ""
 "<table>\n"
-"<tr><td><span class=\"keycap\">Alt+L</span></td><td><span class=\"guilabel\">Language</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+K</span></td><td><span class=\"guilabel\">Keyboard Layout</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+F</span></td><td><span class=\"guilabel\">Formats</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+P</span></td><td><span class=\"guilabel\">Persistent Storage</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+A</span></td><td><span class=\"guilabel\">Additional Settings</td></tr>\n"
-"<tr><td><span class=\"keycap\">Ctrl+Shift+A</span></td><td><span class=\"guilabel\">Administration Password</td></tr>\n"
-"<tr><td><span class=\"keycap\">Ctrl+Shift+M</span></td><td><span class=\"guilabel\">MAC Address Anonymization</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+S</td><td><span class=\"guilabel\">Start Tails</td></tr>\n"
+"<tr><td><b>Alt+L</b></td><td><b>Language</b></td></tr>\n"
+"<tr><td><b>Alt+K</b></td><td><b>Keyboard Layout</b></td></tr>\n"
+"<tr><td><b>Alt+F</b></td><td><b>Formats</b></td></tr>\n"
+"<tr><td><b>Alt+P</b></td><td><b>Persistent Storage</b></td></tr>\n"
+"<tr><td><b>Alt+A</b></td><td><b>Additional Settings</b></td></tr>\n"
+"<tr><td><b>Ctrl+Shift+A</b></td><td><b>Administration Password</b></td></tr>\n"
+"<tr><td><b>Ctrl+Shift+M</b></td><td><b>MAC Address Anonymization</b></td></tr>\n"
+"<tr><td><b>Alt+S</b></td><td><b>Start Tails</b></td></tr>\n"
 "</table>\n"
 msgstr ""
 "<table>\n"
-"<tr><td><span class=\"keycap\">Alt+L</span></td><td><span class=\"guilabel\""
-">Idioma</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+K</span></td><td><span class=\"guilabel\""
-">Distribución de Teclado</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+F</span></td><td><span class=\"guilabel\""
-">Formatos</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+P</span></td><td><span class=\"guilabel\""
-">Almacenamiento Persistente </td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+A</span></td><td><span class=\"guilabel\""
-">Configuraciones adicionales</td></tr>\n"
-"<tr><td><span class=\"keycap\">Ctrl+Shift+A</span></td><td><span class="
-"\"guilabel\">Contraseña de administración</td></tr>\n"
-"<tr><td><span class=\"keycap\">Ctrl+Shift+M</span></td><td><span class="
-"\"guilabel\">Anonimización de la dirección MAC</td></tr>\n"
-"<tr><td><span class=\"keycap\">Alt+T</td><td><span class=\"guilabel\""
-">Iniciar Tails</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+L</span></td><td><span class=\"guilabel\">Idioma</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+K</span></td><td><span class=\"guilabel\">Distribución de Teclado</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+F</span></td><td><span class=\"guilabel\">Formatos</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+P</span></td><td><span class=\"guilabel\">Almacenamiento Persistente </td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+A</span></td><td><span class=\"guilabel\">Configuraciones adicionales</td></tr>\n"
+"<tr><td><span class=\"keycap\">Ctrl+Shift+A</span></td><td><span class=\"guilabel\">Contraseña de administración</td></tr>\n"
+"<tr><td><span class=\"keycap\">Ctrl+Shift+M</span></td><td><span class=\"guilabel\">Anonimización de la dirección MAC</td></tr>\n"
+"<tr><td><span class=\"keycap\">Alt+T</td><td><span class=\"guilabel\">Iniciar Tails</td></tr>\n"
 "</table>\n"
 
 #, no-wrap
@@ -433,10 +414,6 @@ msgstr ""
 #~ msgstr "  [[!img US_calendar_in_Russian.png link=\"no\" alt=\"\"]]\n"
 
 #, fuzzy
-#~| msgid ""
-#~| "If a [[Persistent Storage|first_steps/persistence]] is detected on the "
-#~| "USB stick, an additional section appears in the Welcome Screen below the "
-#~| "**Language & Region** section:"
 #~ msgid ""
 #~ "If a [[Persistent Storage|persistent_storage]] is detected on the USB "
 #~ "stick, an additional section appears in the Welcome Screen below the "
@@ -461,14 +438,10 @@ msgstr ""
 #~ "usando un portal cautivo antes de iniciar Tor."
 
 #, fuzzy
-#~| msgid "Network Configuration"
 #~ msgid "Network Connection"
 #~ msgstr "Configuración de la Red"
 
 #, fuzzy
-#~| msgid ""
-#~| "Change the <span class=\"guilabel\">Network Configuration</span> to "
-#~| "either:\n"
 #~ msgid ""
 #~ "Change the <span class=\"guilabel\">Network Connection</span> to either:\n"
 #~ msgstr ""

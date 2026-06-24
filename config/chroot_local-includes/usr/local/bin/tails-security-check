@@ -25,7 +25,7 @@ tails-security-check [ ATOM_FEED_BASE_URL ]
 
 =head1 AUTHOR
 
-Tails developers <tails@boum.org>
+Tails developers <foundations@tails.net>
 See https://tails.net/.
 
 =cut
@@ -128,7 +128,6 @@ sub notify_user {
 
     exec(
         qw{/usr/bin/zenity --warning},
-        q{--ellipsize},
         q{--title}, __('Known security issues'),
         q{--text},  $body,
     );

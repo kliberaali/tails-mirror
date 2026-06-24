@@ -3,6 +3,7 @@ bd-IN:IN
 be:BY
 bg:BG
 bn-BD:BD
+bs-BA:BA
 ca:ES
 cs:CZ
 da:DK
@@ -20,7 +21,6 @@ fr:FR
 ga-IE:IE
 gl-ES:ES
 he:IL
-hi-IN:IN
 hr-HR:HR
 hu:HU
 hy-AM:AM
@@ -29,6 +29,7 @@ is:IS
 it:IT
 ja:JP
 ka:GE
+kab-DZ:DZ
 kk-KZ:KZ
 ko:KR
 lt:LT

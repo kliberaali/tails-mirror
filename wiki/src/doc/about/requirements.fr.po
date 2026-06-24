@@ -7,78 +7,63 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-04-28 22:05+0000\n"
-"Last-Translator: xin <xin@riseup.net>\n"
+"POT-Creation-Date: 2026-03-27 10:22+0000\n"
+"PO-Revision-Date: 2026-04-03 19:05+0000\n"
+"Last-Translator: Chre <tor@renaudineau.org>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
 "Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "[[!meta title=\"System requirements and recommended hardware\"]]\n"
-msgstr "[[!meta title=\"Configuration requise et matériel recommandé\"]]\n"
+msgid "[[!meta title=\"System requirements and recommended USB sticks\"]]\n"
+msgstr "[[!meta title=\"Configuration requise et clés USB recommandées\"]]\n"
 
-#. type: Title =
+#. type: Plain text
 #, no-wrap
-msgid "Summary"
-msgstr "Résumé"
+msgid "[[!toc startlevel=2 levels=2]]\n"
+msgstr "[[!toc startlevel=2 levels=2]]\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "<h2 id=\"computer\">System requirements</h2>\n"
+msgstr "<h2 id=\"computer\">Configuration requise</h2>\n"
+
+#. type: Plain text
+msgid "Tails works on most PC computers that are less than 10 years old."
+msgstr ""
+"Tails fonctionne sur la plupart des ordinateurs PC qui ont moins de 10 ans."
+
+#. type: Plain text
+msgid "Tails does not work on:"
+msgstr "Tails ne fonctionne pas sur :"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Tails works on:"
-msgid "Tails works on:"
-msgstr "- Tails fonctionne sur :"
-
-#. type: Bullet: '  * '
-msgid "Most PC computers that are less than 10 years old"
-msgstr "La plupart des ordinateurs PC qui ont moins de 10 ans"
-
-#. type: Bullet: '  * '
-msgid "Some older Mac computers with an Intel processor"
-msgstr "Certains vieux ordinateurs Mac avec un processeur Intel"
+msgid "Mac computers with an Apple processor (M1, M2, and so on)"
+msgstr "Les ordinateurs Mac équipés d'un processeur Apple (M1, M2 et suivants)"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Tails does not work:"
-msgid "Tails does not work:"
-msgstr "- Tails ne fonctionne pas sur :"
-
-#. type: Bullet: '  * '
-msgid "Newer Mac computers with an Apple processor (M1 or M2)"
-msgstr "Les ordinateurs Mac récents avec un processeur Apple (M1 ou M2)"
-
-#. type: Bullet: '  * '
 msgid "Smartphones or tablets"
 msgstr "Les smartphones et les tablettes"
 
-#. type: Bullet: '  * '
+#. type: Bullet: '- '
 msgid "Raspberry Pi"
 msgstr "Raspberry Pi"
 
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Tails might not work on:"
-msgid "Tails might not work on:"
-msgstr "- Tails pourrait ne pas marcher sur :"
-
-#. type: Bullet: '  * '
-msgid "Some older computers, for example, if they don't have 2 GB of RAM."
-msgstr "Certains vieux ordinateurs, s'ils n'ont pas 2 Go de RAM par exemple."
-
-#. type: Bullet: '  * '
+#. type: Plain text
 msgid ""
-"Some newer computers, for example, if their [[graphics card is incompatible "
-"with Linux|support/known_issues/graphics]].  Nvidia or AMD Radeon cards "
-"often do not work in Tails."
+"Tails might not work on some PC computers, for example, if their [[graphics "
+"card is incompatible with Linux|support/known_issues/graphics]]. Nvidia or "
+"AMD Radeon cards often do not work in Tails."
 msgstr ""
-"Certains ordinateurs récents, par exemple, si leur [[carte graphique est "
-"incompatible avec Linux|support/known_issues/graphics]].  Les cartes Nvidia "
-"ou AMD Radeon ne fonctionnent souvent pas dans Tails."
+"Tails pourrait ne pas fonctionner sur certains ordinateurs PC récents, par "
+"exemple, si leur ["
+"[carte graphique est incompatible avec Linux|support/known_issues/graphics]]"
+". Souvent les cartes Nvidia ou AMD Radeon ne fonctionnent pas dans Tails."
 
 #. type: Plain text
 #, no-wrap
@@ -89,33 +74,28 @@ msgstr ""
 "<p>Voir notre [[liste des problèmes de compatibilité matérielle\n"
 "connus|support/known_issues]].</p>\n"
 
-#. type: Plain text
-#, no-wrap
-msgid "</div>\n"
-msgstr "</div>\n"
-
-#. type: Title =
+#. type: Title ###
 #, no-wrap
 msgid "Detailed hardware requirements"
 msgstr "Besoins matériels détaillés"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- A USB stick of 8 GB minimum or a recordable DVD."
-msgid "A USB stick of 8 GB minimum or a recordable DVD."
-msgstr "- Une clé USB de 8 Go minimum ou un DVD enregistrable."
+msgid "3 GB of RAM to work smoothly."
+msgstr "3 Go de RAM pour une utilisation confortable."
 
 #. type: Plain text
 #, no-wrap
-msgid "  All the data on this USB stick or DVD is lost when installing Tails.\n"
-msgstr "  Toutes les données présentes sur la clé USB ou sur le DVD sont perdues lors de l'installation de Tails.\n"
+msgid ""
+"  Tails can work with less than 3 GB RAM but might experience reduced\n"
+"  performance, instability, or crashes.\n"
+msgstr ""
+"  Tails peut fonctionner avec moins de 3 Go de RAM mais pourrait rencontrer\n"
+"  une baisse des performances, de l'instabilité ou des plantages.\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- The ability to start from a USB stick or a DVD reader."
 msgid "The ability to start from a USB stick or a DVD reader."
 msgstr ""
-"- La possibilité de démarrer à partir d'une clé USB ou d'un lecteur de DVD."
+"La possibilité de démarrer à partir d'une clé USB ou d'un lecteur de DVD."
 
 #. type: Bullet: '- '
 msgid ""
@@ -140,21 +120,10 @@ msgstr ""
 "Tails ne fonctionne pas sur les ordinateurs 32 bits depuis [[Tails 3.0|news/"
 "Tails_3.0_will_require_a_64-bit_processor]] (juin 2017)."
 
-#. type: Bullet: '- '
-#, fuzzy
-#| msgid "- 2 GB of RAM to work smoothly."
-msgid "2 GB of RAM to work smoothly."
-msgstr "- 2 Go de RAM pour une utilisation confortable."
-
-#. type: Plain text
+#. type: Title ###
 #, no-wrap
-msgid "  Tails can work with less than 2 GB RAM but might behave strangely or crash.\n"
-msgstr "  Tails peut fonctionner avec moins de 2 Go de RAM, mais pourrait se comporter anormalement ou avoir des plantages.\n"
-
-#. type: Title =
-#, no-wrap
-msgid "Recommended hardware"
-msgstr "Matériel recommandé"
+msgid "Recommended laptops"
+msgstr "Ordinateurs portables recommandés"
 
 #. type: Plain text
 msgid ""
@@ -167,17 +136,15 @@ msgstr ""
 "trouvent quelques consignes si vous, ou votre organisation, envisagez "
 "d'acquérir un ordinateur portable dédié à faire tourner Tails."
 
-#. type: Title ###
+#. type: Title ####
 #, no-wrap
 msgid "For PC"
 msgstr "Pour PC"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Avoid \"gaming\" models with Nvidia or AMD Radeon graphics cards."
 msgid "Avoid \"gaming\" models with Nvidia or AMD Radeon graphics cards."
 msgstr ""
-"- Évitez les modèles dédiés au jeu vidéo (\"gaming\") avec des cartes "
+"Évitez les modèles dédiés au jeu vidéo (« gaming ») avec des cartes "
 "graphiques Nvidia ou AMD Radeon."
 
 #. type: Bullet: '- '
@@ -218,10 +185,16 @@ msgstr ""
 "garantissant la compatibilité avec Linux et Tails comme [ThinkPenguin]"
 "(https://www.thinkpenguin.com/)."
 
-#. type: Title ###
+#. type: Title ####
 #, no-wrap
 msgid "For Mac"
 msgstr "Pour Mac"
+
+#. type: Plain text
+msgid "Tails still works on some older Mac computers with an Intel processor."
+msgstr ""
+"Tails fonctionne toujours sur certains anciens ordinateurs Mac équipés d'un "
+"processeur Intel."
 
 #. type: Plain text
 msgid ""
@@ -309,27 +282,242 @@ msgid "To update the list of PC computers:"
 msgstr "To update the list of PC computers:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Check what's commonly available with refurbishing companies."
 msgid "Check what's commonly available with refurbishing companies."
-msgstr "- Check what's commonly available with refurbishing companies."
+msgstr "Check what's commonly available with refurbishing companies."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Ask assembly@ for models."
 msgid "Ask assembly@ for models."
-msgstr "- Ask assembly@ for models."
+msgstr "Ask assembly@ for models."
 
 #. type: Plain text
 #, no-wrap
 msgid "-->\n"
 msgstr "-->\n"
 
-#, fuzzy
-#~| msgid "Tails works on most computers less than 10 years old."
-#~ msgid "- Tails works on some older Mac computers with an Intel processor."
+#. type: Plain text
+#, no-wrap
+msgid "<h2 id=\"usb\">Recommended USB sticks</h2>\n"
+msgstr "<h2 id=\"usb\">Clés USB recommandées</h2>\n"
+
+#. type: Plain text
+msgid "You need a USB stick of 8 GB minimum to use Tails."
+msgstr "Vous avez besoin d'une clé USB de 8 Go minimum pour utiliser Tails."
+
+#. type: Plain text
+msgid "All the data on this USB stick is lost when installing Tails."
+msgstr ""
+"Toutes les données présentes sur la clé USB sont perdues lors de "
+"l'installation de Tails."
+
+#. type: Plain text
+msgid ""
+"The quality of your USB stick is crucial when using Tails. A bad USB stick "
+"will be slower and more likely to corrupt the files in your [[Persistent "
+"Storage|doc/persistent_storage]]."
+msgstr ""
+"La qualité de votre clé USB est cruciale pour l'utilisation de Tails. Une "
+"clé USB de mauvaise qualité sera plus lente et plus susceptible de corrompre "
+"les fichiers dans votre [[stockage persistant|doc/persistent_storage]]."
+
+#. type: Plain text
+msgid "We recommend that you:"
+msgstr "Nous vous recommandons de :"
+
+#. type: Bullet: '- '
+msgid "**Buy new USB sticks.**"
+msgstr "**Acheter des clés USB neuves.**"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  USB sticks become slower and less reliable over the years. Older USB sticks\n"
+"  were also built with slower technology.\n"
+msgstr ""
+"  Les clés USB deviennent plus lentes et moins fiables au fil des ans. Les "
+"anciennes clés USB\n"
+"  sont également fabriquées avec des technologies moins performantes.\n"
+
+#. type: Bullet: '- '
+msgid ""
+"**Buy USB sticks from well-known brands, such as [[Kingston|https://"
+"www.kingston.com/en/usb-flash-drives]], [[Samsung|https://www.samsung.com/us/"
+"computing/memory-storage/usb-flash-drives/]], and [[SanDisk|https://"
+"www.sandisk.com/product-portfolio/usb-flash-drives]].**"
+msgstr ""
+"**Acheter des clés USB de marques connues, comme "
+"[[Kingston|https://www.kingston.com/fr/usb-flash-drives]], "
+"[[Samsung|https://www.samsung.com/fr/memory-storage/usb-flash-drive/]] et "
+"[[SanDisk|https://www.sandisk.com/fr-fr/product-portfolio/usb-flash-drives]"
+"].**"
+
+#. type: Plain text
+#, no-wrap
+msgid "  Generic brands are more likely to be slower and less reliable.\n"
+msgstr ""
+"  Les marques génériques sont généralement plus lentes et moins fiables.\n"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  Any modern USB stick from a well-known brand is fast enough to use Tails\n"
+"  comfortably.\n"
+msgstr ""
+"  N'importe quelle clé USB récente d'une marque connue est assez rapide pour "
+"utiliser Tails\n"
+"  confortablement.\n"
+
+#. type: Bullet: '- '
+msgid "**Buy your USB sticks from a reputable local store.**"
+msgstr "**Acheter vos clés USB dans une boutique digne de confiance.**"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  If you are in a place where counterfeit electronics are common, buy your USB\n"
+"  stick from an international supermarket chain, which should have a more\n"
+"  reliable supply chain.\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  Avoid buying USB sticks online or using USB sticks that were given to you,\n"
+"  because they could contain malware.\n"
+msgstr ""
+"  Évitez d'acheter des clés USB en ligne ou d'utiliser des clés USB qui vous "
+"ont été données,\n"
+"  parce qu'elles pourraient contenir un logiciel malveillant.\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "  <div class=\"attack\">\n"
+msgstr "  <div class=\"attack\">\n"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  <p>In 2020, the [[FBI warned US companies to avoid USB sticks\n"
+"  received by\n"
+"  mail|https://www.cybereason.com/blog/fbi-warns-us-companies-to-avoid-malicious-usb-devices]]\n"
+"  because some of them contained malicious software, such as [[!wikipedia\n"
+"  BadUSB]].</p>\n"
+msgstr ""
+"  <p>En 2020, le [[FBI a conseillé aux entreprises états-uniennes d'éviter "
+"les clés USB\n"
+"  reçues par\n"
+"  courrier|https://www.cybereason.com/blog/fbi-warns-us-companies-to-avoid-"
+"malicious-usb-devices]]\n"
+"  parce que certaines d'entre elles contenaient une logiciel malveillant, "
+"comme [[!wikipedia\n"
+"  BadUSB]].</p>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "  </div>\n"
+msgstr "  </div>\n"
+
+#. type: Bullet: '- '
+msgid ""
+"**Consider buying faster USB sticks that support USB version 3.0 or later.**"
+msgstr ""
+"**Envisagez d'acheter des clés USB rapides qui supportent USB version 3.0 ou "
+"plus récent.**"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  Check the specifications of your computer to determine whether your USB ports\n"
+"  support USB 3.0 or later. USB 3.0 ports are sometimes blue.\n"
+msgstr ""
+"  Vérifiez les caractéristiques de votre ordinateur pour déterminer si vos "
+"ports USB\n"
+"  sont compatibles USB 3.0 ou plus récent. Les ports USB 3.0 sont parfois "
+"bleus.\n"
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  USB 3.0 can be up to 10 times faster than USB 2.0. USB 2.0 has a maximum read\n"
+"  speed of around 50 MB/s on USB sticks, while USB 3.0 has a maximum read speed\n"
+"  of around 500 MB/s.\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  Most quality USB sticks nowadays have read speeds of at least 100 MB/s and\n"
+"  are faster when used on USB 3.0 ports. Some USB sticks advertised for USB 3.0\n"
+"  have even greater speeds.\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  You can test the write speed of your different USB sticks by comparing the\n"
+"  time it takes to [[clone Tails|install/clone/pc]], for example.\n"
+msgstr ""
+
+#. type: Title ###
+#, no-wrap
+msgid "How many USB sticks should I buy?"
+msgstr "Combien de clés USB dois-je acheter ?"
+
+#. type: Plain text
+msgid ""
+"If you want to store personal files and configuration in an encrypted "
+"[[Persistent Storage|doc/persistent_storage]], we recommend that you buy 2 "
+"USB sticks, ideally 3:"
+msgstr ""
+
+#. type: Bullet: '- '
+msgid "1 USB stick to be your **primary Tails**."
+msgstr ""
+
+#. type: Bullet: '- '
+msgid ""
+"1 USB stick of the same size to be your **backup Tails**, if you use the "
+"Persistent Storage."
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"  We recommend that you [[create a backup Tails|doc/persistent_storage/backup]]\n"
+"  by cloning your primary Tails, including its Persistent Storage.\n"
+msgstr ""
+
+#. type: Bullet: '- '
+msgid ""
+"1 USB stick to do [[manual upgrades|doc/upgrade]] on a few occasions when "
+"automatic upgrades are not available."
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "  This USB stick can be of a smaller size and worse quality.\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "  <!-- Fixing #16906 would remove the need for this 3rd USB stick. -->\n"
+msgstr "  <!-- Fixing #16906 would remove the need for this 3rd USB stick. -->\n"
+
+#, no-wrap
+#~ msgid "Summary"
+#~ msgstr "Résumé"
+
+#~ msgid "Tails works on:"
+#~ msgstr "Tails fonctionne sur :"
+
+#~ msgid "Some older Mac computers with an Intel processor"
+#~ msgstr "Certains vieux ordinateurs Mac avec un processeur Intel"
+
+#~ msgid "Tails might not work on:"
+#~ msgstr "Tails pourrait ne pas marcher sur :"
+
+#~ msgid "Some older computers, for example, if they don't have 3 GB of RAM."
 #~ msgstr ""
-#~ "Tails marche sur la plupart des ordinateurs vieux de moins de 10 ans."
+#~ "Certains vieux ordinateurs, s'ils n'ont pas 3 Go de RAM par exemple."
 
 #~ msgid ""
 #~ "<span class=\"definition\">[[!wikipedia IBM_PC_compatible]]</span> but "
@@ -342,9 +530,6 @@ msgstr "-->\n"
 #~ "desc=\"ARM\"]]</span>."
 
 #, fuzzy
-#~| msgid ""
-#~| "Tails does not work with Mac models that use the [[!wikipedia "
-#~| "Apple_silicon#M_series desc=\"Apple M1 or M2\"]] chips."
 #~ msgid ""
 #~ "Tails does not work on newer Mac computers with an [[!wikipedia "
 #~ "Apple_silicon#M_series desc=\"Apple processor\"]] (M1 or M2)."
@@ -353,14 +538,9 @@ msgstr "-->\n"
 #~ "[[!wikipedia_fr Apple_Silicon#Série_M desc=\"Apple M1 ou M2\"]]."
 
 #, fuzzy
-#~| msgid "Tails does not work on most tablets and phones."
 #~ msgid "Tails does not work on phone or tablets."
 #~ msgstr ""
 #~ "Tails ne fonctionne pas sur la plupart des tablettes et des téléphones."
-
-#, no-wrap
-#~ msgid "<div class=\"note\">\n"
-#~ msgstr "<div class=\"note\">\n"
 
 #~ msgid "Most Mac computers are IBM PC compatible since 2006."
 #~ msgstr ""

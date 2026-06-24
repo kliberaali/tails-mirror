@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tails\n"
 "Report-Msgid-Bugs-To: tails-l10n@boum.org\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2024-09-29 17:04+0000\n"
+"POT-Creation-Date: 2026-05-20 11:21+0200\n"
+"PO-Revision-Date: 2026-05-21 15:22+0000\n"
 "Last-Translator: xin <xin@riseup.net>\n"
 "Language-Team: Tails translators <tails@boum.org>\n"
 "Language: fr\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -54,12 +54,8 @@ msgid "To know which packages are available in Debian:"
 msgstr "Pour savoir quels paquets sont disponibles dans Debian :"
 
 #. type: Bullet: '- '
-msgid ""
-"Browse locally with the <span class=\"application\">Synaptic Package "
-"Manager</span>:"
-msgstr ""
-"Parcourez-les localement avec le <span class=\"application\">Gestionnaire de "
-"paquets Synaptic</span> :"
+msgid "Browse locally with the *Synaptic Package Manager*:"
+msgstr "Parcourez-les localement avec le *Gestionnaire de paquets Synaptic* :"
 
 #. type: Bullet: '1. '
 msgid ""
@@ -70,23 +66,18 @@ msgstr ""
 "doc/first_steps/welcome_screen/administration_password]]."
 
 #. type: Bullet: '    1. '
-msgid ""
-"Choose <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
-"span>&nbsp;▸ <span class=\"guisubmenu\">System Tools</span>&nbsp;▸ <span "
-"class=\"guimenuitem\">Synaptic Package Manager</span></span>."
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Synaptic Package Manager**."
 msgstr ""
-"Choisir <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
-"span>&nbsp;▸ <span class=\"guisubmenu\">Outils système</span>&nbsp;▸ <span "
-"class=\"guimenuitem\">Gestionnaire de paquets Synaptic</span></span>."
+"Choisissez **Applications&nbsp;▸ Outils système&nbsp;▸ Gestionnaire de "
+"paquets Synaptic**."
 
 #. type: Bullet: '  1. '
 msgid ""
-"Wait until <span class=\"application\">Synaptic</span> finishes downloading "
-"new package information from the Debian servers."
+"Wait until *Synaptic* finishes downloading new package information from the "
+"Debian servers."
 msgstr ""
-"Attendez que <span class=\"application\">Synaptic</span> ait fini de "
-"télécharger les informations sur les nouveaux paquets depuis les serveurs de "
-"Debian."
+"Attendez que *Synaptic* ait fini de télécharger les informations sur les "
+"nouveaux paquets depuis les serveurs de Debian."
 
 #. type: Bullet: '  1. '
 msgid "You can:"
@@ -98,17 +89,14 @@ msgstr "Parcourir les paquets par sections depuis la barre latérale gauche."
 
 #. type: Bullet: '     - '
 msgid ""
-"Search on titles and descriptions of packages with the <span "
-"class=\"bold\">Search</span> button."
+"Search on titles and descriptions of packages with the **Search** button."
 msgstr ""
 "Chercher dans les titres et les descriptions des paquets avec le bouton "
-"<span class=\"bold\">Rechercher</span>."
+"**Rechercher**."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Search the Internet for alternatives to other software."
 msgid "Search the Internet for alternatives to other software."
-msgstr "- Cherchez sur Internet pour des alternatives à d'autres logiciels."
+msgstr "Cherchez sur Internet pour des alternatives à d'autres logiciels."
 
 #. type: Plain text
 #, no-wrap
@@ -116,22 +104,16 @@ msgid "  For example: \"*debian alternatives to photoshop*\".\n"
 msgstr "  Par exemple: \"*alternatives debian à photoshop*\".\n"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Ask a friend who is knowledgeable about Linux."
 msgid "Ask a friend who is knowledgeable about Linux."
 msgstr ""
-"- Demandez à une personne proche ayant des connaissances à propos de Linux."
+"Demandez à une personne proche ayant des connaissances à propos de Linux."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- Search the [Debian website](https://www.debian.org/distrib/"
-#| "packages#search_packages)."
 msgid ""
 "Search the [Debian website](https://www.debian.org/distrib/"
 "packages#search_packages)."
 msgstr ""
-"- Cherchez sur le [site web de Debian](https://www.debian.org/distrib/"
+"Cherchez sur le [site web de Debian](https://www.debian.org/distrib/"
 "packages.fr.html#search_packages)."
 
 #. type: Plain text
@@ -153,16 +135,14 @@ msgstr "<div class=\"caution\">\n"
 #, no-wrap
 msgid ""
 "<p>The packages included in Tails are carefully tested for security.\n"
-"Installing additional packages might break the security built in Tails. For\n"
+"Installing additional packages might break the security built into Tails. For\n"
 "example, installing OpenVPN might modify the firewall rules that Tails uses to\n"
-"force network traffic to go through Tor. So, be careful with what you\n"
-"install.</p>\n"
+"force network traffic to go through Tor.</p>\n"
 msgstr ""
 "<p>La sécurité des paquets inclus dans Tails est soigneusement testée.\n"
 "Installer des paquets supplémentaires peut mettre en péril la sécurité de votre Tails, Par\n"
 "exemple installer OpenVPN peut modifier les règles du pare-feu que Tails utilise pour\n"
-"forcer tout le trafic du réseau à passer par Tor. Faites donc attention à ce que vous \n"
-"installez.</p>\n"
+"forcer tout le trafic du réseau à passer par Tor.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -184,7 +164,7 @@ msgstr ""
 #. type: Bullet: '- '
 msgid ""
 "Some software might, for example, modify the firewall and break the security "
-"built in Tails. But other software like games or office tools are probably "
+"built into Tails. But other software like games or office tools are probably "
 "fine."
 msgstr ""
 "Certains logiciels pourraient, par exemple, modifier le pare-feu et casser "
@@ -216,6 +196,19 @@ msgstr "Exemples de logiciels supplémentaires utiles"
 
 #. type: Bullet: '- '
 msgid ""
+"[*Thunderbird*](https://www.thunderbird.net/), an email client with support "
+"for OpenPGP and RSS and Atom news feeds"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "  [[Emailing and reading news with Thunderbird|doc/anonymous_internet/thunderbird]]\n"
+msgstr ""
+"  [[Envoyer des courriers électroniques et lire des flux avec Thunderbird|"
+"doc/anonymous_internet/thunderbird]]\n"
+
+#. type: Bullet: '- '
+msgid ""
 "[*VLC*](https://www.videolan.org/vlc/), a multimedia player with advanced "
 "features."
 msgstr ""
@@ -223,53 +216,41 @@ msgstr ""
 "fonctionnalités avancées."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [*Pitivi*](https://www.pitivi.org/), a video editor."
 msgid "[*Pitivi*](https://www.pitivi.org/), a video editor."
-msgstr "- [*Pitivi*](https://www.pitivi.org/), un éditeur vidéo."
+msgstr "[*Pitivi*](https://www.pitivi.org/), un éditeur vidéo."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [*Scribus*](https://www.scribus.net/), a page layout application."
 msgid "[*Scribus*](https://www.scribus.net/), a page layout application."
-msgstr "- [*Scribus*](https://www.scribus.net/), un logiciel de mise en page."
+msgstr "[*Scribus*](https://www.scribus.net/), un logiciel de mise en page."
 
 #. type: Bullet: '- '
 msgid ""
-"[*Cheese*](https://wiki.gnome.org/Apps/Cheese), an application to take "
-"pictures and videos from your webcam."
+"[*GNOME Camera*](https://apps.gnome.org/Snapshot/), from the `gnome-"
+"snapshot` package, an application to take pictures and videos from your "
+"webcam."
 msgstr ""
-"[*Cheese*](https://wiki.gnome.org/Apps/Cheese), une application pour prendre "
-"des photos et des vidéos depuis votre webcam."
+"[*GNOME Caméra*](https://apps.gnome.org/fr/Snapshot/), du paquet `gnome-"
+"snapshot`, une application pour prendre des photos et des vidéos depuis "
+"votre webcam."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- [*Mumble*](https://www.mumble.info/), a voice chat application."
 msgid "[*Mumble*](https://www.mumble.info/), a voice chat application."
 msgstr ""
-"- [*Mumble*](https://www.mumble.info/), une application de discussion vocale."
+"[*Mumble*](https://www.mumble.info/), une application de discussion vocale."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [*Calibre*](https://calibre-ebook.com/), an EPUB reader and library "
-#| "manager."
 msgid ""
 "[*Calibre*](https://calibre-ebook.com/), an EPUB reader and library manager."
 msgstr ""
-"- [*Calibre*](https://calibre-ebook.com/fr), un lecteur d'EPUB et un "
+"[*Calibre*](https://calibre-ebook.com/fr), un lecteur d'EPUB et un "
 "gestionnaire de bibliothèque."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- [*GtkHash*](https://gtkhash.org/), a utility to calculate the checksum "
-#| "of files."
 msgid ""
 "[*GtkHash*](https://gtkhash.org/), a utility to calculate the checksum of "
 "files."
 msgstr ""
-"- [*GtkHash*](https://gtkhash.org/), un utilitaire pour calculer la somme de "
+"[*GtkHash*](https://gtkhash.org/), un utilitaire pour calculer la somme de "
 "contrôle de fichiers."
 
 #. type: Plain text
@@ -316,20 +297,7 @@ msgstr "  [Liste des paquets de langue disponibles pour *LibreOffice*](https://p
 
 #. type: Bullet: '- '
 msgid ""
-"*Thunderbird* language package: <code>thunderbird-l10n-<span class=\"command-"
-"placeholder\">lang</span></code>"
-msgstr ""
-"Paquet de langue *Thunderbird* : <code>thunderbird-l10n-<span "
-"class=\"command-placeholder\">lang</span></code>"
-
-#. type: Plain text
-#, no-wrap
-msgid "  [List of available *Thunderbird* language packages](https://packages.debian.org/search?keywords=thunderbird-l10n&searchon=names&suite=stable&section=all)\n"
-msgstr "  [Liste des paquets de langue disponibles pour *Thunderbird*](https://packages.debian.org/search?keywords=thunderbird-l10n&searchon=names&suite=stable&section=all)\n"
-
-#. type: Bullet: '- '
-msgid ""
-"*Hunspell* dictionnary: <code>hunspell-<span class=\"command-"
+"*Hunspell* dictionary: <code>hunspell-<span class=\"command-"
 "placeholder\">lang</span></code>"
 msgstr ""
 "Dictionnaire *Hunspell* : <code>hunspell-<span class=\"command-"
@@ -346,7 +314,7 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "  [List of available *Hunspell* dictionnaries](https://packages.debian.org/search?keywords=hunspell&searchon=names&suite=stable&section=all)\n"
+msgid "  [List of available *Hunspell* dictionaries](https://packages.debian.org/search?keywords=hunspell&searchon=names&suite=stable&section=all)\n"
 msgstr "  [Liste des dictionnaires *Hunspell* disponibles](https://packages.debian.org/search?keywords=hunspell&searchon=names&suite=stable&section=all)\n"
 
 #. type: Title =
@@ -355,59 +323,36 @@ msgid "Installing additional software"
 msgstr "Installation de logiciels supplémentaires"
 
 #. type: Plain text
-#, no-wrap
-msgid "To install a package using <span class=\"application\">Synaptic</span>:\n"
-msgstr "Pour installer un paquet en utilisant <span class=\"application\">Synaptic</span> :\n"
-
-#. type: Plain text
-#, no-wrap
-msgid ""
-"1. Choose <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Synaptic Package Manager</span></span>.\n"
-msgstr ""
-"1. Choisir <span class=\"menuchoice\">\n"
-"     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"     <span class=\"guisubmenu\">Outils système</span>&nbsp;▸\n"
-"     <span class=\"guimenuitem\">Gestionnaire de paquets Synaptic</span></span>.\n"
+msgid "To install a package using *Synaptic*:"
+msgstr "Pour installer un paquet en utilisant *Synaptic* :"
 
 #. type: Bullet: '    1. '
-msgid ""
-"Click <span class=\"bold\">Search</span> and search for the name of the "
-"package."
-msgstr ""
-"Cliquez sur <span class=\"bold\">Rechercher</span> et cherchez le nom du "
-"paquet."
+msgid "Click **Search** and search for the name of the package."
+msgstr "Cliquez sur **Rechercher** et cherchez le nom du paquet."
 
 #. type: Bullet: '1. '
 msgid ""
 "Right-click (on Mac, click with two fingers) on the name of the package in "
-"the search results and choose <span class=\"guimenuitem\">Mark for "
-"Installation</span>."
+"the search results and choose **Mark for Installation**."
 msgstr ""
 "Faites un clic droit (sur Mac, cliquez avec deux doigts) sur le nom du "
-"paquet dans les résultats de recherche et choisissez <span "
-"class=\"guimenuitem\">Sélectionner pour installation</span>."
+"paquet dans les résultats de recherche et choisissez **Sélectionner pour "
+"installation**."
 
 #. type: Bullet: '1. '
 msgid ""
-"<span class=\"application\">Synaptic</span> calculates the additional "
-"changes for your package to work. Click <span class=\"bold\">Mark</span> to "
-"confirm those changes."
+"*Synaptic* calculates the additional changes for your package to work. Click "
+"**Mark** to confirm those changes."
 msgstr ""
-"<span class=\"application\">Synaptic</span> détermine les changement "
-"supplémentaires à effectuer pour que votre paquet fonctionne. Cliquez sur "
-"<span class=\"bold\">Ajouter à la sélection</span> pour confirmer ces "
-"changements."
+"*Synaptic* détermine les changement supplémentaires à effectuer pour que "
+"votre paquet fonctionne. Cliquez sur **Ajouter à la sélection** pour "
+"confirmer ces changements."
 
 #. type: Bullet: '1. '
-msgid ""
-"Click <span class=\"bold\">Apply</span> to download, install, and configure "
-"the package."
+msgid "Click **Apply** to download, install, and configure the package."
 msgstr ""
-"Cliquez sur <span class=\"bold\">Appliquer</span> pour télécharger, "
-"installer et configurer le paquet."
+"Cliquez sur **Appliquer** pour télécharger, installer et configurer le "
+"paquet."
 
 #. type: Plain text
 #, no-wrap
@@ -453,18 +398,17 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img add.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "   [[!img add.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img add.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "   [[!img add.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Bullet: '   - '
 msgid ""
-"If you choose <span class=\"bold\">Install Every Time</span>, the package is "
-"saved in the Persistent Storage and will be reinstalled automatically every "
-"time you start Tails."
+"If you choose **Install Every Time**, the package is saved in the Persistent "
+"Storage and will be reinstalled automatically every time you start Tails."
 msgstr ""
-"Si vous choisissez <span class=\"bold\">Installer à chaque fois</span>, le "
-"paquet est enregistré dans le stockage persistant et il sera réinstallé "
-"automatiquement chaque fois que vous démarrez Tails."
+"Si vous choisissez **Installer à chaque fois**, le paquet est enregistré "
+"dans le stockage persistant et il sera réinstallé automatiquement chaque "
+"fois que vous démarrez Tails."
 
 #. type: Plain text
 #, no-wrap
@@ -477,13 +421,13 @@ msgstr ""
 
 #. type: Bullet: '   - '
 msgid ""
-"If you choose <span class=\"bold\">Install Only Once</span>, the package is "
-"also saved in the Persistent Storage but won't be reinstalled automatically "
-"every time you start Tails."
+"If you choose **Install Only Once**, the package is also saved in the "
+"Persistent Storage but won't be reinstalled automatically every time you "
+"start Tails."
 msgstr ""
-"Si vous choisissez <span class=\"bold\">Installer une seule fois</span>, le "
-"paquet est également enregistré dans le stockage persistant mais il ne sera "
-"pas réinstallé automatiquement à chaque fois que vous démarrez Tails."
+"Si vous choisissez **Installer une seule fois**, le paquet est également "
+"enregistré dans le stockage persistant mais il ne sera pas réinstallé "
+"automatiquement à chaque fois que vous démarrez Tails."
 
 #. type: Plain text
 msgid ""
@@ -553,74 +497,74 @@ msgstr ""
 msgid "To make an application use the Tor network, you can either:"
 msgstr "Pour faire qu'une application utilise le réseau Tor, vous pouvez :"
 
-#. type: Plain text
+#. type: Bullet: '- '
 msgid ""
-"A. Configure the application to use Tor as a proxy with the following "
+"Configure the application to use Tor as a proxy with the following "
 "parameters:"
 msgstr ""
-"A. Soit configurer l'application pour qu'elle utilise Tor comme proxy avec "
-"les paramètres suivants :"
+"Soit configurer l'application pour qu'elle utilise Tor comme proxy avec les "
+"paramètres suivants :"
 
-#. type: Bullet: '   * '
+#. type: Bullet: '  * '
 msgid "Type: SOCKS5"
 msgstr "Type : SOCKS5"
 
-#. type: Bullet: '   * '
+#. type: Bullet: '  * '
 msgid "Host: 127.0.0.1"
 msgstr "Hôte : 127.0.0.1"
 
-#. type: Bullet: '   * '
+#. type: Bullet: '  * '
 msgid "Port: 9050"
 msgstr "Port : 9050"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   For example, to use *Mumble* in Tails, you can configure Tor as proxy in the\n"
-"   network configuration of *Mumble*:\n"
+"  For example, to use *Mumble* in Tails, you can configure Tor as proxy in the\n"
+"  network configuration of *Mumble*:\n"
 msgstr ""
-"   Par exemple, pour utiliser *Mumble* dans Tails, vous pouvez configurer Tor comme proxy dans la\n"
-"   configuration réseau de *Mumble* :\n"
+"  Par exemple, pour utiliser *Mumble* dans Tails, vous pouvez configurer Tor comme proxy dans la\n"
+"  configuration réseau de *Mumble* :\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img mumble.png link=\"no\" alt=\"Network configuration of Mumble with proxy settings\"]]\n"
-msgstr "   [[!img mumble.png link=\"no\" alt=\"Configuration réseau de Mumble avec les paramètres de proxy\"]]\n"
+msgid "  [[!img mumble.png class=\"screenshot\" alt=\"Network configuration of Mumble with proxy settings\"]]\n"
+msgstr "  [[!img mumble.png class=\"screenshot\" alt=\"Configuration réseau de Mumble avec les paramètres de proxy\"]]\n"
 
-#. type: Plain text
-msgid "B. Run the application using `torsocks` on the command line."
+#. type: Bullet: '- '
+msgid "Open the application using `torsocks` on the command line."
 msgstr ""
-"B. Soit lancer l'application en ligne de commande en utilisant `torsocks`."
+"Soit lancer l'application en ligne de commande en utilisant `torsocks`."
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   Execute the following command in a *Terminal*. Replace <span\n"
-"   class=\"command-placeholder\">application</span> with the command line of the\n"
-"   application that you want to run:\n"
+"  Execute the following command in a *Console*. Replace\n"
+"  <span class=\"command-placeholder\">application</span> with the command line\n"
+"  of the application that you want to open.\n"
 msgstr ""
-"   Exécutez la commande suivante dans un *Terminal*. Remplacez <span\n"
-"   class=\"command-placeholder\">application</span> par la ligne de commande de\n"
-"   l'application que vous voulez lancer :\n"
+"  Exécutez la commande suivante dans une *Console*. Remplacez\n"
+"  <span class=\"command-placeholder\">application</span> par la ligne de commande de\n"
+"  l'application que vous voulez ouvrir.\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command-template\">torsocks <span class=\"command-placeholder\">application</span></p>\n"
-msgstr "   <p class=\"command-template\">torsocks <span class=\"command-placeholder\">application</span></p>\n"
+msgid "  <p class=\"command-template\">torsocks <span class=\"command-placeholder\">application</span></p>\n"
+msgstr "  <p class=\"command-template\">torsocks <span class=\"command-placeholder\">application</span></p>\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"   For example, to use *Mumble* in Tails, you can also execute the following\n"
-"   command:\n"
+"  For example, to use *Mumble* in Tails, you can also execute the following\n"
+"  command:\n"
 msgstr ""
-"   Par exemple, pour utiliser *Mumble* dans Tails, vous pouvez aussi exécuter la commande\n"
-"   suivante :\n"
+"  Par exemple, pour utiliser *Mumble* dans Tails, vous pouvez aussi exécuter la commande\n"
+"  suivante :\n"
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command\">torsocks mumble</p>\n"
-msgstr "   <p class=\"command\">torsocks mumble</p>\n"
+msgid "  <p class=\"command\">torsocks mumble</p>\n"
+msgstr "  <p class=\"command\">torsocks mumble</p>\n"
 
 #. type: Title ###
 #, no-wrap
@@ -628,10 +572,8 @@ msgid "Technical networking considerations"
 msgstr "Considérations techniques concernant la mise en réseau"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- Only TCP connections can go through the Tor network."
 msgid "Only TCP connections can go through the Tor network."
-msgstr "- Seules les connexions TCP peuvent passer par le réseau Tor."
+msgstr "Seules les connexions TCP peuvent passer par le réseau Tor."
 
 #. type: Bullet: '- '
 msgid ""
@@ -653,10 +595,8 @@ msgstr ""
 "pas résolues."
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid "- IPv6 connections are blocked in Tails."
 msgid "IPv6 connections are blocked in Tails."
-msgstr "- Les connexions IPv6 sont bloquées dans Tails."
+msgstr "Les connexions IPv6 sont bloquées dans Tails."
 
 #. type: Bullet: '- '
 msgid ""
@@ -674,39 +614,32 @@ msgid "Checking your list of additional software"
 msgstr "Vérifier votre liste de logiciels supplémentaires"
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"To see which packages are installed automatically\n"
-"every time you start Tails, choose <span class=\"menuchoice\">\n"
-"   <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"   <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
-"   <span class=\"guimenuitem\">Additional Software</span></span>.\n"
+"To see which packages are installed automatically every time you start "
+"Tails, choose **Apps&nbsp;▸ System Tools&nbsp;▸ Additional Software**."
 msgstr ""
-"Pour voir quels paquets sont installés automatiquement\n"
-"à chaque fois que vous démarrez Tails, choisir <span class=\"menuchoice\">\n"
-"   <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
-"   <span class=\"guisubmenu\">Outils système</span>&nbsp;▸\n"
-"   <span class=\"guimenuitem\">Logiciels supplémentaires</span></span>.\n"
+"Pour voir quels paquets sont installés automatiquement à chaque fois que "
+"vous démarrez Tails, choisissez **Applications&nbsp;▸ Outils système&nbsp;▸ "
+"Logiciels supplémentaires**."
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"Click the <span class=\"bold\">[[!img lib/window-close.png\n"
-"class=\"symbolic\" link=\"no\" alt=\"\"]]</span> button to remove a package from the list.\n"
+"Click the **[[!img lib/window-close.png class=\"symbolic\" link=\"no\" "
+"alt=\"\"]]** button to remove a package from the list."
 msgstr ""
-"Cliquez sur le bouton <span class=\"bold\">[[!img lib/window-close.png\n"
-"class=\"symbolic\" link=\"no\" alt=\"\"]]</span> pour supprimer le paquet de la liste.\n"
+"Cliquez sur le bouton **[[!img lib/window-close.png class=\"symbolic\" "
+"link=\"no\" alt=\"\"]]** pour supprimer un paquet de la liste."
 
 #. type: Plain text
-#, no-wrap
 msgid ""
-"The same list is also available from the Persistent Storage settings, by clicking on the\n"
-"[[!img lib/emblem-system.png class=\"symbolic\" link=\"no\"]] button of the <span class=\"guilabel\">Additional\n"
-"Software</span> feature.\n"
+"The same list is also available from the Persistent Storage settings, by "
+"clicking on the [[!img lib/emblem-system.png class=\"symbolic\" "
+"link=\"no\"]] button of the **Additional Software** feature."
 msgstr ""
-"La même liste est également disponible depuis les paramètres du stockage persistant, en cliquant sur le\n"
-"bouton [[!img lib/emblem-system.png class=\"symbolic\" link=\"no\"]] de la fonctionnalité <span class=\"guilabel\">Logiciels\n"
-"supplémentaires</span>.\n"
+"La même liste est également disponible depuis les paramètres du stockage "
+"persistant, en cliquant sur le bouton [[!img lib/emblem-system.png "
+"class=\"symbolic\" link=\"no\"]] de la fonctionnalité **Logiciels "
+"supplémentaires**."
 
 #. type: Title =
 #, no-wrap
@@ -718,60 +651,48 @@ msgid "When you installed the package, if you chose:"
 msgstr "Lorsque vous avez installé le paquet, si vous avez choisi :"
 
 #. type: Bullet: '- '
-msgid ""
-"<span class=\"bold\">Install Only Once</span>, you can remove it by "
-"restarting Tails."
+msgid "**Install Only Once**, you can remove it by restarting Tails."
 msgstr ""
-"<span class=\"bold\">Installer une seule fois</span>, vous pouvez l'enlever "
-"en redémarrant Tails."
+"**Installer une seule fois**, vous pouvez l'enlever en redémarrant Tails."
 
 #. type: Bullet: '- '
-msgid "<span class=\"bold\">Install Every Time</span>, you can remove it:"
-msgstr ""
-"<span class=\"bold\">Installer à chaque fois</span>, vous pouvez l'enlever :"
+msgid "**Install Every Time**, you can remove it either:"
+msgstr "**Installer à chaque fois**, vous pouvez l'enlever :"
 
 #. type: Bullet: '  - '
-msgid "Using <span class=\"application\">Additional Software</span>:"
+msgid "Using *Additional Software*:"
+msgstr "Soit en utilisant *Logiciels supplémentaires* :"
+
+#. type: Bullet: '    1. '
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Additional Software**."
 msgstr ""
-"En utilisant <span class=\"application\">Logiciels supplémentaires</span> :"
+"Choisissez **Applications&nbsp;▸ Outils système&nbsp;▸ Logiciels "
+"supplémentaires**."
 
 #. type: Bullet: '    1. '
 msgid ""
-"Choose <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
-"span>&nbsp;▸ <span class=\"guisubmenu\">System Tools</span>&nbsp;▸ <span "
-"class=\"guimenuitem\">Additional Software</span></span>."
+"Click the **[[!img lib/window-close.png class=\"symbolic\" link=\"no\" "
+"alt=\"\"]]** to the right of the name of the package."
 msgstr ""
-"Choisir <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
-"span>&nbsp;▸ <span class=\"guisubmenu\">Outils système</span>&nbsp;▸ <span "
-"class=\"guimenuitem\">Logiciels supplémentaires</span></span>."
-
-#. type: Bullet: '    1. '
-msgid ""
-"Click the <span class=\"bold\">[[!img lib/window-close.png "
-"class=\"symbolic\" link=\"no\" alt=\"\"]]</span> to the right of the name of "
-"the package."
-msgstr ""
-"Cliquez sur le bouton <span class=\"bold\">[[!img lib/window-close.png "
-"class=\"symbolic\" link=\"no\" alt=\"\"]]</span> à droite du nom du paquet."
+"Cliquez sur le bouton **[[!img lib/window-close.png class=\"symbolic\" "
+"link=\"no\" alt=\"\"]]** à droite du nom du paquet."
 
 #. type: Bullet: '  - '
-msgid "Using <span class=\"application\">Synaptic</span>:"
-msgstr "En utilisant <span class=\"application\">Synaptic</span> :"
+msgid "Using *Synaptic*:"
+msgstr "Soit en utilisant *Synaptic* :"
 
 #. type: Bullet: '    1. '
 msgid ""
 "Right-click (on Mac, click with two fingers) on the name of the package in "
-"the search results and choose <span class=\"guimenuitem\">Mark for Removal</"
-"span>."
+"the search results and choose **Mark for Removal**."
 msgstr ""
 "Faites un clic droit (sur Mac, cliquez avec deux doigts) sur le nom du "
-"paquet dans les résultats de recherche et choisissez <span "
-"class=\"guimenuitem\">Sélectionner pour suppression</span>."
+"paquet dans les résultats de recherche et choisissez **Sélectionner pour "
+"suppression**."
 
 #. type: Bullet: '    1. '
-msgid "Click <span class=\"bold\">Apply</span> to remove the package."
-msgstr ""
-"Cliquez sur <span class=\"bold\">Appliquer</span> pour enlever le paquet."
+msgid "Click **Apply** to remove the package."
+msgstr "Cliquez sur **Appliquer** pour enlever le paquet."
 
 #. type: Bullet: '  - '
 msgid "From the command line using `apt`."
@@ -788,8 +709,8 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "  [[!img remove.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
-msgstr "  [[!img remove.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "  [[!img remove.png class=\"screenshot\" alt=\"\"]]\n"
+msgstr "  [[!img remove.png class=\"screenshot\" alt=\"\"]]\n"
 
 #. type: Title -
 #, no-wrap
@@ -805,25 +726,17 @@ msgstr ""
 "pouvez libérer de la place dans votre stockage persistant :"
 
 #. type: Bullet: '1. '
-msgid ""
-"Choose <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
-"span>&nbsp;▸ <span class=\"guisubmenu\">System Tools</span>&nbsp;▸ <span "
-"class=\"guimenuitem\">Root Terminal</span> </span> to open a <span "
-"class=\"application\">Root Terminal</span>."
-msgstr ""
-"Choisir <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
-"span>&nbsp;▸ <span class=\"guisubmenu\">Outils système</span>&nbsp;▸ <span "
-"class=\"guimenuitem\">Terminal superutilisateur</span> </span> pour ouvrir "
-"un <span class=\"application\">Terminal superutilisateur</span>."
+msgid "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Console**."
+msgstr "Choisissez **Applications&nbsp;▸ Outils système&nbsp;▸ Console**."
 
 #. type: Bullet: '1. '
-msgid "Execute the following command:"
-msgstr "Exécutez la commande suivante :"
+msgid "Execute the following command."
+msgstr "Exécutez la commande suivante."
 
 #. type: Plain text
 #, no-wrap
-msgid "   <p class=\"command\">apt clean</p>\n"
-msgstr "   <p class=\"command\">apt clean</p>\n"
+msgid "   <p class=\"command\">sudo apt clean</p>\n"
+msgstr "   <p class=\"command\">sudo apt clean</p>\n"
 
 #. type: Title =
 #, no-wrap
@@ -842,7 +755,7 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<p>Configuring additional APT repositories might break the security built in\n"
+"<p>Configuring additional APT repositories might break the security built into\n"
 "Tails and might install software that has not even been approved by Debian. Be even more careful\n"
 "with what you install.</p>\n"
 msgstr ""
@@ -869,12 +782,8 @@ msgstr ""
 "Debian. Pour ce faire :"
 
 #. type: Bullet: '1. '
-msgid ""
-"Create an <span class=\"filename\">apt-sources.list.d</span> folder in your "
-"Persistent Storage:"
-msgstr ""
-"Créez un dossier <span class=\"filename\">apt-sources.list.d</span> dans "
-"votre stockage persistant :"
+msgid "Create an *apt-sources.list.d* folder in your Persistent Storage:"
+msgstr "Créez un dossier *apt-sources.list.d* dans votre stockage persistant :"
 
 #. type: Plain text
 #, no-wrap
@@ -909,13 +818,13 @@ msgstr ""
 #, no-wrap
 msgid ""
 "   For example, to add\n"
-"   the `non-free` sections of Debian 11 (Bullseye), backports, and security\n"
+"   the `non-free` sections of Debian 13 (Trixie), backports, and security\n"
 "   updates, you can create a file named\n"
 "   */live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list*\n"
 "   with the following content:\n"
 msgstr ""
 "   Par exemple, pour ajouter\n"
-"   les sections `non-free` de Debian 11 (Bullseye), les backports et les mises à jour\n"
+"   les sections `non-free` de Debian 13 (Trixie), les backports et les mises à jour\n"
 "   de sécurité, vous pouvez créer un fichier nommé\n"
 "   */live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list*\n"
 "   avec le contenu suivant :\n"
@@ -923,13 +832,15 @@ msgstr ""
 #. type: Plain text
 #, no-wrap
 msgid ""
-"       deb tor+http://ftp.us.debian.org/debian/ bullseye non-free\n"
-"       deb tor+http://ftp.us.debian.org/debian/ bullseye-backports non-free\n"
-"       deb tor+http://security.debian.org/ bullseye/updates non-free\n"
+"       deb tor+http://ftp.us.debian.org/debian/ trixie non-free\n"
+"       deb tor+http://security.debian.org/ trixie-security non-free\n"
+"       deb tor+http://ftp.us.debian.org/debian/ trixie-updates non-free\n"
+"       deb tor+http://ftp.us.debian.org/debian/ trixie-backports non-free\n"
 msgstr ""
-"       deb tor+http://ftp.us.debian.org/debian/ bullseye non-free\n"
-"       deb tor+http://ftp.us.debian.org/debian/ bullseye-backports non-free\n"
-"       deb tor+http://security.debian.org/ bullseye/updates non-free\n"
+"       deb tor+http://ftp.us.debian.org/debian/ trixie non-free\n"
+"       deb tor+http://security.debian.org/ trixie-security non-free\n"
+"       deb tor+http://ftp.us.debian.org/debian/ trixie-updates non-free\n"
+"       deb tor+http://ftp.us.debian.org/debian/ trixie-backports non-free\n"
 
 #. type: Plain text
 #, no-wrap
@@ -943,24 +854,103 @@ msgstr ""
 #. type: Bullet: '1. '
 msgid ""
 "Correct the ownership and permissions of your additional `sources.list` "
-"files to be owned by `root` and only readable by others. For example:"
+"files to be owned by `root` and only readable by others. For example, "
+"execute the following commands."
 msgstr ""
-"Corrigez la propriété et les permissions de votre fichier `sources.list` "
-"supplémentaire pour qu'il soit la propriété de `root` et en lecture seule "
-"pour les autres. Par exemple :"
+"Corrigez le propriétaire et les permissions de votre fichier `sources.list` "
+"supplémentaire pour que `root` en soit propriétaire et qu'il soit en lecture "
+"seule pour les autres. Par exemple, exécutez les commandes suivantes."
 
 #. type: Plain text
 #, no-wrap
-msgid ""
-"       chown root:root /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list\n"
-"       chmod 644 /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list\n"
-msgstr ""
-"       chown root:root /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list\n"
-"       chmod 644 /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list\n"
+msgid "   <p class=\"command\">sudo chown root:root /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list</p>\n"
+msgstr "   <p class=\"command\">sudo chown root:root /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list</p>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p class=\"command\">sudo chmod 644 /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list</p>\n"
+msgstr "   <p class=\"command\">sudo chmod 644 /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list</p>\n"
 
 #. type: Bullet: '1. '
 msgid "Restart Tails to apply the changes."
 msgstr "Redémarrez Tails pour appliquer les changements."
+
+#~ msgid ""
+#~ "*Thunderbird* language package: <code>thunderbird-l10n-<span "
+#~ "class=\"command-placeholder\">lang</span></code>"
+#~ msgstr ""
+#~ "Paquet de langue *Thunderbird* : <code>thunderbird-l10n-<span "
+#~ "class=\"command-placeholder\">lang</span></code>"
+
+#, no-wrap
+#~ msgid "  [List of available *Thunderbird* language packages](https://packages.debian.org/search?keywords=thunderbird-l10n&searchon=names&suite=stable&section=all)\n"
+#~ msgstr "  [Liste des paquets de langue disponibles pour *Thunderbird*](https://packages.debian.org/search?keywords=thunderbird-l10n&searchon=names&suite=stable&section=all)\n"
+
+#~ msgid ""
+#~ "Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Root Console** to open a console "
+#~ "with administration rights."
+#~ msgstr ""
+#~ "Choisissez **Applications&nbsp;▸ Outils système&nbsp;▸ Console "
+#~ "d'administration** pour ouvrir une console avec les droits "
+#~ "d'administration."
+
+#, no-wrap
+#~ msgid ""
+#~ "       chown root:root /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list\n"
+#~ "       chmod 644 /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list\n"
+#~ msgstr ""
+#~ "       chown root:root /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list\n"
+#~ "       chmod 644 /live/persistence/TailsData_unlocked/apt-sources.list.d/non-free.list\n"
+
+#~ msgid "Using <span class=\"application\">Additional Software</span>:"
+#~ msgstr ""
+#~ "En utilisant <span class=\"application\">Logiciels supplémentaires</"
+#~ "span> :"
+
+#~ msgid ""
+#~ "Choose <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
+#~ "span>&nbsp;▸ <span class=\"guisubmenu\">System Tools</span>&nbsp;▸ <span "
+#~ "class=\"guimenuitem\">Synaptic Package Manager</span></span>."
+#~ msgstr ""
+#~ "Choisir <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
+#~ "span>&nbsp;▸ <span class=\"guisubmenu\">Outils système</span>&nbsp;▸ "
+#~ "<span class=\"guimenuitem\">Gestionnaire de paquets Synaptic</span></"
+#~ "span>."
+
+#, no-wrap
+#~ msgid ""
+#~ "1. Choose <span class=\"menuchoice\">\n"
+#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
+#~ "     <span class=\"guisubmenu\">System Tools</span>&nbsp;▸\n"
+#~ "     <span class=\"guimenuitem\">Synaptic Package Manager</span></span>.\n"
+#~ msgstr ""
+#~ "1. Choisir <span class=\"menuchoice\">\n"
+#~ "     <span class=\"guimenu\">Applications</span>&nbsp;▸\n"
+#~ "     <span class=\"guisubmenu\">Outils système</span>&nbsp;▸\n"
+#~ "     <span class=\"guimenuitem\">Gestionnaire de paquets Synaptic</span></span>.\n"
+
+#~ msgid ""
+#~ "Choose <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
+#~ "span>&nbsp;▸ <span class=\"guisubmenu\">System Tools</span>&nbsp;▸ <span "
+#~ "class=\"guimenuitem\">Additional Software</span></span>."
+#~ msgstr ""
+#~ "Choisir <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
+#~ "span>&nbsp;▸ <span class=\"guisubmenu\">Outils système</span>&nbsp;▸ "
+#~ "<span class=\"guimenuitem\">Logiciels supplémentaires</span></span>."
+
+#~ msgid "Using <span class=\"application\">Synaptic</span>:"
+#~ msgstr "En utilisant <span class=\"application\">Synaptic</span> :"
+
+#~ msgid ""
+#~ "Choose <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
+#~ "span>&nbsp;▸ <span class=\"guisubmenu\">System Tools</span>&nbsp;▸ <span "
+#~ "class=\"guimenuitem\">Root Terminal</span> </span> to open a <span "
+#~ "class=\"application\">Root Terminal</span>."
+#~ msgstr ""
+#~ "Choisir <span class=\"menuchoice\"> <span class=\"guimenu\">Applications</"
+#~ "span>&nbsp;▸ <span class=\"guisubmenu\">Outils système</span>&nbsp;▸ "
+#~ "<span class=\"guimenuitem\">Terminal superutilisateur</span> </span> pour "
+#~ "ouvrir un <span class=\"application\">Terminal superutilisateur</span>."
 
 #~ msgid ""
 #~ "[[Set up an administration password |first_steps/welcome_screen/"

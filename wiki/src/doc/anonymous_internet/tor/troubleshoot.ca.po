@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-06-10 12:51+0200\n"
-"PO-Revision-Date: 2025-06-03 00:30+0000\n"
+"POT-Creation-Date: 2026-03-26 08:18+0100\n"
+"PO-Revision-Date: 2026-04-06 12:18+0000\n"
 "Last-Translator: victor dargallo <victordargallo@disroot.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: ca\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.3\n"
+"X-Generator: Weblate 5.13.2\n"
 
 #. type: Plain text
 #, no-wrap
@@ -29,6 +29,11 @@ msgid ""
 msgstr ""
 "Les seccions següents resumeixen els problemes més comuns en [[connectar-se "
 "a Tor|tor]]."
+
+#. type: Plain text
+#, no-wrap
+msgid "[[!toc startlevel=2]]\n"
+msgstr "[[!toc startlevel=2]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -57,12 +62,19 @@ msgstr ""
 "l'ordinador."
 
 #. type: Plain text
+#, fuzzy
+#| msgid ""
+#| "If you have problems fixing the clock, you can instead try to restart "
+#| "Tails and choose to [[connect to Tor automatically|tor#automatic]]. When "
+#| "connecting to Tor automatically, Tails fixes the clock automatically by "
+#| "connecting to the captive portal detection service of [Fedora](https://"
+#| "getfedora.org/) before connecting to Tor."
 msgid ""
 "If you have problems fixing the clock, you can instead try to restart Tails "
 "and choose to [[connect to Tor automatically|tor#automatic]]. When "
 "connecting to Tor automatically, Tails fixes the clock automatically by "
-"connecting to the captive portal detection service of [Fedora](https://"
-"getfedora.org/) before connecting to Tor."
+"connecting to the captive portal detection service of [Fedora](http://"
+"fedoraproject.org/static/hotspot.txt) before connecting to Tor."
 msgstr ""
 "Si teniu problemes per arreglar el rellotge, podeu provar de reiniciar Tails "
 "i triar [[connectar-se a Tor automàticament|tor#automatic]]. Quan us "
@@ -97,8 +109,21 @@ msgid "Wait until the *Unsafe Browser* starts."
 msgstr "Espereu fins que s'iniciï el *Navegador Insegur*."
 
 #. type: Bullet: '1. '
-msgid "Follow the instructions on the homepage of the *Unsafe Browser*."
+#, fuzzy
+#| msgid "Follow the instructions on the homepage of the *Unsafe Browser*."
+msgid "Follow the instructions on the home page of the *Unsafe Browser*."
 msgstr "Seguiu les instruccions de la pàgina d'inici del *Navegador Insegur*."
+
+#. type: Plain text
+#, fuzzy, no-wrap
+#| msgid "<h2 id=\"bridge\">Learning about another bridge</h2>\n"
+msgid "<h2 id=\"bridge\">You need to configure a Tor bridge</h2>\n"
+msgstr "<h2 id=\"bridge\">Descobrir un altre pont</h2>\n"
+
+#. type: Plain text
+#, no-wrap
+msgid "[[!inline pages=\"doc/anonymous_internet/tor/bridge.inline\" raw=\"yes\" sort=\"age\"]]\n"
+msgstr "[[!inline pages=\"doc/anonymous_internet/tor/bridge.inline.ca\" raw=\"yes\" sort=\"age\"]]\n"
 
 #. type: Plain text
 #, no-wrap
@@ -107,10 +132,10 @@ msgstr "<h2 id=\"stuck\">La barra de progrés s'encalla al voltant del 50%</h2>\
 
 #. type: Plain text
 msgid ""
-"When using a custom Tor obfs4 bridge, the progress bar of *Tor Connection* "
+"When using a custom Tor *obfs4* bridge, the progress bar of *Tor Connection* "
 "sometimes gets stuck halfway through and becomes extremely slow."
 msgstr ""
-"Quan s'utilitza un pont de Tor obfs4 personalitzat, la barra de progrés de "
+"Quan s'utilitza un pont de Tor *obfs4* personalitzat, la barra de progrés de "
 "la *Connexió de Tor* de vegades s'encalla a la meitat i es torna "
 "extremadament lenta."
 
@@ -124,13 +149,9 @@ msgid "To fix this, you can either:"
 msgstr "Per solucionar-ho, podeu:"
 
 #. type: Bullet: '- '
-#, fuzzy
-#| msgid ""
-#| "- Close and reopen *Tor Connection* to speed up the initial connection."
 msgid "Close and reopen *Tor Connection* to speed up the initial connection."
 msgstr ""
-"- Tancar i tornar a obrir la *Connexió Tor* per accelerar la connexió "
-"inicial."
+"Tancar i tornar a obrir la *Connexió Tor* per accelerar la connexió inicial."
 
 #. type: Plain text
 msgid "Try with [[another bridge|troubleshoot#bridge]]."
@@ -143,23 +164,38 @@ msgstr "<div class=\"bug\">\n"
 
 #. type: Plain text
 #, no-wrap
+msgid "<!--\n"
+msgstr "<!--\n"
+
+#. type: Plain text
 msgid ""
-"<!--\n"
-"Last updated: 2023-05-04\n"
-"-->\n"
+"On 2025-09-04, the Anticensorship Team believed that there were still many "
+"bridges with an obfs4 version earlier than 0.0.12."
 msgstr ""
-"<!--\n"
-"Last updated: 2023-05-04\n"
-"-->\n"
+"El dia 04/09/2025, l'Equip d'anti-censura va decidir que encara hi havia "
+"molts ponts amb una versió d'obfs4 anterior a la 0.0.12."
+
+#. type: Plain text
+msgid ""
+"Their \"transport-info\" info in cached-extrainfo is too new to give us "
+"reliable information."
+msgstr ""
+"La seva informació «transport-info» al cached-extrainfo és massa nova per a "
+"donar-nos informació fiable."
+
+#. type: Plain text
+#, no-wrap
+msgid "-->\n"
+msgstr "-->\n"
 
 #. type: Plain text
 #, no-wrap
 msgid ""
-"<p>This issue only affects outdated obfs4 bridges and does not happen with\n"
-"obfs4 bridges that run version 0.0.12 or later.</p>\n"
+"<p>This issue only affects outdated <i>obfs4</i> bridges and does not happen with\n"
+"<i>obfs4</i> bridges that run version 0.0.12 or later.</p>\n"
 msgstr ""
-"<p>Aquest problema només afecta els ponts obfs4 obsolets i no passa amb\n"
-"els ponts obfs4 que executen la versió 0.0.12 o posterior.</p>\n"
+"<p>Aquest problema només afecta els ponts <i>obfs4</i> obsolets i no passa amb\n"
+"els ponts <i>obfs4</i> que executen la versió 0.0.12 o posterior.</p>\n"
 
 #. type: Plain text
 #, no-wrap
@@ -177,31 +213,30 @@ msgstr "És possible que el pont que heu introduït ja no funcioni."
 
 #. type: Plain text
 #, no-wrap
-msgid "<h2 id=\"bridge\">Learning about another bridge</h2>\n"
-msgstr "<h2 id=\"bridge\">Descobrir un altre pont</h2>\n"
-
-#. type: Plain text
-#, no-wrap
-msgid "[[!inline pages=\"doc/anonymous_internet/tor/bridge.inline\" raw=\"yes\" sort=\"age\"]]\n"
-msgstr "[[!inline pages=\"doc/anonymous_internet/tor/bridge.inline.ca\" raw=\"yes\" sort=\"age\"]]\n"
-
-#. type: Plain text
-#, no-wrap
 msgid "<h2 id=\"incorrect\">You did not enter the bridge correctly</h2>\n"
 msgstr "<h2 id=\"incorrect\">No heu entrat correctament el pont</h2>\n"
 
 #. type: Plain text
-msgid "Only obfs4 bridges can be used in Tails currently."
-msgstr "Actualment només es poden utilitzar els ponts obfs4 a Tails."
+msgid "You can use *obfs4* and *WebTunnel* bridges in Tails right now."
+msgstr "Actualment, podeu usar ponts *obfs4* i *WebTunnel* a Tails."
 
-#. type: Plain text
-msgid "An obfs4 bridge looks like:"
-msgstr "Un pont obfs4 té l'aspecte següent:"
+#. type: Bullet: '- '
+msgid "An *obfs4* bridge looks like:"
+msgstr "Un pont *obfs4* té l'aspecte següent:"
 
 #. type: Plain text
 #, no-wrap
-msgid "    obfs4 1.2.3.4:1234 B0E566C9031657EA7ED3FC9D248E8AC4F37635A4 cert=OYWq67L7MDApdJCctUAF7rX8LHvMxvIBPHOoAp0+YXzlQdsxhw6EapaMNwbbGICkpY8CPQ iat-mode=0\n"
-msgstr "    obfs4 1.2.3.4:1234 B0E566C9031657EA7ED3FC9D248E8AC4F37635A4 cert=OYWq67L7MDApdJCctUAF7rX8LHvMxvIBPHOoAp0+YXzlQdsxhw6EapaMNwbbGICkpY8CPQ iat-mode=0\n"
+msgid "      obfs4 1.2.3.4:1234 B0E566C9031657EA7ED3FC9D248E8AC4F37635A4 cert=OYWq67L7MDApdJCctUAF7rX8LHvMxvIBPHOoAp0+YXzlQdsxhw6EapaMNwbbGICkpY8CPQ iat-mode=0\n"
+msgstr "      obfs4 1.2.3.4:1234 B0E566C9031657EA7ED3FC9D248E8AC4F37635A4 cert=OYWq67L7MDApdJCctUAF7rX8LHvMxvIBPHOoAp0+YXzlQdsxhw6EapaMNwbbGICkpY8CPQ iat-mode=0\n"
+
+#. type: Bullet: '- '
+msgid "A *WebTunnel* bridge looks like:"
+msgstr "Un pont *WebTunnel* té l'aspecte següent:"
+
+#. type: Plain text
+#, no-wrap
+msgid "      webtunnel [1234:567:890a:bcde:f123:4567:890a:bcde]:443 5F55B60FF2AEA996B5109BC338FC5F2BCA696F52 url=https://example.com/webtunnel ver=0.0.1\n"
+msgstr "      webtunnel [1234:567:890a:bcde:f123:4567:890a:bcde]:443 5F55B60FF2AEA996B5109BC338FC5F2BCA696F52 url=https://example.com/webtunnel ver=0.0.1\n"
 
 #. type: Plain text
 msgid ""
@@ -209,6 +244,19 @@ msgid ""
 "combination."
 msgstr ""
 "Heu d'introduir tota la línia, no només la combinació d'adreça IP i port."
+
+#, no-wrap
+#~ msgid ""
+#~ "<!--\n"
+#~ "Last updated: 2023-05-04\n"
+#~ "-->\n"
+#~ msgstr ""
+#~ "<!--\n"
+#~ "Last updated: 2023-05-04\n"
+#~ "-->\n"
+
+#~ msgid "Only obfs4 bridges can be used in Tails currently."
+#~ msgstr "Actualment només es poden utilitzar els ponts obfs4 a Tails."
 
 #~ msgid "- Try with [[another bridge|troubleshoot#bridge]]."
 #~ msgstr "- Proveu [[un altre pont|troubleshoot#bridge]]."

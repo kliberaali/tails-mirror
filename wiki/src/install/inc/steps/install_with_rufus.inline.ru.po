@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"POT-Creation-Date: 2025-04-17 17:02-0600\n"
+"POT-Creation-Date: 2026-04-01 00:15+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -105,7 +105,7 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img install/inc/screenshots/rufus-update.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img install/inc/screenshots/rufus-update.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr ""
 
 #. type: Plain text
@@ -115,7 +115,7 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   [[!img install/inc/screenshots/rufus.png link=\"no\" class=\"screenshot\" alt=\"\"]]\n"
+msgid "   [[!img install/inc/screenshots/rufus.png class=\"screenshot\" alt=\"\"]]\n"
 msgstr ""
 
 #. type: Bullet: '1. '
@@ -126,7 +126,22 @@ msgstr ""
 
 #. type: Plain text
 #, no-wrap
-msgid "   <div class=\"caution\"><p>All the data on this USB stick will be lost.</p></div>\n"
+msgid "   <div class=\"caution\">\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>All the data on this USB stick will be lost.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>Some data might still be recovered using advanced forensics tools.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   </div>\n"
 msgstr ""
 
 #. type: Plain text
@@ -196,4 +211,34 @@ msgstr ""
 
 #. type: Bullet: '1. '
 msgid "Close *Rufus*."
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   <div class=\"tip\">\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"   <p>After installing Tails, the USB stick no longer appears in the <i>File\n"
+"   Explorer</i> app of Windows.</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid ""
+"   <p>You can still see the USB stick in the <i>Settings</i> app. Choose\n"
+"   <b>System&nbsp;▸ Storage&nbsp;▸ Advanced storage settings&nbsp;▸ Disk &\n"
+"   volumes</b>.\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid "   <p>See also how to [[uninstall Tails from Windows|doc/first_steps/uninstall/windows]].</p>\n"
+msgstr ""
+
+#. type: Plain text
+#, no-wrap
+msgid " </p>\n"
 msgstr ""
