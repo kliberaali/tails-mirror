@@ -25,8 +25,8 @@ if ! file --brief /usr/bin/arti | grep -q "^ELF 64-bit LSB pie executable"; then
     exit 1
 fi
 
-addgroup --system --quiet arti
-adduser --system --quiet --no-create-home arti
+addgroup --system --quiet --gid 129 arti
+adduser --system --quiet  --uid 113 --gid 129 --no-create-home arti
 chown -R arti:arti /etc/arti/
 mkdir -p /var/lib/arti/cache /var/lib/arti/state
 chown -R arti:arti /var/lib/arti
