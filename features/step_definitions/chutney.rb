@@ -300,7 +300,7 @@ def configure_simulated_Tor_network # rubocop:disable Naming/MethodName
   # Append Chutney's generated arti config to ours, extracting only
   # the lines from (and including) [path_rules] until (and not
   # including) [bridges].
-  chutney_sample_arti_config_file = "#{chutney_env['CHUTNEY_DATA_DIR']}/nodes/arti.toml"
+  chutney_sample_arti_config_file = "#{CHUTNEY_DATA_DIR}/nodes/arti.toml"
   chutney_arti_config = "\n"
   keep = false
   File.open(chutney_sample_arti_config_file).each_line do |line|
