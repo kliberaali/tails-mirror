@@ -1,9 +1,21 @@
 #!/bin/sh
 set -eu
+
 . /usr/local/lib/tails-shell-library/libtps.sh
 
 TPS=/live/persistence/TailsData_unlocked/dconf
+CUSTOM_CONF="$TPS/KeyboardShortcuts-custom-keybindings.conf"
+CUSTOM_KEY=/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings
+
+# On first activation there is nothing to restore, so save what the user
+# has right now.
+/usr/local/lib/tails-dconf-handler --dump-if-absent KeyboardShortcuts
+/usr/local/lib/tails-dconf-update-defaults "$CUSTOM_CONF" "$CUSTOM_KEY"
+
+# The custom-keybindings conf is loaded last so its 3-way-merged result
+# (just above) wins over the copy that the generic media-keys dump below
+# also carries (see the comment on CUSTOM_KB_LIST in tails-dconf-handler).
 dconf_load "$TPS/KeyboardShortcuts-wm.conf" /
 dconf_load "$TPS/KeyboardShortcuts-shell.conf" /
 dconf_load "$TPS/KeyboardShortcuts-media-keys.conf" /
-dconf_load "$TPS/KeyboardShortcuts-custom-keybindings.conf" /
+dconf_load "$CUSTOM_CONF" /

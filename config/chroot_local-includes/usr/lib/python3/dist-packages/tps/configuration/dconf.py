@@ -44,6 +44,12 @@ def interrupted_dump_paths(paths: list[Path]) -> list[Path]:
     return [conf.with_name(conf.name + ".tmp") for conf in paths]
 
 
+def defaults_paths(paths: list[Path]) -> list[Path]:
+    # tails-dconf-update-defaults records the Tails defaults it saw next to
+    # each conf file, with the suffix replaced.
+    return [p.with_suffix(".defaults") for p in paths]
+
+
 def has_data(paths: list[Path]) -> bool:
     """Whether any conf file holds settings.
 
@@ -62,9 +68,10 @@ def has_data(paths: list[Path]) -> bool:
 
 
 def all_paths(paths: list[Path]) -> list[Path]:
-    """Every path that holds a feature's dconf data: its conf files and any
-    interrupted-dump leftover."""
-    return paths + interrupted_dump_paths(paths)
+    """Every path that holds a feature's dconf data: its conf files, the
+    Tails-defaults snapshots tails-dconf-update-defaults keeps alongside
+    them, and any interrupted-dump leftover."""
+    return paths + defaults_paths(paths) + interrupted_dump_paths(paths)
 
 
 def delete_data(paths: list[Path]):
