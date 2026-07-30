@@ -11,8 +11,7 @@ To configure the Persistent Storage, choose
 persistent.</p>
 
 <p>We are often asked to implement new features of the Persistent Storage: Tor
-Browser preferences, Tor configuration, desktop background, mouse and touchpad
-settings, and so on. See the [[!tails_gitlab_label C%3APersistence
+Browser preferences, Tor configuration, and so on. See the [[!tails_gitlab_label C%3APersistence
 desc="list of issues about the Persistent Storage in our GitLab"]].<p>
 
 </div>
@@ -63,6 +62,57 @@ Storage in the Welcome Screen.
 When the Printers feature is turned on, the
 [[configuration of the printers|doc/sensitive_documents/printing_and_scanning]]
 is saved in the Persistent Storage.
+
+<a id="favorite_apps"></a>
+
+<div class="icon">
+[[!img lib/apps/settings.png link="no" alt=""]]
+<div class="text"><h2>Favorite Applications</h2></div>
+</div>
+
+When the Favorite Applications feature is turned on, the list of favorite
+applications is saved in the Persistent Storage. These appear in
+**Apps&nbsp;▸ Favorites** in the top bar and in the dash of the Activities
+overview.
+
+<a id="appearance"></a>
+
+<div class="icon">
+[[!img lib/apps/settings.png link="no" alt=""]]
+<div class="text"><h2>Appearance</h2></div>
+</div>
+
+When the Appearance feature is turned on, the settings from the
+**Appearance** panel of *GNOME Settings* are saved in the Persistent
+Storage: the color scheme (light or dark), the accent color, and the
+desktop background (wallpaper) setting.
+
+Only the wallpaper setting is saved, not the image itself. If you choose
+an image of your own as your background, save it in your **Persistent**
+folder as well, otherwise it will be gone when you restart and your
+background will be back to the default one.
+
+<a id="mouse_and_touchpad"></a>
+
+<div class="icon">
+[[!img lib/apps/settings.png link="no" alt=""]]
+<div class="text"><h2>Mouse &amp; Touchpad</h2></div>
+</div>
+
+When the Mouse & Touchpad feature is turned on, the mouse and touchpad
+settings are saved in the Persistent Storage.
+
+<a id="keyboard_shortcuts"></a>
+
+<div class="icon">
+[[!img lib/apps/settings.png link="no" alt=""]]
+<div class="text"><h2>Keyboard Shortcuts</h2></div>
+</div>
+
+When the Keyboard Shortcuts feature is turned on, the keyboard shortcuts
+that you set in **Settings&nbsp;▸ Keyboard&nbsp;▸ Keyboard Shortcuts**,
+including shortcuts you add yourself as well as changes to the shortcuts
+that already exist in GNOME, are saved in the Persistent Storage.
 
 Network
 =======
