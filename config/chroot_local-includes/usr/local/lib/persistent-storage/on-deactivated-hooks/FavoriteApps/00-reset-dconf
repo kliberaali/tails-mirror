@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+. /usr/local/lib/tails-shell-library/libtps.sh
+dconf_reset /org/gnome/shell/favorite-apps

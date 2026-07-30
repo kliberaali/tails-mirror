@@ -1,0 +1,143 @@
+#!/usr/bin/python3 -I
+"""
+Generate a dconf keyfile for a persisted setting.
+
+`tails-dconf-handler` imports this whenever a monitored dconf setting
+changes. It turns what `dconf read` and `dconf dump` produce into a
+keyfile that `dconf load /` accepts, i.e. one whose section headers are
+absolute dconf paths.
+
+`dconf dump <dir>` emits headers relative to the directory it was given:
+"[/]" for that directory itself, and e.g. "[custom0]" for the
+sub-directories below it. Loading such a dump back with `dconf load /`
+would write it to the wrong place, so every header is rewritten to an
+absolute path here.
+
+Usage:
+  tails-dconf-keyfile --key PATH --value GVARIANT
+  tails-dconf-keyfile --prefix DIR < dump
+  tails-dconf-keyfile --key PATH --value GVARIANT --prefix DIR < dump
+
+  --key/--value  emit a stanza setting that single key
+  --prefix       read `dconf dump DIR` output on stdin and emit it with
+                 absolute section headers
+
+Giving both emits the key stanza first, then the dump: that is what
+custom keyboard shortcuts need, since they are a list key naming the
+shortcuts plus a directory holding their definitions.
+
+The result is written to stdout; the caller is responsible for putting it
+in place atomically.
+
+This deliberately uses nothing but the standard library. It is run once
+per change to a monitored setting, and importing gi/GLib here would cost
+about 17 MB of RSS on every single one of those runs.
+"""
+
+import argparse
+import re
+import sys
+
+SECTION_RE = re.compile(r"^\[(.*)\]$")
+
+
+def section_name(path):
+    """Turn an absolute dconf path into a keyfile section name.
+
+    /org/gnome/desktop/background/ -> org/gnome/desktop/background
+    """
+    return path.strip("/")
+
+
+def key_stanza(key_path, value):
+    """Return a keyfile stanza setting a single key.
+
+    /org/gnome/shell/favorite-apps + "['a.desktop']"
+      -> "[org/gnome/shell]\\nfavorite-apps=['a.desktop']\\n"
+    """
+    if not value:
+        # An unset key would give us "key=", which dconf load rejects.
+        # The caller is supposed to drop the conf file instead.
+        raise ValueError(f"refusing to write an empty value for {key_path}")
+    parent, _, name = key_path.rstrip("/").rpartition("/")
+    return f"[{section_name(parent)}]\n{name}={value}\n"
+
+
+def rewrite_dump(dump, prefix):
+    """Rewrite `dconf dump prefix` output to use absolute section headers.
+
+    Headers are prefixed with the dumped directory; the "[/]" header that
+    stands for the dumped directory itself becomes the directory alone.
+    Every other line is passed through untouched: only headers occupy a
+    whole line of their own starting with "[", values always follow a
+    "key=" on their line.
+    """
+    base = section_name(prefix)
+    out = []
+    for line in dump.splitlines():
+        match = SECTION_RE.match(line)
+        if match:
+            relative = match.group(1).strip("/")
+            out.append(f"[{base}/{relative}]" if relative else f"[{base}]")
+        else:
+            out.append(line)
+    if not out:
+        return ""
+    return "\n".join(out) + "\n"
+
+
+def build_keyfile(key_path=None, value=None, prefix=None, dump=""):
+    """Assemble the keyfile from an optional key stanza and an optional dump."""
+    parts = []
+    if key_path is not None:
+        parts.append(key_stanza(key_path, value))
+    if prefix is not None:
+        rewritten = rewrite_dump(dump, prefix)
+        if rewritten:
+            parts.append(rewritten)
+    # Each part already ends in a newline, so joining on one separates the
+    # stanzas with a blank line.
+    return "\n".join(parts)
+
+
+def parse_args(argv):
+    parser = argparse.ArgumentParser(
+        description="Generate a dconf keyfile loadable with 'dconf load /'."
+    )
+    parser.add_argument("--key", metavar="PATH", help="absolute dconf path of a key")
+    parser.add_argument("--value", metavar="GVARIANT", help="value of --key")
+    parser.add_argument(
+        "--prefix",
+        metavar="DIR",
+        help="absolute dconf path, with a trailing slash, of the dumped directory",
+    )
+    args = parser.parse_args(argv)
+
+    if (args.key is None) != (args.value is None):
+        parser.error("--key and --value must be given together")
+    if args.key is None and args.prefix is None:
+        parser.error("at least one of --key/--value and --prefix is required")
+    if args.key is not None and not args.key.startswith("/"):
+        parser.error("--key must be an absolute dconf path")
+    if args.prefix is not None and not args.prefix.endswith("/"):
+        parser.error("--prefix must be a dconf directory, i.e. end with a slash")
+
+    return args
+
+
+def main(argv):
+    args = parse_args(argv)
+    dump = sys.stdin.read() if args.prefix is not None else ""
+    sys.stdout.write(
+        build_keyfile(
+            key_path=args.key, value=args.value, prefix=args.prefix, dump=dump
+        )
+    )
+
+
+if __name__ == "__main__":
+    try:
+        main(sys.argv[1:])
+    except ValueError as error:
+        print(f"{sys.argv[0]}: {error}", file=sys.stderr)
+        sys.exit(1)

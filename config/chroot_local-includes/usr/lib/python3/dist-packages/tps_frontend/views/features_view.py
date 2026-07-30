@@ -89,6 +89,22 @@ class Dotfiles(Feature):
     pass
 
 
+class FavoriteApps(Feature):
+    pass
+
+
+class Appearance(Feature):
+    pass
+
+
+class MouseAndTouchpad(Feature):
+    pass
+
+
+class KeyboardShortcuts(Feature):
+    pass
+
+
 def get_feature_classes():
     return [
         g for g in globals().values() if inspect.isclass(g) and Feature in g.__bases__

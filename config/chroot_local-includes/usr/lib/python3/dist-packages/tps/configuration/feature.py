@@ -11,11 +11,13 @@ import tps.logging
 from tps import executil
 from tps import (
     State,
+    TPS_MOUNT_POINT,
     DBUS_FEATURE_INTERFACE,
     DBUS_FEATURES_PATH,
     ON_ACTIVATED_HOOKS_DIR,
     ON_DEACTIVATED_HOOKS_DIR,
 )
+from tps.configuration import dconf
 from tps.configuration.binding import Binding, IsActiveException, IsInactiveException
 from tps.dbus.errors import (
     ActivationFailedError,
@@ -65,19 +67,23 @@ class Feature(DBusObject, ServiceUsingJobs, metaclass=abc.ABCMeta):
     def dbus_path(self):
         return os.path.join(DBUS_FEATURES_PATH, self.Id)
 
-    def __init__(self, service: "Service", is_custom: bool = False):
+    def __init__(
+        self,
+        service: "Service",
+        is_custom: bool = False,
+        tps_mount_point: str = TPS_MOUNT_POINT,
+    ):
         logger.debug("Initializing feature %r", self.Id)
         super().__init__(connection=service.connection)
         self.service = service
         self.is_custom = is_custom
+        self.tps_mount_point = tps_mount_point
 
-        # Check if the feature is enabled in the config file
-        config_file = self.service.config_file
-        self._is_enabled = config_file.exists() and config_file.contains(self)
+        self._is_enabled = self._compute_is_enabled()
         self._last_signaled_is_enabled = self._is_enabled
-        self._is_active = all(binding.is_active() for binding in self.Bindings)
+        self._is_active = self._compute_is_active()
         self._last_signaled_is_active = self._is_active
-        self._has_data = any(binding.has_data() for binding in self.Bindings)
+        self._has_data = self._compute_has_data()
         self._last_signaled_has_data = self._has_data
 
     # ----- Exported functions ----- #
@@ -148,7 +154,22 @@ class Feature(DBusObject, ServiceUsingJobs, metaclass=abc.ABCMeta):
             raise ActivationFailedError(msg) from e
 
         self.run_on_activated_hooks()
-        self.service.enable_feature(self)
+
+        if self.conf_basenames:
+            # Write the marker *after* the hooks, which restore the
+            # settings, have succeeded. It is what tails-dconf-handler
+            # tests, so a hook that failed halfway would otherwise leave
+            # the feature looking enabled while its settings were never
+            # loaded, and the next change the user made would be dumped
+            # over the ones we failed to restore.
+            dconf.write_enabled_marker(self.Id, self.tps_mount_point)
+
+        if self.Bindings:
+            # A feature with nothing but dconf settings to persist has
+            # nothing to record here: it has no Bindings, so it wouldn't
+            # add anything to persistence.conf. Its enabled state is
+            # tracked by the marker above instead.
+            self.service.enable_feature(self)
 
     def Deactivate(self):
         # Check if we can deactivate the feature
@@ -194,8 +215,20 @@ class Feature(DBusObject, ServiceUsingJobs, metaclass=abc.ABCMeta):
             msg = f"Deactivation of feature '{self.Id}' failed unexpectedly"
             raise DeactivationFailedError(msg) from e
 
+        if self.conf_basenames:
+            # Remove the marker *before* running the on-deactivated
+            # hooks, which may reset the dconf keys that
+            # tails-dconf-handler watches for this feature. The handler
+            # must already see the feature as disabled by the time those
+            # resets reach it, or it would dump the reset (i.e. empty)
+            # settings over the ones we are meant to keep until the user
+            # deletes them.
+            self._dconf_enabled_marker().unlink(missing_ok=True)
+
         self.run_on_deactivated_hooks()
-        self.service.disable_feature(self)
+
+        if self.Bindings:
+            self.service.disable_feature(self)
 
     def Delete(self):
         try:
@@ -222,6 +255,8 @@ class Feature(DBusObject, ServiceUsingJobs, metaclass=abc.ABCMeta):
 
         for binding in self.Bindings:
             executil.check_call(["rm", "-rf", binding.src])
+        if self.conf_basenames:
+            dconf.delete_data(self._dconf_conf_paths())
 
         self.refresh_state(["HasData"])
         if self.HasData:
@@ -276,10 +311,22 @@ class Feature(DBusObject, ServiceUsingJobs, metaclass=abc.ABCMeta):
     def Bindings(self) -> list[Binding]:
         """A list of bindings, which are mappings of source directories
         to target paths. The source directories will be mounted or
-        symlinked to the target paths when the feature is activated."""
+        symlinked to the target paths when the feature is activated.
+
+        A feature that persists nothing but dconf settings (see
+        conf_basenames below) has no files to bind-mount, and sets this
+        to an empty list. Its enabled/active state is then tracked via
+        the dconf marker file instead of persistence.conf/Bindings."""
         return list()
 
     # ----- Non-exported properties ------ #
+
+    # Basenames of the dconf conf files under $TPS/dconf/ this feature
+    # persists via dump/load through tails-dconf-handler, on top of its
+    # Bindings. Empty by default (most features have no dconf settings to
+    # persist); a feature that does must set this explicitly, whether or
+    # not it also has real Bindings.
+    conf_basenames: tuple[str, ...] = ()
 
     @property
     @abc.abstractmethod
@@ -299,6 +346,34 @@ class Feature(DBusObject, ServiceUsingJobs, metaclass=abc.ABCMeta):
         return False
 
     # ----- Non-exported functions ----- #
+
+    def _dconf_conf_paths(self) -> list[Path]:
+        return dconf.conf_paths(self.conf_basenames, self.tps_mount_point)
+
+    def _dconf_enabled_marker(self) -> Path:
+        return dconf.enabled_marker(self.Id, self.tps_mount_point)
+
+    def _compute_is_enabled(self) -> bool:
+        if self.Bindings:
+            config_file = self.service.config_file
+            return config_file.exists() and config_file.contains(self)
+        # A feature with no Bindings adds nothing to persistence.conf,
+        # so its enabled state is tracked via the dconf marker instead.
+        return self._dconf_enabled_marker().exists()
+
+    def _compute_is_active(self) -> bool:
+        if self.Bindings:
+            return all(binding.is_active() for binding in self.Bindings)
+        # No bind mount to check: a feature with no Bindings is "active"
+        # exactly when it's enabled. Re-read the marker rather than
+        # reusing self._is_enabled, since callers that only refresh
+        # ["IsActive"] (do_delete()) don't refresh self._is_enabled too.
+        return self._dconf_enabled_marker().exists()
+
+    def _compute_has_data(self) -> bool:
+        return any(binding.has_data() for binding in self.Bindings) or (
+            bool(self.conf_basenames) and dconf.has_data(self._dconf_conf_paths())
+        )
 
     def run_on_activated_hooks(self):
         hooks_dir = Path(ON_ACTIVATED_HOOKS_DIR, self.Id)
@@ -320,8 +395,7 @@ class Feature(DBusObject, ServiceUsingJobs, metaclass=abc.ABCMeta):
 
         if "IsEnabled" in properties:
             try:
-                config_file = self.service.config_file
-                self._is_enabled = config_file.exists() and config_file.contains(self)
+                self._is_enabled = self._compute_is_enabled()
             except Exception as e:
                 if exceptions:
                     logging.exception(e)
@@ -329,7 +403,7 @@ class Feature(DBusObject, ServiceUsingJobs, metaclass=abc.ABCMeta):
 
         if "HasData" in properties:
             try:
-                self._has_data = any(binding.has_data() for binding in self.Bindings)
+                self._has_data = self._compute_has_data()
             except Exception as e:
                 if exceptions:
                     logging.exception(e)
@@ -343,7 +417,7 @@ class Feature(DBusObject, ServiceUsingJobs, metaclass=abc.ABCMeta):
 
         if "IsActive" in properties:
             try:
-                self._is_active = all(binding.is_active() for binding in self.Bindings)
+                self._is_active = self._compute_is_active()
             except Exception as e:
                 if exceptions:
                     logging.exception(e)

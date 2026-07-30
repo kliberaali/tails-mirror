@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+. /usr/local/lib/tails-shell-library/libtps.sh
+dconf_reset -f /org/gnome/desktop/background/
+dconf_reset -f /org/gnome/desktop/interface/

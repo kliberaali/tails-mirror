@@ -1,0 +1,65 @@
+# tails-dconf-monitor runs as amnesia and so cannot write to the
+# Persistent Storage, which only root may open. It escalates one command
+# per dump instead, and only ever with a path it read from
+# `tails-dconf-handler --list-paths`, so the argument lists below can
+# enumerate every command line it will ever run.
+#
+# Keep these in sync with FEATURE_FOR_PATH in tails-dconf-handler: a path
+# added there but missing here would silently stop being persisted, so
+# tests/tails_dconf_handler_test.py checks that the two match.
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/shell/favorite-apps"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/desktop/background/"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/desktop/interface/"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/desktop/peripherals/mouse/"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/desktop/peripherals/touchpad/"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = [
+  "--dump-changed",
+  "/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings",
+]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = [
+  "--dump-changed",
+  "/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/",
+]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/desktop/wm/keybindings/"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/shell/keybindings/"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/settings-daemon/plugins/media-keys/"]

@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+. /usr/local/lib/tails-shell-library/libtps.sh
+# Resetting media-keys/ also resets custom-keybindings/ underneath it.
+dconf_reset -f /org/gnome/desktop/wm/keybindings/
+dconf_reset -f /org/gnome/shell/keybindings/
+dconf_reset -f /org/gnome/settings-daemon/plugins/media-keys/
