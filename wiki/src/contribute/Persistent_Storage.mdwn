@@ -1,6 +1,12 @@
 # Adding new Persistent Storage features
 
-Take these steps to add a new preset feature to the Persistent Storage:
+Two kinds of features exist: bind-mount features and dconf features.
+Choose the appropriate kind depending on what you want to persist.
+
+## Bind-mount features
+
+Use this for persisting files or directories (e.g. application data,
+configuration files on disk).
 
 1. Add a new `Feature` subclass to
    [[!tails_gitweb config/chroot_local-includes/usr/lib/python3/dist-packages/tps/configuration/features.py]].
@@ -27,3 +33,56 @@ information, see the section on symlink attacks in
 Note that it is possible that on-activated hooks are run multiple times
 without the on-deactivated hooks being run in between, so they must
 handle that case gracefully.
+
+## Dconf features
+
+Use this for persisting settings stored in the dconf database.
+A dconf-only feature sets `Bindings = ()`: it does not use bind mounts or
+`persistence.conf`, so enabled state is tracked via a marker file instead,
+and settings are saved/restored via `dconf dump`/`dconf load`. See
+[[contribute/design/persistence]] for a full description of the mechanism.
+(A feature can also combine real Bindings with dconf persistence — set
+both `Bindings` and `conf_basenames`.)
+
+1. Add a new `Feature` subclass to
+   [[!tails_gitweb config/chroot_local-includes/usr/lib/python3/dist-packages/tps/configuration/features.py]],
+   with `Bindings = ()` and a `conf_basenames` of its own.
+
+2. Add a new `Feature` subclass to
+   [[!tails_gitweb config/chroot_local-includes/usr/lib/python3/dist-packages/tps_frontend/views/features_view.py]].
+
+3. Add a new `HdyActionRow` child to the `GtkListBox` of the
+   corresponding section you want to add the feature to.
+
+4. Register the dconf path(s) to monitor in
+   [[!tails_gitweb config/chroot_local-includes/usr/local/lib/tails-dconf-handler]]
+   by adding an entry to `FEATURE_FOR_PATH`.
+
+   A feature whose settings do not all fit in one file (like
+   `MouseAndTouchpad`, which persists two dconf directories) also needs
+   a case in `conf_for_path()`, and the matching `conf_basenames` on its
+   `Feature` subclass so that the Persistent Storage knows which files to
+   look at for "Delete Data".
+
+5. Allow `tails-dconf-monitor`, which is unprivileged, to have the dump
+   of that path performed for it, by adding a `[[commands]]` entry for
+   `--dump-changed /the/dconf/path` to
+   [[!tails_gitweb config/chroot_local-includes/etc/generate-sudoers.d/tails-dconf-handler.toml]].
+   Forgetting this leaves the setting silently unpersisted;
+   `tests/tails_dconf_handler_test.py` checks that every monitored path
+   has a rule.
+
+6. Add an on-activated hook under
+   [[!tails_gitweb config/chroot_local-includes/usr/local/lib/persistent-storage/on-activated-hooks]]
+   that loads the `.conf` file using `dconf_load` from `libtps.sh`.
+
+   If the setting is a list type that Tails also ships with default
+   values, call `tails-dconf-update-defaults` before `dconf_load` to
+   apply a 3-way merge that keeps the user's list in sync with changes
+   to Tails defaults across upgrades. Pass the path to the `.conf` file
+   and the absolute dconf key path of the list setting:
+
+       /usr/local/lib/tails-dconf-update-defaults "$CONF" /the/dconf/key
+
+7. Add an on-deactivated hook that resets the relevant dconf path(s)
+   using `dconf reset` (use `-f` for directories).
