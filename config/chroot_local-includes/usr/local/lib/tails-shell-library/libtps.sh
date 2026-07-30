@@ -122,3 +122,28 @@ tps_ensure_feature_is_inactive() {
     local feature="${1}"
     ! tps_feature_is_active "${feature}" || tps_deactivate_feature "${feature}"
 }
+
+# Run dconf as amnesia. These hooks also run before the amnesia session
+# exists (when the Persistent Storage is unlocked from the Welcome
+# Screen), in which case we give dconf a private bus of its own.
+amnesia_dconf() {
+    if [ -S /run/user/1000/bus ]; then
+        sudo -u amnesia DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus \
+            dconf "$@"
+    else
+        sudo -u amnesia dbus-run-session -- dconf "$@"
+    fi
+}
+
+dconf_load() {
+    local conf="${1}" path="${2}"
+    [ -f "${conf}" ] || return 0
+    # The redirection is intentionally performed by this shell rather than
+    # by dconf: only root can read the Persistent Storage.
+    # shellcheck disable=SC2024
+    amnesia_dconf load "${path}" <"${conf}"
+}
+
+dconf_reset() {
+    amnesia_dconf reset "$@"
+}

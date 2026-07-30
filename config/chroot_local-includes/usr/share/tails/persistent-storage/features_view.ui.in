@@ -281,6 +281,122 @@ Its content is available until you shut down Tails.
                                 </child>
                               </object>
                             </child>
+                            <child>
+                              <object class="HdyActionRow" id="favorite_apps_row">
+                                <property name="visible">True</property>
+                                <property name="can-focus">False</property>
+                                <property name="title" translatable="yes">Favorite Applications</property>
+                                <property name="icon-name">emblem-favorite</property>
+                                <child>
+                                  <object class="GtkBox" id="favorite_apps_box">
+                                    <property name="valign">center</property>
+                                    <property name="margin_start">6</property>
+                                    <property name="spacing">6</property>
+                                    <property name="visible">True</property>
+                                    <child>
+                                      <object class="GtkSwitch" id="favorite_apps_switch">
+                                        <property name="visible">True</property>
+                                        <property name="can-focus">True</property>
+                                        <property name="halign">end</property>
+                                        <property name="valign">center</property>
+                                        <child internal-child="accessible">
+                                          <object class="AtkObject" id="favorite_apps_switch-atkobject">
+                                            <property name="AtkObject::accessible-name" translatable="yes">Activate Favorite Applications</property>
+                                          </object>
+                                        </child>
+                                      </object>
+                                    </child>
+                                  </object>
+                                </child>
+                              </object>
+                            </child>
+                            <child>
+                              <object class="HdyActionRow" id="appearance_row">
+                                <property name="visible">True</property>
+                                <property name="can-focus">False</property>
+                                <property name="title" translatable="yes">Appearance</property>
+                                <property name="icon-name">tps-Appearance</property>
+                                <child>
+                                  <object class="GtkBox" id="appearance_box">
+                                    <property name="valign">center</property>
+                                    <property name="margin_start">6</property>
+                                    <property name="spacing">6</property>
+                                    <property name="visible">True</property>
+                                    <child>
+                                      <object class="GtkSwitch" id="appearance_switch">
+                                        <property name="visible">True</property>
+                                        <property name="can-focus">True</property>
+                                        <property name="halign">end</property>
+                                        <property name="valign">center</property>
+                                        <child internal-child="accessible">
+                                          <object class="AtkObject" id="appearance_switch-atkobject">
+                                            <property name="AtkObject::accessible-name" translatable="yes">Activate Appearance</property>
+                                          </object>
+                                        </child>
+                                      </object>
+                                    </child>
+                                  </object>
+                                </child>
+                              </object>
+                            </child>
+                            <child>
+                              <object class="HdyActionRow" id="mouse_and_touchpad_row">
+                                <property name="visible">True</property>
+                                <property name="can-focus">False</property>
+                                <property name="title" translatable="yes">Mouse &amp; Touchpad</property>
+                                <property name="icon-name">input-mouse</property>
+                                <child>
+                                  <object class="GtkBox" id="mouse_and_touchpad_box">
+                                    <property name="valign">center</property>
+                                    <property name="margin_start">6</property>
+                                    <property name="spacing">6</property>
+                                    <property name="visible">True</property>
+                                    <child>
+                                      <object class="GtkSwitch" id="mouse_and_touchpad_switch">
+                                        <property name="visible">True</property>
+                                        <property name="can-focus">True</property>
+                                        <property name="halign">end</property>
+                                        <property name="valign">center</property>
+                                        <child internal-child="accessible">
+                                          <object class="AtkObject" id="mouse_and_touchpad_switch-atkobject">
+                                            <property name="AtkObject::accessible-name" translatable="yes">Activate Mouse &amp; Touchpad</property>
+                                          </object>
+                                        </child>
+                                      </object>
+                                    </child>
+                                  </object>
+                                </child>
+                              </object>
+                            </child>
+                            <child>
+                              <object class="HdyActionRow" id="keyboard_shortcuts_row">
+                                <property name="visible">True</property>
+                                <property name="can-focus">False</property>
+                                <property name="title" translatable="yes">Keyboard Shortcuts</property>
+                                <property name="icon-name">keyboard</property>
+                                <child>
+                                  <object class="GtkBox" id="keyboard_shortcuts_box">
+                                    <property name="valign">center</property>
+                                    <property name="margin_start">6</property>
+                                    <property name="spacing">6</property>
+                                    <property name="visible">True</property>
+                                    <child>
+                                      <object class="GtkSwitch" id="keyboard_shortcuts_switch">
+                                        <property name="visible">True</property>
+                                        <property name="can-focus">True</property>
+                                        <property name="halign">end</property>
+                                        <property name="valign">center</property>
+                                        <child internal-child="accessible">
+                                          <object class="AtkObject" id="keyboard_shortcuts_switch-atkobject">
+                                            <property name="AtkObject::accessible-name" translatable="yes">Activate Keyboard Shortcuts</property>
+                                          </object>
+                                        </child>
+                                      </object>
+                                    </child>
+                                  </object>
+                                </child>
+                              </object>
+                            </child>
                             <accessibility>
                               <relation type="labelled-by" target="system_settings_label"/>
                             </accessibility>

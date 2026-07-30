@@ -1,0 +1,9 @@
+#!/bin/sh
+set -eu
+. /usr/local/lib/tails-shell-library/libtps.sh
+
+TPS=/live/persistence/TailsData_unlocked/dconf
+dconf_load "$TPS/KeyboardShortcuts-wm.conf" /
+dconf_load "$TPS/KeyboardShortcuts-shell.conf" /
+dconf_load "$TPS/KeyboardShortcuts-media-keys.conf" /
+dconf_load "$TPS/KeyboardShortcuts-custom-keybindings.conf" /

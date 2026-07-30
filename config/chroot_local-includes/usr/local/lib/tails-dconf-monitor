@@ -1,0 +1,169 @@
+#!/bin/bash
+
+# Watch dconf changes and persist the ones covered by an enabled Persistent
+# Storage feature.
+#
+# Reads the output of `dconf watch /` and, for each change to a monitored
+# path, calls tails-dconf-handler, which checks whether the feature that
+# path belongs to is enabled and does the actual dump.
+#
+# We run as amnesia, and only the dump is privileged: writing into the
+# Persistent Storage, which only root may open. That one command is
+# escalated with sudo, restricted to the exact "--dump-changed <path>"
+# command lines we ever use (see
+# /etc/generate-sudoers.d/tails-dconf-handler.toml).
+#
+# This is a shell script instead of a Python one in order to have a
+# smaller memory footprint: it stays resident for the whole user session,
+# receiving a notification for every dconf change anyone on the system
+# makes, most of which are irrelevant to us. Filtering those cheaply,
+# without spawning a process per notification, is what keeps this
+# worthwhile: measured peak RSS is ~3.6 MB for bash against ~26.5 MB for
+# Python with gi/GLib imported. Only a change to one of the few monitored
+# paths, on a system where a dconf feature has been enabled at least
+# once, costs an actual Python interpreter startup.
+#
+# The fiddly part, generating a keyfile that `dconf load /` accepts and
+# writing it out, is not here: it lives in tails-dconf-handler, which is
+# Python, has unit tests in tests/, and only runs for that rare case.
+
+set -euo pipefail
+
+# $MONITORED_PATHS is iterated over by way of field splitting; make sure
+# it can never be glob-expanded on the way. Nothing here needs globbing.
+set -f
+
+TPS=/live/persistence/TailsData_unlocked
+HANDLER=/usr/local/lib/tails-dconf-handler
+
+# The table of dconf paths we persist is defined once, in
+# tails-dconf-handler, and read from it here at startup. That costs one
+# Python interpreter start per session — nothing next to keeping a
+# second copy of the table in this file, which would drift from the
+# first one the day someone adds a path to only one of them.
+#
+# A trailing slash in a path means "this directory and everything below
+# it"; without one, only that exact key matches. Both the
+# custom-keybindings list key and the directory of the same name are
+# listed, because a change to either must trigger a dump.
+MONITORED_PATHS=
+declare -A CONF_FOR_PATH
+
+load_monitored_paths() {
+    local table path conf
+    table=$("$HANDLER" --list-paths)
+    while IFS=$'\t' read -r path conf; do
+        [ -n "$path" ] || continue
+        MONITORED_PATHS="${MONITORED_PATHS}${path}"$'\n'
+        CONF_FOR_PATH["$path"]="$conf"
+    done <<<"$table"
+    [ -n "$MONITORED_PATHS" ] || {
+        echo "${HANDLER} --list-paths returned no path to monitor" >&2
+        return 1
+    }
+}
+
+path_matches_key() {
+    local path="$1" key="$2"
+    case $path in
+    # Directory entries match every key below them; key entries must
+    # match exactly, as a prefix match would also catch unrelated
+    # siblings such as /org/gnome/shell/favorite-apps-foo.
+    */) case $key in "$path"*) return 0 ;; *) return 1 ;; esac ;;
+    *) [ "$key" = "$path" ] ;;
+    esac
+}
+
+path_matches_dir() {
+    local path="$1" dir="$2"
+    # Everything below the reset directory is gone, which covers a
+    # monitored key as well as a monitored directory sitting inside it.
+    case $path in "$dir"*) return 0 ;; esac
+    # A monitored directory that *contains* the reset one lost part of
+    # its content, so it needs dumping too. "dconf reset -f /" is the
+    # extreme case: it wipes every path we watch at once.
+    case $path in
+    */) case $dir in "$path"*) return 0 ;; esac ;;
+    esac
+    return 1
+}
+
+# The dumps the keys seen so far in the current notification call for, as conf
+# file -> the monitored path to dump it from. By keying on the conf file we
+# collapse multiple keys that map to the same conf file, reducing the number of
+# times we have to start the handler (e.g. setting a new wallpaper creates a
+# notification with five keys below /org/gnome/desktop/background/, which would
+# result in five separate dumps of the same conf file — down to a single dump
+# with this associative array).
+declare -A PENDING_DUMPS
+
+queue_notification() {
+    local line="$1"
+    local path
+    # Whether a *particular* feature is enabled is for the handler to
+    # decide: the markers that say so live inside the Persistent Storage,
+    # which we cannot read. This directory we can at least stat, because
+    # the mount point grants amnesia search access with an ACL, and its
+    # absence means no dconf feature was ever enabled on this Persistent
+    # Storage — or that there is none — so there is nothing to persist
+    # and no reason to start the handler at all.
+    [ -d "$TPS/dconf" ] || return 0
+    for path in $MONITORED_PATHS; do
+        case $line in
+        # A notification for a bare directory is a recursive reset and
+        # can match several monitored paths at once; a key matches at
+        # most one, so looping on is free either way.
+        */) path_matches_dir "$path" "$line" || continue ;;
+        *) path_matches_key "$path" "$line" || continue ;;
+        esac
+        PENDING_DUMPS["${CONF_FOR_PATH[$path]}"]="$path"
+    done
+}
+
+flush_pending_dumps() {
+    local conf path
+    for conf in "${!PENDING_DUMPS[@]}"; do
+        path="${PENDING_DUMPS[$conf]}"
+        # Never let a transient failure (e.g. the session bus going away,
+        # or tails-dconf-handler failing) terminate us: that would
+        # silently stop persisting settings for the rest of the session.
+        # "-n" so that a sudoers rule gone wrong fails here and now
+        # instead of leaving us blocked on a password prompt nobody will
+        # ever see.
+        /usr/bin/sudo -n "$HANDLER" --dump-changed "$path" ||
+            echo "Failed to persist dconf change to ${path}" >&2
+    done
+    PENDING_DUMPS=()
+}
+
+load_monitored_paths
+
+# The loop runs in a subshell of its own, so everything that reads or
+# writes $PENDING_DUMPS — including the final flush — has to stay
+# inside these braces.
+dconf watch / | {
+    while read -r line; do
+        case $line in
+        / | /*/)
+            # A recursive reset ("dconf reset -f /some/dir/") is reported
+            # as a bare directory, on its own and *without* a value line,
+            # so there is none to consume here; every other notification
+            # is one key line plus its value.
+            queue_notification "$line"
+            ;;
+        /*)
+            queue_notification "$line"
+            read -r _ || true # consume the value line
+            ;;
+        "")
+            # The blank line that ends a notification: everything its
+            # keys changed is known by now, so dump it in one go.
+            flush_pending_dumps
+            ;;
+        esac
+    done
+
+    # Only reached if `dconf watch` exited, but a notification that never
+    # got its terminating blank line must not be dropped on the way out.
+    flush_pending_dumps
+}

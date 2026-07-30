@@ -1,0 +1,287 @@
+#!/usr/bin/python3 -I
+"""
+Persist changes to the dconf settings covered by a Persistent Storage
+feature.
+
+With `--dump-changed PATH`, dumps the current value of that monitored
+path (a key, or a directory if PATH ends with "/") to its feature's
+keyfile under the Persistent Storage, if PATH belongs to a feature the
+user has enabled. tails-dconf-monitor calls this through sudo, being
+unprivileged itself.
+
+With `--dump-if-absent FEATURE`, dumps that feature's settings for each
+of its conf files that does not exist yet. The on-activated hooks call
+this so that turning a feature on saves what the user already has.
+
+With `--list-paths`, prints the table of monitored paths.
+tails-dconf-monitor reads it once at startup rather than carrying its
+own copy, which would silently drift from this one.
+"""
+
+import argparse
+import importlib.machinery
+import importlib.util
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+# ── Load tails-dconf-keyfile as a module (it has no .py extension) ───────────
+
+
+def _load_keyfile_module():
+    script = Path(__file__).with_name("tails-dconf-keyfile")
+    loader = importlib.machinery.SourceFileLoader("tails_dconf_keyfile", str(script))
+    spec = importlib.util.spec_from_loader(loader.name, loader)
+    mod = importlib.util.module_from_spec(spec)
+    loader.exec_module(mod)
+    return mod
+
+
+keyfile = _load_keyfile_module()
+
+TPS = Path("/live/persistence/TailsData_unlocked")
+
+CUSTOM_KB_LIST = "/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings"
+CUSTOM_KB_DIR = CUSTOM_KB_LIST + "/"
+
+# The dconf paths we persist, and the feature each belongs to. A trailing
+# slash means "this directory and everything below it"; without one, only
+# that exact key matches. Both the custom-keybindings list key and the
+# directory of the same name are listed, because a change to either must
+# trigger a dump.
+#
+# CUSTOM_KB_LIST/CUSTOM_KB_DIR are also covered by the broader media-keys/
+# directory below, so a change under custom-keybindings/ dumps to *both*
+# their own dedicated conf file and the general media-keys one. That
+# duplication is deliberate: only the dedicated file goes through
+# tails-dconf-update-defaults' 3-way merge (see dump_conf()), which keeps
+# Tails from forking the shortcuts it ships defaults for
+# (custom-keybindings/custom0 and custom1, currently); the on-activated
+# hook loads it last so its merged result wins.
+#
+# This is the only place the table is defined: tails-dconf-monitor asks
+# for it with --list-paths at startup. Adding a path here is therefore
+# all it takes for it to be monitored.
+FEATURE_FOR_PATH = {
+    "/org/gnome/shell/favorite-apps": "FavoriteApps",
+    "/org/gnome/desktop/background/": "Appearance",
+    "/org/gnome/desktop/interface/": "Appearance",
+    "/org/gnome/desktop/peripherals/mouse/": "MouseAndTouchpad",
+    "/org/gnome/desktop/peripherals/touchpad/": "MouseAndTouchpad",
+    "/org/gnome/desktop/wm/keybindings/": "KeyboardShortcuts",
+    "/org/gnome/shell/keybindings/": "KeyboardShortcuts",
+    "/org/gnome/settings-daemon/plugins/media-keys/": "KeyboardShortcuts",
+    CUSTOM_KB_LIST: "KeyboardShortcuts",
+    CUSTOM_KB_DIR: "KeyboardShortcuts",
+}
+
+# Paths whose dump does not go to their feature's default "{feature}.conf"
+# (see conf_for_path()). Every path here shares its feature with at least
+# one other path, and each needs its own conf file, or persisting one
+# would clobber another's settings the next time either changes.
+CONF_OVERRIDES = {
+    "/org/gnome/desktop/background/": "Appearance-background.conf",
+    "/org/gnome/desktop/interface/": "Appearance-interface.conf",
+    "/org/gnome/desktop/peripherals/mouse/": "MouseAndTouchpad-mouse.conf",
+    "/org/gnome/desktop/peripherals/touchpad/": "MouseAndTouchpad-touchpad.conf",
+    "/org/gnome/desktop/wm/keybindings/": "KeyboardShortcuts-wm.conf",
+    "/org/gnome/shell/keybindings/": "KeyboardShortcuts-shell.conf",
+    "/org/gnome/settings-daemon/plugins/media-keys/": "KeyboardShortcuts-media-keys.conf",
+    CUSTOM_KB_LIST: "KeyboardShortcuts-custom-keybindings.conf",
+    CUSTOM_KB_DIR: "KeyboardShortcuts-custom-keybindings.conf",
+}
+
+
+def conf_for_path(path):
+    """The conf file a monitored path is dumped to.
+
+    Most paths share their feature's single conf file; a path listed in
+    CONF_OVERRIDES is the exception, as it belongs to a feature that has
+    other monitored paths and needs its own conf file."""
+    return CONF_OVERRIDES.get(path, f"{FEATURE_FOR_PATH[path]}.conf")
+
+
+def amnesia_dconf(*args):
+    """Run dconf as amnesia.
+
+    We only ever read, and `dconf read` and `dconf dump` go straight to
+    amnesia's database, which sudo points them at by setting HOME to the
+    target user's home. No session bus is involved, which is why this
+    needs none of the bus handling libtps.sh's amnesia_dconf() does:
+    that one loads and resets, and writing does need a bus."""
+    return subprocess.run(
+        ["/usr/bin/sudo", "-u", "amnesia", "dconf", *args],
+        capture_output=True,
+        text=True,
+        check=True,
+    ).stdout
+
+
+def write_keyfile(dest, text):
+    """Write text to dest atomically and durably, so that neither a
+    failed dump nor an unclean shutdown can truncate the settings that
+    are already persisted.
+
+    Both fsyncs matter: the first so the rename cannot publish a file
+    whose contents never reached the disk, the second so the rename
+    itself survives, given we have just told the user their settings
+    were saved. Note that a "<dest>.tmp" left behind by an interrupted
+    dump still holds their settings, which is why the Persistent Storage
+    counts it as data and deletes it along with dest (see
+    tps.configuration.dconf.interrupted_dump_paths())."""
+    tmp = dest.with_name(dest.name + ".tmp")
+    with tmp.open("w") as f:
+        os.fchmod(f.fileno(), 0o600)
+        f.write(text)
+        f.flush()
+        os.fsync(f.fileno())
+    tmp.rename(dest)
+    dir_fd = os.open(dest.parent, os.O_RDONLY | os.O_DIRECTORY)
+    try:
+        os.fsync(dir_fd)
+    finally:
+        os.close(dir_fd)
+
+
+def drop_keyfile(dest):
+    """Remove a conf file, along with any leftover from an interrupted
+    dump: that leftover holds the settings we are dropping, so keeping
+    it would resurrect them the next time the feature is deleted."""
+    dest.unlink(missing_ok=True)
+    dest.with_name(dest.name + ".tmp").unlink(missing_ok=True)
+
+
+def dump_path(path, dest):
+    """Dump a single monitored key or directory to dest."""
+    if path.endswith("/"):
+        dump = amnesia_dconf("dump", path)
+        write_keyfile(dest, keyfile.build_keyfile(prefix=path, dump=dump))
+        return
+    value = amnesia_dconf("read", path).rstrip("\n")
+    if not value:
+        # The key has no value anywhere in the dconf stack: `dconf read`
+        # reports the *effective* value, so this does not happen for a
+        # key Tails ships a default for — resetting such a key reads
+        # back as that default. Writing "key=" would produce a keyfile
+        # that dconf load rejects, so drop the conf file instead.
+        drop_keyfile(dest)
+        return
+    write_keyfile(dest, keyfile.build_keyfile(key_path=path, value=value))
+
+
+def dump_custom_keyboard_shortcuts(dest):
+    """Dump custom keyboard shortcuts to dest.
+
+    This is kept separate from the generic media-keys/ directory dump so
+    that its conf file can go through tails-dconf-update-defaults' 3-way
+    merge (see the on-activated hook), which the generic dump does not.
+
+    They need two pieces: the list key (under media-keys/) listing which
+    shortcuts exist, plus the individual shortcut definitions (under
+    custom-keybindings/). keyfile.build_keyfile() composes both into a
+    single keyfile loadable with dconf load /."""
+    list_value = amnesia_dconf("read", CUSTOM_KB_LIST).rstrip("\n")
+    if not list_value:
+        # No shortcuts are enabled, see the comment in dump_path()
+        drop_keyfile(dest)
+        return
+    dump = amnesia_dconf("dump", CUSTOM_KB_DIR).rstrip("\n")
+    write_keyfile(
+        dest,
+        keyfile.build_keyfile(
+            key_path=CUSTOM_KB_LIST, value=list_value, prefix=CUSTOM_KB_DIR, dump=dump
+        ),
+    )
+
+
+def dump_conf(path, feature, dest):
+    if path in (CUSTOM_KB_LIST, CUSTOM_KB_DIR):
+        dump_custom_keyboard_shortcuts(dest)
+    else:
+        dump_path(path, dest)
+
+
+def feature_is_enabled(feature):
+    """Whether we should be persisting this feature's settings.
+
+    We deliberately test the marker file that the Persistent Storage
+    writes rather than asking it over D-Bus: the on-deactivated hooks
+    reset the very keys we watch, so we must observe "disabled" the
+    instant TPS decides so. The IsEnabled D-Bus property is served from a
+    cache that is only refreshed once Deactivate() has returned, and
+    D-Bus method calls run in their own thread, so it would still report
+    "enabled" while the reset notifications reach us — and we would then
+    dump the reset (empty) settings over the ones the user asked us to
+    keep."""
+    return (TPS / "dconf" / f".{feature}.enabled").exists()
+
+
+def dump_changed(path):
+    feature = FEATURE_FOR_PATH[path]
+    if not feature_is_enabled(feature):
+        return
+    dump_conf(path, feature, TPS / "dconf" / conf_for_path(path))
+
+
+def dump_missing_confs(feature):
+    """Dump the settings that are currently in effect for a feature, for
+    each of its conf files that does not exist yet. This is what makes
+    turning a feature on persist the settings the user can already see:
+    without it nothing would be saved until they happened to change the
+    setting once more. Conf files that do exist are left alone -- they
+    hold the settings the on-activated hook is about to restore."""
+    if not TPS.is_dir():
+        return
+    dconf_dir = TPS / "dconf"
+    dconf_dir.mkdir(mode=0o700, exist_ok=True)
+    # Several paths can map to the same conf file (the custom shortcuts
+    # list key and its directory), so remember which ones we did already.
+    dumped = set()
+    for path, feat in FEATURE_FOR_PATH.items():
+        if feat != feature:
+            continue
+        conf = conf_for_path(path)
+        if conf in dumped:
+            continue
+        dest = dconf_dir / conf
+        if dest.exists():
+            continue
+        dumped.add(conf)
+        dump_conf(path, feature, dest)
+
+
+def list_paths():
+    """Render the monitored-path table for tails-dconf-monitor.
+
+    One "PATH<TAB>CONF" line per monitored path. The conf file is
+    included so that the monitor can collapse the changes of a single
+    dconf notification down to one dump per file."""
+    return "".join(f"{path}\t{conf_for_path(path)}\n" for path in FEATURE_FOR_PATH)
+
+
+def parse_args(argv):
+    parser = argparse.ArgumentParser()
+    group = parser.add_mutually_exclusive_group(required=True)
+    group.add_argument("--dump-changed", metavar="PATH")
+    group.add_argument("--dump-if-absent", metavar="FEATURE")
+    group.add_argument("--list-paths", action="store_true")
+    return parser.parse_args(argv)
+
+
+def main(argv):
+    args = parse_args(argv)
+    if args.dump_changed is not None:
+        dump_changed(args.dump_changed)
+    elif args.dump_if_absent is not None:
+        dump_missing_confs(args.dump_if_absent)
+    else:
+        sys.stdout.write(list_paths())
+
+
+if __name__ == "__main__":
+    try:
+        main(sys.argv[1:])
+    except (subprocess.CalledProcessError, OSError, KeyError) as error:
+        print(f"{sys.argv[0]}: {error}", file=sys.stderr)
+        sys.exit(1)

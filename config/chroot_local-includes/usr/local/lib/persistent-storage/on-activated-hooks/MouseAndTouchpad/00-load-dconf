@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+. /usr/local/lib/tails-shell-library/libtps.sh
+
+TPS=/live/persistence/TailsData_unlocked/dconf
+
+# On first activation there is nothing to restore, so save what the user
+# has right now.
+/usr/local/lib/tails-dconf-handler --dump-if-absent MouseAndTouchpad
+dconf_load "$TPS/MouseAndTouchpad-mouse.conf" /
+dconf_load "$TPS/MouseAndTouchpad-touchpad.conf" /

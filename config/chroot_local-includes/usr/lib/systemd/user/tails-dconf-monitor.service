@@ -1,0 +1,16 @@
+[Unit]
+Description=Tails dconf settings monitor
+After=graphical-session.target
+PartOf=graphical-session.target
+ConditionUser=1000
+
+[Service]
+ExecStart=/usr/local/lib/tails-dconf-monitor
+# Without this, `dconf watch` dying (for example because the D-Bus
+# session bus went away for a moment) would silently stop settings from
+# being persisted for the rest of the session.
+Restart=always
+RestartSec=5s
+
+[Install]
+WantedBy=graphical-session.target

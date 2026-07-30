@@ -138,7 +138,69 @@ class Dotfiles(Feature):
     Bindings = (Binding("dotfiles", "/home/amnesia", uses_symlinks=True),)
 
 
+# Features below persist nothing but dconf settings, dumped/loaded through
+# tails-dconf-handler (see FEATURE_FOR_PATH and conf_for_path() there): they
+# have no Bindings, so persistence.conf plays no part in their enabled
+# state, which Feature instead tracks via a marker file under $TPS/dconf/
+# (see conf_basenames on the base Feature class).
+
+
+class FavoriteApps(Feature):
+    Id = "FavoriteApps"
+    translatable_name = "Favorite Applications"
+    Bindings = ()
+    conf_basenames = ("FavoriteApps.conf",)
+
+
+class Appearance(Feature):
+    Id = "Appearance"
+    translatable_name = "Appearance"
+    Bindings = ()
+    # tails-dconf-handler dumps the background and interface directories
+    # to their own conf file each (see FEATURE_FOR_PATH and
+    # conf_for_path() there).
+    conf_basenames = (
+        "Appearance-background.conf",
+        "Appearance-interface.conf",
+    )
+
+
+class MouseAndTouchpad(Feature):
+    Id = "MouseAndTouchpad"
+    translatable_name = "Mouse & Touchpad"
+    Bindings = ()
+    # tails-dconf-handler dumps the mouse and touchpad dconf directories
+    # to separate conf files.
+    conf_basenames = (
+        "MouseAndTouchpad-mouse.conf",
+        "MouseAndTouchpad-touchpad.conf",
+    )
+
+
+class KeyboardShortcuts(Feature):
+    Id = "KeyboardShortcuts"
+    translatable_name = "Keyboard Shortcuts"
+    Bindings = ()
+    # tails-dconf-handler dumps the window manager, shell, and media-keys
+    # keybindings to their own conf file each (see FEATURE_FOR_PATH and
+    # conf_for_path() there); custom-keybindings gets its own on top of
+    # that, since it alone goes through tails-dconf-update-defaults.
+    conf_basenames = (
+        "KeyboardShortcuts-wm.conf",
+        "KeyboardShortcuts-shell.conf",
+        "KeyboardShortcuts-media-keys.conf",
+        "KeyboardShortcuts-custom-keybindings.conf",
+    )
+
+
+# A class that only exists to be subclassed, and which therefore is not a
+# feature itself.
+ABSTRACT_CLASSES = (Feature,)
+
+
 def get_classes():
     return [
-        g for g in globals().values() if inspect.isclass(g) and Feature in g.__bases__
+        g
+        for g in globals().values()
+        if inspect.isclass(g) and issubclass(g, Feature) and g not in ABSTRACT_CLASSES
     ]

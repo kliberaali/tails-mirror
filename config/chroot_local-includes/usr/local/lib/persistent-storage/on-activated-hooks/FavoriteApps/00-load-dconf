@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+. /usr/local/lib/tails-shell-library/libtps.sh
+dconf_load /live/persistence/TailsData_unlocked/dconf/FavoriteApps.conf \
+           /org/gnome/shell/
