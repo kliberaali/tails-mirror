@@ -75,13 +75,100 @@ The pre-configured features known to the backend are defined in
 
 ## Activating and deactivating Persistent Storage Features
 
-Each feature defines one or more files or directories which are stored
+Two kinds of features exist: bind-mount features and dconf features.
+
+### Bind-mount features
+
+Each bind-mount feature defines one or more files or directories which are stored
 on the Persistent Storage when the feature is enabled and which
 are made available in the filesystem via bindings. Two types of bindings
 are supported: Bind mounts and symlink bindings. Bind mounts are simply
 bind-mounted and the files of symlink bindings are made available via
 symlinks. For examples and further explanation, see the
 [[Configuration File|persistence#configuration-file]] section below.
+
+### Dconf features
+
+Some features persist GNOME settings stored in the dconf database rather
+than files. These features do not use bind mounts or the configuration
+file; instead they use a dump/load mechanism:
+
+* A background daemon (`tails-dconf-monitor`, running as `amnesia` as a
+  systemd user service) watches for dconf changes using `dconf watch /`
+  and checks, for each one, whether it touches a monitored path. If so,
+  it invokes `tails-dconf-handler`, which dumps the relevant part of the
+  dconf database to a `.conf` keyfile under
+  `/live/persistence/TailsData_unlocked/dconf/`, turning what `dconf
+  read` and `dconf dump` output into a keyfile that `dconf load /`
+  accepts (using `tails-dconf-keyfile`, imported as a module).
+
+* Only that last step is privileged, the Persistent Storage being
+  readable by root alone, so it is the only thing that runs as root: the
+  monitor escalates it with `sudo`, which allows it nothing but the exact
+  `--dump-changed <path>` command lines it can ever need (see
+  `/etc/generate-sudoers.d/tails-dconf-handler.toml`). Nothing stays
+  resident as root, and the process that spends the session parsing a
+  stream any process in the user's session can write to holds no
+  privileges of its own.
+
+* Whether a feature is enabled is therefore decided by the handler, on
+  the privileged side: the monitor cannot read the marker files, which
+  are inside the Persistent Storage. That also means the check happens as
+  late as possible, so a dump queued just before the user turned the
+  feature off is dropped rather than written out afterwards.
+
+* When a dconf feature is activated, its on-activated hook loads the stored
+  `.conf` keyfile back into dconf using `dconf load`. On the first activation
+  there is nothing to load yet, so the hook dumps the settings that are
+  currently in effect (`tails-dconf-handler --dump-if-absent`); otherwise
+  turning the feature on would save nothing until the user changed the setting
+  again.
+
+* When a dconf feature is deactivated, its on-deactivated hook resets
+  the relevant dconf paths using `dconf reset`.
+
+* Enabled state is tracked via a marker file (`.FeatureId.enabled`). It
+  is written only once the on-activated hooks have restored the settings,
+  and removed before the on-deactivated hooks reset them, so that the
+  handler never persists settings that the hooks were in the middle of
+  changing.
+
+#### 3-way merge for list-type settings
+
+Some dconf settings are lists that Tails also ships with default values
+(e.g. `favorite-apps`, `custom-keybindings`). Naively overwriting these
+on each boot would "fork" the user's list from Tails defaults: if Tails
+adds or removes an item, users with persistence enabled would never see
+that change.
+
+To avoid this, `tails-dconf-update-defaults` is called by the
+on-activated hook before loading the `.conf` file. It performs a 3-way
+merge:
+
+* **old defaults** — snapshot of the Tails defaults from the previous
+  boot, stored in a `.defaults` file alongside the `.conf` file.
+* **new defaults** — current Tails defaults from `/etc/dconf/db/local.d/`.
+* **user value** — the persisted `.conf` file.
+
+Items added to Tails defaults since the last boot are added to the
+user's list; items removed from Tails defaults are removed; the user's
+own additions and deletions are preserved.
+
+#### Known limitation: non-list settings
+
+There is no equivalent mechanism for settings which are not lists (e.g.
+the desktop background, or the mouse and touchpad settings). `dconf
+dump` reports the effective value of every key in the dumped directory,
+including the ones the user never touched and which merely come from
+Tails defaults. Those values are then persisted as if the user had
+chosen them, and loaded back on each boot.
+
+As a consequence, once such a feature is turned on, a later change to
+the corresponding Tails default is not picked up by that user. This is
+an accepted trade-off: these settings are few, and users who care can
+turn the feature off and on again. It is however a reason not to add
+dconf features for settings whose Tails default is expected to change,
+or which cover large parts of the dconf tree.
 
 ### Feature states
 
@@ -211,7 +298,7 @@ accessibility, an easy to use interface, keyboard layouts and input
 systems.
 
 We also don't support activating Persistent Storage after logging into
-the GNOME Session.  It's full of corner cases, and we consider that
+the GNOME Session. It's full of corner cases, and we consider that
 doing this in a way that gives a consistent interface to the user is
 very expensive and not worth it.
 
