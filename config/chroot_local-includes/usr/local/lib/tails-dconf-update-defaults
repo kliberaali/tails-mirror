@@ -1,0 +1,276 @@
+#!/usr/bin/python3 -I
+"""
+Generic 3-way merge for a persisted dconf list-type key.
+
+When a feature persists a list-type setting (e.g. favorite-apps,
+custom-keybindings), simply overwriting on each boot "forks" the user's
+list from Tails defaults: if Tails adds or removes an item, users with
+persistence enabled would never see that change.
+
+This script performs a 3-way merge before the conf file is loaded:
+
+  old defaults   — what Tails shipped last boot (stored in <conf>.defaults)
+  new defaults   — what Tails ships now (/etc/dconf/db/local.d/)
+  user value     — what the user has stored (<conf>)
+
+Items added to Tails defaults since last boot are added to the user's list.
+Items removed from Tails defaults since last boot are removed from the user's
+list. The user's own additions and deletions are preserved.
+
+On the very first run (no .defaults file yet), we just record the current
+Tails defaults so the diff is available next boot; the user's conf is left
+unchanged.
+
+Two kinds of list items are handled automatically:
+  - Plain strings (e.g. app IDs): identity is the string itself.
+  - Dconf directory paths ending in '/': the item points to a sub-section
+    whose full content (all key=value pairs) serves as its identity.
+
+Usage: tails-dconf-update-defaults <conf-file> <dconf-key>
+
+  conf-file   path to the feature's .conf file
+  dconf-key   absolute dconf path of the list key to merge,
+              e.g. /org/gnome/shell/favorite-apps
+"""
+
+import configparser
+import sys
+from pathlib import Path
+
+from gi.repository import GLib
+
+TAILS_DEFAULTS = Path("/etc/dconf/db/local.d/00_Tails_defaults")
+
+
+# ── Low-level helpers ─────────────────────────────────────────────────────────
+
+
+def parse_strlist(s):
+    """Parse a GVariant string array (e.g. \"['a', 'b']\") into a Python list."""
+    s = s.strip()
+    if not s:
+        return []
+    return list(GLib.Variant.parse(GLib.VariantType.new("as"), s, None, None))
+
+
+def format_strlist(lst):
+    """Format a Python list as a GVariant string array."""
+    return GLib.Variant("as", lst).print_(False)
+
+
+def read_ini(path):
+    cp = configparser.RawConfigParser()
+    cp.optionxform = str  # preserve key case
+    cp.read_string(path.read_text())
+    return cp
+
+
+def write_ini(path, cp):
+    """Write configparser to path in dconf keyfile format (no spaces around =)."""
+    lines = []
+    for section in cp.sections():
+        lines.append(f"[{section}]")
+        for key, value in cp.items(section):
+            lines.append(f"{key}={value}")
+        lines.append("")
+    path.write_text("\n".join(lines) + "\n")
+
+
+# ── Item I/O ──────────────────────────────────────────────────────────────────
+#
+# Items in the list are either:
+#   - plain strings  → represented as str, identity = the string itself
+#   - dconf dir paths (ending in '/')  → represented as frozenset of (k, v)
+#     pairs from the sub-section, identity = the frozenset
+#
+# Both types are hashable, so merge_list can use `lambda x: x` for both.
+
+
+def _is_dir_path(s):
+    return isinstance(s, str) and s.endswith("/")
+
+
+def read_entries_from_tails(tails_section, key_name):
+    """Read (path, item) pairs from the Tails system defaults file."""
+    return _read_entries(read_ini(TAILS_DEFAULTS), tails_section, key_name)
+
+
+def read_entries_from_file(conf_path, key_name, load_path):
+    """Read (path, item) pairs from a dconf .conf or .defaults file."""
+    return _read_entries(read_ini(conf_path), load_path.strip("/"), key_name)
+
+
+def _read_entries(cp, section, key_name):
+    """Read the list stored at section/key_name as (path, item) pairs.
+
+    "path" is the dconf path the item is stored at, or None for plain
+    strings, which are their own value and live in no sub-section."""
+    raw = parse_strlist(cp.get(section, key_name, fallback="@as []"))
+    if not raw or not _is_dir_path(raw[0]):
+        return [(None, value) for value in raw]
+    entries = []
+    for path in raw:
+        subsection = path.strip("/")
+        if cp.has_section(subsection):
+            entries.append((path, frozenset(cp.items(subsection))))
+    return entries
+
+
+def read_items_from_tails(tails_section, key_name):
+    """Read list items from the Tails system defaults file."""
+    return [item for _, item in read_entries_from_tails(tails_section, key_name)]
+
+
+def read_items_from_file(conf_path, key_name, load_path):
+    """Read list items from a dconf .conf or .defaults file."""
+    return [item for _, item in read_entries_from_file(conf_path, key_name, load_path)]
+
+
+def assign_paths(items, paths, key_name, load_path):
+    """Pick the dconf path to store each sub-directory item at.
+
+    Items keep the path they were read from, so that a merge does not
+    renumber the whole list: churning the file on every upgrade makes it
+    harder to review, and it frees up slot names ("custom0", ...) that
+    GNOME then hands out again to newly added items, which shadow the
+    Tails defaults still defined at those paths.
+
+    Items with no known path, and those whose path an earlier item
+    already claimed (which happens when the user edits an item Tails
+    ships, leaving two different items pointing at the same slot), get a
+    fresh numbered slot instead."""
+    assigned = [paths.get(item) for item in items]
+    used = set()
+    for i, path in enumerate(assigned):
+        if path is not None and path not in used:
+            used.add(path)
+        else:
+            assigned[i] = None
+
+    counter = 0
+    for i, path in enumerate(assigned):
+        if path is not None:
+            continue
+        while True:
+            candidate = f"{load_path}{key_name}/{counter}/"
+            counter += 1
+            if candidate not in used:
+                break
+        used.add(candidate)
+        assigned[i] = candidate
+    return assigned
+
+
+def write_items(dest_path, key_name, load_path, items, paths=None):
+    """Write list items to a dconf .conf or .defaults file.
+
+    "paths" maps items to the dconf path they were read from; see
+    assign_paths()."""
+    tails_section = load_path.strip("/")
+    cp = configparser.RawConfigParser()
+    cp.optionxform = str
+    cp.add_section(tails_section)
+
+    if not items or not isinstance(items[0], frozenset):
+        # Plain string list
+        cp.set(tails_section, key_name, format_strlist(items))
+    else:
+        assigned = assign_paths(items, paths or {}, key_name, load_path)
+        cp.set(tails_section, key_name, format_strlist(assigned))
+        for path, fields in zip(assigned, items, strict=True):
+            cp.add_section(path.strip("/"))
+            for k, v in sorted(fields):
+                cp.set(path.strip("/"), k, v)
+
+    write_ini(dest_path, cp)
+
+
+# ── Generic merge algorithm ───────────────────────────────────────────────────
+
+
+def merge_list(old_defaults, new_defaults, user_items):
+    """3-way merge of a list setting.
+
+    - Items still in new_defaults are kept (updated to the new definition).
+    - Items dropped from new_defaults (present in old but not new) are removed.
+    - Items not in old_defaults are the user's own additions and are kept.
+    - Items newly added to new_defaults are appended after the user's items.
+
+    Note that an item's identity is its full content (see the "Item I/O"
+    section above), so editing a Tails default counts as deleting it and
+    adding one of your own. That is what we want in the common case, but
+    it does mean that if you edit a default *and* Tails changes that same
+    default afterwards, you end up with both your version and the new
+    Tails one. Duplicates are preferred over silently dropping either.
+    """
+    old_ids = set(old_defaults)
+    new_by_id = {x: x for x in new_defaults}
+
+    merged = []
+    seen = set()
+
+    for item in user_items:
+        seen.add(item)
+        if item in new_by_id:
+            merged.append(new_by_id[item])  # keep; updated if definition changed
+        elif item not in old_ids:
+            merged.append(item)  # user's own item — preserve it
+        # else: was in old defaults but gone from new — remove silently
+
+    for item in new_defaults:
+        if item not in old_ids and item not in seen:
+            merged.append(item)  # newly added by Tails
+
+    return merged
+
+
+# ── Orchestrator ──────────────────────────────────────────────────────────────
+
+
+def main(conf_path, dconf_key):
+    defaults_path = conf_path.with_suffix(".defaults")
+
+    # Derive section/key names from the dconf key path:
+    #   /org/gnome/shell/favorite-apps
+    #     → tails_section = "org/gnome/shell"
+    #     → key_name      = "favorite-apps"
+    #     → load_path     = "/org/gnome/shell/"   (parent dir, used for conf I/O)
+    parent, key_name = dconf_key.rsplit("/", 1)
+    tails_section = parent.lstrip("/")
+    load_path = parent + "/"
+
+    if not conf_path.exists():
+        return
+
+    new_entries = read_entries_from_tails(tails_section, key_name)
+    new_defaults = [item for _, item in new_entries]
+    tails_paths = {item: path for path, item in new_entries if path}
+
+    if not defaults_path.exists():
+        # First run: record current defaults, leave user conf untouched.
+        write_items(defaults_path, key_name, load_path, new_defaults, tails_paths)
+        return
+
+    old_defaults = read_items_from_file(defaults_path, key_name, load_path)
+
+    if old_defaults == new_defaults:
+        return  # nothing changed in Tails defaults
+
+    user_entries = read_entries_from_file(conf_path, key_name, load_path)
+    user_items = [item for _, item in user_entries]
+    merged = merge_list(old_defaults, new_defaults, user_items)
+
+    # Keep the paths the user's file already uses; items we are adding
+    # from the new defaults keep the ones Tails ships them at.
+    paths = dict(tails_paths)
+    paths.update({item: path for path, item in user_entries if path})
+
+    write_items(conf_path, key_name, load_path, merged, paths)
+    write_items(defaults_path, key_name, load_path, new_defaults, tails_paths)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 3:
+        print(f"Usage: {sys.argv[0]} <conf-file> <dconf-key>", file=sys.stderr)
+        sys.exit(1)
+    main(Path(sys.argv[1]), sys.argv[2])

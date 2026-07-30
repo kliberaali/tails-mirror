@@ -1,5 +1,13 @@
 #!/bin/sh
 set -eu
+
 . /usr/local/lib/tails-shell-library/libtps.sh
-dconf_load /live/persistence/TailsData_unlocked/dconf/FavoriteApps.conf \
-           /org/gnome/shell/
+
+CONF=/live/persistence/TailsData_unlocked/dconf/FavoriteApps.conf
+KEY=/org/gnome/shell/favorite-apps
+
+# On first activation there is nothing to restore, so save what the user
+# has right now.
+/usr/local/lib/tails-dconf-handler --dump-if-absent FavoriteApps
+/usr/local/lib/tails-dconf-update-defaults "$CONF" "$KEY"
+dconf_load "$CONF" /
