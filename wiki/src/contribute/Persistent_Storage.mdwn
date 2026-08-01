@@ -24,6 +24,6 @@ are writable by an unprivileged user (e.g. `amnesia`) are done via the
 information, see the section on symlink attacks in
 [[contribute/design/persistence]].
 
-Note that's is possible that on-activated hooks are run multiple times
+Note that it is possible that on-activated hooks are run multiple times
 without the on-deactivated hooks being run in between, so they must
 handle that case gracefully.
