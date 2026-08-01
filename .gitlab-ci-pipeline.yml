@@ -411,6 +411,19 @@ test-ci-configuration:
     reports:
       junit: report.xml
 
+test-python-unit:
+  rules:
+    - if: '$CI_COMMIT_BRANCH != "master"'
+  image: *current-suite-python-image
+  script:
+    - *apt-update
+    - apt-get -qy install --no-install-recommends python3-pytest python3-gi
+    - 'pytest-3 --verbose --junit-xml=report.xml tests/'
+  artifacts:
+    when: always
+    reports:
+      junit: report.xml
+
 apt-snapshots-expiry:
   image: containers.torproject.org/tpo/tpa/base-images/git:trixie
   script:
