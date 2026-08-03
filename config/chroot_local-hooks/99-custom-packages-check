@@ -16,6 +16,14 @@ libapparmor1
 libflatpak0
 "
 
+# Fix for tails#21644
+TAILS_PACKAGES="${TAILS_PACKAGES}
+gir1.2-glib-2.0
+libglib2.0-0t64
+libglib2.0-bin
+libglib2.0-data
+"
+
 OLD_VERSION_RE='([.]0|[+])tails[0-9]*$'
 NEW_VERSION_RE='tails[0-9]+$'
 BACKPORTS_VERSION_RE='~tails[0-9]*$'
