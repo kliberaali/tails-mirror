@@ -86,3 +86,9 @@ both `Bindings` and `conf_basenames`.)
 
 7. Add an on-deactivated hook that resets the relevant dconf path(s)
    using `dconf reset` (use `-f` for directories).
+
+8. Add an entry to `dconf_feature_test_settings` in
+   [[!tails_gitweb features/step_definitions/usb.rb]] so the "Dconf
+   persistence" scenario in
+   [[!tails_gitweb features/persistence.feature]] exercises the new
+   feature.
