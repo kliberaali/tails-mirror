@@ -146,6 +146,13 @@ Feature: Tails persistence
     And I start Tails from USB drive "__internal" with network unplugged and I login with persistence enabled
     Then the expected persistent dotfile is present in the filesystem
 
+  Scenario: Dconf persistence
+    Given I have started Tails without network from a USB drive with a persistent partition enabled and logged in
+    When I change a persisted setting for every dconf feature
+    And I shutdown Tails and wait for the computer to power off
+    And I start Tails from USB drive "__internal" with network unplugged and I login with persistence enabled
+    Then the persisted setting for every dconf feature is still set
+
   Scenario: Feature activation fails
     Given I have started Tails without network from a USB drive with a persistent partition and stopped at Tails Greeter's login screen
     And I create a symlink "/home/amnesia/Persistent" to "/etc"

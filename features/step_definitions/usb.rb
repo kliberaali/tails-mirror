@@ -1,5 +1,6 @@
 require 'securerandom'
 require 'json'
+require 'shellwords'
 
 def tps_is_created
   $vm.execute('/usr/local/lib/tpscli is-created').success?
@@ -1156,6 +1157,142 @@ Then /^the expected persistent dotfile is present in the filesystem$/ do
     ),
     'Could not find expected persistent dotfile link target.'
   )
+end
+
+# Unlike the bind-mount features above, dconf features have no
+# underlying file we can write to directly: the only way settings reach
+# the Persistent Storage is through tails-dconf-monitor, which watches
+# the live session's dconf writes and hands them off to
+# tails-dconf-handler. So exercising this for real means writing the
+# setting through dconf, as a user would via the GNOME UI, rather than
+# poking the persisted conf file ourselves.
+#
+# "conf_file" is the basename under TailsData_unlocked/dconf/ that the
+# change should end up in (see FEATURE_FOR_PATH / conf_for_path() in
+# tails-dconf-handler); "marker" is a fragment unlikely to occur
+# anywhere else, used both to confirm the change reached that file
+# before we reboot, and to confirm it came back after.
+#
+# This covers the common case of a single key holding a strv, whose
+# dconf-formatted value doubles as its own marker.
+def strv_dconf_setting(key, value, conf_file)
+  {
+    write:     "dconf write #{key} \"#{value}\"",
+    read:      "dconf read #{key}",
+    conf_file:,
+    marker:    value,
+  }
+end
+
+# Custom keyboard shortcuts need a list key naming the shortcut plus a
+# whole sub-directory defining it, so they don't fit strv_dconf_setting.
+def custom_keybinding_dconf_setting
+  path = '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings/custom0'
+  {
+    write:     [
+      'dconf write ' \
+      '/org/gnome/settings-daemon/plugins/media-keys/custom-keybindings ' \
+      "\"['#{path}/']\"",
+      "dconf write #{path}/name \"'Tails dconf test'\"",
+      "dconf write #{path}/command \"'true'\"",
+      "dconf write #{path}/binding \"'<Control><Alt>t'\"",
+    ].join(' && '),
+    read:      "dconf read #{path}/name",
+    conf_file: 'KeyboardShortcuts-custom-keybindings.conf',
+    marker:    'Tails dconf test',
+  }
+end
+
+def dconf_feature_test_settings
+  {
+    'FavoriteApps'                           => {
+      write:     'dconf write /org/gnome/shell/favorite-apps ' \
+                 "\"['tails-dconf-test.desktop']\"",
+      read:      'dconf read /org/gnome/shell/favorite-apps',
+      conf_file: 'FavoriteApps.conf',
+      marker:    'tails-dconf-test.desktop',
+    },
+    'Appearance'                             => {
+      write:     'dconf write /org/gnome/desktop/background/picture-uri ' \
+                 "\"'file:///usr/share/backgrounds/tails-dconf-test.png'\"",
+      read:      'dconf read /org/gnome/desktop/background/picture-uri',
+      conf_file: 'Appearance-background.conf',
+      marker:    'tails-dconf-test.png',
+    },
+    'MouseAndTouchpad'                       => {
+      write:           'dconf write ' \
+                       '/org/gnome/desktop/peripherals/mouse/left-handed true',
+      read:            'dconf read ' \
+                       '/org/gnome/desktop/peripherals/mouse/left-handed',
+      conf_file:       'MouseAndTouchpad-mouse.conf',
+      # The keyfile stores "left-handed=true", but `dconf read` only
+      # returns the bare value, so the marker used to confirm the
+      # change reached the Persistent Storage differs from the one
+      # used to confirm it came back after reboot.
+      marker:          'left-handed=true',
+      restored_marker: 'true',
+    },
+    'KeyboardShortcuts (custom keybindings)' => custom_keybinding_dconf_setting,
+    'KeyboardShortcuts (window manager)'     => strv_dconf_setting(
+      '/org/gnome/desktop/wm/keybindings/close', "['<Control><Alt>q']",
+      'KeyboardShortcuts-wm.conf'
+    ),
+    'KeyboardShortcuts (shell)'              => strv_dconf_setting(
+      '/org/gnome/shell/keybindings/toggle-application-view', "['<Control><Alt>a']",
+      'KeyboardShortcuts-shell.conf'
+    ),
+    'KeyboardShortcuts (media keys)'         => strv_dconf_setting(
+      '/org/gnome/settings-daemon/plugins/media-keys/screenshot', "['<Control><Alt>s']",
+      'KeyboardShortcuts-media-keys.conf'
+    ),
+  }
+end
+
+def change_persisted_dconf_setting(feature)
+  settings = dconf_feature_test_settings.fetch(feature)
+  assert_vmcommand_success(
+    $vm.execute(settings[:write], user: LIVE_USER),
+    "Could not change the dconf setting for feature '#{feature}'"
+  )
+  conf_path = "/live/persistence/TailsData_unlocked/dconf/#{settings[:conf_file]}"
+  # tails-dconf-monitor persists the change asynchronously (it reacts to
+  # a "dconf watch /" notification, then shells out to
+  # tails-dconf-handler under sudo), so wait for it to land before we go
+  # on to reboot: otherwise we would race the dump and could reboot
+  # before the setting reached the Persistent Storage.
+  try_for(20,
+          msg: "tails-dconf-monitor did not persist the change to '#{feature}'") do
+    grep_cmd = "grep -qF #{settings[:marker].shellescape} #{conf_path.shellescape}"
+    $vm.execute(grep_cmd).success?
+  end
+end
+
+def assert_persisted_dconf_setting(feature)
+  settings = dconf_feature_test_settings.fetch(feature)
+  value = $vm.execute_successfully(settings[:read], user: LIVE_USER).stdout
+  marker = settings[:restored_marker] || settings[:marker]
+  assert(
+    value.include?(marker),
+    "Setting for feature '#{feature}' was not restored after reboot " \
+    "(got #{value.inspect})"
+  )
+end
+
+# All features below are exercised within a single boot/reboot cycle
+# (rather than one cycle per feature, as a Scenario Outline would do)
+# to keep this test suite's runtime down: rebooting the VM dominates
+# the cost of this test, and the features don't interact with each
+# other, so there is nothing gained by isolating them.
+When /^I change a persisted setting for every dconf feature$/ do
+  dconf_feature_test_settings.each_key do |feature|
+    change_persisted_dconf_setting(feature)
+  end
+end
+
+Then /^the persisted setting for every dconf feature is still set$/ do
+  dconf_feature_test_settings.each_key do |feature|
+    assert_persisted_dconf_setting(feature)
+  end
 end
 
 Then /^only the expected files are present on the persistence partition on USB drive "([^"]+)"$/ do |name|
