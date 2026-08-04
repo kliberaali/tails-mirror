@@ -294,6 +294,28 @@ Its content is available until you shut down Tails.
                                     <property name="spacing">6</property>
                                     <property name="visible">True</property>
                                     <child>
+                                      <object class="GtkButton">
+                                        <property name="visible">True</property>
+                                        <property name="can-focus">True</property>
+                                        <property name="receives-default">True</property>
+                                        <property name="halign">end</property>
+                                        <property name="valign">center</property>
+                                        <signal name="clicked" handler="on_appearance_open_button_clicked" swapped="no"/>
+                                        <child>
+                                          <object class="GtkImage">
+                                            <property name="visible">True</property>
+                                            <property name="can-focus">False</property>
+                                            <property name="icon-name">applications-system-symbolic</property>
+                                          </object>
+                                        </child>
+                                        <child internal-child="accessible">
+                                          <object class="AtkObject">
+                                            <property name="AtkObject::accessible-name" translatable="yes">Open Appearance Settings</property>
+                                          </object>
+                                        </child>
+                                      </object>
+                                    </child>
+                                    <child>
                                       <object class="GtkSwitch" id="appearance_switch">
                                         <property name="visible">True</property>
                                         <property name="can-focus">True</property>
@@ -322,6 +344,28 @@ Its content is available until you shut down Tails.
                                     <property name="margin_start">6</property>
                                     <property name="spacing">6</property>
                                     <property name="visible">True</property>
+                                    <child>
+                                      <object class="GtkButton">
+                                        <property name="visible">True</property>
+                                        <property name="can-focus">True</property>
+                                        <property name="receives-default">True</property>
+                                        <property name="halign">end</property>
+                                        <property name="valign">center</property>
+                                        <signal name="clicked" handler="on_mouse_and_touchpad_open_button_clicked" swapped="no"/>
+                                        <child>
+                                          <object class="GtkImage">
+                                            <property name="visible">True</property>
+                                            <property name="can-focus">False</property>
+                                            <property name="icon-name">applications-system-symbolic</property>
+                                          </object>
+                                        </child>
+                                        <child internal-child="accessible">
+                                          <object class="AtkObject">
+                                            <property name="AtkObject::accessible-name" translatable="yes">Open Mouse &amp; Touchpad Settings</property>
+                                          </object>
+                                        </child>
+                                      </object>
+                                    </child>
                                     <child>
                                       <object class="GtkSwitch" id="mouse_and_touchpad_switch">
                                         <property name="visible">True</property>
@@ -352,6 +396,28 @@ Its content is available until you shut down Tails.
                                     <property name="spacing">6</property>
                                     <property name="visible">True</property>
                                     <child>
+                                      <object class="GtkButton">
+                                        <property name="visible">True</property>
+                                        <property name="can-focus">True</property>
+                                        <property name="receives-default">True</property>
+                                        <property name="halign">end</property>
+                                        <property name="valign">center</property>
+                                        <signal name="clicked" handler="on_keyboard_shortcuts_open_button_clicked" swapped="no"/>
+                                        <child>
+                                          <object class="GtkImage">
+                                            <property name="visible">True</property>
+                                            <property name="can-focus">False</property>
+                                            <property name="icon-name">applications-system-symbolic</property>
+                                          </object>
+                                        </child>
+                                        <child internal-child="accessible">
+                                          <object class="AtkObject">
+                                            <property name="AtkObject::accessible-name" translatable="yes">Open Keyboard Shortcuts Settings</property>
+                                          </object>
+                                        </child>
+                                      </object>
+                                    </child>
+                                    <child>
                                       <object class="GtkSwitch" id="keyboard_shortcuts_switch">
                                         <property name="visible">True</property>
                                         <property name="can-focus">True</property>
@@ -381,6 +447,28 @@ Its content is available until you shut down Tails.
                                     <property name="spacing">6</property>
                                     <property name="visible">True</property>
                                     <child>
+                                      <object class="GtkButton">
+                                        <property name="visible">True</property>
+                                        <property name="can-focus">True</property>
+                                        <property name="receives-default">True</property>
+                                        <property name="halign">end</property>
+                                        <property name="valign">center</property>
+                                        <signal name="clicked" handler="on_printers_open_button_clicked" swapped="no"/>
+                                        <child>
+                                          <object class="GtkImage">
+                                            <property name="visible">True</property>
+                                            <property name="can-focus">False</property>
+                                            <property name="icon-name">applications-system-symbolic</property>
+                                          </object>
+                                        </child>
+                                        <child internal-child="accessible">
+                                          <object class="AtkObject">
+                                            <property name="AtkObject::accessible-name" translatable="yes">Open Printers Settings</property>
+                                          </object>
+                                        </child>
+                                      </object>
+                                    </child>
+                                    <child>
                                       <object class="GtkSwitch" id="printers_switch">
                                         <property name="visible">True</property>
                                         <property name="can-focus">True</property>
@@ -409,6 +497,28 @@ Its content is available until you shut down Tails.
                                     <property name="margin_start">6</property>
                                     <property name="spacing">6</property>
                                     <property name="visible">True</property>
+                                    <child>
+                                      <object class="GtkButton">
+                                        <property name="visible">True</property>
+                                        <property name="can-focus">True</property>
+                                        <property name="receives-default">True</property>
+                                        <property name="halign">end</property>
+                                        <property name="valign">center</property>
+                                        <signal name="clicked" handler="on_screen_lock_open_button_clicked" swapped="no"/>
+                                        <child>
+                                          <object class="GtkImage">
+                                            <property name="visible">True</property>
+                                            <property name="can-focus">False</property>
+                                            <property name="icon-name">applications-system-symbolic</property>
+                                          </object>
+                                        </child>
+                                        <child internal-child="accessible">
+                                          <object class="AtkObject">
+                                            <property name="AtkObject::accessible-name" translatable="yes">Open Screen Lock Settings</property>
+                                          </object>
+                                        </child>
+                                      </object>
+                                    </child>
                                     <child>
                                       <object class="GtkSwitch" id="screen_lock_switch">
                                         <property name="visible">True</property>
