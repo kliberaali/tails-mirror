@@ -46,6 +46,11 @@ class TestConfForPath:
     def test_favorite_apps(self):
         assert conf_for_path("/org/gnome/shell/favorite-apps") == "FavoriteApps.conf"
 
+    def test_flatpak(self):
+        # Flatpak has only one monitored path, so it needs no
+        # CONF_OVERRIDES entry and falls back to "{feature}.conf".
+        assert conf_for_path("/org/gnome/software/") == "Flatpak.conf"
+
     def test_appearance_background(self):
         assert (
             conf_for_path("/org/gnome/desktop/background/")
@@ -153,6 +158,13 @@ class TestFeatureForPath:
             == "ScreenLock"
         )
 
+    def test_gnome_software_belongs_to_the_flatpak_feature(self):
+        # Flatpak isn't a dconf-only feature: it has real bind mounts too
+        # (see the Flatpak class in tps/configuration/features.py), and
+        # persisting GNOME Software's dconf settings is extra state
+        # layered on top of those, gated by the same enabled marker.
+        assert FEATURE_FOR_PATH["/org/gnome/software/"] == "Flatpak"
+
 
 # ── dump_missing_confs ────────────────────────────────────────────────────────
 
@@ -222,6 +234,17 @@ class TestDumpMissingConfs:
             "KeyboardShortcuts-wm.conf",
         ]
 
+    def test_dumps_the_missing_flatpak_conf_file(self, tmp_path, monkeypatch):
+        monkeypatch.setattr(mod, "TPS", tmp_path)
+        dumped = []
+        monkeypatch.setattr(
+            mod, "dump_conf", lambda path, feature, dest: dumped.append(dest.name)
+        )
+
+        mod.dump_missing_confs("Flatpak")
+
+        assert dumped == ["Flatpak.conf"]
+
     def test_existing_conf_files_are_left_alone(self, tmp_path, monkeypatch):
         monkeypatch.setattr(mod, "TPS", tmp_path)
         (tmp_path / "dconf").mkdir()
@@ -274,6 +297,23 @@ class TestDumpChanged:
         mod.dump_changed("/org/gnome/shell/favorite-apps")
 
         assert dumped == ["FavoriteApps.conf"]
+
+    def test_dumps_gnome_software_settings_when_flatpak_is_enabled(
+        self, tmp_path, monkeypatch
+    ):
+        # Gated by the same marker as Flatpak's bind mounts (see the
+        # Flatpak class in tps/configuration/features.py), not a marker
+        # of its own.
+        monkeypatch.setattr(mod, "TPS", tmp_path)
+        (self._dconf_dir(tmp_path) / ".Flatpak.enabled").touch()
+        dumped = []
+        monkeypatch.setattr(
+            mod, "dump_conf", lambda path, feature, dest: dumped.append(dest.name)
+        )
+
+        mod.dump_changed("/org/gnome/software/")
+
+        assert dumped == ["Flatpak.conf"]
 
     def test_does_nothing_when_the_feature_is_disabled(self, tmp_path, monkeypatch):
         # tails-dconf-monitor is unprivileged and cannot tell whether a

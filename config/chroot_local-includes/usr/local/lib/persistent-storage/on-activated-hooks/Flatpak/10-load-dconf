@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+
+. /usr/local/lib/tails-shell-library/libtps.sh
+
+CONF=/live/persistence/TailsData_unlocked/dconf/Flatpak.conf
+
+# On first activation there is nothing to restore, so save what the user
+# has right now.
+/usr/local/lib/tails-dconf-handler --dump-if-absent Flatpak
+dconf_load "$CONF" /

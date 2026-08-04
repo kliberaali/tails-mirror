@@ -41,8 +41,9 @@ A dconf-only feature sets `Bindings = ()`: it does not use bind mounts or
 `persistence.conf`, so enabled state is tracked via a marker file instead,
 and settings are saved/restored via `dconf dump`/`dconf load`. See
 [[contribute/design/persistence]] for a full description of the mechanism.
-(A feature can also combine real Bindings with dconf persistence — set
-both `Bindings` and `conf_basenames`.)
+(A feature can also combine real Bindings with dconf persistence, like
+Flatpak does for GNOME Software's settings — set both `Bindings` and
+`conf_basenames`.)
 
 1. Add a new `Feature` subclass to
    [[!tails_gitweb config/chroot_local-includes/usr/lib/python3/dist-packages/tps/configuration/features.py]],

@@ -112,6 +112,11 @@ class Flatpak(Feature):
             "flatpak/dot-cache-gnome-software", "/home/amnesia/.cache/gnome-software"
         ),
     )
+    # On top of the Bindings above, this feature also persists GNOME
+    # Software's dconf settings (see FEATURE_FOR_PATH in
+    # tails-dconf-handler), which is also what its on-activated/
+    # on-deactivated hooks under persistent-storage/ rely on.
+    conf_basenames = ("Flatpak.conf",)
 
 
 class Pidgin(Feature):

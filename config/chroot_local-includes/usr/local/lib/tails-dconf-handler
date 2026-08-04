@@ -78,6 +78,7 @@ FEATURE_FOR_PATH = {
     "/org/gnome/desktop/screensaver/": "ScreenLock",
     "/org/gnome/desktop/notifications/show-in-lock-screen": "ScreenLock",
     "/org/gnome/desktop/privacy/usb-protection": "ScreenLock",
+    "/org/gnome/software/": "Flatpak",
 }
 
 # Paths whose dump does not go to their feature's default "{feature}.conf"
