@@ -63,3 +63,23 @@ args = ["--dump-changed", "/org/gnome/shell/keybindings/"]
 executable = "/usr/local/lib/tails-dconf-handler"
 allowed_user = "amnesia"
 args = ["--dump-changed", "/org/gnome/settings-daemon/plugins/media-keys/"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/desktop/session/idle-delay"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/desktop/screensaver/"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/desktop/notifications/show-in-lock-screen"]
+
+[[commands]]
+executable = "/usr/local/lib/tails-dconf-handler"
+allowed_user = "amnesia"
+args = ["--dump-changed", "/org/gnome/desktop/privacy/usb-protection"]

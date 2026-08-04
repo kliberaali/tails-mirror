@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+. /usr/local/lib/tails-shell-library/libtps.sh
+dconf_reset /org/gnome/desktop/session/idle-delay
+dconf_reset -f /org/gnome/desktop/screensaver/
+dconf_reset /org/gnome/desktop/notifications/show-in-lock-screen
+dconf_reset /org/gnome/desktop/privacy/usb-protection

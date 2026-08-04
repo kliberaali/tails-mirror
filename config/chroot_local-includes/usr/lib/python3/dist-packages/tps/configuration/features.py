@@ -193,6 +193,20 @@ class KeyboardShortcuts(Feature):
     )
 
 
+class ScreenLock(Feature):
+    Id = "ScreenLock"
+    translatable_name = "Screen Lock"
+    Bindings = ()
+    # tails-dconf-handler dumps each of these unrelated paths to its own
+    # conf file (see FEATURE_FOR_PATH and conf_for_path() there).
+    conf_basenames = (
+        "ScreenLock-idle-delay.conf",
+        "ScreenLock-screensaver.conf",
+        "ScreenLock-notifications.conf",
+        "ScreenLock-privacy.conf",
+    )
+
+
 # A class that only exists to be subclassed, and which therefore is not a
 # feature itself.
 ABSTRACT_CLASSES = (Feature,)

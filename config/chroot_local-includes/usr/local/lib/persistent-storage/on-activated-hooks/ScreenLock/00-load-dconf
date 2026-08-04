@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+
+. /usr/local/lib/tails-shell-library/libtps.sh
+
+TPS=/live/persistence/TailsData_unlocked/dconf
+
+# On first activation there is nothing to restore, so save what the user
+# has right now.
+/usr/local/lib/tails-dconf-handler --dump-if-absent ScreenLock
+dconf_load "$TPS/ScreenLock-idle-delay.conf" /
+dconf_load "$TPS/ScreenLock-screensaver.conf" /
+dconf_load "$TPS/ScreenLock-notifications.conf" /
+dconf_load "$TPS/ScreenLock-privacy.conf" /
