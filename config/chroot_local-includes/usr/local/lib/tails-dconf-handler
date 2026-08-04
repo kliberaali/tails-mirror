@@ -74,6 +74,10 @@ FEATURE_FOR_PATH = {
     "/org/gnome/settings-daemon/plugins/media-keys/": "KeyboardShortcuts",
     CUSTOM_KB_LIST: "KeyboardShortcuts",
     CUSTOM_KB_DIR: "KeyboardShortcuts",
+    "/org/gnome/desktop/session/idle-delay": "ScreenLock",
+    "/org/gnome/desktop/screensaver/": "ScreenLock",
+    "/org/gnome/desktop/notifications/show-in-lock-screen": "ScreenLock",
+    "/org/gnome/desktop/privacy/usb-protection": "ScreenLock",
 }
 
 # Paths whose dump does not go to their feature's default "{feature}.conf"
@@ -90,6 +94,12 @@ CONF_OVERRIDES = {
     "/org/gnome/settings-daemon/plugins/media-keys/": "KeyboardShortcuts-media-keys.conf",
     CUSTOM_KB_LIST: "KeyboardShortcuts-custom-keybindings.conf",
     CUSTOM_KB_DIR: "KeyboardShortcuts-custom-keybindings.conf",
+    "/org/gnome/desktop/session/idle-delay": "ScreenLock-idle-delay.conf",
+    "/org/gnome/desktop/screensaver/": "ScreenLock-screensaver.conf",
+    "/org/gnome/desktop/notifications/show-in-lock-screen": (
+        "ScreenLock-notifications.conf"
+    ),
+    "/org/gnome/desktop/privacy/usb-protection": "ScreenLock-privacy.conf",
 }
 
 

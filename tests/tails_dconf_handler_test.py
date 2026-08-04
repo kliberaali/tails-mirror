@@ -94,6 +94,25 @@ class TestConfForPath:
             "KeyboardShortcuts-custom-keybindings.conf",
         }
 
+    def test_screen_lock_paths_have_their_own_conf_file_each(self):
+        # They share a feature but must not share a conf file, or
+        # changing one would clobber another's settings.
+        confs = {
+            conf_for_path(path)
+            for path in (
+                "/org/gnome/desktop/session/idle-delay",
+                "/org/gnome/desktop/screensaver/",
+                "/org/gnome/desktop/notifications/show-in-lock-screen",
+                "/org/gnome/desktop/privacy/usb-protection",
+            )
+        }
+        assert confs == {
+            "ScreenLock-idle-delay.conf",
+            "ScreenLock-screensaver.conf",
+            "ScreenLock-notifications.conf",
+            "ScreenLock-privacy.conf",
+        }
+
 
 # ── FEATURE_FOR_PATH ─────────────────────────────────────────────────────────
 
@@ -118,6 +137,20 @@ class TestFeatureForPath:
         assert (
             FEATURE_FOR_PATH["/org/gnome/settings-daemon/plugins/media-keys/"]
             == "KeyboardShortcuts"
+        )
+
+    def test_all_screen_lock_paths_share_a_feature(self):
+        assert FEATURE_FOR_PATH["/org/gnome/desktop/session/idle-delay"] == (
+            "ScreenLock"
+        )
+        assert FEATURE_FOR_PATH["/org/gnome/desktop/screensaver/"] == "ScreenLock"
+        assert (
+            FEATURE_FOR_PATH["/org/gnome/desktop/notifications/show-in-lock-screen"]
+            == "ScreenLock"
+        )
+        assert (
+            FEATURE_FOR_PATH["/org/gnome/desktop/privacy/usb-protection"]
+            == "ScreenLock"
         )
 
 
@@ -151,6 +184,22 @@ class TestDumpMissingConfs:
         assert sorted(dumped) == [
             "MouseAndTouchpad-mouse.conf",
             "MouseAndTouchpad-touchpad.conf",
+        ]
+
+    def test_dumps_each_missing_screen_lock_conf_file_once(self, tmp_path, monkeypatch):
+        monkeypatch.setattr(mod, "TPS", tmp_path)
+        dumped = []
+        monkeypatch.setattr(
+            mod, "dump_conf", lambda path, feature, dest: dumped.append(dest.name)
+        )
+
+        mod.dump_missing_confs("ScreenLock")
+
+        assert sorted(dumped) == [
+            "ScreenLock-idle-delay.conf",
+            "ScreenLock-notifications.conf",
+            "ScreenLock-privacy.conf",
+            "ScreenLock-screensaver.conf",
         ]
 
     def test_dumps_each_missing_keyboard_shortcuts_conf_file_once(

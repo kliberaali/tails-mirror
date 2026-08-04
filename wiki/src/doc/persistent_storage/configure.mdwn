@@ -114,6 +114,19 @@ that you set in **Settings&nbsp;▸ Keyboard&nbsp;▸ Keyboard Shortcuts**,
 including shortcuts you add yourself as well as changes to the shortcuts
 that already exist in GNOME, are saved in the Persistent Storage.
 
+<a id="screen_lock"></a>
+
+<div class="icon">
+[[!img lib/apps/settings.png link="no" alt=""]]
+<div class="text"><h2>Screen Lock</h2></div>
+</div>
+
+When the Screen Lock feature is turned on, the settings from the
+**Screen Lock** and **Privacy** panels of *GNOME Settings* are saved in the
+Persistent Storage: the screen blank delay, the screensaver settings,
+whether notifications are shown on the lock screen, and whether USB
+protection is enabled.
+
 Network
 =======
 

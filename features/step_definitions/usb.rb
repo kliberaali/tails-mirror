@@ -1245,6 +1245,30 @@ def dconf_feature_test_settings
       '/org/gnome/settings-daemon/plugins/media-keys/screenshot', "['<Control><Alt>s']",
       'KeyboardShortcuts-media-keys.conf'
     ),
+  }.merge(screen_lock_dconf_test_settings)
+end
+
+def screen_lock_dconf_test_settings
+  {
+    # /org/gnome/desktop/session/idle-delay is deliberately not tested
+    # here: the "Tails desktop is ready" step sets it to 0 on every
+    # login, to keep the screen from blanking under us, and it does so
+    # after the on-activated hook has restored our value.
+    'ScreenLock (screensaver)'   => {
+      write:     'dconf write /org/gnome/desktop/screensaver/picture-uri ' \
+                 "\"'file:///usr/share/backgrounds/tails-dconf-screensaver-test.png'\"",
+      read:      'dconf read /org/gnome/desktop/screensaver/picture-uri',
+      conf_file: 'ScreenLock-screensaver.conf',
+      marker:    'tails-dconf-screensaver-test.png',
+    },
+    'ScreenLock (notifications)' => strv_dconf_setting(
+      '/org/gnome/desktop/notifications/show-in-lock-screen', 'false',
+      'ScreenLock-notifications.conf'
+    ),
+    'ScreenLock (privacy)'       => strv_dconf_setting(
+      '/org/gnome/desktop/privacy/usb-protection', 'false',
+      'ScreenLock-privacy.conf'
+    ),
   }
 end
 

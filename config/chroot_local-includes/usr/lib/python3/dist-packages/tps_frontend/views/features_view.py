@@ -105,6 +105,10 @@ class KeyboardShortcuts(Feature):
     pass
 
 
+class ScreenLock(Feature):
+    pass
+
+
 def get_feature_classes():
     return [
         g for g in globals().values() if inspect.isclass(g) and Feature in g.__bases__
