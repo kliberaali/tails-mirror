@@ -66,12 +66,20 @@ calendar day. It implements that by comparing the current time with a
 timestamp (`org.gnome.software.check-timestamp` GSetting) that was set
 last time it fetched updates (if not set it will also proceed). To
 benefit from this scheduling we make this timestamp (and GNOME
-Software's other settings) persistent as part of the Flatpak feature:
+Software's other settings) persistent as part of the Flatpak feature.
+
+We reuse the general dconf-persistence mechanism described in
+[[contribute/design/persistence]] for this: the Flatpak feature's
+on-activated/on-deactivated hooks load/reset GNOME Software's settings,
+and `tails-dconf-monitor`/`tails-dconf-handler` persist changes to them
+made during the session, same as for the dconf-only features:
 
 - [[!tails_gitweb
-  config/chroot_local-includes/usr/lib/systemd/user/gnome-software.service.d/persist-dconf-state.conf]]
-- [[!tails_git_web
-  config/chroot_local-includes/usr/local/lib/tails-persist-gnome-software-dconf-state]]
+  config/chroot_local-includes/usr/lib/python3/dist-packages/tps/configuration/features.py]]
+- [[!tails_gitweb
+  config/chroot_local-includes/usr/local/lib/persistent-storage/on-activated-hooks/Flatpak/10-load-dconf]]
+- [[!tails_gitweb
+  config/chroot_local-includes/usr/local/lib/persistent-storage/on-deactivated-hooks/Flatpak/10-reset-dconf]]
 
 A wrapper for GNOME Software prevents it from starting if Tor isn't
 bootstrapped, informing users of this requirement. The reason for this
