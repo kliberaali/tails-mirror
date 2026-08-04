@@ -218,6 +218,34 @@ class FeaturesView(View):
         )
         app.launch(context=launch_context)
 
+    def open_gnome_settings_panel(self, panel: str):
+        # noinspection PyArgumentList
+        display = Gdk.Display.get_default()  # type: Gdk.Display
+        launch_context = display.get_app_launch_context()  # type: Gdk.AppLaunchContext
+        launch_context.set_timestamp(Gtk.get_current_event_time())
+        # noinspection PyArgumentList
+        app = Gio.AppInfo.create_from_commandline(
+            f"/usr/bin/gnome-control-center {panel}",
+            None,
+            Gio.AppInfoCreateFlags.NONE,
+        )
+        app.launch(context=launch_context)
+
+    def on_appearance_open_button_clicked(self, button: Gtk.Button):
+        self.open_gnome_settings_panel("background")
+
+    def on_mouse_and_touchpad_open_button_clicked(self, button: Gtk.Button):
+        self.open_gnome_settings_panel("mouse")
+
+    def on_keyboard_shortcuts_open_button_clicked(self, button: Gtk.Button):
+        self.open_gnome_settings_panel("keyboard")
+
+    def on_printers_open_button_clicked(self, button: Gtk.Button):
+        self.open_gnome_settings_panel("printers")
+
+    def on_screen_lock_open_button_clicked(self, button: Gtk.Button):
+        self.open_gnome_settings_panel("privacy")
+
     def on_activate_link(self, label: Gtk.Label, uri: str):
         self.window.open_documentation(uri)
         return True
