@@ -135,7 +135,7 @@ Its content is available until you shut down Tails.
                                 <property name="can-focus">False</property>
                                 <property name="title" translatable="yes">Persistent Folder</property>
                                 <property name="subtitle" translatable="yes">A folder where you can save your documents.</property>
-                                <property name="icon-name">stock_folder</property>
+                                <property name="icon-name">folder-symbolic</property>
                                 <child>
                                   <object class="GtkBox" id="persistent_directory_box">
                                     <property name="valign">center</property>
@@ -228,7 +228,7 @@ Its content is available until you shut down Tails.
                                 <property name="visible">True</property>
                                 <property name="can-focus">False</property>
                                 <property name="title" translatable="yes">Welcome Screen</property>
-                                <property name="icon-name">tps-WelcomeScreen</property>
+                                <property name="icon-name">preferences-system-symbolic</property>
                                 <child>
                                   <object class="GtkBox" id="welcome_screen_box">
                                     <property name="valign">center</property>
@@ -257,7 +257,7 @@ Its content is available until you shut down Tails.
                                 <property name="visible">True</property>
                                 <property name="can-focus">False</property>
                                 <property name="title" translatable="yes">Favorite Applications</property>
-                                <property name="icon-name">emblem-favorite</property>
+                                <property name="icon-name">emote-love-symbolic</property>
                                 <child>
                                   <object class="GtkBox" id="favorite_apps_box">
                                     <property name="valign">center</property>
@@ -286,7 +286,7 @@ Its content is available until you shut down Tails.
                                 <property name="visible">True</property>
                                 <property name="can-focus">False</property>
                                 <property name="title" translatable="yes">Appearance</property>
-                                <property name="icon-name">tps-Appearance</property>
+                                <property name="icon-name">org.gnome.Settings-appearance-symbolic</property>
                                 <child>
                                   <object class="GtkBox" id="appearance_box">
                                     <property name="valign">center</property>
@@ -315,7 +315,7 @@ Its content is available until you shut down Tails.
                                 <property name="visible">True</property>
                                 <property name="can-focus">False</property>
                                 <property name="title" translatable="yes">Mouse &amp; Touchpad</property>
-                                <property name="icon-name">input-mouse</property>
+                                <property name="icon-name">org.gnome.Settings-mouse-symbolic</property>
                                 <child>
                                   <object class="GtkBox" id="mouse_and_touchpad_box">
                                     <property name="valign">center</property>
@@ -344,7 +344,7 @@ Its content is available until you shut down Tails.
                                 <property name="visible">True</property>
                                 <property name="can-focus">False</property>
                                 <property name="title" translatable="yes">Keyboard Shortcuts</property>
-                                <property name="icon-name">keyboard</property>
+                                <property name="icon-name">org.gnome.Settings-keyboard-symbolic</property>
                                 <child>
                                   <object class="GtkBox" id="keyboard_shortcuts_box">
                                     <property name="valign">center</property>
@@ -373,7 +373,7 @@ Its content is available until you shut down Tails.
                                 <property name="visible">True</property>
                                 <property name="can-focus">False</property>
                                 <property name="title" translatable="yes">Printers</property>
-                                <property name="icon-name">printer</property>
+                                <property name="icon-name">org.gnome.Settings-printers-symbolic</property>
                                 <child>
                                   <object class="GtkBox" id="printers_box">
                                     <property name="valign">center</property>
