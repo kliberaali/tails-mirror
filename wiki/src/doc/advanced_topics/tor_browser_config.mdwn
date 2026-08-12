@@ -75,12 +75,12 @@ To set the Security Level to *Safer*.
 
 <pre>
 // Set Security Level to "Safer"
-user_pref("extensions.torbutton.security_slider", 2);
+user_pref("browser.security_level.security_slider", 2);
 </pre>
 
 To set the Security Level to *Safest*.
 
 <pre>
 // Set Security Level to "Safest"
-user_pref("extensions.torbutton.security_slider", 1);
+user_pref("browser.security_level.security_slider", 1);
 </pre>
