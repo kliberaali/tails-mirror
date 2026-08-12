@@ -84,6 +84,3 @@ To set the Security Level to *Safest*.
 // Set Security Level to "Safest"
 user_pref("extensions.torbutton.security_slider", 1);
 </pre>
-
-- [ ] Test broken config
-- [ ] Link from GitLab issues
