@@ -48,6 +48,8 @@ restart Tails every time. To do so:
 
 1. Close *Tor Browser*.
 
+1. Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Console**.
+
 1. Execute the following command to edit your custom *user.js* file.
 
    <p class="command">gnome-text-editor /live/persistence/TailsData_unlocked/dotfiles/.tor-browser/profile.default/user.js</p>
