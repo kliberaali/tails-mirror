@@ -276,6 +276,13 @@ your anonymity.</p>
 
 </div>
 
+<div class="next">
+
+<p>Using Dotfiles, you can [[modify the configuration of <i>Tor
+Browser</i>|advanced_topics/tor_browser_config]].</p>
+
+</div>
+
 <h3 id="displays">Save the configuration of your displays</h3>
 
 If you have more than one display (for example, two monitors or a

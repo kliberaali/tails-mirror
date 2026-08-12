@@ -6,6 +6,8 @@
 
 - [[Modifying the boot options using the Boot Loader|advanced_topics/boot_options]]
 
+- [[Modifying the configuration of *Tor Browser*|advanced_topics/tor_browser_config]]
+
 - [[Starting Tails from an external hard disk or problematic USB stick|advanced_topics/external_hard_disk]]
 
 - [[Accessing the internal hard disk|advanced_topics/internal_hard_disk]]

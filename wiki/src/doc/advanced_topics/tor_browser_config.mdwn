@@ -1,0 +1,87 @@
+[[!meta title="Modifying the configuration of Tor Browser"]]
+
+Using the Dotfiles feature of the Persistent Storage, you can modify the
+default configuration of *Tor Browser* and make these changes persistent.
+
+<div class="caution">
+
+<p>The <i>Tor Browser</i> configuration in Tails is carefully crafted with
+security in mind. You can weaken your security if you change the defaults.</p>
+
+<p>On this page, we only document changes that are both popular and safe.</p>
+
+</div>
+
+[[!toc levels=3]]
+
+Creating a custom *user.js* file
+--------------------------------
+
+*Tor Browser* settings are defined in JavaScript files.
+
+To add an extra configuration file to *Tor Browser* and store it in your
+Persistent Storage:
+
+1. [[Create a Persistent Storage.|persistent_storage/create]]
+
+1. Turn on the [[Dotfiles|persistent_storage/configure#dotfiles]] feature of
+   the Persistent Storage.
+
+1. Choose **Apps&nbsp;▸ System Tools&nbsp;▸ Console**.
+
+1. Execute the following command to create a subfolder named
+   *.tor-browser/profile.default* in your Dotfiles folder.
+
+   <p class="command">mkdir -p /live/persistence/TailsData_unlocked/dotfiles/.tor-browser/profile.default</p>
+
+1. Execute the following command to create a custom *user.js* file in this subfolder.
+
+   <p class="command">touch /live/persistence/TailsData_unlocked/dotfiles/.tor-browser/profile.default/user.js</p>
+
+1. Restart Tails.
+
+Editing your custom *user.js* file
+----------------------------------
+
+After creating your custom *user.js* file, you can edit it without having to
+restart Tails every time. To do so:
+
+1. Close *Tor Browser*.
+
+1. Execute the following command to edit your custom *user.js* file.
+
+   <p class="command">gnome-text-editor /live/persistence/TailsData_unlocked/dotfiles/.tor-browser/profile.default/user.js</p>
+
+1. Add one or several of the settings explained later in this page to your
+   custom *user.js* file, one setting per line.
+
+   The lines starting with `//` are comments that are not taken into account by
+   *Tor Browser*.
+
+1. Save your custom *user.js* file.
+
+1. Start *Tor Browser*.
+
+Popular and safe settings
+-------------------------
+
+We will add more settings in the future after evaluating their safety.
+
+### Security level
+
+To set the Security Level to *Safer*.
+
+<pre>
+// Set Security Level to "Safer"
+user_pref("extensions.torbutton.security_slider", 2);
+</pre>
+
+To set the Security Level to *Safest*.
+
+<pre>
+// Set Security Level to "Safest"
+user_pref("extensions.torbutton.security_slider", 1);
+</pre>
+
+- [ ] Test broken config
+- [ ] Link from GitLab issues
