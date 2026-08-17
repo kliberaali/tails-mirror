@@ -21,7 +21,7 @@ def gnome_activities_overview_image
   end
 end
 
-def post_snapshot_restore_hook(snapshot_name, num_try)
+def post_snapshot_restore_hook(snapshot_name, attempt: 0)
   # Press escape to wake up the display
   @screen.press('Escape')
 
@@ -49,14 +49,14 @@ def post_snapshot_restore_hook(snapshot_name, num_try)
       next
     end
   rescue Timeout::Error
-    if num_try == 3
+    if attempt == 3
       raise 'Failed to restore snapshot'
     end
 
     scenario_indent = ' ' * 4
     debug_log("#{scenario_indent}Failed to restore snapshot, retrying...",
               color: :yellow, timestamp: false)
-    reach_checkpoint(snapshot_name, num_try + 1)
+    reach_checkpoint(snapshot_name, attempt: attempt + 1)
     return
   end
 

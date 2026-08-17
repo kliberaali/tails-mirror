@@ -173,7 +173,7 @@ unless defined? CHECKPOINTS
 
     }.freeze
 
-  def reach_checkpoint(name, num_try = 0)
+  def reach_checkpoint(name, attempt: 0)
     step 'a computer'
     if VM.snapshot_exists?(name)
       $vm.restore_snapshot(name)
@@ -189,7 +189,7 @@ unless defined? CHECKPOINTS
         else
           reach_checkpoint(parent_checkpoint)
         end
-        post_snapshot_restore_hook(parent_checkpoint, num_try)
+        post_snapshot_restore_hook(parent_checkpoint, attempt:)
       end
       # rubocop:enable Metrics/BlockNesting
       log_scenario("Checkpoint: #{checkpoint_description}")
@@ -217,7 +217,7 @@ unless defined? CHECKPOINTS
     # after saving it, in which case post_snapshot_restore_hook is
     # useful to ensure we've reached a good starting point, so we run
     # it in all cases, including even when've just saved a new snapshot.
-    post_snapshot_restore_hook(name, num_try)
+    post_snapshot_restore_hook(name, attempt:)
   end
   # For each checkpoint we generate a step to reach it.
   CHECKPOINTS.each do |name, desc|
