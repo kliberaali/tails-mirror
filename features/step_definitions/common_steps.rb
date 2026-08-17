@@ -34,7 +34,7 @@ def post_snapshot_restore_hook(snapshot_name, attempt: 0)
             end
 
   begin
-    try_for(10, delay: 0) do
+    try_for(30, delay: 0) do
       @screen.find(pattern)
       # Sometimes the display becomes inactive 1 to 2 seconds after the
       # snapshot was restored. To catch those cases, we wait a short time
@@ -49,7 +49,7 @@ def post_snapshot_restore_hook(snapshot_name, attempt: 0)
       next
     end
   rescue Timeout::Error
-    if attempt == 3
+    if attempt == 1
       raise 'Failed to restore snapshot'
     end
 
