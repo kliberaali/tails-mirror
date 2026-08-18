@@ -212,11 +212,8 @@ unless defined? CHECKPOINTS
         step_action = 'And'
       end
       $vm.save_snapshot(name)
+      $vm.restore_snapshot(name)
     end
-    # VM#save_snapshot restores the RAM-only snapshot immediately
-    # after saving it, in which case post_snapshot_restore_hook is
-    # useful to ensure we've reached a good starting point, so we run
-    # it in all cases, including even when've just saved a new snapshot.
     post_snapshot_restore_hook(name, attempt:)
   end
   # For each checkpoint we generate a step to reach it.

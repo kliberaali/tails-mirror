@@ -822,20 +822,13 @@ class VM
     # state"(-only) snapshots.
     if internal_snapshot
       save_internal_snapshot(name)
-      # In the non-internal snapshot case we also restore the
-      # snapshot, which also restarts JournalDumper, so we don't have
-      # to start it again in the other case like we do here.
-      JournalDumper.instance.start
     else
       save_ram_only_snapshot(name)
-      # For consistency with the internal snapshot case (which is
-      # "live", so the domain doesn't go down) we immediately restore
-      # the snapshot.
-      # Assumption: that *immediate* save + restore doesn't mess up
-      # with network state and similar, and is fast enough to not make
-      # the clock drift too much.
-      restore_snapshot(name)
     end
+    # When saving internal snapshots Libvirt keeps the domain running,
+    # while it destroys it when saving RAM-only snapshots, so for
+    # consistency we ensure that the domain is destroyed.
+    @domain.destroy if running?
   end
 
   def restore_snapshot(name)
