@@ -176,6 +176,7 @@ unless defined? CHECKPOINTS
   def reach_checkpoint(name, attempt: 0)
     step 'a computer'
     if VM.snapshot_exists?(name)
+      pre_snapshot_restore_hook(name)
       $vm.restore_snapshot(name)
     else
       checkpoint = CHECKPOINTS[name]
@@ -185,6 +186,7 @@ unless defined? CHECKPOINTS
       # rubocop:disable Metrics/BlockNesting
       if parent_checkpoint
         if VM.snapshot_exists?(parent_checkpoint)
+          pre_snapshot_restore_hook(parent_checkpoint)
           $vm.restore_snapshot(parent_checkpoint)
           post_snapshot_restore_hook(parent_checkpoint, attempt:)
         else
@@ -212,7 +214,7 @@ unless defined? CHECKPOINTS
         step_action = 'And'
       end
       $vm.save_snapshot(name)
-      post_snapshot_save_hook
+      pre_snapshot_restore_hook(name)
       $vm.restore_snapshot(name)
     end
     post_snapshot_restore_hook(name, attempt:)

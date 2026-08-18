@@ -21,12 +21,19 @@ def gnome_activities_overview_image
   end
 end
 
-def post_snapshot_save_hook
+def pre_snapshot_restore_hook(snapshot_name)
   # Here we want to ensure that the VM's previous display is gone so
   # it's not causing confusion later in post_snapshot_restore_hook()
   # when wait for the display to be restored.
+
+  pattern = if snapshot_name.end_with?('tails-greeter')
+              'TailsGreeter.png'
+            else
+              gnome_activities_overview_image
+            end
+
   try_for(30, delay: 0) do
-    @screen.ocr['Waiting for guest domain to start'] != nil
+    !@screen.exists?(pattern)
   end
 end
 
