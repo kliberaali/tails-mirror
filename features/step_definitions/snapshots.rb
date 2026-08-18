@@ -212,6 +212,7 @@ unless defined? CHECKPOINTS
         step_action = 'And'
       end
       $vm.save_snapshot(name)
+      post_snapshot_save_hook
       $vm.restore_snapshot(name)
     end
     post_snapshot_restore_hook(name, attempt:)

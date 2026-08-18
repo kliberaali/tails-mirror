@@ -21,6 +21,15 @@ def gnome_activities_overview_image
   end
 end
 
+def post_snapshot_save_hook
+  # Here we want to ensure that the VM's previous display is gone so
+  # it's not causing confusion later in post_snapshot_restore_hook()
+  # when wait for the display to be restored.
+  try_for(30, delay: 0) do
+    @screen.ocr['Waiting for guest domain to start'] != nil
+  end
+end
+
 def post_snapshot_restore_hook(snapshot_name, attempt: 0)
   # Press escape to wake up the display
   @screen.press('Escape')
@@ -35,13 +44,6 @@ def post_snapshot_restore_hook(snapshot_name, attempt: 0)
 
   begin
     try_for(30, delay: 0) do
-      @screen.find(pattern)
-      # Sometimes the display becomes inactive 1 to 2 seconds after the
-      # snapshot was restored. To catch those cases, we wait a short time
-      # and make sure that we can still find the pattern.
-      # We don't want this to be longer than necessary, because this will
-      # slow down all tests which restore snapshots.
-      sleep 3
       @screen.find(pattern)
     rescue FindFailed
       # Press escape to wake up the display
