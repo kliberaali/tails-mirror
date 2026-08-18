@@ -186,10 +186,10 @@ unless defined? CHECKPOINTS
       if parent_checkpoint
         if VM.snapshot_exists?(parent_checkpoint)
           $vm.restore_snapshot(parent_checkpoint)
+          post_snapshot_restore_hook(parent_checkpoint, attempt:)
         else
           reach_checkpoint(parent_checkpoint)
         end
-        post_snapshot_restore_hook(parent_checkpoint, attempt:)
       end
       # rubocop:enable Metrics/BlockNesting
       log_scenario("Checkpoint: #{checkpoint_description}")
