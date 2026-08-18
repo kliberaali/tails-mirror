@@ -22,7 +22,10 @@ TMP=$(mktemp -d)
     # For some reason this directory gets permission drwx--S---
     chmod -R a-s "${TMP}"/.local/share/flatpak
     cp "${TMP}"/.local/share/flatpak/repo/flathub.trustedkeys.gpg /usr/share/tails/
-    mkdir -p /etc/skel/.local/share
-    mv "${TMP}"/.local/share/flatpak /etc/skel/.local/share
+    mkdir -p /etc/skel/.local/share/flatpak/
+    # A simpler mv "${TMP}"/.local/share/flatpak/* might seem sufficient, but
+    # there are hidden files, so that wouldn't work properly
+    find "${TMP}"/.local/share/flatpak/ -mindepth 1 -maxdepth 1 -exec mv {} /etc/skel/.local/share/flatpak/ \;
+    rmdir "${TMP}"/.local/share/flatpak/
 )
 rm -r "${TMP}"
