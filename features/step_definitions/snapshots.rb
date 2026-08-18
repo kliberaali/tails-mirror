@@ -219,6 +219,7 @@ unless defined? CHECKPOINTS
     end
     post_snapshot_restore_hook(name, attempt:)
   end
+
   # For each checkpoint we generate a step to reach it.
   CHECKPOINTS.each do |name, desc|
     step_regex = Regexp.new("^#{Regexp.escape(desc[:description])}$")
