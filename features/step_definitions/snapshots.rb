@@ -178,6 +178,7 @@ unless defined? CHECKPOINTS
     if VM.snapshot_exists?(name)
       pre_snapshot_restore_hook(name)
       $vm.restore_snapshot(name)
+      post_snapshot_restore_hook(name, attempt:)
     else
       checkpoint = CHECKPOINTS[name]
       checkpoint_description = checkpoint[:description]
@@ -216,8 +217,8 @@ unless defined? CHECKPOINTS
       $vm.save_snapshot(name)
       pre_snapshot_restore_hook(name)
       $vm.restore_snapshot(name)
+      post_snapshot_restore_hook(name, attempt:)
     end
-    post_snapshot_restore_hook(name, attempt:)
   end
 
   # For each checkpoint we generate a step to reach it.
