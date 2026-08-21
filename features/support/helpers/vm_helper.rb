@@ -798,6 +798,7 @@ class VM
 
   def save_snapshot(name)
     debug_log("Saving snapshot '#{name}'...")
+    debug_log "XXX: save_snapshot #{name} START"
     JournalDumper.instance.stop
     # If we have no qcow2 disk device, we'll use "memory state"
     # snapshots, and if we have at least one qcow2 disk device, we'll
@@ -829,9 +830,11 @@ class VM
     # while it destroys it when saving RAM-only snapshots, so for
     # consistency we ensure that the domain is destroyed.
     @domain.destroy if running?
+    debug_log "XXX: save_snapshot #{name} DONE"
   end
 
   def restore_snapshot(name)
+    debug_log "XXX: restore_snapshot #{name} START"
     debug_log("Restoring snapshot '#{name}'...")
     @domain.destroy if running?
     @display.stop if @display&.active?
@@ -855,6 +858,7 @@ class VM
     end
     JournalDumper.instance.start
     @display.start
+    debug_log "XXX: restore_snapshot #{name} DONE"
   end
 
   def self.remove_snapshot(name)

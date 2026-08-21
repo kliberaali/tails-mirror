@@ -22,6 +22,7 @@ def gnome_activities_overview_image
 end
 
 def pre_snapshot_restore_hook(snapshot_name)
+  debug_log "XXX: pre_snapshot_restore_hook #{snapshot_name} START"
   # Here we want to ensure that the VM's previous display is gone so
   # it's not causing confusion later in post_snapshot_restore_hook()
   # when wait for the display to be restored.
@@ -35,9 +36,11 @@ def pre_snapshot_restore_hook(snapshot_name)
   try_for(30, delay: 0) do
     !@screen.exists?(pattern)
   end
+  debug_log "XXX: pre_snapshot_restore_hook #{snapshot_name} DONE"
 end
 
 def post_snapshot_restore_hook(snapshot_name, attempt: 0)
+  debug_log "XXX: post_snapshot_restore_hook #{snapshot_name} START"
   # Press escape to wake up the display
   @screen.press('Escape')
 
@@ -58,6 +61,7 @@ def post_snapshot_restore_hook(snapshot_name, attempt: 0)
       next
     end
   rescue Timeout::Error
+    debug_log "XXX: post_snapshot_restore_hook #{snapshot_name} TIMEOUT"
     if attempt == 1
       raise 'Failed to restore snapshot'
     end
@@ -102,6 +106,7 @@ def post_snapshot_restore_hook(snapshot_name, attempt: 0)
     wait_until_tor_is_working
   end
   $vm.host_to_guest_time_sync unless already_synced_time_host_to_guest
+  debug_log "XXX: post_snapshot_restore_hook #{snapshot_name} DONE"
 end
 
 Given /^a computer$/ do
